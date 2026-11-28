@@ -23,8 +23,21 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 build.py
+      - name: Læg IndexNow-nøgle i siteroden
+        run: cp indexnow/*.txt public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Ping IndexNow
+        continue-on-error: true
+        run: |
+          key=$(basename indexnow/*.txt .txt)
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://europaposten.dk/${key}.txt")
+            echo "nøglefil HTTP $code (forsøg $i)"
+            [ "$code" = 200 ] && break
+            sleep 15
+          done
+          python3 scripts/indexnow-ping.py
