@@ -443,6 +443,12 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <link rel="stylesheet" href="{root}static/style.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['navn'])}" href="{root}rss.xml">
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{root}static/logo-512.png">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="{esc(site['navn'])}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Europapostendk">
+{social_default_head(site, page_title, description) if 'og:type' not in extra_head else ''}
 {extra_head}
 </head>
 <body>
@@ -488,6 +494,30 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 </body>
 </html>
 """
+
+
+def social_default_head(site, page_title, description):
+    """Delingskort for sider uden egne OG-tags (forside, sektioner, emner), så Facebook/X/LinkedIn viser logo og tekst."""
+    img = f"{site['base_url']}/static/og-default.png"
+    return (f'<meta property="og:type" content="website">\n<meta property="og:title" content="{esc(page_title)}">\n'
+            f'<meta property="og:description" content="{esc(description or site["beskrivelse"])}">\n'
+            f'<meta property="og:locale" content="da_DK">\n<meta property="og:image" content="{esc(img)}">\n'
+            '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">')
+
+
+SAME_AS = ["https://x.com/Europapostendk", "https://www.facebook.com/profile.php?id=61595407197608"]
+
+
+def org_ld(site):
+    return {"@type": "NewsMediaOrganization", "@id": site["base_url"] + "/#org", "name": site["navn"],
+            "url": site["base_url"] + "/", "logo": {"@type": "ImageObject", "url": site["base_url"] + "/static/logo-512.png",
+                                                     "width": 512, "height": 512},
+            "email": site["kontakt_email"], "sameAs": SAME_AS, "inLanguage": "da",
+            "publishingPrinciples": site["base_url"] + "/redaktionelle-retningslinjer/",
+            "correctionsPolicy": site["base_url"] + "/rettelser-og-klager/",
+            "ethicsPolicy": site["base_url"] + "/rettelser-og-klager/",
+            "actionableFeedbackPolicy": site["base_url"] + "/rettelser-og-klager/",
+            "masthead": site["base_url"] + "/om-os/"}
 
 
 REDAKTOER = ""  # sættes i build()
@@ -598,7 +628,15 @@ def render_index(site, sections, arts):
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 {ad_slot(site, "forside-sidebar")}
 """
-    return layout(site, sections, root, site["navn"], content, active="forside")
+    import json as _json
+    ld = {"@context": "https://schema.org", "@graph": [org_ld(site), {
+        "@type": "WebSite", "@id": site["base_url"] + "/#website", "url": site["base_url"] + "/",
+        "name": site["navn"], "description": site["beskrivelse"], "inLanguage": "da",
+        "publisher": {"@id": site["base_url"] + "/#org"}}]}
+    head = (f'<link rel="canonical" href="{esc(site["base_url"])}/">\n<meta property="og:url" content="{esc(site["base_url"])}/">\n'
+            + social_default_head(site, f"{site['navn']} – {site['undertitel']}", site["beskrivelse"]) + "\n"
+            + '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    return layout(site, sections, root, site["navn"], content, active="forside", extra_head=head)
 
 
 def illustration_html(a: Article, root: str) -> str:
@@ -657,27 +695,21 @@ def render_article(site, sections, a: Article, arts):
         img_abs = f"{site['base_url']}/billeder/{a.illustration}"
         og_image = f'\n<meta property="og:image" content="{esc(img_abs)}">'
         ld_image = f',"image":{json_str(img_abs)}'
+        if a.illustration_alt:
+            og_image += f'\n<meta property="og:image:alt" content="{esc(a.illustration_alt)}">'
     else:
         # Fallback: artikler uden illustration får sitets standardkort, så Facebook/X ikke gætter et forkert billede
         img_abs = f"{site['base_url']}/static/og-default.png"
         og_image = (f'\n<meta property="og:image" content="{esc(img_abs)}">'
                     '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">')
     import json as _json
-    pub = {"@type": "NewsMediaOrganization", "name": site["navn"], "url": site["base_url"] + "/",
-           "logo": {"@type": "ImageObject", "url": site["base_url"] + "/static/favicon.svg"},
-           "email": site["kontakt_email"],
-           "publishingPrinciples": site["base_url"] + "/redaktionelle-retningslinjer/",
-           "correctionsPolicy": site["base_url"] + "/rettelser-og-klager/",
-           "ethicsPolicy": site["base_url"] + "/rettelser-og-klager/",
-           "actionableFeedbackPolicy": site["base_url"] + "/rettelser-og-klager/",
-           "masthead": site["base_url"] + "/om-os/"}
+    pub = org_ld(site)
     ld = {"author": {"@type": "Organization", "name": site["navn"], "url": site["base_url"] + "/om-os/"},
           "publisher": pub, "mainEntityOfPage": abs_url, "articleSection": a.section_name,
           "genre": a.type_name, "isAccessibleForFree": True}
     if site.get("redaktoer"):
         ld["editor"] = {"@type": "Person", "name": site["redaktoer"], "jobTitle": site.get("redaktoer_titel", "")}
-    if a.updated:
-        ld["dateModified"] = a.updated.isoformat()
+    ld["dateModified"] = (a.updated or a.date).isoformat()
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
 <meta property="og:type" content="article">
@@ -685,7 +717,8 @@ def render_article(site, sections, a: Article, arts):
 <meta property="og:description" content="{esc(a.summary)}">
 <meta property="og:url" content="{esc(abs_url)}">
 <meta property="og:locale" content="da_DK">{og_image}
-<meta property="article:published_time" content="{a.date.isoformat()}">
+<meta property="article:published_time" content="{a.date.isoformat()}">{f'{chr(10)}<meta property="article:modified_time" content="{a.updated.isoformat()}">' if a.updated else ''}
+<meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(a.summary)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>"""
     content = f"""
@@ -842,10 +875,10 @@ def render_rss(site, arts):
     items = ""
     for a in arts[:30]:
         link = f"{site['base_url']}/{a.url}"
-        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary)}</description></item>\n"""
+        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary)}</description><dc:creator>{esc(site['navn'])}</dc:creator>{rss_image(site, a)}</item>\n"""
     last = format_datetime(arts[0].date if arts else dt.datetime.now(TZ))
     return f"""<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>{esc(site['navn'])}</title>
 <link>{esc(site['base_url'])}/</link>
@@ -858,9 +891,30 @@ def render_rss(site, arts):
 """
 
 
+def rss_image(site, a):
+    if not a.illustration:
+        return ""
+    return f'<media:content url="{esc(site["base_url"])}/billeder/{esc(a.illustration)}" medium="image"/>'
+
+
+def render_news_sitemap(site, arts, now=None):
+    """Google News-sitemap: kun artikler fra de seneste 48 timer (Googles krav)."""
+    now = now or dt.datetime.now(TZ)
+    recent = [a for a in arts if now - a.date <= dt.timedelta(hours=48) and a.date <= now]
+    body = "".join(
+        f"<url><loc>{esc(site['base_url'])}/{a.url}</loc><news:news><news:publication><news:name>{esc(site['navn'])}</news:name>"
+        f"<news:language>da</news:language></news:publication><news:publication_date>{a.date.isoformat()}</news:publication_date>"
+        f"<news:title>{esc(a.title)}</news:title></news:news></url>" for a in recent)
+    return ('<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{body}</urlset>\n')
+
+
 def render_sitemap(site, sections, arts):
     urls = ["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER] + [f"{k}/" for k, v in PAGES.items() if v.exists()] + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER] + [a.url for a in arts]
-    body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc></url>" for u in urls)
+    lastmod = {a.url: (a.updated or a.date).isoformat() for a in arts}
+    if arts:
+        lastmod[""] = max((a.updated or a.date) for a in arts).isoformat()
+    body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "") + "</url>" for u in urls)
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
 
@@ -905,7 +959,8 @@ def build():
             write(OUT / slug / "index.html", render_page(site, sections, path, arts))
     write(OUT / "rss.xml", render_rss(site, arts))
     write(OUT / "sitemap.xml", render_sitemap(site, sections, arts))
-    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site['base_url']}/sitemap.xml\n")
+    write(OUT / "news-sitemap.xml", render_news_sitemap(site, arts))
+    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site['base_url']}/sitemap.xml\nSitemap: {site['base_url']}/news-sitemap.xml\n")
     nf = layout(site, sections, "/", "Siden findes ikke",
                 '<header class="page-head"><h1>Siden findes ikke</h1><p><a href="/">Gå til forsiden</a></p></header>')
     write(OUT / "404.html", nf)
