@@ -10,7 +10,7 @@ summary: Kommissionen vil lade loftet over EU's CO2-kvoter falde langsommere eft
 draft: nej
 relateret: samlenotat-ets-revision-statskassen-33-mia
 illustration: 2026-11-30-det-lugter-af-penge.jpg
-illustration_alt: Satirisk tegning. En EU-embedsmand med stor næse og »EU« på jakken drejer på et stort ventilhjul mærket »KVOTELOFT« ved foden af en skorsten mærket »CO2«. Røgen stiger op som skyer mærket »flere kvoter« og bliver til mønter mærket »kr«, der falder ned i en sparegris mærket »STATSKASSEN +33 mia. kr.«. Grisen holdes af en glad dansk embedsmand med stor næse og et lille Dannebrog på reversen. Han siger: »Det lugter af penge!«
+illustration_alt: Satirisk tegning. En EU-embedsmand med stor næse og »EU« på jakken drejer på et stort ventilhjul mærket »KVOTELOFT« ved foden af en skorsten mærket »CO2«. Røgen fra skorstenen bliver til mønter mærket »kr«, der falder ned mod en sparegris mærket »STATSKASSEN +33 mia. kr.«. Ved siden af står en dansk embedsmand med stor næse og et lille Dannebrog på reversen, lukker øjnene og snuser: »Det lugter af penge!«
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 ---
 
