@@ -2,6 +2,7 @@
 title: "Klimaministeren vil ikke svare på, om Europa skal importere gas efter 2042 – men dansk Nordsøgas skønnes at dække knap 1 pct. af EU's forbrug i 2035"
 slug: ministersvar-nawa-nordsoe-licenser-eu-import-2042-2050
 date: 2026-11-25 06:32
+updated: 2026-11-30 06:04
 section: klima-miljoe
 type: Ministersvar
 kicker: Nordsøen
@@ -31,6 +32,8 @@ Kan ministeren bekræfte, at Europa stadig vil være afhængig af import af olie
 Det spurgte Enhedslistens Lisbeth Torfing klima-, energi- og forsyningsminister Samira Nawa (R) om. Ministeren svarer ikke ja eller nej. [I svaret, der blev offentliggjort tirsdag](https://www.ft.dk/samling/20261/almdel/kef/bilag/0/3230628.pdf), henviser hun blot til et tidligere svar fra 4. november.
 
 Svaret kommer dagen før, Samira Nawa onsdag kl. 14 skal i åbent samråd i Folketingets Klima-, Energi- og Forsyningsudvalg om tidsplan og initiativer til et fagligt grundlag for en eventuel forlængelse af Nordsø-licenserne fra 2042 til 2050, [fremgår det af udvalgets dagsorden](https://oda.ft.dk/api/Dagsordenspunkt?$filter=m%C3%B8deid%20eq%2016331).
+
+*Opdateret 30. november: Samrådet blev ikke holdt 25. november. Det står nu på [udvalgets dagsorden tirsdag 1. december](https://oda.ft.dk/api/Dagsordenspunkt?$filter=m%C3%B8deid%20eq%2016501), tidligst kl. 13.15.*
 
 ## Lidt over 1 pct. af EU's olie
 
