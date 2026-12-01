@@ -44,6 +44,8 @@ def load_config():
     site["base_url"] = site.get("base_url", "").rstrip("/")
     site["vis_annoncepladser"] = site.get("vis_annoncepladser", "nej").lower() in ("ja", "yes", "true", "1")
     site["cf_analytics_token"] = site.get("cf_analytics_token", "").strip()
+    site.setdefault("seo_undertitel", "EU-nyheder med dansk vinkel")
+    site.setdefault("seo_beskrivelse", site["beskrivelse"])
     sections = dict(cp["sektioner"])
     red = dict(cp["redaktion"]) if cp.has_section("redaktion") else {}
     site["redaktoer"] = red.get("ansvarshavende", "").strip()
@@ -71,6 +73,15 @@ SAGER = {
 # Introtekst på sektionssider (valgfri). Sektioner uden tekst får standardteksten.
 SEKTION_BESKRIVELSE = {
     "bag-facaden": "Bag facaden graver i EU-maskinens kroge: lobbymøder, MEP'ernes løn og tillæg, interesseerklæringer, gaver, rejser og dyre projekter. Skarp i tonen, præcis i fakta: Alt bygger på offentlige registre, regnskaber og afstemninger, som vi linker til. Vi omtaler kun folks offentlige virke – aldrig deres privatliv – og den, historien handler om, får sin side med.",
+}
+# Meta description til sektionssiderne (den synlige introtekst ovenfor er uændret).
+SEKTION_META = {
+    "politik": "EU-politik med dansk vinkel: hvad Kommissionen, Rådet og Parlamentet beslutter, og hvad danske ministre og MEP'er gør.",
+    "oekonomi": "EU's økonomi set fra Danmark: budget, moms, afgifter, inflation og EU-grafer, der sammenligner Danmark med de andre lande.",
+    "migration": "EU's migrations- og asylpolitik med dansk vinkel: migrationspagten, tilbagesendelser, udrejsecentre og retsforbeholdet.",
+    "klima-miljoe": "EU's klima- og miljøregler og hvad de betyder for Danmark: kvotehandel, CO2-krav, landbrug, fiskeri og energi.",
+    "forsvar": "EU's forsvar og sikkerhed med dansk vinkel: Ukraine, droner, oprustning, sanktioner og Danmarks forsvarspolitik.",
+    "bag-facaden": "Bag facaden graver i EU-maskinens kroge: lobbymøder, MEP'ernes tillæg, gaver og dyre projekter. Bygget på offentlige registre.",
 }
 TYPE_BESKRIVELSE = {
     "nyhed": "Nyheder om beslutninger, afstemninger og forslag i EU – med dansk vinkel og link til primærkilderne.",
@@ -157,7 +168,7 @@ def parse_source(item: str):
 # ---------------------------------------------------------------- mini-markdown
 def inline_md(s: str) -> str:
     s = esc(s)
-    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|/[^)\s]*)\)",
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|mailto:[^)\s]+|/[^)\s]*)\)",
                lambda m: f'<a href="{m.group(2)}"' + (' rel="noopener" target="_blank"' if m.group(2).startswith("http") else "") + f">{m.group(1)}</a>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])", r"<em>\1</em>", s)
@@ -424,7 +435,7 @@ def ad_slot(site, name, label="Annonceplads"):
     return f'{comment}<aside class="ad-slot" data-slot="{name}" aria-hidden="true"><span>{label} ({name})</span></aside>'
 
 
-def layout(site, sections, root, title, content, description=None, active=None, extra_head=""):
+def layout(site, sections, root, title, content, description=None, active=None, extra_head="", canonical_path=None, seo_title=None):
     now = dt.datetime.now(TZ)
     cur = ' aria-current="page"'
     nav = "".join(
@@ -432,7 +443,11 @@ def layout(site, sections, root, title, content, description=None, active=None, 
         for slug, name in sections.items())
     nav += f'<li><a href="{root}type/ugen-i-eu/"{cur if active == "type-ugen-i-eu" else ""}>Ugen i EU</a></li>'
     nav += f'<li><a href="{root}type/ministersvar/"{cur if active == "type-ministersvar" else ""}>Ministersvar</a></li>'
-    page_title = f"{title} | {site['navn']}" if title != site["navn"] else f"{site['navn']} – {site['undertitel']}"
+    page_title = seo_title or (seo_titel(title, site['navn']) if title != site["navn"] else f"{site['navn']} – {site['undertitel']}")
+    description = seo_beskrivelse(description) if description else None
+    if canonical_path is not None and 'rel="canonical"' not in extra_head:
+        canon_url = f"{site['base_url']}/{canonical_path}"
+        extra_head = f'<link rel="canonical" href="{esc(canon_url)}">\n<meta property="og:url" content="{esc(canon_url)}">\n' + extra_head
     return f"""<!doctype html>
 <html lang="{site.get('sprog', 'da')}">
 <head>
@@ -520,6 +535,19 @@ def org_ld(site):
             "masthead": site["base_url"] + "/om-os/"}
 
 
+def person_ld(site):
+    """Redaktøren som selvstændig Person-entitet (samme @id overalt, defineret på /om-os/)."""
+    ld = {"@type": "Person", "@id": site["base_url"] + PERSON_ID, "name": site.get("redaktoer", ""),
+          "jobTitle": site.get("redaktoer_titel", ""), "url": site["base_url"] + "/om-os/",
+          "worksFor": {"@id": site["base_url"] + "/#org"}}
+    if PERSON_SAMEAS:
+        ld["sameAs"] = PERSON_SAMEAS
+    return ld
+
+
+PERSON_ID = "/om-os/#silas-grasoe"
+PERSON_SAMEAS = ["https://x.com/SilasGraso"]
+
 REDAKTOER = ""  # sættes i build()
 
 
@@ -604,11 +632,36 @@ def card(a: Article, root, size="normal"):
 </article>"""
 
 
+TITEL_MAKS = 60
+BESKRIVELSE_MAKS = 155
+
+
+def seo_titel(title: str, navn: str, maks: int = TITEL_MAKS) -> str:
+    """<title> på højst ca. `maks` tegn: 'Titel | Navn' hvis det er kort nok, ellers titlen alene,
+    klippet ved en tankestreg eller et ordskel. H1 og og:title beholder den fulde overskrift."""
+    title = " ".join(str(title).split())
+    med_navn = f"{title} | {navn}"
+    if len(med_navn) <= maks:
+        return med_navn
+    if len(title) <= maks:
+        return title
+    first = title.split(" – ")[0].strip()
+    if 25 <= len(first) <= maks:
+        return first
+    cut = title[: maks - 1].rsplit(" ", 1)[0].rstrip(",;:–- ")
+    return cut + "…"
+
+
+def seo_beskrivelse(text: str, maks: int = BESKRIVELSE_MAKS) -> str:
+    """Meta description: første sætning, højst `maks` tegn (klippes ved et ordskel)."""
+    return kort_tekst(text, maks)
+
+
 def render_index(site, sections, arts):
     root = ""
     if not arts:
         content = "<p>Der er endnu ingen artikler.</p>"
-        return layout(site, sections, root, site["navn"], content, active="forside")
+        return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
     featured = [a for a in arts if a.featured]
     lead = featured[0] if featured else arts[0]
     rest = [a for a in arts if a is not lead]
@@ -619,6 +672,7 @@ def render_index(site, sections, arts):
     if grid_arts:
         more = f'<section class="front-more"><h2 class="rubric">Flere nyheder</h2><div class="cards">{grid}</div></section>'
     content = f"""
+<h1 class="visually-hidden">{esc(site['navn'])} – {esc(site['seo_undertitel'])}</h1>
 <div class="front-top">
   {card(lead, root, "lead")}
   <div class="front-side-cards">{side_html}</div>
@@ -632,11 +686,13 @@ def render_index(site, sections, arts):
     ld = {"@context": "https://schema.org", "@graph": [org_ld(site), {
         "@type": "WebSite", "@id": site["base_url"] + "/#website", "url": site["base_url"] + "/",
         "name": site["navn"], "description": site["beskrivelse"], "inLanguage": "da",
-        "publisher": {"@id": site["base_url"] + "/#org"}}]}
+        "publisher": {"@id": site["base_url"] + "/#org"}}] + ([person_ld(site)] if site.get("redaktoer") else [])}
+    forside_titel = f"{site['navn']} – {site['seo_undertitel']}"
     head = (f'<link rel="canonical" href="{esc(site["base_url"])}/">\n<meta property="og:url" content="{esc(site["base_url"])}/">\n'
-            + social_default_head(site, f"{site['navn']} – {site['undertitel']}", site["beskrivelse"]) + "\n"
+            + social_default_head(site, forside_titel, site["seo_beskrivelse"]) + "\n"
             + '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>")
-    return layout(site, sections, root, site["navn"], content, active="forside", extra_head=head)
+    return layout(site, sections, root, site["navn"], content, description=site["seo_beskrivelse"], active="forside",
+                  extra_head=head, seo_title=forside_titel)
 
 
 def illustration_html(a: Article, root: str) -> str:
@@ -664,6 +720,14 @@ def illustration_html(a: Article, root: str) -> str:
         f'  {caption}\n'
         f'</figure>'
     )
+
+
+def breadcrumb_ld(site, a: Article, abs_url: str):
+    base = site["base_url"]
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": site["navn"], "item": base + "/"},
+        {"@type": "ListItem", "position": 2, "name": a.section_name, "item": f"{base}/sektion/{a.section}/"},
+        {"@type": "ListItem", "position": 3, "name": a.title, "item": abs_url}]}
 
 
 def render_article(site, sections, a: Article, arts):
@@ -702,13 +766,14 @@ def render_article(site, sections, a: Article, arts):
         img_abs = f"{site['base_url']}/static/og-default.png"
         og_image = (f'\n<meta property="og:image" content="{esc(img_abs)}">'
                     '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">')
+        ld_image = f',"image":{json_str(img_abs)}'
     import json as _json
     pub = org_ld(site)
     ld = {"author": {"@type": "Organization", "name": site["navn"], "url": site["base_url"] + "/om-os/"},
           "publisher": pub, "mainEntityOfPage": abs_url, "articleSection": a.section_name,
           "genre": a.type_name, "isAccessibleForFree": True}
     if site.get("redaktoer"):
-        ld["editor"] = {"@type": "Person", "name": site["redaktoer"], "jobTitle": site.get("redaktoer_titel", "")}
+        ld["editor"] = person_ld(site)
     ld["dateModified"] = (a.updated or a.date).isoformat()
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
@@ -720,6 +785,7 @@ def render_article(site, sections, a: Article, arts):
 <meta property="article:published_time" content="{a.date.isoformat()}">{f'{chr(10)}<meta property="article:modified_time" content="{a.updated.isoformat()}">' if a.updated else ''}
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
+<script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(a.summary)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>"""
     content = f"""
 <article class="story">
@@ -760,7 +826,7 @@ def json_str(s):
     return json.dumps(s, ensure_ascii=False).replace("</", "<\\/")
 
 
-def render_list(site, sections, root, title, intro, arts, active=None):
+def render_list(site, sections, root, title, intro, arts, active=None, canonical_path=None, seo_title=None, description=None):
     by_day = {}
     for a in arts:
         by_day.setdefault(a.date.date(), []).append(a)
@@ -774,7 +840,8 @@ def render_list(site, sections, root, title, intro, arts, active=None):
     if not blocks:
         blocks = "<p>Der er endnu ingen artikler her.</p>"
     content = f'<header class="page-head"><h1>{esc(title)}</h1><p>{esc(intro)}</p></header>{blocks}'
-    return layout(site, sections, root, title, content, active=active)
+    return layout(site, sections, root, title, content, description=description or intro, active=active,
+                  canonical_path=canonical_path, seo_title=seo_title)
 
 
 SIDER = ROOT / "content" / "sider"
@@ -825,7 +892,7 @@ def render_sag(site, sections, slug, arts):
     content = (f'<header class="page-head"><p class="kicker">Sag</p><h1>{esc(name)}</h1><p>{esc(intro)}</p>'
                f'<p class="meta">{len(sa)} artikler · senest opdateret {dansk_dato(sa[0].date, med_tid=True) if sa else ""}</p></header>'
                f'<div class="grid grid-3">{grid}</div>')
-    return layout(site, sections, root, name, content, description=intro)
+    return layout(site, sections, root, name, content, description=intro, canonical_path=f"sag/{slug}/")
 
 
 def render_topics(site, sections, arts):
@@ -844,10 +911,12 @@ def render_topics(site, sections, arts):
                f'<section><h2 class="rubric">Sager vi følger</h2><ul class="list">{sag}</ul></section>'
                f'<div class="topics-grid"><section><h2 class="rubric">Emner</h2><ul class="list">{sec}</ul></section>'
                f'<section><h2 class="rubric">Artikeltyper</h2><ul class="list">{typ}</ul></section></div>')
-    return layout(site, sections, root, "Emner og artikeltyper", content)
+    return layout(site, sections, root, "Emner og artikeltyper", content, canonical_path="emner/",
+                  description=("Find artikler på Europaposten efter emne, sektion og artikeltype: sager vi følger, "
+                               "nyheder, ministersvar, forklaringer, faktatjek, analyser og EU-grafer."))
 
 
-def render_page(site, sections, path: Path, arts=()):
+def render_page(site, sections, path: Path, arts=(), slug=None):
     """Simpel side (fx redaktionelle retningslinjer) fra Markdown med front matter.
     Pladsholdere i teksten: {{rettelseslog}}, {{forklaringer}}, {{redaktoer}}, {{email}}, {{antal_artikler}}."""
     root = "../"
@@ -868,7 +937,13 @@ def render_page(site, sections, path: Path, arts=()):
 {body_html}
   </div>
 </article>"""
-    return layout(site, sections, root, title, content, description=meta.get("summary"))
+    extra = ""
+    if slug == "om-os" and site.get("redaktoer"):
+        import json as _json
+        ld = {"@context": "https://schema.org", "@graph": [org_ld(site), person_ld(site)]}
+        extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    return layout(site, sections, root, title, content, description=meta.get("summary"),
+                  canonical_path=f"{slug}/" if slug else None, extra_head=extra)
 
 
 def render_rss(site, arts):
@@ -918,6 +993,48 @@ def render_sitemap(site, sections, arts):
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
 
+def render_robots(site) -> str:
+    """robots.txt: alle må crawle; AI-crawlere nævnes eksplicit, så hensigten (at kunne citeres) er dokumenteret."""
+    ai = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+          "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended"]
+    blocks = "User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {u}\nAllow: /\n\n" for u in ai)
+    return blocks + f"Sitemap: {site['base_url']}/sitemap.xml\nSitemap: {site['base_url']}/news-sitemap.xml\n"
+
+
+def render_llms(site, sections, arts) -> str:
+    """llms.txt: kort, maskinlæsbar guide til sitet (llmstxt.org-format)."""
+    b = site["base_url"]
+    forkl = [a for a in arts if a.type == "forklaring"][:10]
+    senest = arts[:10]
+    lines = [f"# {site['navn']}", "",
+             f"> {site['seo_undertitel']}: ministersvar, EU-grafer, forklaringer og analyser om EU-politik. Gratis og uden login. Sproget er dansk. "
+             f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Kunstig intelligens bruges som værktøj til research og udkast; "
+             "redaktøren læser, redigerer og godkender hver artikel.", "",
+             "## Om og troværdighed", "",
+             f"- [Om Europaposten og redaktionen]({b}/om-os/): hvem der står bag, ejerskab og økonomi",
+             f"- [Redaktionelle retningslinjer]({b}/redaktionelle-retningslinjer/): kildekritik, balance og faktatjek",
+             f"- [Sådan bruger vi AI]({b}/saadan-bruger-vi-ai/): hvad AI gør, og hvad redaktøren kontrollerer",
+             f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet", "",
+             "## Indgange", "",
+             f"- [Forside]({b}/): de nyeste artikler",
+             f"- [Arkiv]({b}/arkiv/): alle artikler, nyeste først",
+             f"- [Om EU – forklaringer]({b}/om-eu/): hvem bestemmer hvad i EU, og hvordan bliver en EU-lov til",
+             f"- [Emner og artikeltyper]({b}/emner/): sager, sektioner og typer (nyhed, analyse, forklaring, faktatjek, ministersvar, long read, Ugen i EU)",
+             f"- [RSS]({b}/rss.xml), [sitemap]({b}/sitemap.xml) og [nyhedssitemap]({b}/news-sitemap.xml)", "",
+             "## Sektioner", ""]
+    lines += [f"- [{n}]({b}/sektion/{s}/)" for s, n in sections.items()]
+    lines += ["", "## Sager vi følger", ""]
+    lines += [f"- [{n}]({b}/sag/{k}/): {kort_tekst(d, 110)}" for k, (n, d) in SAGER.items()]
+    if forkl:
+        lines += ["", "## Seneste forklaringer", ""]
+        lines += [f"- [{a.title}]({b}/{a.url})" for a in forkl]
+    if senest:
+        lines += ["", "## Seneste artikler", ""]
+        lines += [f"- [{a.title}]({b}/{a.url}): {a.type_name}, {a.date.date().isoformat()}" for a in senest]
+    lines += ["", "## Kontakt", "", f"- {site['kontakt_email']}", ""]
+    return "\n".join(lines)
+
+
 # ---------------------------------------------------------------- build
 def write(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -941,26 +1058,33 @@ def build():
     for slug, name in sections.items():
         sa = [a for a in arts if a.section == slug]
         write(OUT / "sektion" / slug / "index.html",
-              render_list(site, sections, "../../", name, SEKTION_BESKRIVELSE.get(slug, f"Alle artikler i sektionen {name}."), sa, active=slug))
+              render_list(site, sections, "../../", name, SEKTION_BESKRIVELSE.get(slug, f"Alle artikler i sektionen {name}."), sa, active=slug,
+                          canonical_path=f"sektion/{slug}/", seo_title=seo_titel(f"{name}: EU-nyheder", site["navn"]),
+                          description=SEKTION_META.get(slug)))
     write(OUT / "arkiv" / "index.html",
-          render_list(site, sections, "../", "Arkiv", "Alle artikler, nyeste først.", arts))
+          render_list(site, sections, "../", "Arkiv", "Alle artikler, nyeste først.", arts, canonical_path="arkiv/",
+                      seo_title=seo_titel("Arkiv: alle artikler om EU", site["navn"]),
+                      description=("Arkivet med alle Europapostens artikler om EU-politik, nyeste først: nyheder, ministersvar, "
+                                   "forklaringer, analyser og EU-grafer med dansk vinkel.")))
     for t, name in ARTIKELTYPER.items():
         ta = [a for a in arts if a.type == t]
         write(OUT / "type" / t / "index.html",
-              render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}"))
+              render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}",
+                          canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"])))
     write(OUT / "emner" / "index.html", render_topics(site, sections, arts))
     for sg in SAGER:
         write(OUT / "sag" / sg / "index.html", render_sag(site, sections, sg, arts))
     write(OUT / "redaktionen" / "index.html",
           '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../om-os/#redaktionen">'
-          '<link rel="canonical" href="../om-os/"><a href="../om-os/#redaktionen">Redaktionen</a>')
+          '<link rel="canonical" href="{site["base_url"]}/om-os/"><a href="../om-os/#redaktionen">Redaktionen</a>')
     for slug, path in PAGES.items():
         if path.exists():
-            write(OUT / slug / "index.html", render_page(site, sections, path, arts))
+            write(OUT / slug / "index.html", render_page(site, sections, path, arts, slug=slug))
     write(OUT / "rss.xml", render_rss(site, arts))
     write(OUT / "sitemap.xml", render_sitemap(site, sections, arts))
     write(OUT / "news-sitemap.xml", render_news_sitemap(site, arts))
-    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site['base_url']}/sitemap.xml\nSitemap: {site['base_url']}/news-sitemap.xml\n")
+    write(OUT / "robots.txt", render_robots(site))
+    write(OUT / "llms.txt", render_llms(site, sections, arts))
     nf = layout(site, sections, "/", "Siden findes ikke",
                 '<header class="page-head"><h1>Siden findes ikke</h1><p><a href="/">Gå til forsiden</a></p></header>')
     write(OUT / "404.html", nf)
