@@ -460,6 +460,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}static/logo-512.png">
 <meta name="robots" content="max-image-preview:large">
+<meta name="msvalidate.01" content="1A2A1083C751D0C5DDF2DAA129D39614">
 <meta property="og:site_name" content="{esc(site['navn'])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Europapostendk">
