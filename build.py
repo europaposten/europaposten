@@ -662,7 +662,9 @@ def render_index(site, sections, arts):
     if not arts:
         content = "<p>Der er endnu ingen artikler.</p>"
         return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
-    featured = [a for a in arts if a.featured]
+    # 'featured' løfter kun en artikel til topplads, mens den er højst 3 dage ældre end nyeste artikel;
+    # ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
+    featured = [a for a in arts if a.featured and (arts[0].date - a.date) <= dt.timedelta(days=3)]
     lead = featured[0] if featured else arts[0]
     rest = [a for a in arts if a is not lead]
     side, grid_arts = rest[:2], rest[2:14]
