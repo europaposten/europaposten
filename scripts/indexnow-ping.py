@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Ping IndexNow (Bing, Yandex m.fl.) med URL'er fra sitemap eller kommandolinjen.
+"""Ping IndexNow (Bing, Yandex m.fl.) kun med de sider, der er ændret.
+
+Bing anbefaler ikke at sende store batches. Derfor:
+  indexnow-ping.py --changed <git-range>   artikler ændret i range (fx "før..efter") + forsiden, i små grupper
+  indexnow-ping.py URL [URL ...]           præcis de angivne URL'er, i små grupper
+  indexnow-ping.py --all                   hele sitemap (kun manuelt, fx efter stor ombygning), i små grupper
+Uden argumenter pinges kun forsiden.
 
 Fejler ikke bygningen: ved HTTP-fejl afsluttes med en advarsel og exit 1,
 så GitHub Actions kan sætte continue-on-error på trinnet.
@@ -7,7 +13,10 @@ så GitHub Actions kan sætte continue-on-error på trinnet.
 from __future__ import annotations
 
 import json
+import re
+import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -62,11 +71,47 @@ def submit(key: str, urls: list[str]) -> int:
         return 1
 
 
+GRUPPE = 10  # højst så mange URL'er pr. kald
+
+
+def changed_urls(rng: str) -> list[str]:
+    """Forside + de artikler (ikke kladder), hvis .md-fil er tilføjet/ændret i git-range."""
+    try:
+        out = subprocess.run(["git", "diff", "--name-only", "--diff-filter=AM", rng, "--", "content/artikler"],
+                             cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return [f"https://{HOST}/"]
+    urls = [f"https://{HOST}/"]
+    for f in out:
+        p = ROOT / f
+        if not p.exists():
+            continue
+        t = p.read_text(encoding="utf-8")
+        head = t.split("---")[1] if t.startswith("---") else ""
+        if re.search(r"^draft:\s*(ja|yes|true)\s*$", head, re.M | re.I):
+            continue
+        m = re.search(r"^slug:\s*[\"']?([^\"'\n]+?)[\"']?\s*$", head, re.M)
+        slug = m.group(1) if m else re.sub(r"^\d{4}-\d{2}-\d{2}-", "", p.stem)
+        urls.append(f"https://{HOST}/artikler/{slug}/")
+    return urls
+
+
 def main() -> int:
     key_path = find_key_file()
     key = key_path.read_text(encoding="utf-8").strip()
-    urls = [u for u in sys.argv[1:] if u] or urls_from_sitemap()
-    return submit(key, urls)
+    args = sys.argv[1:]
+    if args[:1] == ["--all"]:
+        urls = urls_from_sitemap()
+    elif args[:1] == ["--changed"] and len(args) > 1:
+        urls = changed_urls(args[1])
+    else:
+        urls = [u for u in args if u] or [f"https://{HOST}/"]
+    rc = 0
+    for i in range(0, len(urls), GRUPPE):
+        if i:
+            time.sleep(2)
+        rc |= submit(key, urls[i:i + GRUPPE])
+    return rc
 
 
 if __name__ == "__main__":

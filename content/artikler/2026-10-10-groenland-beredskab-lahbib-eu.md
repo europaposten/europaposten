@@ -20,7 +20,7 @@ illustration_source: https://commons.wikimedia.org/wiki/File:Nuussuaq_harbor,_Nu
 illustration_credit: Foto: Enno82 via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nuussuaq_harbor,_Nuuk,_Greenland.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Beskåret af Europaposten.
 sources:
   - Ministeriet for Samfundssikkerhed og Beredskab: Besvarelse af Grønlandsudvalgets spørgsmål nr. 94 (9. oktober 2026) | https://www.ft.dk/samling/20252/almdel/gru/bilag/0/3201837.pdf
-  - Europaposten: Ursula von der Leyen og Grønland – set fra Washington (9. oktober 2026) | https://europaposten.dk/von-der-leyen-groenland-set-fra-washington/
+  - Europaposten: Ursula von der Leyen og Grønland – set fra Washington (9. oktober 2026) | https://europaposten.dk/artikler/von-der-leyen-groenland-set-fra-washington/
 ---
 
 I november rejser EU's kommissær for ligestilling, beredskab og krisestyring, Hadja Lahbib, til Grønland sammen med den danske minister for samfundssikkerhed og beredskab, Lisbeth Bech Nielsen (SF). Formålet er ifølge ministeren at drøfte, hvordan samarbejdet – og dermed det civile beredskab i Grønland – kan styrkes.

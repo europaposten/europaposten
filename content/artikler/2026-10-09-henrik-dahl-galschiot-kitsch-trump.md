@@ -13,7 +13,7 @@ illustration_alt: Karikatur af Henrik Dahl (LA), der ser skeptisk på en tilslø
 illustration_credit: Illustration: Europaposten (hurtig aviskarikatur)
 sources:
   - X: Henrik Dahl (@SociologenHD) om Galschiøts skulptur (8. oktober 2026) | https://x.com/SociologenHD/status/2108120025663975572
-  - Europaposten: Dansk MEP fik en nøgen guld-Trump ind i Europa-Parlamentet – sådan er reglerne (8. oktober 2026) | https://europaposten.dk/guld-trump-europa-parlamentet-per-clausen/
+  - Europaposten: Dansk MEP fik en nøgen guld-Trump ind i Europa-Parlamentet – sådan er reglerne (8. oktober 2026) | https://europaposten.dk/artikler/guld-trump-europa-parlamentet-per-clausen/
   - Enhedslisten.EU: Enhedslisten arrangerer udstilling af Jens Galschiøt's "Orange Plague" i EU-Parlamentet (6.–7. oktober 2026) | https://enhedslisten.eu/nyheder/enhedslisten-arrangerer-udstilling-af-jens-galschioets-orange-plague-i-eu-parlamentet/
   - POLITICO Europe: Slovakia's Fico calls nude Trump statue a sign of EU decline (8. oktober 2026) | https://www.politico.eu/article/slovakia-robert-fico-nude-donald-trump-statue-orange-plague-european-parliament/
   - CNN: 'King of Injustice' – Golden naked Trump statue installed at European Parliament (7. oktober 2026) | https://www.cnn.com/2026/10/07/style/golden-naked-trump-statue-european-parliament
@@ -25,7 +25,7 @@ Dahl skriver på engelsk. Han understreger, at han kommer fra samme land som kun
 
 ## To danske MEP'er, to linjer
 
-Det er Enhedslistens Per Clausen (The Left), [der fik skulpturen](/artikler/guld-trump-europa-parlamentet-per-clausen/) "The Orange Plague" / "King of Injustice" ind i Parlamentet i denne uge. Udstillingen er godkendt af Parlamentets **kvæstorer** – en tværpolitisk gruppe, der vurderer, om kulturarrangementer overholder reglerne. Hvert medlem må stå bag to kulturarrangementer eller udstillinger i en valgperiode. En godkendelse er ikke det samme som, at Parlamentet bakker op om budskabet. Det skrev vi torsdag i [vores artikel om udstillingen](/guld-trump-europa-parlamentet-per-clausen/).
+Det er Enhedslistens Per Clausen (The Left), [der fik skulpturen](/artikler/guld-trump-europa-parlamentet-per-clausen/) "The Orange Plague" / "King of Injustice" ind i Parlamentet i denne uge. Udstillingen er godkendt af Parlamentets **kvæstorer** – en tværpolitisk gruppe, der vurderer, om kulturarrangementer overholder reglerne. Hvert medlem må stå bag to kulturarrangementer eller udstillinger i en valgperiode. En godkendelse er ikke det samme som, at Parlamentet bakker op om budskabet. Det skrev vi torsdag i [vores artikel om udstillingen](/artikler/guld-trump-europa-parlamentet-per-clausen/).
 
 Clausen har forsvaret udstillingen som satire og ytringsfrihed:
 

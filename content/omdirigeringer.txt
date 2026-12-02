@@ -1,0 +1,6 @@
+# Gamle/forkerte adresser -> rigtig adresse. Format: gammel sti -> ny sti (uden domæne).
+# build.py laver en lille omdirigeringsside (meta refresh + canonical) for hver linje, så døde links (fx fra Bing) ender det rigtige sted.
+artikler/regeringen-kraever-undtagelse-fly-til-groenland-og/ -> artikler/regeringen-kraever-undtagelse-fly-til-groenland-faeroeerne-ets/
+artikler/udvidelsespakke-koereplaner-vedtaget/ -> artikler/udvidelsespakke-2026-koereplaner-vedtaget/
+guld-trump-europa-parlamentet-per-clausen/ -> artikler/guld-trump-europa-parlamentet-per-clausen/
+von-der-leyen-groenland-set-fra-washington/ -> artikler/von-der-leyen-groenland-set-fra-washington/
