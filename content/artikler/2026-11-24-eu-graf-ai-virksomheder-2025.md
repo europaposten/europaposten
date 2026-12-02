@@ -25,6 +25,8 @@ Det er mere end dobbelt så meget som gennemsnittet i EU, hvor 20,0 procent af v
 
 Danmark havde også EU's største stigning fra året før. I 2024 brugte 27,6 procent af de danske virksomheder AI, og andelen steg dermed med 14,5 procentpoint på et år.
 
+Tal for alle 27 EU-lande i både 2024 og 2025 findes i [European AI Tools' tabel baseret på Eurostat](https://europeanaitools.com/#eu-ai-adoption). Eurostats egne data findes i tabellen [isoc_eb_ai](https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en).
+
 ## Små danske virksomheder er længst fremme
 
 Jo større virksomheden er, jo oftere bruger den AI. Det gælder i alle EU-lande. Men Danmark ligger i top blandt de mindre virksomheder:
