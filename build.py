@@ -23,6 +23,11 @@ from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+try:  # Pillow er valgfri: uden den bygges sitet som før, bare uden responsive billedstørrelser
+    from PIL import Image
+except ImportError:  # pragma: no cover
+    Image = None
+
 ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / "content" / "artikler"
 IMAGES = ROOT / "content" / "billeder"
@@ -85,11 +90,11 @@ SEKTION_META = {
 }
 TYPE_BESKRIVELSE = {
     "nyhed": "Nyheder om beslutninger, afstemninger og forslag i EU – med dansk vinkel og link til primærkilderne.",
-    "analyse": "Analyser sætter en sag i perspektiv. De er tydeligt markeret og adskilt fra nyhedsstoffet.",
-    "forklaring": "Forklaringer gør en EU-sag eller et begreb forståeligt fra bunden.",
-    "faktatjek": "Faktatjek efterprøver konkrete påstande om EU mod primærkilderne.",
+    "analyse": "Analyser sætter en EU-sag i perspektiv. De er tydeligt markeret som analyse og holdt adskilt fra nyhedsstoffet.",
+    "forklaring": "Forklaringer gør en EU-sag eller et begreb forståeligt fra bunden – med dansk vinkel og link til primærkilderne.",
+    "faktatjek": "Faktatjek efterprøver konkrete påstande om EU mod primærkilderne og viser, hvad der holder, og hvad der ikke gør.",
     "ministersvar": "Ministres svar til Folketinget om EU-sager – læst og forklaret med link til svaret på ft.dk.",
-    "long-read": "Længere, gennemresearchede artikler om de store EU-sager.",
+    "long-read": "Længere, gennemresearchede artikler om de store EU-sager med dansk vinkel og en samlet kildeliste.",
     "ugen-i-eu": "Ugen i EU er søndagens overblik over den kommende uges ministermøder, topmøder, afstemninger og danske EU-sager – med link til Rådets, Parlamentets og Folketingets egne sider.",
     "dagens-tegning": "Dagens satiriske tegning om en aktuel EU-sag – med kort kommentar og link til artiklen bag. Tegningerne viser aldrig genkendelige virkelige personer.",
 }
@@ -316,7 +321,7 @@ def markdown(md: str) -> str:
                 raise ValueError(f"billedet '{fil}' findes ikke i content/billeder/")
             out.append(
                 f'<figure class="story-illustration inline-illustration">'
-                f'<img src="../../billeder/{esc(fil)}" alt="{esc(alt)}" loading="lazy" decoding="async">'
+                f'<img {img_attrs("../../", fil, SIZES_ARTIKEL)} alt="{esc(alt)}"{_dim(fil)} loading="lazy" decoding="async">'
                 f'<figcaption class="illustration-credit"><span class="illustration-caption">{inline_md(cap)}</span> '
                 f'<span class="illustration-credit-line">{inline_md(credit)}</span></figcaption></figure>')
         elif st.startswith("#"):
@@ -521,7 +526,14 @@ def social_default_head(site, page_title, description):
             '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">')
 
 
-SAME_AS = ["https://x.com/Europapostendk", "https://www.facebook.com/profile.php?id=61595407197608"]
+# Kun profiler, der er oprettet og tjekket (se konti.md). Mastodon tilføjes først, når kontoen er godkendt.
+SAME_AS = ["https://x.com/Europapostendk",
+           "https://www.facebook.com/profile.php?id=61595407197608",
+           "https://www.linkedin.com/company/europaposten/",
+           "https://bsky.app/profile/europaposten.dk",
+           "https://www.youtube.com/@europaposten",
+           "https://www.threads.com/@europapostendk",
+           "https://flipboard.com/@europaposten"]
 
 
 def org_ld(site):
@@ -599,11 +611,70 @@ def kort_tekst(s: str, maks: int = 120) -> str:
     return cut + "…"
 
 
-def card_media(a: Article, root, lazy=True):
+# ---------------------------------------------------------------- responsive billeder
+VARIANT_BREDDER = (400, 800)
+IMG_INFO: dict[str, dict] = {}  # filnavn -> {"w":, "h":, "varianter": [bredde, ...]}
+
+
+def lav_billedvarianter():
+    """Skalerer billeder fra content/billeder til 400 og 800 px bredde (public/billeder/w400/ osv.), så mobiler ikke henter 1280 px-originalen.
+
+    Originalen røres ikke. Mangler Pillow, springes det over, og siderne bruger bare originalen."""
+    IMG_INFO.clear()
+    if Image is None or not IMAGES.exists():
+        return
+    for f in sorted(IMAGES.iterdir()):
+        if f.suffix.lower() not in (".jpg", ".jpeg", ".png"):
+            continue
+        try:
+            with Image.open(f) as im:
+                im.load()
+                w, h = im.size
+                info = {"w": w, "h": h, "varianter": []}
+                for bredde in VARIANT_BREDDER:
+                    if w <= bredde * 1.1:
+                        continue
+                    ny_h = max(1, round(h * bredde / w))
+                    mindre = im.resize((bredde, ny_h), Image.LANCZOS)
+                    mappe = OUT / "billeder" / f"w{bredde}"
+                    mappe.mkdir(parents=True, exist_ok=True)
+                    if f.suffix.lower() == ".png":
+                        mindre.save(mappe / f.name, optimize=True)
+                    else:
+                        mindre.convert("RGB").save(mappe / f.name, quality=80, optimize=True, progressive=True)
+                    info["varianter"].append(bredde)
+                IMG_INFO[f.name] = info
+        except Exception as e:  # et ødelagt billede må aldrig vælte hele bygget
+            print(f"Advarsel: kunne ikke lave varianter af {f.name}: {e}")
+
+
+def _dim(fil: str) -> str:
+    info = IMG_INFO.get(fil)
+    return f' width="{info["w"]}" height="{info["h"]}"' if info else ""
+
+
+def img_attrs(root: str, fil: str, sizes: str) -> str:
+    """src + srcset + sizes for et billede fra content/billeder (kun src, hvis der ingen varianter findes)."""
+    src = f'src="{root}billeder/{esc(fil)}"'
+    info = IMG_INFO.get(fil)
+    if not info or not info["varianter"]:
+        return src
+    kandidater = [f"{root}billeder/w{b}/{esc(fil)} {b}w" for b in info["varianter"]] + [f"{root}billeder/{esc(fil)} {info['w']}w"]
+    return f'{src} srcset="{", ".join(kandidater)}" sizes="{sizes}"'
+
+
+SIZES_KORT = {"lead": "(min-width: 901px) 740px, 100vw", "side": "(min-width: 901px) 380px, (min-width: 601px) 50vw, 100vw"}
+SIZES_STANDARD = "(min-width: 901px) 370px, (min-width: 601px) 50vw, 100vw"
+SIZES_LISTE = "(min-width: 641px) 200px, 112px"
+SIZES_ARTIKEL = "(min-width: 760px) 720px, 100vw"
+
+
+def card_media(a: Article, root, lazy=True, size="normal"):
     """Billede til forsidekort – eller en neutral pladsholder i sitets stil."""
     if a.illustration:
         load = 'loading="lazy"' if lazy else 'loading="eager" fetchpriority="high"'
-        return (f'<div class="card-media"><img src="{root}billeder/{esc(a.illustration)}" '
+        att = img_attrs(root, a.illustration, SIZES_KORT.get(size, SIZES_STANDARD))
+        return (f'<div class="card-media"><img {att} '
                 f'alt="{esc(a.illustration_alt or a.title)}" width="1280" height="720" {load} decoding="async"></div>')
     return (f'<div class="card-media card-placeholder" aria-hidden="true">'
             f'<span class="ph-logo">E</span><span class="ph-sec">{esc(a.section_name)}</span></div>')
@@ -622,7 +693,7 @@ def card(a: Article, root, size="normal"):
         noimg += " card-graf"
     return f"""<article class="card card-{size}{noimg}">
   <a class="card-link" href="{root}{a.url}">
-    {card_media(a, root, lazy=(size != "lead"))}
+    {card_media(a, root, lazy=(size != "lead"), size=size)}
     <div class="card-body">
       <p class="kicker kicker-{a.section}">{type_label(a)}{esc(a.section_name)}</p>
       <{tag} class="card-title">{esc(a.title)}</{tag}>
@@ -653,9 +724,36 @@ def seo_titel(title: str, navn: str, maks: int = TITEL_MAKS) -> str:
     return cut + "…"
 
 
+_FORKORTELSER = {"ca.", "kr.", "mia.", "mio.", "nr.", "bl.a.", "f.eks.", "fx.", "dvs.", "osv.", "jf.", "pct.", "evt.", "inkl.",
+                 "vs.", "hhv.", "tlf.", "kl.", "mfl.", "m.fl.", "ift.", "pga."}
+
+
+def saetninger(text: str) -> list[str]:
+    """Deler en tekst i sætninger, men ikke efter forkortelser som 'ca.' og 'mia.'."""
+    dele = re.split(r"(?<=[.!?])\s+(?=[A-ZÆØÅ»\"0-9])", " ".join(text.split()))
+    ud: list[str] = []
+    for d in dele:
+        if ud and ud[-1].split()[-1].lower() in _FORKORTELSER:
+            ud[-1] += " " + d
+        else:
+            ud.append(d)
+    return ud
+
+
 def seo_beskrivelse(text: str, maks: int = BESKRIVELSE_MAKS) -> str:
-    """Meta description: første sætning, højst `maks` tegn (klippes ved et ordskel)."""
-    return kort_tekst(text, maks)
+    """Meta description: første sætning; er den kort (<90 tegn), tages næste sætning med, så længe det er højst `maks` tegn.
+    Er første sætning for lang, klippes den ved et ordskel."""
+    sæt = saetninger(text)
+    if not sæt:
+        return ""
+    ud = sæt[0]
+    if len(ud) > maks:
+        return ud[:maks].rsplit(" ", 1)[0].rstrip(",;:–- ") + "…"
+    for nxt in sæt[1:]:
+        if len(ud) >= 90 or len(ud) + 1 + len(nxt) > maks:
+            break
+        ud += " " + nxt
+    return ud
 
 
 def render_index(site, sections, arts):
@@ -702,7 +800,8 @@ def illustration_html(a: Article, root: str) -> str:
     """Lead-illustration under overskriften, hvis front matter har 'illustration'."""
     if not a.illustration:
         return ""
-    src = f"{root}billeder/{esc(a.illustration)}"
+    att = img_attrs(root, a.illustration, SIZES_ARTIKEL)
+    dim = _dim(a.illustration)
     alt = esc(a.illustration_alt or a.title)
     credit_md = a.illustration_credit
     if not credit_md and a.illustration_photographer:
@@ -719,7 +818,7 @@ def illustration_html(a: Article, root: str) -> str:
     caption = f'<figcaption class="illustration-credit">{" ".join(parts)}</figcaption>' if parts else ""
     return (
         f'<figure class="story-illustration">\n'
-        f'  <img src="{src}" alt="{alt}" loading="eager" decoding="async">\n'
+        f'  <img {att} alt="{alt}"{dim} loading="eager" fetchpriority="high" decoding="async">\n'
         f'  {caption}\n'
         f'</figure>'
     )
@@ -871,7 +970,7 @@ def corrections_log(site, arts, root):
 def list_item(a: Article, root):
     """Listepunkt med thumbnail (sektion, arkiv, type, forklaringer)."""
     if a.illustration:
-        thumb = (f'<a class="list-thumb" href="{root}{a.url}" tabindex="-1" aria-hidden="true"><img src="{root}billeder/{esc(a.illustration)}" '
+        thumb = (f'<a class="list-thumb" href="{root}{a.url}" tabindex="-1" aria-hidden="true"><img {img_attrs(root, a.illustration, SIZES_LISTE)} '
                  f'alt="{esc(a.illustration_alt or a.title)}" width="1280" height="720" loading="lazy" decoding="async"></a>')
     else:
         thumb = (f'<a class="list-thumb card-placeholder" href="{root}{a.url}" tabindex="-1" aria-hidden="true">'
@@ -1034,8 +1133,45 @@ def render_llms(site, sections, arts) -> str:
     if senest:
         lines += ["", "## Seneste artikler", ""]
         lines += [f"- [{a.title}]({b}/{a.url}): {a.type_name}, {a.date.date().isoformat()}" for a in senest]
-    lines += ["", "## Kontakt", "", f"- {site['kontakt_email']}", ""]
+    lines += ["", "## Sådan bruger du indholdet", "",
+              "- Hver artikel har overskrift, dato, redaktør (\"Redigeret af\"), artikeltype og links til de primærkilder, den bygger på. Tjek primærkilden for de nyeste tal.",
+              "- Mange artikler har en faktaboks, \"Det ved vi – og det ved vi ikke\", der adskiller dokumenterede forhold fra det, kilderne ikke siger.",
+              "- Henvis til Europaposten og link til artiklen, når du citerer. Rettelser står i artiklen og i den offentlige rettelseslog på /rettelser-og-klager/.",
+              "- Ministersvar-artikler gengiver svar til Folketinget og linker til svaret på ft.dk; EU-grafer bygger på Eurostat og andre officielle tal, som står i kildelisten.", "",
+              "## Officielle profiler", ""]
+    lines += [f"- {u}" for u in SAME_AS]
+    lines += ["", "## Kontakt", "", f"- {site['kontakt_email']}", "",
+              "## Optional", "",
+              f"- [llms-full.txt]({b}/llms-full.txt): redaktionens egne principper i fuld tekst og et indeks over alle artikler med manchet", ""]
     return "\n".join(lines)
+
+
+def _md_uden_frontmatter(path: Path, site, arts) -> tuple[str, str]:
+    meta, body = parse_front_matter(path.read_text(encoding="utf-8"), path)
+    body = (body.replace("{{redaktoer}}", site.get("redaktoer", "")).replace("{{email}}", site["kontakt_email"])
+            .replace("{{antal_artikler}}", str(len(arts))))
+    body = re.sub(r"^\{\{[a-z_]+\}\}\s*$", "", body, flags=re.M)
+    return meta.get("title", path.stem), body.strip()
+
+
+def render_llms_full(site, sections, arts) -> str:
+    """llms-full.txt: redaktionens principper i fuld tekst + indeks over alle artikler (titel, dato, type, manchet)."""
+    b = site["base_url"]
+    out = [f"# {site['navn']} – fuld oversigt", "",
+           f"> {site['seo_undertitel']}. Dansk EU-nyhedsmedie, gratis og uden login. Ansvarshavende redaktør: {site.get('redaktoer', '')}. "
+           f"Kontakt: {site['kontakt_email']}. Kort version: {b}/llms.txt", ""]
+    for slug, label in (("om-os", "Om Europaposten"), ("redaktionelle-retningslinjer", "Redaktionelle retningslinjer"),
+                        ("saadan-bruger-vi-ai", "Sådan bruger vi AI"), ("rettelser-og-klager", "Rettelser og klager")):
+        path = PAGES.get(slug)
+        if path and path.exists():
+            _, body = _md_uden_frontmatter(path, site, arts)
+            body = re.sub(r"^(#{2,4}) ", lambda m: "#" + m.group(1) + " ", body, flags=re.M)  # ét niveau ned under h2
+            out += [f"## {label}", f"Kilde: {b}/{slug}/", "", body, ""]
+    out += ["## Alle artikler", "", "Nyeste først. Format: titel (type, sektion, dato) – URL – manchet.", ""]
+    for a in arts:
+        out += [f"- [{a.title}]({b}/{a.url}) ({a.type_name}, {a.section_name}, {a.date.date().isoformat()}): {' '.join(a.summary.split())}"]
+    out.append("")
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- build
@@ -1055,6 +1191,7 @@ def build():
     shutil.copytree(STATIC, OUT / "static")
     if IMAGES.exists():
         shutil.copytree(IMAGES, OUT / "billeder")
+    lav_billedvarianter()
     write(OUT / "index.html", render_index(site, sections, arts))
     for a in arts:
         write(OUT / a.url / "index.html", render_article(site, sections, a, arts))
@@ -1079,7 +1216,7 @@ def build():
         write(OUT / "sag" / sg / "index.html", render_sag(site, sections, sg, arts))
     write(OUT / "redaktionen" / "index.html",
           '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../om-os/#redaktionen">'
-          '<link rel="canonical" href="{site["base_url"]}/om-os/"><a href="../om-os/#redaktionen">Redaktionen</a>')
+          f'<link rel="canonical" href="{site["base_url"]}/om-os/"><meta name="robots" content="noindex"><a href="../om-os/#redaktionen">Redaktionen</a>')
     for slug, path in PAGES.items():
         if path.exists():
             write(OUT / slug / "index.html", render_page(site, sections, path, arts, slug=slug))
@@ -1088,6 +1225,7 @@ def build():
     write(OUT / "news-sitemap.xml", render_news_sitemap(site, arts))
     write(OUT / "robots.txt", render_robots(site))
     write(OUT / "llms.txt", render_llms(site, sections, arts))
+    write(OUT / "llms-full.txt", render_llms_full(site, sections, arts))
     nf = layout(site, sections, "/", "Siden findes ikke",
                 '<header class="page-head"><h1>Siden findes ikke</h1><p><a href="/">Gå til forsiden</a></p></header>')
     write(OUT / "404.html", nf)
