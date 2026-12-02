@@ -22,7 +22,7 @@ sources:
   - Rådet, 30th Accession Conference with Montenegro, 6. november 2026 | https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/11/06/montenegro/
   - Thomas Byrne (@ThomasByrneTD) på X, 3. november 2026 | https://x.com/ThomasByrneTD/status/2117559170064945258
   - Europaposten, Montenegro lukkede tre kapitler mere, 12.–13. oktober 2026 | https://europaposten.dk/artikler/montenegro-tiltraedelse-kapitel-18-19/
-  - Europaposten, Udvidelsespakke – køreplaner vedtaget, 4. november 2026 | https://europaposten.dk/artikler/udvidelsespakke-koereplaner-vedtaget/
+  - Europaposten, Udvidelsespakke – køreplaner vedtaget, 4. november 2026 | https://europaposten.dk/artikler/udvidelsespakke-2026-koereplaner-vedtaget/
 ---
 
 Montenegro rykker et stort skridt nærmere EU-medlemskab. På den [30. tiltrædelseskonference](https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/11/06/montenegro/) i Bruxelles lukker landet ifølge det irske EU-formandskab midlertidigt to forhandlingskapitler: kapitel 1 om fri bevægelighed for varer og kapitel 12 om fødevaresikkerhed, veterinær- og plantesundhedspolitik.
@@ -46,7 +46,7 @@ En midlertidig lukning betyder, at forhandlingerne om kapitlet er færdige for n
 
 ## Dansk interesse: tempoet for hele udvidelsen
 
-For Danmark er Montenegro pejlemærket for, hvor hurtigt EU kan levere på udvidelsen. Kommissionen lagde i denne uge [køreplaner](/artikler/udvidelsespakke-koereplaner-vedtaget/) for Ukraine, Moldova, Montenegro og Albanien. Montenegro er det kandidatland, der er længst fremme, og formandskabet siger åbent, at målet er at lukke alle kapitler inden udgangen af 2026.
+For Danmark er Montenegro pejlemærket for, hvor hurtigt EU kan levere på udvidelsen. Kommissionen lagde i denne uge [køreplaner](/artikler/udvidelsespakke-2026-koereplaner-vedtaget/) for Ukraine, Moldova, Montenegro og Albanien. Montenegro er det kandidatland, der er længst fremme, og formandskabet siger åbent, at målet er at lukke alle kapitler inden udgangen af 2026.
 
 Næste store pejlemærker for udvidelsen står allerede i kalenderen: plenarsamlingen i Bruxelles 11.–12. november, EU–Storbritannien-topmødet 20. november og EU-topmødet 26.–27. november, hvor langtidsbudgettet og Ukraine ventes at fylde.
 

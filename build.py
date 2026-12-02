@@ -1175,6 +1175,18 @@ def render_llms_full(site, sections, arts) -> str:
 
 
 # ---------------------------------------------------------------- build
+def omdirigeringer() -> list[tuple[str, str]]:
+    """Læser content/omdirigeringer.txt (linjer: 'gammel/sti/ -> ny/sti/')."""
+    fil = CONTENT.parent / "omdirigeringer.txt"
+    ud = []
+    if fil.exists():
+        for linje in fil.read_text(encoding="utf-8").splitlines():
+            if "->" in linje and not linje.lstrip().startswith("#"):
+                a, b = (x.strip().strip("/") + "/" for x in linje.split("->", 1))
+                ud.append((a, b))
+    return ud
+
+
 def write(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
@@ -1217,6 +1229,12 @@ def build():
     write(OUT / "redaktionen" / "index.html",
           '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../om-os/#redaktionen">'
           f'<link rel="canonical" href="{site["base_url"]}/om-os/"><meta name="robots" content="noindex"><a href="../om-os/#redaktionen">Redaktionen</a>')
+    for gammel, ny in omdirigeringer():
+        dest = f"{site['base_url']}/{ny}"
+        write(OUT / gammel / "index.html",
+              f'<!doctype html><html lang="da"><meta charset="utf-8"><title>Siden er flyttet</title>'
+              f'<meta http-equiv="refresh" content="0; url={esc(dest)}"><link rel="canonical" href="{esc(dest)}">'
+              f'<meta name="robots" content="noindex"><p>Siden er flyttet: <a href="{esc(dest)}">{esc(dest)}</a></p></html>')
     for slug, path in PAGES.items():
         if path.exists():
             write(OUT / slug / "index.html", render_page(site, sections, path, arts, slug=slug))
