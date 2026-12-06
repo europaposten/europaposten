@@ -1,7 +1,7 @@
 ---
 title: "10.427 artikler, ingen adresse og bylines som Dostojevskij og Bebe Rexha"
 slug: ai-eu-medier-the-european-post
-date: 2026-12-06 19:30
+date: 2026-12-06 19:00
 section: politik
 type: Long read
 kicker: Long read
