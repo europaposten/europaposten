@@ -502,7 +502,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li></ul>
+      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -913,6 +913,7 @@ def render_article(site, sections, a: Article, arts):
     {corr_html}
     {f'<section class="sources"><h2>Kilder</h2><ul>{sources}</ul></section>' if sources else ''}
     <p class="ai-note">Artiklen er læst, redigeret og godkendt af ansvarshavende redaktør {esc(site.get('redaktoer', ''))}, som står inde for indholdet. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>
+    <p class="ai-note">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
   </footer>
 </article>
 {ad_slot(site, "artikel-bund")}
@@ -953,6 +954,7 @@ PAGES = {
     "saadan-bruger-vi-ai": SIDER / "saadan-bruger-vi-ai.md",
     "rettelser-og-klager": SIDER / "rettelser-og-klager.md",
     "om-eu": SIDER / "om-eu.md",
+    "nyhedsbrev": SIDER / "nyhedsbrev.md",
 }
 
 
