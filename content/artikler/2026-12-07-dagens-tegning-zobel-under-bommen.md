@@ -10,7 +10,7 @@ summary: Russisk zobelpels blev taget ud af EU's importforbud, fordi enkelte med
 draft: nej
 relateret: ministersvar-zobelpels-loekke-aergrer-sig-pelsindustri
 illustration: 2026-12-07-zobel-under-bommen.jpg
-illustration_alt: Satirisk tegning. En EU-embedsmand med stor næse og »EU« på jakken trykker smilende ned på den korte ende af en bom ved et skilt mærket »EU-SANKTIONER – Importforbud: Rusland«, så bommen løfter sig. Under den rulles et stativ med en pelsfrakke forbi med et mærkat: »ZOBEL«. Til højre står en dansk embedsmand med stor næse og et lille Dannebrog på jakken og siger: »Det ærgrer mig dybt ...«
+illustration_alt: Satirisk tegning. Under et skilt mærket »EU-SANKTIONER – Importforbud: Rusland« løfter en smilende EU-embedsmand med stor næse en stribet bom, så et rullestativ med en pelsfrakke med mærkatet »ZOBEL« kan komme forbi. Til højre står en dansk embedsmand med stor næse, korslagte arme og et lille Dannebrog på jakken og siger bekymret: »Det ærgrer mig dybt ...«
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 ---
 
