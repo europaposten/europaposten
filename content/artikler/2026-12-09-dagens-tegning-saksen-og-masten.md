@@ -21,6 +21,6 @@ Torsdag mødes EU's energiministre i Bruxelles for at enes om Rådets holdning t
 
 Kommissionens forslag skulle også begrænse beskatningen af el, men skattedelen er pillet ud af det kompromis, ministrene skal tage stilling til. Tilbage står spørgsmålet om, hvor billigt og gennemsigtigt nettet må være for forbrugerne.
 
-I Danmark koster nettariffen en husstand med 4.000 kWh mellem 2.113 og 2.593 kr. om året alt efter netselskab. Og onsdag aftalte regeringen med Venstre, Konservative, Enhedslisten og Alternativet at barbere omkring to år af procestiden for de vigtigste elnetprojekter. EU forhandler altså om, hvad nettet må koste, mens Danmark samme uge beslutter at bygge det hurtigere.
+I Danmark koster nettariffen en husstand med 4.000 kWh ca. 1.730–2.100 kr. om året alt efter netselskab. Og onsdag aftalte regeringen med Venstre, Konservative, Enhedslisten og Alternativet at barbere omkring to år af procestiden for de vigtigste elnetprojekter. EU forhandler altså om, hvad nettet må koste, mens Danmark samme uge beslutter at bygge det hurtigere.
 
 [Læs artiklen: EU vil gøre nettarifferne billigere – samme uge vil Danmark bygge elnettet to år hurtigere](/artikler/energiraadet-nettariffer-dansk-elnet/)

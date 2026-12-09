@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Søjlediagram: Nettarif pr. år for en husstand med 4.000 kWh. N1 2.113 kr., Radius 2.433 kr., Cerius 2.593 kr.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Søjlediagram: Nettarif pr. år for en husstand med 4.000 kWh. N1 ca. 1.730 kr., Radius ca. 1.980 kr., Cerius ca. 2.100 kr.">
   <rect width="1200" height="675" fill="#ffffff"/>
   <text x="60" y="80" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#1a1a1a">Hvad koster elnettet?</text>
   <text x="60" y="122" font-family="Arial, sans-serif" font-size="24" fill="#444444">Nettarif pr. år for en husstand med 4.000 kWh (inkl. moms, ekskl. abonnementer)</text>
   <g font-family="Arial, sans-serif">
     <text x="60" y="215" font-size="26" fill="#1a1a1a">N1 (Jylland)</text>
-    <rect x="60" y="230" width="704" height="56" fill="#8a8d91"/>
-    <text x="784" y="268" font-size="28" font-weight="bold" fill="#1a1a1a">2.113 kr.</text>
+    <rect x="60" y="230" width="577" height="56" fill="#8a8d91"/>
+    <text x="657" y="268" font-size="28" font-weight="bold" fill="#1a1a1a">ca. 1.730 kr.</text>
     <text x="60" y="345" font-size="26" fill="#1a1a1a">Radius (hovedstadsområdet)</text>
-    <rect x="60" y="360" width="811" height="56" fill="#8a8d91"/>
-    <text x="891" y="398" font-size="28" font-weight="bold" fill="#1a1a1a">2.433 kr.</text>
+    <rect x="60" y="360" width="660" height="56" fill="#8a8d91"/>
+    <text x="740" y="398" font-size="28" font-weight="bold" fill="#1a1a1a">ca. 1.980 kr.</text>
     <text x="60" y="475" font-size="26" fill="#1a1a1a">Cerius (Sjælland og øerne)</text>
-    <rect x="60" y="490" width="864" height="56" fill="#b3001b"/>
-    <text x="944" y="528" font-size="28" font-weight="bold" fill="#1a1a1a">2.593 kr.</text>
+    <rect x="60" y="490" width="700" height="56" fill="#b3001b"/>
+    <text x="780" y="528" font-size="28" font-weight="bold" fill="#1a1a1a">ca. 2.100 kr.</text>
   </g>
-  <text x="60" y="615" font-family="Arial, sans-serif" font-size="20" fill="#666666">Antager jævnt forbrug over døgnet. Kilde: Energinet/DataHub, Europapostens beregning (9.12.2026).</text>
+  <text x="60" y="615" font-family="Arial, sans-serif" font-size="20" fill="#666666">Jævnt forbrug over døgnet og året, vinter- og sommertarif. Kilde: Energinet/DataHub, Europapostens beregning.</text>
 </svg>
