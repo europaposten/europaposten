@@ -756,15 +756,34 @@ def seo_beskrivelse(text: str, maks: int = BESKRIVELSE_MAKS) -> str:
     return ud
 
 
-def render_index(site, sections, arts):
+def forside_lead(arts, now=None):
+    """Forsidens tophistorie.
+
+    En featured artikel (long read) er kun lead på sin udgivelsesdato: kalenderdagen
+    i Europe/Copenhagen, sammenlignet med byggetidspunktet. Samme dag kan den derfor
+    ligge over nyere artikler. Fra næste dag er lead den nyeste artikel, og long read'en
+    står i den almindelige rækkefølge. `arts` er sorteret nyeste først.
+    """
+    nu = dt.datetime.now(TZ) if now is None else now
+    if nu.tzinfo is None:
+        nu = nu.replace(tzinfo=TZ)
+    else:
+        nu = nu.astimezone(TZ)
+    i_dag = nu.date()
+    for a in arts:
+        if a.featured and a.date.astimezone(TZ).date() == i_dag:
+            return a
+    return arts[0]
+
+
+def render_index(site, sections, arts, now=None):
     root = ""
     if not arts:
         content = "<p>Der er endnu ingen artikler.</p>"
         return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
-    # 'featured' løfter kun en artikel til topplads, mens den er højst 3 dage ældre end nyeste artikel;
-    # ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
-    featured = [a for a in arts if a.featured and (arts[0].date - a.date) <= dt.timedelta(days=3)]
-    lead = featured[0] if featured else arts[0]
+    # Featured (long read) er kun tophistorie på udgivelsesdagen (Europe/Copenhagen).
+    # Ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
+    lead = forside_lead(arts, now)
     rest = [a for a in arts if a is not lead]
     side, grid_arts = rest[:2], rest[2:14]
     side_html = "".join(card(a, root, "side") for a in side)

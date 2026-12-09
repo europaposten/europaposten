@@ -3,6 +3,12 @@ name: Udgiv på GitHub Pages
 on:
   push:
     branches: [main]
+  # Genbyg kort efter midnat dansk tid, så en featured long read kun er
+  # forsidens lead på udgivelsesdagen — også på dage uden nye artikler.
+  # Cron er UTC: 23:15 UTC er 00:15 CET (vinter) og 01:15 CEST (sommer),
+  # altså altid efter midnat i Europe/Copenhagen.
+  schedule:
+    - cron: "15 23 * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,6 +41,7 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: Ping IndexNow
+        if: github.event_name != 'schedule'
         continue-on-error: true
         run: |
           key=$(basename indexnow/*.txt .txt)
