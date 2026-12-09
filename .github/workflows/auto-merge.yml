@@ -5,9 +5,13 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 jobs:
   automerge:
-    if: contains(github.event.pull_request.labels.*.name, 'auto-merge') || startsWith(github.event.pull_request.head.ref, 'auto/')
+    # Kun PR'er fra grene i dette repo (ikke forks) med label auto-merge eller grenen auto/...
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (contains(github.event.pull_request.labels.*.name, 'auto-merge') || startsWith(github.event.pull_request.head.ref, 'auto/'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,3 +30,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh pr merge ${{ github.event.pull_request.number }} --merge --repo ${{ github.repository }}
+      # Et merge lavet med GITHUB_TOKEN udløser ikke push-workflowen, så udgivelsen startes eksplicit.
+      - name: Start udgivelse på GitHub Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run pages.yml --ref main --repo ${{ github.repository }}
