@@ -39,7 +39,7 @@ eu-nyheder/
    kicker: Europa-Parlamentet     # valgfri lille overrubrik
    summary: Manchet på 1-2 sætninger, som vises på forsiden.
    author: Europaposten-redaktionen
-   featured: ja                   # valgfri – gør artiklen til forsidens tophistorie
+   featured: ja                   # valgfri – tophistorie kun på udgivelsesdagen (dansk tid)
    draft: ja                      # kladder bygges ikke; skriv nej, når artiklen skal udgives
    sources:                       # internt kildearkiv; vises kun som liste i long reads
      - Kildens navn og titel | https://link-til-kilden
