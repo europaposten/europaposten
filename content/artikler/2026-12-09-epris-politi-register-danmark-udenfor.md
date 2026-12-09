@@ -13,6 +13,13 @@ illustration: epris-soegning-2026.svg
 illustration_alt: "Flowdiagram over EPRIS. Efterforsker sender pseudonymiseret søgning til EPRIS, som drives af Europol og søger i alle landes politiindekser på én gang. Svaret er hit eller no hit og viser kun, hvilket land der har oplysninger. Derefter sendes en anmodning om selve oplysningerne til det land. Danmark er ikke med: Danmark deltog ikke i vedtagelsen af Prüm II-forordningen (protokol 22 om retsforbeholdet) og er ikke bundet af systemet. Personoplysninger deles ikke ved søgningen, og de nationale registre forbliver under landenes egen kontrol."
 illustration_caption: "EPRIS erstatter manuelle forespørgsler til hvert enkelt EU-land med én søgning. Danmark står udenfor på grund af retsforbeholdet."
 illustration_credit: "Grafik: Europaposten. Kilde: EU-Kommissionen og Europol, 9.12.2026."
+kort_fortalt:
+  - EU's nye politiindeks EPRIS gik i drift onsdag 9. december 2026 og drives af Europol.
+  - Med én søgning kan efterforskere se, om en person er registreret hos politiet i et andet EU-land (hit/no-hit).
+  - Danmark er ikke med: retsforbeholdet (protokol 22) betyder, at Prüm II-forordningen ikke gælder her.
+faq:
+  - Hvad er EPRIS? | EPRIS (European Police Record Index System) er EU's nye politiindeks, der drives af Europol. Det giver hit/no-hit-svar på, om en mistænkt eller dømt person er registreret i et andet EU-lands politiindeks.
+  - Er Danmark med i EPRIS? | Nej. Danmark deltog ikke i vedtagelsen af Prüm II-forordningen på grund af retsforbeholdet (protokol 22) og er derfor ikke bundet af systemet.
 sources:
   - EU-Kommissionen, New European Police Record Index System closes information gaps between police across the EU (9.12.2026) | https://home-affairs.ec.europa.eu/news/new-european-police-record-index-system-closes-information-gaps-between-police-across-eu-2026-12-09_en
   - Europol, New EU-wide system helps police identify suspects known across borders (9.12.2026) | https://www.europol.europa.eu/media-press/newsroom/news/new-eu-wide-system-helps-police-identify-suspects-known-across-borders

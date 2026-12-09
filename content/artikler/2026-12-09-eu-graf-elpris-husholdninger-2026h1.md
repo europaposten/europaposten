@@ -13,6 +13,14 @@ illustration_alt: "Liggende søjlediagram over elprisen for husholdninger i EU's
 illustration_caption: "Elpris for husholdninger, 1. halvår 2026, inkl. skatter og afgifter, eurocent pr. kWh. Forbrug 2.500–4.999 kWh om året. Danmark er markeret med rødt."
 illustration_credit: "Grafik: Europaposten. Data: Eurostat (nrg_pc_204)."
 relateret: energiraadet-nettariffer-dansk-elnet
+kort_fortalt:
+  - Dansk elpris for husholdninger: 23,75 eurocent pr. kWh i 1. halvår 2026, inkl. skatter og afgifter.
+  - Det er et fald på 31,9 procent på et år – det største fald i EU. Året før var prisen 34,85 eurocent.
+  - EU-gennemsnittet er 28,32 eurocent. Danmark ligger 16,1 procent under og er nr. 17 af 27, fra dyrest til billigst.
+  - Skatter og afgifter udgør 20,5 procent af den danske pris. Næsten hele skatteandelen er moms, fordi elafgiften er tæt på afskaffet.
+faq:
+  - Hvad koster el i Danmark? | Danske husholdninger betalte 23,75 eurocent pr. kWh i første halvår 2026 inkl. skatter og afgifter, viser Eurostat. Det er 16,1 procent under EU-gennemsnittet på 28,32 eurocent.
+  - Hvilket EU-land havde det største prisfald? | Danmark. Den danske elpris faldt 31,9 procent fra første halvår 2025 til første halvår 2026 – det største fald i EU.
 sources:
   - Eurostat, Electricity prices for household consumers (nrg_pc_204), 1. halvår 2026, opdateret 19.10.2026 | https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table
   - Rådet for Den Europæiske Union, Energirådet 10. december 2026 (dagsorden og baggrund) | https://www.consilium.europa.eu/da/meetings/tte/2026/12/10/
@@ -21,13 +29,6 @@ sources:
 Danske husholdninger betalte i gennemsnit 23,75 eurocent pr. kWh el i første halvår 2026, inklusive skatter og afgifter. Det er 31,9 procent lavere end i første halvår 2025, hvor prisen var 34,85 eurocent – det største fald blandt EU-landene, viser [tal fra Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table).
 
 EU-gennemsnittet er 28,32 eurocent pr. kWh. Den danske pris ligger altså 16,1 procent under gennemsnittet, og Danmark er nummer 17 af de 27 EU-lande, når landene rangeres fra dyrest til billigst. Dyrest er Irland med 38,7 eurocent, efterfulgt af Tyskland med 36,2 og Belgien med 35,8. Billigst er Ungarn med 11,4 eurocent.
-
-## Kort fortalt
-
-- Dansk elpris for husholdninger: 23,75 eurocent pr. kWh i 1. halvår 2026, inkl. skatter og afgifter.
-- Det er et fald på 31,9 procent på et år – det største fald i EU. Året før var prisen 34,85 eurocent.
-- EU-gennemsnittet er 28,32 eurocent. Danmark ligger 16,1 procent under og er nr. 17 af 27, fra dyrest til billigst.
-- Skatter og afgifter udgør 20,5 procent af den danske pris. Næsten hele skatteandelen er moms, fordi elafgiften er tæt på afskaffet.
 
 ## Skatteandelen er næsten kun moms
 

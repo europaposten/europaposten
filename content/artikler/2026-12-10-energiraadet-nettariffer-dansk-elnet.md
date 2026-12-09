@@ -13,6 +13,15 @@ illustration: energiraadet-nettariffer-2026.svg
 illustration_alt: "Liggende søjlediagram over nettarif pr. år for en husstand med 4.000 kWh, inkl. moms og ekskl. abonnementer. N1 2.113 kr., Radius 2.433 kr. og Cerius 2.593 kr. (fremhævet med rødt). Antager jævnt forbrug over døgnet."
 illustration_caption: "Nettarif pr. år for en husstand med 4.000 kWh, 2026. Jævnt forbrug over døgnet."
 illustration_credit: "Grafik: Europaposten. Data: Energinet/DataHub (udtræk 9.12.2026)."
+kort_fortalt:
+  - Energiministrene skal torsdag vedtage Rådets fælles holdning (generel indstilling) til forordningen om nettariffer. Det er ikke den endelige lov.
+  - Kommissionens forslag skulle også begrænse beskatningen af el. Den del er pillet ud af kompromiset.
+  - I Danmark koster nettariffen en husstand med 4.000 kWh ca. 2.113 kr. (N1), 2.433 kr. (Radius) eller 2.593 kr. (Cerius) om året inkl. moms, ekskl. abonnementer.
+  - Onsdag indgik regeringen en aftale om at bygge elnettet omkring to år hurtigere, med nabokompensation på op til 200.000 kr.
+faq:
+  - Hvad er en nettarif? | Nettariffen er den del af elregningen, der betaler for at bruge elnettet. Ifølge EU-Kommissionen udgør netafgifter omkring en fjerdedel af husstandenes elregninger.
+  - Hvad koster nettariffen i Danmark? | En husstand med 4.000 kWh om året betaler i 2026 mellem 2.113 og 2.593 kr. om året i nettarif inkl. moms og ekskl. abonnementer, alt efter netselskab (Europapostens beregning på Energinet/DataHub-data).
+  - Hvad skal Energirådet beslutte? | EU's energiministre skal vedtage Rådets fælles holdning til nye regler for nettariffer. Det er en forhandlingsposition, ikke den endelige lov, som først skal forhandles med EU-Parlamentet.
 sources:
   - Rådet for Den Europæiske Union, Energirådet 10. december 2026 (dagsorden og baggrund) | https://www.consilium.europa.eu/da/meetings/tte/2026/12/10/
   - Finlands regering, Energy Council to discuss network charges and security of energy supply (9.12.2026) | https://valtioneuvosto.fi/en/-/1410877/energy-council-to-discuss-network-charges-and-security-of-energy-supply
@@ -22,13 +31,6 @@ sources:
 Torsdag mødes EU's energiministre i Bruxelles for at enes om Rådets holdning til nye regler for nettariffer – den del af elregningen, der betaler for at bruge elnettet. Ifølge Kommissionen udgør netafgifter omkring en fjerdedel af husstandenes elregninger, og forslaget fra 17. juli 2026 skal gøre tarifferne mere gennemsigtige og omkostningseffektive og få netoperatører og forbrugere til at bruge den eksisterende infrastruktur bedre.
 
 For danske husstande er nettet ikke en lille post. Europapostens beregning på Energinets og DataHubs 2026-tariffer viser, at en husstand med 4.000 kWh om året betaler mellem 2.113 og 2.593 kr. om året i nettarif alt efter netselskab – før abonnementer. Samtidig aftalte regeringen onsdag med Venstre, Konservative, Enhedslisten og Alternativet at barbere omkring to år af procestiden for de vigtigste elnetprojekter. EU forhandler altså om, hvad nettet må koste forbrugerne, mens Danmark samme uge beslutter at bygge det hurtigere.
-
-## Kort fortalt
-
-- Energiministrene skal torsdag vedtage Rådets fælles holdning (generel indstilling) til forordningen om nettariffer. Det er ikke den endelige lov.
-- Kommissionens forslag skulle også begrænse beskatningen af el. Den del er pillet ud af kompromiset.
-- I Danmark koster nettariffen en husstand med 4.000 kWh ca. 2.113 kr. (N1), 2.433 kr. (Radius) eller 2.593 kr. (Cerius) om året inkl. moms, ekskl. abonnementer.
-- Onsdag indgik regeringen en aftale om at bygge elnettet omkring to år hurtigere, med nabokompensation på op til 200.000 kr.
 
 ## Skattedelen er ude af kompromiset
 
