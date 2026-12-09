@@ -561,9 +561,9 @@ def org_ld(site):
 
 
 def person_ld(site):
-    """Redaktøren som selvstændig Person-entitet (samme @id overalt, defineret på /om-os/)."""
+    """Redaktøren som selvstændig Person-entitet (samme @id overalt, defineret på forfattersiden)."""
     ld = {"@type": "Person", "@id": site["base_url"] + PERSON_ID, "name": site.get("redaktoer", ""),
-          "jobTitle": site.get("redaktoer_titel", ""), "url": site["base_url"] + "/om-os/",
+          "jobTitle": site.get("redaktoer_titel", "Ansvarshavende redaktør"), "url": site["base_url"] + FORFATTER_STI,
           "worksFor": {"@id": site["base_url"] + "/#org"}}
     if PERSON_SAMEAS:
         ld["sameAs"] = PERSON_SAMEAS
@@ -571,14 +571,17 @@ def person_ld(site):
 
 
 FORFATTER_STI = "/forfatter/silas-grasoe/"
-PERSON_ID = "/om-os/#silas-grasoe"
+PERSON_ID = "/forfatter/silas-grasoe/#person"
 PERSON_SAMEAS = ["https://x.com/SilasGraso"]
 
 REDAKTOER = ""  # sættes i build()
 
 
-def byline(a: Article, with_time=True):
-    red = f'Redigeret af {esc(REDAKTOER)}' if REDAKTOER else f'Af {esc(a.author)}'
+def byline(a: Article, root="", with_time=True):
+    if REDAKTOER:
+        red = f'Redigeret af <a href="{root}forfatter/silas-grasoe/">{esc(REDAKTOER)}</a>'
+    else:
+        red = f'Af {esc(a.author)}'
     s = f'<span class="byline">{red}</span> · <time datetime="{a.date.isoformat()}">{dansk_dato(a.date, med_tid=with_time)}</time>'
     return s
 
@@ -592,7 +595,7 @@ def teaser(a: Article, root, size="normal"):
     <{tag} class="teaser-title">{esc(a.title)}</{tag}>
     <p class="teaser-summary">{esc(a.summary)}</p>
   </a>
-  <p class="meta">{byline(a, with_time=False)} · {a.minutes} min. læsning</p>
+  <p class="meta">{byline(a, root, with_time=False)} · {a.minutes} min. læsning</p>
 </article>"""
 
 
@@ -903,11 +906,11 @@ def render_article(site, sections, a: Article, arts):
         ld_image = f',"image":{json_str(img_abs)}'
     import json as _json
     pub = org_ld(site)
-    ld = {"author": {"@type": "Organization", "name": site["navn"], "url": site["base_url"] + "/om-os/"},
+    ld = {"author": person_ld(site),
           "publisher": pub, "mainEntityOfPage": abs_url, "articleSection": a.section_name,
           "genre": a.type_name, "isAccessibleForFree": True}
     if site.get("redaktoer"):
-        ld["editor"] = person_ld(site)
+        ld["editor"] = {"@id": site["base_url"] + PERSON_ID}
     ld["dateModified"] = a.modified.isoformat()
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
@@ -930,7 +933,7 @@ def render_article(site, sections, a: Article, arts):
     <h1>{esc(a.title)}</h1>
     {illustration_html(a, root)}
     <p class="standfirst">{esc(a.summary)}</p>
-    <p class="meta">{byline(a)}{updated}{rettet} · {a.minutes} min. læsning</p>
+    <p class="meta">{byline(a, root)}{updated}{rettet} · {a.minutes} min. læsning</p>
     <div class="laes-op" role="group" aria-label="Oplæsning af artiklen" hidden>
       <button type="button" class="laes-op-knap" aria-label="Læs artiklen op" aria-pressed="false"><svg class="laes-op-ikon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" fill="currentColor"/></svg><span class="laes-op-tekst">Læs op</span></button>
       <button type="button" class="laes-op-stop" aria-label="Stop oplæsningen" hidden>Stop</button>
@@ -1084,6 +1087,51 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
                   canonical_path=f"{slug}/" if slug else None, extra_head=extra)
 
 
+def render_forfatter(site, sections, arts):
+    """Forfatterside for den ansvarshavende redaktør: ProfilePage + seneste artikler."""
+    root = "../../"
+    navn = site.get("redaktoer", "")
+    abs_url = site["base_url"] + FORFATTER_STI
+    import json as _json
+    profile = {"@context": "https://schema.org", "@type": "ProfilePage", "@id": abs_url + "#profile",
+               "url": abs_url, "name": f"{navn} – ansvarshavende redaktør",
+               "mainEntity": person_ld(site)}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": site["navn"], "item": site["base_url"] + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Forfatter", "item": site["base_url"] + "/forfatter/"},
+        {"@type": "ListItem", "position": 3, "name": navn, "item": abs_url}]}
+    head = (f'<link rel="canonical" href="{esc(abs_url)}">\n<meta property="og:url" content="{esc(abs_url)}">\n'
+            + social_default_head(site, f"{navn} – ansvarshavende redaktør | {site['navn']}",
+                                  f"{navn} er ansvarshavende redaktør på Europaposten og redigerer mediets artikler om EU-politik med dansk vinkel.")
+            + "\n" + '<script type="application/ld+json">' + _json.dumps(profile, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+            + "\n" + '<script type="application/ld+json">' + _json.dumps(crumbs, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    seneste = "".join(card(a, root, "list") for a in arts[:12])
+    content = f"""
+<article class="story about">
+  <header class="story-head"><p class="kicker">Forfatter</p><h1>{esc(navn)} – ansvarshavende redaktør</h1></header>
+  <div class="story-body">
+    <p>{esc(navn)} er ansvarshavende redaktør på Europaposten. Han læser, redigerer og godkender mediets artikler om EU-politik med dansk vinkel – fra ministersvar og EU-grafer til forklaringer af beslutninger i Kommissionen, Rådet og Europa-Parlamentet.</p>
+    <p>Har du en rettelse eller et tip, så skriv til redaktionen via <a href="{root}kontakt/">kontaktsiden</a>. Læs også <a href="{root}om-os/">om Europaposten og redaktionen</a> og <a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>.</p>
+  </div>
+</article>
+<section class="related"><h2 class="rubric">Seneste artikler redigeret af {esc(navn)}</h2><div class="cards">{seneste}</div></section>
+"""
+    return layout(site, sections, root, f"{navn} – ansvarshavende redaktør", content,
+                  description=f"{navn} er ansvarshavende redaktør på Europaposten og redigerer mediets artikler om EU-politik med dansk vinkel.",
+                  extra_head=head)
+
+
+def render_forfatter_index(site, sections, arts):
+    """Oversigt over forfattere (bruges som breadcrumb-niveau over forfattersiderne)."""
+    root = "../"
+    navn = site.get("redaktoer", "")
+    content = (f'<header class="page-head"><h1>Forfattere</h1><p>Europapostens artikler redigeres og godkendes af den ansvarshavende redaktør.</p></header>'
+               f'<ul class="list"><li class="list-item"><div class="list-body"><a href="{root}forfatter/silas-grasoe/"><h3>{esc(navn)}</h3></a>'
+               f'<p>Ansvarshavende redaktør · {len(arts)} artikler</p></div></li></ul>')
+    return layout(site, sections, root, "Forfattere", content, canonical_path="forfatter/",
+                  description="Europapostens forfattere og redaktør: hvem der redigerer og godkender mediets EU-artikler med dansk vinkel.")
+
+
 def render_rss(site, arts):
     items = ""
     for a in arts[:30]:
@@ -1123,8 +1171,11 @@ def render_news_sitemap(site, arts, now=None):
 
 
 def render_sitemap(site, sections, arts):
-    urls = ["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER] + [f"{k}/" for k, v in PAGES.items() if v.exists()] + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER] + [a.url for a in arts]
+    urls = ["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER] + [f"{k}/" for k, v in PAGES.items() if v.exists()] + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER] + (["forfatter/", "forfatter/silas-grasoe/"] if site.get("redaktoer") else []) + [a.url for a in arts]
     lastmod = {a.url: a.modified.isoformat() for a in arts}
+    if arts and site.get("redaktoer"):
+        lastmod["forfatter/silas-grasoe/"] = max(a.modified for a in arts).isoformat()
+        lastmod["forfatter/"] = lastmod["forfatter/silas-grasoe/"]
     if arts:
         lastmod[""] = max(a.modified for a in arts).isoformat()
     body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "") + "</url>" for u in urls)
@@ -1152,7 +1203,8 @@ def render_llms(site, sections, arts) -> str:
              f"- [Om Europaposten og redaktionen]({b}/om-os/): hvem der står bag, ejerskab og økonomi",
              f"- [Redaktionelle retningslinjer]({b}/redaktionelle-retningslinjer/): kildekritik, balance og faktatjek",
              f"- [Sådan bruger vi AI]({b}/saadan-bruger-vi-ai/): hvad AI gør, og hvad redaktøren kontrollerer",
-             f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet", "",
+             f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet",
+             f"- [Forfatter: {site.get('redaktoer', '')}]({b}{FORFATTER_STI}): ansvarshavende redaktør", "",
              "## Indgange", "",
              f"- [Forside]({b}/): de nyeste artikler",
              f"- [Arkiv]({b}/arkiv/): alle artikler, nyeste først",
@@ -1260,6 +1312,9 @@ def build():
               render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}",
                           canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"])))
     write(OUT / "emner" / "index.html", render_topics(site, sections, arts))
+    if site.get("redaktoer"):
+        write(OUT / "forfatter" / "index.html", render_forfatter_index(site, sections, arts))
+        write(OUT / "forfatter" / "silas-grasoe" / "index.html", render_forfatter(site, sections, arts))
     for sg in SAGER:
         write(OUT / "sag" / sg / "index.html", render_sag(site, sections, sg, arts))
     write(OUT / "redaktionen" / "index.html",
