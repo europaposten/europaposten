@@ -469,6 +469,16 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     if canonical_path is not None and 'rel="canonical"' not in extra_head:
         canon_url = f"{site['base_url']}/{canonical_path}"
         extra_head = f'<link rel="canonical" href="{esc(canon_url)}">\n<meta property="og:url" content="{esc(canon_url)}">\n' + extra_head
+    # WebSite-schema (sitenavn til Google) på alle sider – dog ikke hvor siden selv leverer en WebSite (forsiden),
+    # så der aldrig er to WebSite-entiteter på samme side.
+    if '"@type": "WebSite"' in extra_head:
+        website_ld = ""
+    else:
+        import json as _jw
+        website_ld = ('<script type="application/ld+json">' + _jw.dumps(
+            {"@context": "https://schema.org", "@type": "WebSite", "@id": site["base_url"] + "/#website",
+             "name": site["navn"], "alternateName": "Europaposten.dk", "url": site["base_url"] + "/",
+             "inLanguage": "da", "publisher": {"@id": site["base_url"] + "/#org"}}, ensure_ascii=False) + "</script>")
     return f"""<!doctype html>
 <html lang="{site.get('sprog', 'da')}">
 <head>
@@ -482,7 +492,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{root}static/logo-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="{root}static/logo-512.png">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":{json_str(site['navn'])},"alternateName":"Europaposten.dk","url":{json_str(site['base_url'] + '/')},"inLanguage":"da","publisher":{{"@id":{json_str(site['base_url'] + '/#org')}}}}}</script>
+{website_ld}
 <meta name="robots" content="max-image-preview:large">
 <meta name="msvalidate.01" content="1A2A1083C751D0C5DDF2DAA129D39614">
 <meta property="og:site_name" content="{esc(site['navn'])}">
@@ -856,7 +866,7 @@ def render_index(site, sections, arts, now=None):
     import json as _json
     ld = {"@context": "https://schema.org", "@graph": [org_ld(site), {
         "@type": "WebSite", "@id": site["base_url"] + "/#website", "url": site["base_url"] + "/",
-        "name": site["navn"], "description": site["beskrivelse"], "inLanguage": "da",
+        "name": site["navn"], "alternateName": "Europaposten.dk", "description": site["beskrivelse"], "inLanguage": "da",
         "publisher": {"@id": site["base_url"] + "/#org"}}] + ([person_ld(site)] if site.get("redaktoer") else [])}
     forside_titel = f"{site['navn']} – {site['seo_undertitel']}"
     head = (f'<link rel="canonical" href="{esc(site["base_url"])}/">\n<meta property="og:url" content="{esc(site["base_url"])}/">\n'
@@ -1191,7 +1201,7 @@ def render_forfatter(site, sections, arts):
   <header class="story-head"><p class="kicker">Forfatter</p><h1>{esc(navn)} – ansvarshavende redaktør</h1></header>
   <div class="story-body">
     <p>{esc(navn)} er ansvarshavende redaktør på Europaposten. Han læser, redigerer og godkender mediets artikler om EU-politik med dansk vinkel – fra ministersvar og EU-grafer til forklaringer af beslutninger i Kommissionen, Rådet og Europa-Parlamentet.</p>
-    <p>Har du en rettelse eller et tip, så skriv til redaktionen via <a href="{root}kontakt/">kontaktsiden</a>. Læs også <a href="{root}om-os/">om Europaposten og redaktionen</a> og <a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>.</p>
+    <p>Har du en rettelse eller et tip, så skriv til redaktionen på <a href="mailto:{esc(site['kontakt_email'])}">{esc(site['kontakt_email'])}</a>. Læs også <a href="{root}om-os/">om Europaposten og redaktionen</a> og <a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>.</p>
   </div>
 </article>
 <section class="related"><h2 class="rubric">Seneste artikler redigeret af {esc(navn)}</h2><div class="cards">{seneste}</div></section>

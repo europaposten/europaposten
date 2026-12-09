@@ -59,6 +59,14 @@ class SeoTests(unittest.TestCase):
         self.assertTrue(t.startswith("# Europaposten"))
         self.assertIn("(https://europaposten.dk/om-os/)", t)
 
+    def test_website_schema_kun_en_gang_pr_side(self):
+        site = dict(SITE, sprog="da", undertitel="x", annonce_blokke="nej", kontakt_email="redaktion@europaposten.dk")
+        sider = build.layout(site, {"politik": "Politik"}, "", "Titel", "<p>x</p>")
+        self.assertEqual(sider.count('"@type":"WebSite"') + sider.count('"@type": "WebSite"'), 1)
+        forside_head = '<script type="application/ld+json">{"@type": "WebSite", "@id": "x"}</script>'
+        forside = build.layout(site, {"politik": "Politik"}, "", "Titel", "<p>x</p>", extra_head=forside_head)
+        self.assertEqual(forside.count('"@type":"WebSite"') + forside.count('"@type": "WebSite"'), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
