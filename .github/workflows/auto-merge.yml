@@ -1,0 +1,28 @@
+name: Auto-merge
+on:
+  pull_request:
+    types: [opened, labeled, synchronize]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  automerge:
+    if: contains(github.event.pull_request.labels.*.name, 'auto-merge') || startsWith(github.event.pull_request.head.ref, 'auto/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installér Pillow
+        run: pip install Pillow
+      - name: Kør tests og byg sitet
+        run: |
+          python3 -m unittest discover -s tests
+          python3 build.py
+      - name: Merge PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge ${{ github.event.pull_request.number }} --merge --repo ${{ github.repository }}
