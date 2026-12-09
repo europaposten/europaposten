@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect width="1200" height="92" fill="#0b2a4a"/>
+  <text x="48" y="40" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">Sådan virker EPRIS: én søgning i stedet for 26 anmodninger</text>
+  <text x="48" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#cfe0f2">EU's nye politiindeks er i drift fra 9. december 2026 – Danmark er ikke med</text>
+
+  <rect x="48" y="180" width="240" height="150" fill="#eef3f9" stroke="#0b2a4a" stroke-width="3"/>
+  <text x="168" y="230" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2a4a" text-anchor="middle">Efterforsker</text>
+  <text x="168" y="262" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">sender pseudonymiseret</text>
+  <text x="168" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">søgning</text>
+
+  <path d="M 292 255 L 336 255" stroke="#0b2a4a" stroke-width="5" marker-end="url(#pil)"/>
+
+  <rect x="340" y="180" width="240" height="150" fill="#0b2a4a"/>
+  <text x="460" y="230" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">EPRIS (Europol)</text>
+  <text x="460" y="262" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">søger i alle landes</text>
+  <text x="460" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">politiindekser på én gang</text>
+
+  <path d="M 584 255 L 628 255" stroke="#0b2a4a" stroke-width="5" marker-end="url(#pil)"/>
+
+  <rect x="632" y="180" width="240" height="150" fill="#eef3f9" stroke="#0b2a4a" stroke-width="3"/>
+  <text x="752" y="230" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2a4a" text-anchor="middle">Svar: hit / no hit</text>
+  <text x="752" y="262" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">viser kun, hvilket land</text>
+  <text x="752" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">der har oplysninger</text>
+
+  <path d="M 876 255 L 920 255" stroke="#0b2a4a" stroke-width="5" marker-end="url(#pil)"/>
+
+  <rect x="924" y="180" width="228" height="150" fill="#eef3f9" stroke="#0b2a4a" stroke-width="3"/>
+  <text x="1038" y="230" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#0b2a4a" text-anchor="middle">Anmodning</text>
+  <text x="1038" y="262" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">om selve oplysningerne</text>
+  <text x="1038" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#0b2a4a" text-anchor="middle">sendes til det land</text>
+
+  <rect x="48" y="400" width="1104" height="110" fill="#fdf0f2" stroke="#c8102e" stroke-width="3"/>
+  <text x="72" y="448" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#c8102e">Danmark er ikke med</text>
+  <text x="72" y="482" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#0b2a4a">Danmark deltog ikke i vedtagelsen af Prüm II-forordningen (protokol 22 om retsforbeholdet) og er ikke bundet af systemet.</text>
+
+  <text x="48" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#5a6672">Personoplysninger deles ikke ved søgningen. De nationale registre forbliver under landenes egen kontrol.</text>
+  <text x="48" y="630" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#5a6672">Grafik: Europaposten. Kilde: EU-Kommissionen og Europol, 9. december 2026.</text>
+
+  <text x="1152" y="40" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="end">EUROPAPOSTEN</text>
+  <defs>
+    <marker id="pil" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 z" fill="#0b2a4a"/>
+    </marker>
+  </defs>
+</svg>

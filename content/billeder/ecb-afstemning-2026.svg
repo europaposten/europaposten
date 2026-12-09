@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect width="1200" height="92" fill="#0b2a4a"/>
+  <text x="48" y="40" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">ECON-udvalgets afstemning om ECB-toppen, 7. december 2026</text>
+  <text x="48" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#cfe0f2">Hemmelig afstemning: 41 for, 1 imod, 4 undlod at stemme om den kommende ECB-præsident</text>
+
+  <text x="48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0b2a4a">Pablo Hernández de Cos (præsident)</text>
+  <rect x="48" y="164" width="820" height="34" fill="#0b2a4a"/>
+  <text x="880" y="189" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#0b2a4a">41 for</text>
+  <rect x="48" y="206" width="20" height="34" fill="#c8102e"/>
+  <text x="880" y="231" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#c8102e">1 imod</text>
+  <rect x="48" y="248" width="80" height="34" fill="#8a97a5"/>
+  <text x="880" y="273" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5a6672">4 undlod</text>
+
+  <text x="48" y="340" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0b2a4a">Laurence Boone (direktion)</text>
+  <rect x="48" y="354" width="840" height="34" fill="#0b2a4a"/>
+  <text x="900" y="379" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#0b2a4a">42 for</text>
+  <rect x="48" y="396" width="60" height="34" fill="#c8102e"/>
+  <text x="900" y="421" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#c8102e">3 imod</text>
+  <rect x="48" y="438" width="20" height="34" fill="#8a97a5"/>
+  <text x="900" y="463" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5a6672">1 undlod</text>
+
+  <text x="48" y="530" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0b2a4a">Markus K. Brunnermeier (direktion)</text>
+  <rect x="48" y="544" width="820" height="34" fill="#0b2a4a"/>
+  <text x="880" y="569" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#0b2a4a">41 for</text>
+  <rect x="48" y="586" width="40" height="34" fill="#c8102e"/>
+  <text x="880" y="611" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#c8102e">2 imod</text>
+  <rect x="48" y="628" width="60" height="34" fill="#8a97a5"/>
+  <text x="880" y="653" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5a6672">3 undlod</text>
+
+  <text x="1152" y="40" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="end">EUROPAPOSTEN</text>
+</svg>
