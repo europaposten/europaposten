@@ -1,7 +1,7 @@
 ---
 title: "EU vil gøre nettarifferne billigere – samme uge vil Danmark bygge elnettet to år hurtigere"
 slug: energiraadet-nettariffer-dansk-elnet
-date: 2026-12-10 06:08
+date: 2026-12-09 18:15
 section: klima-miljoe
 type: Nyhed
 kicker: Energirådet
