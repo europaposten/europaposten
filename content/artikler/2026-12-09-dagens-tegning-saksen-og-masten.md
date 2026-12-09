@@ -9,7 +9,7 @@ author: Europaposten-redaktionen
 summary: Torsdag skal EU's energiministre enes om nye regler for nettariffer, som udgør omkring en fjerdedel af husstandenes elregning. Samme uge aftalte regeringen at bygge det danske elnet omkring to år hurtigere.
 draft: nej
 relateret: energiraadet-nettariffer-dansk-elnet
-illustration: 2026-12-09-saksen-og-masten.jpg
+illustration: 2026-12-09-saksen-og-masten.svg
 illustration_alt: Satirisk tegning. Til venstre står en smilende EU-embedsmand med stor næse og en EU-nål på jakken og klipper med en kæmpe saks i et tykt elkabel, der er viklet ind i en lang rulle elregninger. Til højre bygger en dansk montør med hjelm og stor næse febrilsk på en høj el-mast med en hammer, mens en rød lynstråle slår ned i mastens top.
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 sources:
