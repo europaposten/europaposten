@@ -351,6 +351,17 @@ def markdown(md: str) -> str:
 
 
 # ---------------------------------------------------------------- artikler
+def parse_dato(s: str):
+    """Parser front matter-datoer: 'ÅÅÅÅ-MM-DD', 'ÅÅÅÅ-MM-DD HH:MM' eller ISO med T/sekunder."""
+    d = s.strip().replace("T", " ")
+    for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(d, fmt).replace(tzinfo=TZ)
+        except ValueError:
+            continue
+    raise ValueError(f"Ugyldig dato i front matter: {s!r}")
+
+
 class Article:
     def __init__(self, path: Path, sections: dict):
         meta, body = parse_front_matter(path.read_text(encoding="utf-8"), path)
@@ -364,11 +375,12 @@ class Article:
         if self.section not in sections:
             raise ValueError(f"{path.name}: ukendt sektion '{self.section}'. Gyldige: {', '.join(sections)}")
         self.section_name = sections[self.section]
-        d = meta["date"].replace("T", " ")
-        fmt = "%Y-%m-%d %H:%M" if ":" in d else "%Y-%m-%d"
-        self.date = dt.datetime.strptime(d, fmt).replace(tzinfo=TZ)
+        self.date = parse_dato(meta["date"])
         upd = meta.get("updated")
-        self.updated = dt.datetime.strptime(upd.replace("T", " "), "%Y-%m-%d %H:%M").replace(tzinfo=TZ) if upd else None
+        self.updated = parse_dato(upd) if upd else None
+        if self.updated is not None and self.updated <= self.date:
+            self.updated = None  # en "opdatering" før/samtidig med publicering er ikke en opdatering
+        self.modified = self.updated or self.date
         self.author = meta.get("author", "Europaposten-redaktionen")
         t = slugify(meta.get("type", "Nyhed"))
         if t not in ARTIKELTYPER:
@@ -558,6 +570,7 @@ def person_ld(site):
     return ld
 
 
+FORFATTER_STI = "/forfatter/silas-grasoe/"
 PERSON_ID = "/om-os/#silas-grasoe"
 PERSON_SAMEAS = ["https://x.com/SilasGraso"]
 
@@ -895,7 +908,7 @@ def render_article(site, sections, a: Article, arts):
           "genre": a.type_name, "isAccessibleForFree": True}
     if site.get("redaktoer"):
         ld["editor"] = person_ld(site)
-    ld["dateModified"] = (a.updated or a.date).isoformat()
+    ld["dateModified"] = a.modified.isoformat()
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
 <meta property="og:type" content="article">
@@ -903,7 +916,9 @@ def render_article(site, sections, a: Article, arts):
 <meta property="og:description" content="{esc(a.summary)}">
 <meta property="og:url" content="{esc(abs_url)}">
 <meta property="og:locale" content="da_DK">{og_image}
-<meta property="article:published_time" content="{a.date.isoformat()}">{f'{chr(10)}<meta property="article:modified_time" content="{a.updated.isoformat()}">' if a.updated else ''}
+<meta property="article:published_time" content="{a.date.isoformat()}">
+<meta property="article:modified_time" content="{a.modified.isoformat()}">
+<meta property="article:author" content="{esc(site['base_url'] + FORFATTER_STI)}">
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
@@ -1109,9 +1124,9 @@ def render_news_sitemap(site, arts, now=None):
 
 def render_sitemap(site, sections, arts):
     urls = ["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER] + [f"{k}/" for k, v in PAGES.items() if v.exists()] + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER] + [a.url for a in arts]
-    lastmod = {a.url: (a.updated or a.date).isoformat() for a in arts}
+    lastmod = {a.url: a.modified.isoformat() for a in arts}
     if arts:
-        lastmod[""] = max((a.updated or a.date) for a in arts).isoformat()
+        lastmod[""] = max(a.modified for a in arts).isoformat()
     body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "") + "</url>" for u in urls)
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
