@@ -17,7 +17,7 @@ Vi fortæller, hvad Kommissionen foreslår, hvad Rådet og Europa-Parlamentet be
 
 Europaposten er en lille, AI-assisteret redaktion ledet af en menneskelig redaktør. {{redaktoer}} vælger historierne og læser, redigerer og godkender hver eneste artikel – også efter udgivelse, hvis der skal rettes eller opdateres – og har det fulde redaktionelle ansvar. Kunstig intelligens bruges som værktøj til research, kildeovervågning og første udkast. Vi har ingen andre journalister eller korrespondenter ansat og udgiver os ikke for at have det. Læs mere på [Sådan bruger vi AI](/saadan-bruger-vi-ai/).
 
-Europaposten er anmeldt til Pressenævnet (oktober 2026) og er dermed omfattet af medieansvarsloven og de vejledende regler for god presseskik. Se [Rettelser og klager](/rettelser-og-klager/).
+Europaposten er anmeldt til Pressenævnet (3. december 2026, sag nr. 2026-11672) og er dermed omfattet af medieansvarsloven og de vejledende regler for god presseskik. Se [Rettelser og klager](/rettelser-og-klager/).
 
 ## Udgivelse
 
