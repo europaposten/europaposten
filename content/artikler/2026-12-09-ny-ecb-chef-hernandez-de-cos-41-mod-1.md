@@ -27,7 +27,7 @@ For Danmark er valget af ECB-chef ikke en fjern Frankfurt-beslutning. Danmark er
 - ECON-udvalget stemte mandag 41 mod 1 (4 undlod) for at anbefale Pablo Hernández de Cos som ny ECB-præsident. Afstemningen var hemmelig.
 - Udvalget bakkede også op om Laurence Boone (42–3) og Markus K. Brunnermeier (41–2) til ECB's direktion.
 - Hernández de Cos skal efter planen overtage posten 8. februar 2027 for en otteårig periode, dagen efter at Christine Lagarde forlader banken.
-- Parlamentet stemmer om anbefalingen i plenar 14.–17. december. Udnævnelsen er ikke bindende for Parlamentet: Det Europæiske Råd udnævner.
+- Parlamentet stemmer om anbefalingen i plenar 14.–17. december. Parlamentets udtalelse er ikke bindende: Det Europæiske Råd udnævner.
 - For Danmark betyder fastkurspolitikken, at ECB's rentelinje i praksis også sætter retningen for danske renter.
 
 ## Afstemningen mandag
