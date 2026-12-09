@@ -10,3 +10,5 @@ Europaposten udgives via GitHub: artikler på auto/-grene (eller PR'er med label
 ## Planlagte artikler
 - `scripts/publish_scheduled.py` sætter `draft: nej`, når artiklens dato (Europe/Copenhagen) er i dag eller tidligere. **Pas på:** en kladde med en dato i fortiden publiceres også, så brug kun `draft: ja` på artikler, der er klar til at gå live.
 - Workflowen tester og bygger, før der pushes, og starter derefter `pages.yml`.
+
+_Sidst gennemgået 9. december 2026: auto-merge og planlagt publicering udløser nu udgivelsen._
