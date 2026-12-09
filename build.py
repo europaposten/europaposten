@@ -935,6 +935,15 @@ def render_article(site, sections, a: Article, arts):
                      "width": DELINGSFORMAT[k][0], "height": DELINGSFORMAT[k][1]}
                     for k in ("16x9", "4x3", "1x1")]
         ld_image = ',"image":' + _json.dumps(billeder, ensure_ascii=False).replace("</", "<\\/")
+    elif a.illustration and a.illustration.lower().endswith(".svg"):
+        # SVG kan ikke bruges som og:image af sociale medier: brug standardkortet til deling,
+        # mens selve SVG-grafikken vises på artikelsiden.
+        img_abs = f"{site['base_url']}/static/og-default.png"
+        og_image = (f'\n<meta property="og:image" content="{esc(img_abs)}">'
+                    '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+                    '\n<meta property="og:image:type" content="image/png">'
+                    f'\n<meta name="twitter:image" content="{esc(img_abs)}">')
+        ld_image = f',"image":{json_str(img_abs)}'
     elif a.illustration:
         # Uden Pillow: brug originalen med kendte dimensioner, hvis de findes
         img_abs = f"{site['base_url']}/billeder/{a.illustration}"
