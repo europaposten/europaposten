@@ -243,3 +243,12 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .story:has(.type-dagens-tegning) .story-body{font-family:Georgia,serif;font-style:italic}
 .tegning-relateret{border-top:2px solid #5c0f14;padding-top:.6em;font-style:normal;font-weight:600}
 .tegning-relateret a{color:#5c0f14}
+.kort-fortalt{background:var(--tint);border-top:3px solid var(--navy);padding:16px 20px;margin:0 0 20px}
+.kort-fortalt h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
+.kort-fortalt ul{margin:0;padding-left:18px}
+.kort-fortalt li{margin:5px 0;line-height:1.5}
+.faq{margin:0 0 20px}
+.faq h2{font-size:1.1rem;margin:0 0 10px}
+.faq-item{border-top:1px solid var(--line);padding:10px 0}
+.faq-item h3{font-size:1rem;margin:0 0 4px}
+.faq-item p{margin:0;line-height:1.55}
