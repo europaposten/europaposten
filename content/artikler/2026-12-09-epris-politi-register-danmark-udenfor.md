@@ -30,14 +30,6 @@ Fra onsdag kan politi i EU-landene med én søgning finde ud af, om en mistænkt
 
 Danmark er ikke med. Det fremgår direkte af den afgørelse, der satte systemet i drift: Danmark deltog ikke i vedtagelsen af Prüm II-forordningen og er derfor ikke bundet af den eller af EPRIS. Det er retsforbeholdet – protokol 22 til EU-traktaterne – der holder Danmark ude.
 
-## Kort fortalt
-
-- EPRIS gik i drift onsdag 9. december 2026 og drives af Europol.
-- En efterforsker sender en pseudonymiseret søgning og får svar "hit" eller "no hit" – og at vide, hvilket land der har oplysninger. Selve personoplysningerne deles ikke ved søgningen.
-- Systemet erstatter manuelle forespørgsler til hvert EU-land og skal lukke informationshuller i sager på tværs af grænser.
-- Danmark er ikke bundet af Prüm II-forordningen eller EPRIS på grund af retsforbeholdet (protokol 22). Irland er derimod med.
-- Dansk politi bruger fortsat de eksisterende kanaler, herunder Europols informationssystem, som Europaposten beskrev tirsdag.
-
 ## Sådan virker EPRIS
 
 | Trin | Hvad sker der |
