@@ -10,7 +10,7 @@ summary: Torsdag skal EU's energiministre enes om nye regler for nettariffer, so
 draft: nej
 relateret: energiraadet-nettariffer-dansk-elnet
 illustration: dagens-tegning-saksen-og-masten.jpg
-illustration_alt: Satirisk tegning. Til venstre står en smilende EU-embedsmand med stor næse og en EU-nål på jakken og klipper med en kæmpe saks i et tykt elkabel, der er viklet ind i en lang rulle elregninger. Til højre bygger en dansk montør med hjelm og stor næse febrilsk på en høj el-mast med en hammer, mens en rød lynstråle slår ned i mastens top.
+illustration_alt: Satirisk tegning. Til venstre står en smilende kvinde med lyst bobhår og blå dragt og klipper et tykt, sort elkabel over med en stor rød saks. Til højre sidder en familie på tre med tæpper om sig i et mørkt hus med stearinlys, og under dem står en udmattet dansk montør med gul hjelm og Dannebrog i vand mellem væltede ledningsmaster.
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 sources:
   - Rådet for Den Europæiske Union, Energirådet 10. december 2026 (dagsorden og baggrund) | https://www.consilium.europa.eu/da/meetings/tte/2026/12/10/
