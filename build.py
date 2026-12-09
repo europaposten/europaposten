@@ -478,8 +478,11 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <meta name="description" content="{esc(description or site['beskrivelse'])}">
 <link rel="stylesheet" href="{root}static/style.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['navn'])}" href="{root}rss.xml">
+<link rel="icon" href="{root}favicon.ico" sizes="48x48">
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}static/logo-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="{root}static/logo-512.png">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":{json_str(site['navn'])},"alternateName":"Europaposten.dk","url":{json_str(site['base_url'] + '/')},"inLanguage":"da","publisher":{{"@id":{json_str(site['base_url'] + '/#org')}}}}}</script>
 <meta name="robots" content="max-image-preview:large">
 <meta name="msvalidate.01" content="1A2A1083C751D0C5DDF2DAA129D39614">
 <meta property="og:site_name" content="{esc(site['navn'])}">
@@ -1366,6 +1369,8 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(STATIC, OUT / "static")
+    if (STATIC / "favicon.ico").exists():
+        shutil.copyfile(STATIC / "favicon.ico", OUT / "favicon.ico")
     if IMAGES.exists():
         shutil.copytree(IMAGES, OUT / "billeder")
     lav_billedvarianter()
