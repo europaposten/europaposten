@@ -401,6 +401,9 @@ class Article:
         self.draft = str(meta.get("draft", "nej")).lower() in ("ja", "yes", "true")
         self.featured = str(meta.get("featured", "nej")).lower() in ("ja", "yes", "true")
         self.sources = [parse_source(s) for s in meta.get("sources", []) or []]
+        # GEO-formater: 'kort_fortalt' (liste af fakta) og 'faq' (liste af 'Spørgsmål | Svar')
+        self.kort_fortalt = [str(x).strip() for x in meta.get("kort_fortalt", []) or [] if str(x).strip()]
+        self.faq = [tuple(x.strip() for x in f.split("|", 1)) for f in meta.get("faq", []) or [] if "|" in str(f)]
         self.slug = meta.get("slug") or slugify(self.title)
         # Lead-illustration: filnavn under content/billeder/ (jpg/png/svg/webp)
         ill = (meta.get("illustration") or "").strip()
@@ -908,6 +911,21 @@ def render_article(site, sections, a: Article, arts):
     rel_html = "".join(card(x, root) for x in related)
     more_arts = [x for x in others if x not in related][:12]
     more_html = "".join(card(x, root) for x in more_arts)
+    kort_html = ""
+    if a.kort_fortalt:
+        kort_html = ('<aside class="kort-fortalt" aria-label="Kort fortalt"><h2>Kort fortalt</h2><ul>' + "".join(
+            f"<li>{inline_md(t)}</li>" for t in a.kort_fortalt) + "</ul></aside>")
+    faq_html = ""
+    faq_ld = ""
+    if a.faq:
+        faq_html = ('<section class="faq"><h2>Spørgsmål og svar</h2>' + "".join(
+            f'<div class="faq-item"><h3>{inline_md(q)}</h3><p>{inline_md(sv)}</p></div>' for q, sv in a.faq) + "</section>")
+        import json as _json_faq
+        faq_ld = ('\n<script type="application/ld+json">' + _json_faq.dumps(
+            {"@context": "https://schema.org", "@type": "FAQPage",
+             "mainEntity": [{"@type": "Question", "name": q,
+                             "acceptedAnswer": {"@type": "Answer", "text": sv}} for q, sv in a.faq]},
+            ensure_ascii=False).replace("</", "<\\/") + "</script>")
     corr_html = ""
     if a.corrections:
         corr_html = ('<section class="corrections" id="rettelser"><h2>Rettelser</h2><ul>' + "".join(
@@ -982,7 +1000,7 @@ def render_article(site, sections, a: Article, arts):
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>"""
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>{faq_ld}"""
     content = f"""
 <article class="story">
   <header class="story-head">
@@ -997,6 +1015,7 @@ def render_article(site, sections, a: Article, arts):
       <span class="laes-op-status visually-hidden" aria-live="polite"></span>
     </div>
   </header>
+  {kort_html}
   {('<p class="sag-link">Følg sagen: ' + " · ".join(f'<a href="{root}sag/{sg}/">{esc(SAGER[sg][0])}</a>' for sg in a.sager) + '</p>') if a.sager else ''}
   <div class="story-body">
     {a.body_html}
@@ -1004,6 +1023,7 @@ def render_article(site, sections, a: Article, arts):
     {ad_slot(site, "artikel-midt")}
   </div>
   <footer class="story-foot">
+    {faq_html}
     {corr_html}
     {f'<section class="sources"><h2>Kilder</h2><ul>{sources}</ul></section>' if sources else ''}
     <p class="ai-note">Artiklen er læst, redigeret og godkendt af ansvarshavende redaktør {esc(site.get('redaktoer', ''))}, som står inde for indholdet. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>
