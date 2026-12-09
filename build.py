@@ -24,9 +24,10 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 try:  # Pillow er valgfri: uden den bygges sitet som før, bare uden responsive billedstørrelser
-    from PIL import Image
+    from PIL import Image, ImageOps
 except ImportError:  # pragma: no cover
     Image = None
+    ImageOps = None
 
 ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / "content" / "artikler"
@@ -659,9 +660,37 @@ def lav_billedvarianter():
                     else:
                         mindre.convert("RGB").save(mappe / f.name, quality=80, optimize=True, progressive=True)
                     info["varianter"].append(bredde)
+                info["og"] = lav_delingsbilleder(im, f)
                 IMG_INFO[f.name] = info
         except Exception as e:  # et ødelagt billede må aldrig vælte hele bygget
             print(f"Advarsel: kunne ikke lave varianter af {f.name}: {e}")
+
+
+DELINGSFORMAT = {"og": (1200, 630), "16x9": (1200, 675), "4x3": (1200, 900), "1x1": (1200, 1200)}
+
+
+def lav_delingsbilleder(im, f: Path) -> dict:
+    """Genererer delingsbilleder (1200×630 til OG + 16:9/4:3/1:1 til Discover) i public/billeder/og/.
+
+    Fotos beskæres centreret til formatet; PNG-grafer lægges på hvid baggrund uden beskæring,
+    så graftekst forbliver læsbar. Returnerer {format: filnavn}."""
+    ud = {}
+    mappe = OUT / "billeder" / "og"
+    mappe.mkdir(parents=True, exist_ok=True)
+    rgb = im.convert("RGB")
+    for navn, (bw, bh) in DELINGSFORMAT.items():
+        if f.suffix.lower() == ".png":
+            kopi = rgb.copy()
+            kopi.thumbnail((bw, bh), Image.LANCZOS)
+            canvas = Image.new("RGB", (bw, bh), (255, 255, 255))
+            canvas.paste(kopi, ((bw - kopi.width) // 2, (bh - kopi.height) // 2))
+            billede = canvas
+        else:
+            billede = ImageOps.fit(rgb, (bw, bh), Image.LANCZOS)
+        filnavn = f"{f.stem}-{navn}.jpg"
+        billede.save(mappe / filnavn, quality=85, optimize=True, progressive=True)
+        ud[navn] = filnavn
+    return ud
 
 
 def _dim(fil: str) -> str:
@@ -890,21 +919,40 @@ def render_article(site, sections, a: Article, arts):
     updated = (f' · Opdateret <time datetime="{a.updated.isoformat()}">{dansk_dato(a.updated, med_tid=True)}</time>'
                if a.updated else "")
     abs_url = f"{site['base_url']}/{a.url}"
-    og_image = ""
-    ld_image = ""
-    if a.illustration:
-        img_abs = f"{site['base_url']}/billeder/{a.illustration}"
-        og_image = f'\n<meta property="og:image" content="{esc(img_abs)}">'
-        ld_image = f',"image":{json_str(img_abs)}'
+    meta_desc = seo_beskrivelse(a.summary)
+    import json as _json
+    info = IMG_INFO.get(a.illustration) if a.illustration else None
+    if a.illustration and info and info.get("og"):
+        og = info["og"]
+        img_abs = f"{site['base_url']}/billeder/og/{og['og']}"
+        og_image = (f'\n<meta property="og:image" content="{esc(img_abs)}">'
+                    '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+                    '\n<meta property="og:image:type" content="image/jpeg">')
         if a.illustration_alt:
             og_image += f'\n<meta property="og:image:alt" content="{esc(a.illustration_alt)}">'
+        og_image += f'\n<meta name="twitter:image" content="{esc(img_abs)}">'
+        billeder = [{"@type": "ImageObject", "url": f"{site['base_url']}/billeder/og/{og[k]}",
+                     "width": DELINGSFORMAT[k][0], "height": DELINGSFORMAT[k][1]}
+                    for k in ("16x9", "4x3", "1x1")]
+        ld_image = ',"image":' + _json.dumps(billeder, ensure_ascii=False).replace("</", "<\\/")
+    elif a.illustration:
+        # Uden Pillow: brug originalen med kendte dimensioner, hvis de findes
+        img_abs = f"{site['base_url']}/billeder/{a.illustration}"
+        og_image = f'\n<meta property="og:image" content="{esc(img_abs)}">'
+        if info:
+            og_image += f'\n<meta property="og:image:width" content="{info["w"]}">\n<meta property="og:image:height" content="{info["h"]}">'
+        if a.illustration_alt:
+            og_image += f'\n<meta property="og:image:alt" content="{esc(a.illustration_alt)}">'
+        og_image += f'\n<meta name="twitter:image" content="{esc(img_abs)}">'
+        ld_image = f',"image":{json_str(img_abs)}'
     else:
         # Fallback: artikler uden illustration får sitets standardkort, så Facebook/X ikke gætter et forkert billede
         img_abs = f"{site['base_url']}/static/og-default.png"
         og_image = (f'\n<meta property="og:image" content="{esc(img_abs)}">'
-                    '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">')
+                    '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+                    '\n<meta property="og:image:type" content="image/png">'
+                    f'\n<meta name="twitter:image" content="{esc(img_abs)}">')
         ld_image = f',"image":{json_str(img_abs)}'
-    import json as _json
     pub = org_ld(site)
     ld = {"author": person_ld(site),
           "publisher": pub, "mainEntityOfPage": abs_url, "articleSection": a.section_name,
@@ -916,7 +964,7 @@ def render_article(site, sections, a: Article, arts):
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{esc(a.title)}">
-<meta property="og:description" content="{esc(a.summary)}">
+<meta property="og:description" content="{esc(meta_desc)}">\n<meta name="twitter:description" content="{esc(meta_desc)}">
 <meta property="og:url" content="{esc(abs_url)}">
 <meta property="og:locale" content="da_DK">{og_image}
 <meta property="article:published_time" content="{a.date.isoformat()}">
@@ -925,7 +973,7 @@ def render_article(site, sections, a: Article, arts):
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(a.summary)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>"""
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>"""
     content = f"""
 <article class="story">
   <header class="story-head">
@@ -958,7 +1006,7 @@ def render_article(site, sections, a: Article, arts):
 {f'<section class="front-more"><h2 class="rubric">Flere nyheder</h2><div class="cards">{more_html}</div></section>' if more_html else ''}
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 """
-    return layout(site, sections, root, a.title, content, description=a.summary, active=a.section, extra_head=head)
+    return layout(site, sections, root, a.title, content, description=meta_desc, active=a.section, extra_head=head)
 
 
 def json_str(s):
