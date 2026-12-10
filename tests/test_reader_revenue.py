@@ -17,7 +17,7 @@ def _sections():
 
 
 class ReaderRevenueTests(unittest.TestCase):
-    def test_article_uses_openaccess_snippet_only(self):
+    def test_article_does_not_load_google_snippet_before_launch(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "test-artikel.md"
             p.write_text(
@@ -31,9 +31,8 @@ class ReaderRevenueTests(unittest.TestCase):
             )
             a = build.Article(p, _sections())
             html = build.render_article(_site(), _sections(), a, [a])
-            self.assertIn("CAow3MfiCw:openaccess", html)
-            self.assertIn("swg-basic.js", html)
-            self.assertNotIn("CAow3MfiCw:premium", html)
+            self.assertNotIn("CAow3MfiCw:openaccess", html)
+            self.assertNotIn("swg-basic.js", html)
             self.assertNotIn("paywall", html.lower())
 
     def test_policy_pages_registered_and_render(self):

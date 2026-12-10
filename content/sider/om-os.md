@@ -46,4 +46,4 @@ Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, in
 
 ## Privatliv
 
-Sitet bruger ingen cookies og ingen eksterne skrifttyper. Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke følger dig på tværs af sites. Artikelsider kan indeholde Googles Reader Revenue-kode, så læsere kan bidrage eller tilmelde sig nyhedsbrev; indholdet er åbent, uanset om du bruger funktionerne. Læs mere i [Privatlivspolitikken](/privatlivspolitik/).
+Europaposten sætter ingen cookies på sitet i dag og bruger ingen eksterne skrifttyper. Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke følger dig på tværs af sites. Når bidragsfunktionen åbner, kan artikelsider indeholde Googles Reader Revenue-kode, så læsere kan bidrage eller tilmelde sig nyhedsbrev; indholdet er åbent, uanset om du bruger funktionerne. Læs mere i [Privatlivspolitikken](/privatlivspolitik/).

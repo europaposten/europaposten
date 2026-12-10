@@ -20,7 +20,7 @@ Bidrag betales gennem Googles Reader Revenue Manager. Google håndterer betaling
 
 Du kan vælge engangsbidrag eller månedligt bidrag i de beløb, der vises i Googles flow (for eksempel 29 kr., 49 kr. eller 99 kr.). Det endelige beløb og betalingsfrekvensen fremgår altid, før du bekræfter betalingen.
 
-Månedlige bidrag fortsætter, indtil du stopper dem. Du kan stoppe et månedligt bidrag når som helst med virkning for næste betaling via Googles konto-/betalingsider, som du får adgang til i betalingsflowet og i Googles kvitteringer. Får du problemer med at stoppe et bidrag, kan du skrive til [{{email}}](mailto:{{email}}), så hjælper vi med at finde den rigtige vej.
+Månedlige bidrag fortsætter, indtil du stopper dem. Du kan stoppe et månedligt bidrag når som helst med virkning for næste betaling via Googles konto-/betalingssider, som du får adgang til i betalingsflowet og i Googles kvitteringer. Får du problemer med at stoppe et bidrag, kan du skrive til [{{email}}](mailto:{{email}}), så hjælper vi med at finde den rigtige vej.
 
 Hvis et bidrag er trukket ved en fejl, dobbelt eller med forkert beløb, skal du kontakte os hurtigst muligt og senest 14 dage efter trækket. Vi beder i så fald Google om at rette eller refundere betalingen, hvor det er muligt. Allerede gennemførte frivillige bidrag refunderes normalt ikke, medmindre der er tale om fejl, dobbelttræk eller lovpligtig refusion.
 
