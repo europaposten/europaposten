@@ -731,13 +731,30 @@ SIZES_LISTE = "(min-width: 641px) 200px, 112px"
 SIZES_ARTIKEL = "(min-width: 760px) 720px, 100vw"
 
 
+def is_graphic(a: Article) -> bool:
+    """Grafikker/diagrammer må aldrig beskæres på forsidekort – de vises i fuld bredde."""
+    if not a.illustration:
+        return False
+    name = a.illustration.lower()
+    credit = (a.illustration_credit or "").lower()
+    alt = (a.illustration_alt or "").lower()
+    caption = (a.illustration_caption or "").lower()
+    return (
+        any(x in name for x in ("graf", "diagram", "chart", "tidslinje"))
+        or credit.startswith("grafik:")
+        or any(x in alt for x in ("diagram", "graf", "tidslinje"))
+        or "grafik:" in caption
+    )
+
+
 def card_media(a: Article, root, lazy=True, size="normal"):
     """Billede til forsidekort – eller en neutral pladsholder i sitets stil."""
     if a.illustration:
         load = 'loading="lazy"' if lazy else 'loading="eager" fetchpriority="high"'
         att = img_attrs(root, a.illustration, SIZES_KORT.get(size, SIZES_STANDARD))
+        dim = _dim(a.illustration) or ' width="1280" height="720"'
         return (f'<div class="card-media"><img {att} '
-                f'alt="{esc(a.illustration_alt or a.title)}" width="1280" height="720" {load} decoding="async"></div>')
+                f'alt="{esc(a.illustration_alt or a.title)}"{dim} {load} decoding="async"></div>')
     return (f'<div class="card-media card-placeholder" aria-hidden="true">'
             f'<span class="ph-logo">E</span><span class="ph-sec">{esc(a.section_name)}</span></div>')
 
@@ -751,7 +768,7 @@ def card(a: Article, root, size="normal"):
     elif size == "list":
         extra = f'<p class="card-teaser card-clamp">{esc(a.summary)}</p>'
     noimg = "" if a.illustration else " card-noimg"
-    if a.illustration and "graf" in a.illustration.lower():
+    if is_graphic(a):
         noimg += " card-graf"
     return f"""<article class="card card-{size}{noimg}">
   <a class="card-link" href="{root}{a.url}">
@@ -1103,7 +1120,8 @@ def corrections_log(site, arts, root):
 def list_item(a: Article, root):
     """Listepunkt med thumbnail (sektion, arkiv, type, forklaringer)."""
     if a.illustration:
-        thumb = (f'<a class="list-thumb" href="{root}{a.url}" tabindex="-1" aria-hidden="true"><img {img_attrs(root, a.illustration, SIZES_LISTE)} '
+        thumb_class = "list-thumb list-thumb-graf" if is_graphic(a) else "list-thumb"
+        thumb = (f'<a class="{thumb_class}" href="{root}{a.url}" tabindex="-1" aria-hidden="true"><img {img_attrs(root, a.illustration, SIZES_LISTE)} '
                  f'alt="{esc(a.illustration_alt or a.title)}" width="1280" height="720" loading="lazy" decoding="async"></a>')
     else:
         thumb = (f'<a class="list-thumb card-placeholder" href="{root}{a.url}" tabindex="-1" aria-hidden="true">'
