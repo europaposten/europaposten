@@ -36,6 +36,20 @@ STATIC = ROOT / "static"
 OUT = ROOT / "public"
 TZ = ZoneInfo("Europe/Copenhagen")
 
+# Google Reader Revenue Manager: openaccess = alt indhold er åbent/gratis.
+# Snippetten må ikke bruges til paywall/product-ID-adgang; Europapostens model er frivillige bidrag.
+READER_REVENUE_SNIPPET = """<script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
+<script>
+ (self.SWG_BASIC = self.SWG_BASIC || []).push( basicSubscriptions => {
+  basicSubscriptions.init({
+   type: "NewsArticle",
+   isPartOfType: ["Product"],
+   isPartOfProductId: "CAow3MfiCw:openaccess",
+   clientOptions: { theme: "light", lang: "da" },
+  });
+ });
+</script>"""
+
 UGEDAGE = ["mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag", "søndag"]
 MAANEDER = ["januar", "februar", "marts", "april", "maj", "juni", "juli",
             "august", "september", "oktober", "november", "december"]
@@ -531,7 +545,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li></ul>
+      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -574,6 +588,7 @@ def org_ld(site):
             "correctionsPolicy": site["base_url"] + "/rettelser-og-klager/",
             "ethicsPolicy": site["base_url"] + "/rettelser-og-klager/",
             "actionableFeedbackPolicy": site["base_url"] + "/rettelser-og-klager/",
+            "privacyPolicy": site["base_url"] + "/privatlivspolitik/",
             "masthead": site["base_url"] + "/om-os/"}
 
 
@@ -1013,7 +1028,8 @@ def render_article(site, sections, a: Article, arts):
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>{faq_ld}"""
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>{faq_ld}
+{READER_REVENUE_SNIPPET}"""
     content = f"""
 <article class="story">
   <header class="story-head">
@@ -1082,6 +1098,8 @@ PAGES = {
     "rettelser-og-klager": SIDER / "rettelser-og-klager.md",
     "om-eu": SIDER / "om-eu.md",
     "nyhedsbrev": SIDER / "nyhedsbrev.md",
+    "vilkaar": SIDER / "vilkaar.md",
+    "privatlivspolitik": SIDER / "privatlivspolitik.md",
 }
 
 
