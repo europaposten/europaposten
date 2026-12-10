@@ -247,8 +247,11 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .kort-fortalt h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
 .kort-fortalt ul{margin:0;padding-left:18px}
 .kort-fortalt li{margin:5px 0;line-height:1.5}
-.faq{margin:0 0 20px}
-.faq h2{font-size:1.1rem;margin:0 0 10px}
-.faq-item{border-top:1px solid var(--line);padding:10px 0}
-.faq-item h3{font-size:1rem;margin:0 0 4px}
-.faq-item p{margin:0;line-height:1.55}
+.faq{background:var(--tint);border-top:3px solid var(--navy);padding:14px 20px;margin:0 0 20px}
+.faq h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px;color:var(--muted)}
+.faq-item{border-top:1px solid var(--line);padding:9px 0}
+.faq-item:first-of-type{border-top:0}
+.faq-item summary{font-weight:700;cursor:pointer;line-height:1.35}
+.faq-item summary:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.faq-item p{margin:6px 0 0;line-height:1.55;color:#333}
+@media print{.faq-item p{display:block}}
