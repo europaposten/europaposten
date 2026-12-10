@@ -4,3 +4,11 @@ artikler/regeringen-kraever-undtagelse-fly-til-groenland-og/ -> artikler/regerin
 artikler/udvidelsespakke-koereplaner-vedtaget/ -> artikler/udvidelsespakke-2026-koereplaner-vedtaget/
 guld-trump-europa-parlamentet-per-clausen/ -> artikler/guld-trump-europa-parlamentet-per-clausen/
 von-der-leyen-groenland-set-fra-washington/ -> artikler/von-der-leyen-groenland-set-fra-washington/
+# Tilføjet 2026-12-10 efter Search Console-gennemgang: gamle adresser uden omdirigering (404). De to første er omdøbte artikler; resten er gamle ministersvar-adresser uden fundet modstykke, som sendes til ministersvar-oversigten.
+artikler/ministersvar-europol-eis-udveksling/ -> artikler/ministersvar-europol-eis-soegninger-dansk-politi-faldet/
+artikler/ministersvar-gratis-tandpleje-eu-sundhedskompetence/ -> artikler/ministersvar-gratis-tandpleje-danskere-eu-borgere-emrk/
+artikler/dagens-tegning-9december/ -> artikler/dagens-tegning-hej-igen/
+artikler/ministersvar-usa-visum-250-dollar/ -> type/ministersvar/
+artikler/ministersvar-copenhagen-architecture-forum/ -> type/ministersvar/
+artikler/ministersvar-ungdomskort/ -> type/ministersvar/
+artikler/ministersvar-grundloven-sanktioner/ -> type/ministersvar/
