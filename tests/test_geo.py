@@ -48,6 +48,28 @@ def test_faq_renders_with_faqpage_schema(tmp_path):
     assert 'class="faq"' in html
     assert '"@type": "FAQPage"' in html
     assert "Hvad betyder det for Danmark?" in html
+    assert "Svar på de vigtigste spørgsmål" in html
+    assert '<details class="faq-item">' in html
+
+
+def test_faq_limited_to_three_questions(tmp_path):
+    a = _article(tmp_path, "faq:\n  - Første spørgsmål? | Første svar.\n  - Andet spørgsmål? | Andet svar.\n  - Tredje spørgsmål? | Tredje svar.\n  - Fjerde spørgsmål? | Fjerde svar.\n")
+    html = build.render_article(_site(), _sections(), a, [a])
+    assert html.count('<details class="faq-item">') == 3
+    assert "Fjerde spørgsmål?" not in html
+    assert "Fjerde svar." not in html
+
+
+def test_graphic_card_gets_card_graf_class(tmp_path):
+    a = _article(tmp_path, "illustration: diversifyeu-afhaengighed-2026.png\nillustration_credit: Grafik: Europaposten. Data: test\n")
+    assert "card-graf" in build.card(a, "")
+    assert "list-thumb-graf" in build.list_item(a, "")
+
+
+def test_photo_card_has_no_card_graf_class(tmp_path):
+    a = _article(tmp_path, "illustration: berlaymont-kommissionen-2019.jpg\nillustration_credit: Foto: Test\n")
+    assert "card-graf" not in build.card(a, "")
+    assert "list-thumb-graf" not in build.list_item(a, "")
 
 
 def test_no_geo_fields_no_boxes(tmp_path):
@@ -65,6 +87,15 @@ class GeoTests(unittest.TestCase):
     def test_faq(self):
         with tempfile.TemporaryDirectory() as d:
             test_faq_renders_with_faqpage_schema(_P(d))
+    def test_faq_limited(self):
+        with tempfile.TemporaryDirectory() as d:
+            test_faq_limited_to_three_questions(_P(d))
+    def test_graphic_card(self):
+        with tempfile.TemporaryDirectory() as d:
+            test_graphic_card_gets_card_graf_class(_P(d))
+    def test_photo_card(self):
+        with tempfile.TemporaryDirectory() as d:
+            test_photo_card_has_no_card_graf_class(_P(d))
 
     def test_none(self):
         with tempfile.TemporaryDirectory() as d:
