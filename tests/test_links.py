@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SIDER = {"om-os", "om-eu", "emner", "arkiv", "redaktionelle-retningslinjer", "saadan-bruger-vi-ai", "rettelser-og-klager", "rss.xml", "llms.txt"}
+SIDER = {"om-os", "om-eu", "emner", "arkiv", "redaktionelle-retningslinjer", "saadan-bruger-vi-ai", "rettelser-og-klager", "vilkaar", "privatlivspolitik", "rss.xml", "llms.txt"}
 UDEN_KONTROL = {"sektion", "type", "sag", "billeder", "static"}
 
 

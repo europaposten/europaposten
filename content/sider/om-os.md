@@ -34,7 +34,7 @@ Europaposten er partipolitisk neutral og tager ikke stilling for eller imod EU, 
 
 ## Ejerskab, økonomi og uafhængighed
 
-Europaposten ejes og drives af {{redaktoer}} som privatperson. Mediet har ingen ejere, investorer eller bidragydere ud over ham og modtager i dag hverken offentlig støtte, annonceindtægter eller sponsorater. Driften (domæne, hosting og værktøjer) betales privat.
+Europaposten ejes og drives af {{redaktoer}} som privatperson. Mediet har ingen ejere eller investorer ud over ham og modtager i dag hverken offentlig støtte, annonceindtægter eller sponsorater. Læsere kan støtte med frivillige bidrag via Google Reader Revenue Manager, når funktionen er åben; bidrag giver ikke adgang til ekstra indhold og ingen indflydelse på redaktionen. Se [Vilkår for brug og bidrag](/vilkaar/). Driften (domæne, hosting og værktøjer) betales privat og af eventuelle læserbidrag.
 
 Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, interesseorganisationer eller virksomheder, og ingen udenforstående har indflydelse på, hvad vi skriver. Søger eller modtager vi støtte – fx fra offentlige puljer til EU-oplysning – oplyser vi det åbent her, og støtten må aldrig påvirke den redaktionelle linje. Skulle der komme annoncer eller sponsorater, vil de altid være tydeligt markeret og adskilt fra den redaktionelle dækning.
 
@@ -46,4 +46,4 @@ Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, in
 
 ## Privatliv
 
-Sitet bruger ingen cookies og ingen eksterne skrifttyper. Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke indsamler personoplysninger eller følger dig på tværs af sites. Derfor er der ingen cookiebanner.
+Europaposten sætter ingen cookies på sitet i dag og bruger ingen eksterne skrifttyper. Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke følger dig på tværs af sites. Når bidragsfunktionen åbner, kan artikelsider indeholde Googles Reader Revenue-kode, så læsere kan bidrage eller tilmelde sig nyhedsbrev; indholdet er åbent, uanset om du bruger funktionerne. Læs mere i [Privatlivspolitikken](/privatlivspolitik/).
