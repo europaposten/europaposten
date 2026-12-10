@@ -233,8 +233,9 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 /* Listekort (sektion, arkiv, typer) */
 .day .cards{margin-top:18px}
 .card-clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.98rem}
-.card-graf .card-media{background:#fff}
-.card-graf .card-media img{object-fit:contain}
+.card-graf .card-media{aspect-ratio:auto;background:#fff}
+.card-graf .card-media img{height:auto;object-fit:contain}
+.list-thumb-graf img{object-fit:contain}
 @media (max-width:700px){.day .cards{grid-template-columns:1fr;gap:28px}}
 /* Dagens tegning: blæk-rød, udfyldt mærke */
 .type-label.type-dagens-tegning{background:#5c0f14;color:#fff;border-color:#5c0f14;font-family:Georgia,serif;font-style:italic}
