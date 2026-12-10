@@ -958,6 +958,7 @@ def render_article(site, sections, a: Article, arts):
              "mainEntity": [{"@type": "Question", "name": q,
                              "acceptedAnswer": {"@type": "Answer", "text": sv}} for q, sv in faq_items]},
             ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    corr_html = ""
     if a.corrections:
         corr_html = ('<section class="corrections" id="rettelser"><h2>Rettelser</h2><ul>' + "".join(
             f"<li><strong>{esc(d)}:</strong> {inline_md(t)}</li>" for d, t in a.corrections) + "</ul></section>")
