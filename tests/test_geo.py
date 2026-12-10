@@ -67,7 +67,7 @@ def test_graphic_card_gets_card_graf_class(tmp_path):
 
 
 def test_photo_card_has_no_card_graf_class(tmp_path):
-    a = _article(tmp_path, "illustration: foto-test-2026.png\nillustration_credit: Foto: Test\n")
+    a = _article(tmp_path, "illustration: berlaymont-kommissionen-2019.jpg\nillustration_credit: Foto: Test\n")
     assert "card-graf" not in build.card(a, "")
     assert "list-thumb-graf" not in build.list_item(a, "")
 
