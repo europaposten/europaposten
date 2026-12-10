@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Diagram over ETS2-striden. Vil fastholde tidsplanen med start i 2028: Danmark, Holland og Spanien. Vil udskyde: Polen, Italien og Tjekkiet. Visegrad-landene Polen, Ungarn, Tjekkiet og Slovakiet krævede 24. november 2026 udskydelse til 2030. Tidslinje: første ETS2-auktion planlagt januar 2027, ETS2 starter 2028, målet er 42 pct. lavere udledninger fra bygninger og vejtransport i 2030 end i 2005.">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="60" y="72" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#1a1a1a">ETS2: Hvem vil udskyde – hvem vil fastholde?</text>
+  <text x="60" y="112" font-family="Arial, sans-serif" font-size="22" fill="#444444">Det nye kvotemarked for opvarmning og vejtransport skal efter gældende lov starte i 2028</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="60" y="150" width="510" height="240" fill="#e8f2e8" stroke="#2e7d32" stroke-width="3"/>
+    <text x="90" y="198" font-size="26" font-weight="bold" fill="#2e7d32">Fasthold tidsplanen (start 2028)</text>
+    <text x="90" y="252" font-size="30" font-weight="bold" fill="#1a1a1a">Danmark</text>
+    <text x="90" y="302" font-size="30" font-weight="bold" fill="#1a1a1a">Holland</text>
+    <text x="90" y="352" font-size="30" font-weight="bold" fill="#1a1a1a">Spanien</text>
+    <rect x="630" y="150" width="510" height="240" fill="#fbe9e7" stroke="#b3001b" stroke-width="3"/>
+    <text x="660" y="198" font-size="26" font-weight="bold" fill="#b3001b">Udskyd ETS2</text>
+    <text x="660" y="252" font-size="30" font-weight="bold" fill="#1a1a1a">Polen</text>
+    <text x="660" y="302" font-size="30" font-weight="bold" fill="#1a1a1a">Italien</text>
+    <text x="660" y="352" font-size="30" font-weight="bold" fill="#1a1a1a">Tjekkiet</text>
+    <text x="60" y="440" font-size="20" fill="#444444">Visegrad-landene (Polen, Ungarn, Tjekkiet, Slovakiet) krævede 24. november 2026 udskydelse til 2030.</text>
+    <line x1="60" y1="540" x2="1140" y2="540" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="180" cy="540" r="10" fill="#1a1a1a"/>
+    <text x="180" y="505" font-size="22" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Januar 2027</text>
+    <text x="180" y="585" font-size="19" fill="#444444" text-anchor="middle">Første auktion planlagt</text>
+    <circle cx="600" cy="540" r="10" fill="#b3001b"/>
+    <text x="600" y="505" font-size="22" font-weight="bold" fill="#b3001b" text-anchor="middle">2028</text>
+    <text x="600" y="585" font-size="19" fill="#444444" text-anchor="middle">ETS2 starter (gældende lov)</text>
+    <circle cx="1020" cy="540" r="10" fill="#1a1a1a"/>
+    <text x="1020" y="505" font-size="22" font-weight="bold" fill="#1a1a1a" text-anchor="middle">2030</text>
+    <text x="1020" y="585" font-size="19" fill="#444444" text-anchor="middle">Mål: −42 pct. ift. 2005</text>
+  </g>
+  <text x="60" y="645" font-family="Arial, sans-serif" font-size="19" fill="#666666">Kilder: Agence Europe og Reuters 8.–10. december 2026; Visegrad-brev 24. november 2026. Grafik: Europaposten.</text>
+</svg>
