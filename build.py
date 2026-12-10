@@ -932,15 +932,15 @@ def render_article(site, sections, a: Article, arts):
     faq_html = ""
     faq_ld = ""
     if a.faq:
-        faq_html = ('<section class="faq"><h2>Spørgsmål og svar</h2>' + "".join(
-            f'<div class="faq-item"><h3>{inline_md(q)}</h3><p>{inline_md(sv)}</p></div>' for q, sv in a.faq) + "</section>")
+        faq_items = a.faq[:3]
+        faq_html = ('<section class="faq" aria-label="Svar på de vigtigste spørgsmål"><h2>Svar på de vigtigste spørgsmål</h2>' + "".join(
+            f'<details class="faq-item"><summary>{inline_md(q)}</summary><p>{inline_md(sv)}</p></details>' for q, sv in faq_items) + "</section>")
         import json as _json_faq
         faq_ld = ('\n<script type="application/ld+json">' + _json_faq.dumps(
             {"@context": "https://schema.org", "@type": "FAQPage",
              "mainEntity": [{"@type": "Question", "name": q,
-                             "acceptedAnswer": {"@type": "Answer", "text": sv}} for q, sv in a.faq]},
+                             "acceptedAnswer": {"@type": "Answer", "text": sv}} for q, sv in faq_items]},
             ensure_ascii=False).replace("</", "<\\/") + "</script>")
-    corr_html = ""
     if a.corrections:
         corr_html = ('<section class="corrections" id="rettelser"><h2>Rettelser</h2><ul>' + "".join(
             f"<li><strong>{esc(d)}:</strong> {inline_md(t)}</li>" for d, t in a.corrections) + "</ul></section>")
