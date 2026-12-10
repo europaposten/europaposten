@@ -1,7 +1,7 @@
 ---
 title: "EU-graf: 77,7 pct. af dansk strøm er grøn – nr. 3 i EU, men Danmark gik tilbage, mens EU steg"
 slug: eu-graf-vedvarende-el-danmark-2025
-date: 2026-12-10 07:40
+date: 2026-12-10 07:35
 section: klima-miljoe
 type: Nyhed
 kicker: EU i tal
