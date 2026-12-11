@@ -17,6 +17,14 @@ illustration_license: CC BY-SA 3.0
 illustration_license_url: https://creativecommons.org/licenses/by-sa/3.0/
 illustration_source: https://commons.wikimedia.org/wiki/File:Lkw-Parkplatz_A_2_Rastst%C3%A4tte_Lehrter_See_(2009).jpg
 illustration_credit: Foto: Jochen Teufel via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lkw-Parkplatz_A_2_Rastst%C3%A4tte_Lehrter_See_(2009).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Beskåret af Europaposten.
+kort_fortalt:
+  - At sætte ladekablet i eller tage det ud – og køre til og fra ladestanderen – under en pause eller et hvil tæller som en afbrydelse, tolker Færdselsstyrelsen.
+  - Danmark kan ikke selv indføre en undtagelse for elopladning. Det kræver en ændring af EU's køre- og hviletidsforordning (nr. 561/2006).
+  - Om regeringen vil foreslå en ændring i EU, siger svaret ikke. Ministeriet vil følge udviklingen.
+faq:
+  - Tæller opladning som pause for ellastbilchauffører? | Nej. Færdselsstyrelsen tolker EU-reglerne sådan, at til- og frakobling af ladekablet og kørsel til og fra ladestanderen under en pause eller et hvil betragtes som en afbrydelse. Tiden kan derfor ikke tælle med.
+  - Kan Danmark selv lave en undtagelse? | Nej. Køre- og hviletidsreglerne er harmoniseret på EU-plan i forordning nr. 561/2006, som gælder direkte i alle EU-lande. En undtagelse for elopladning kræver en ændring af forordningen.
+  - Vil regeringen tage sagen op i EU? | Det fremgår ikke af svaret. Transportministeriet vil følge udviklingen for at vurdere, om der er potentiale i EU-regi, og en eventuel lempelse skal ifølge ministeren ske under hensyntagen til arbejdsvilkår og færdselssikkerhed.
 sources:
   - "By-, land- og transportministerens svar på TRU alm. del spm. 91 (10.12.2026) | https://www.ft.dk/samling/20261/almdel/tru/spm/91/svar/2265749/3245322.pdf"
   - "Forordning (EF) nr. 561/2006 om køre- og hviletid (konsolideret) | https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:02006R0561-20240522"
