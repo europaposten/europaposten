@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Tidslinje for den digitale euro. Juni 2023: Kommissionen fremsætter single currency-pakken med tre forordninger. 10. december 2026: Europa-Parlamentet og Rådet når politisk aftale om lovrammen. Herefter: formel vedtagelse i Parlamentet og Rådet, dato ikke fastsat. Andet halvår 2027: ECB-pilot i 12 måneder med 36 betalingsudbydere og 19 nationale centralbanker. Efter en ECB-beslutning om udstedelse: mindst 24 måneders forberedelse. Tidligst mulig udstedelse: 2029. Aftalen er ikke en beslutning om at udstede.">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="60" y="72" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#1a1a1a">Den digitale euro: vejen fra aftale til penge</text>
+  <text x="60" y="112" font-family="Arial, sans-serif" font-size="22" fill="#444444">Politisk aftale 10. december 2026 – men udstedelsen er ikke besluttet</text>
+  <line x1="80" y1="330" x2="1120" y2="330" stroke="#1a1a1a" stroke-width="4"/>
+  <g font-family="Arial, sans-serif">
+    <circle cx="140" cy="330" r="16" fill="#2e7d32"/>
+    <text x="140" y="280" font-size="24" font-weight="bold" fill="#2e7d32" text-anchor="middle">Juni 2023</text>
+    <text x="140" y="392" font-size="20" fill="#1a1a1a" text-anchor="middle">Kommissionen</text>
+    <text x="140" y="418" font-size="20" fill="#1a1a1a" text-anchor="middle">foreslår pakken</text>
+
+    <circle cx="370" cy="330" r="16" fill="#2e7d32"/>
+    <text x="370" y="280" font-size="24" font-weight="bold" fill="#2e7d32" text-anchor="middle">10. dec. 2026</text>
+    <text x="370" y="392" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Politisk aftale</text>
+    <text x="370" y="418" font-size="20" fill="#1a1a1a" text-anchor="middle">Parlament + Råd</text>
+
+    <circle cx="600" cy="330" r="16" fill="#b3001b"/>
+    <text x="600" y="280" font-size="24" font-weight="bold" fill="#b3001b" text-anchor="middle">2027</text>
+    <text x="600" y="392" font-size="20" fill="#1a1a1a" text-anchor="middle">Formel vedtagelse</text>
+    <text x="600" y="418" font-size="20" fill="#1a1a1a" text-anchor="middle">(dato ikke sat)</text>
+
+    <circle cx="830" cy="330" r="16" fill="#b3001b"/>
+    <text x="830" y="280" font-size="24" font-weight="bold" fill="#b3001b" text-anchor="middle">2. halvår 2027</text>
+    <text x="830" y="392" font-size="20" fill="#1a1a1a" text-anchor="middle">ECB-pilot, 12 mdr.</text>
+    <text x="830" y="418" font-size="20" fill="#1a1a1a" text-anchor="middle">36 udbydere, 19 banker</text>
+
+    <circle cx="1055" cy="330" r="16" fill="#b3001b"/>
+    <text x="1055" y="280" font-size="24" font-weight="bold" fill="#b3001b" text-anchor="middle">Tidligst 2029</text>
+    <text x="1055" y="392" font-size="20" fill="#1a1a1a" text-anchor="middle">Mulig udstedelse</text>
+    <text x="1055" y="418" font-size="20" fill="#1a1a1a" text-anchor="middle">efter ECB-beslutning</text>
+  </g>
+  <rect x="60" y="490" width="1080" height="110" fill="#eef3fb" stroke="#1a3a6b" stroke-width="3"/>
+  <text x="90" y="532" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1a3a6b">Danmark er ikke euroland – men pakken rækker ind over grænsen:</text>
+  <text x="90" y="566" font-family="Arial, sans-serif" font-size="21" fill="#1a1a1a">Danske banker og betalingsudbydere kan distribuere den digitale euro. ECB kan begrænse adgangen.</text>
+  <text x="60" y="645" font-family="Arial, sans-serif" font-size="18" fill="#666666">Grafik: Europaposten. Data: Europa-Parlamentet 10. december 2026; ECB fremskridtsrapport 2. december 2026.</text>
+</svg>
