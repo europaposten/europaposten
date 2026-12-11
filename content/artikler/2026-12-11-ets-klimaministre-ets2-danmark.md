@@ -8,7 +8,7 @@ kicker: Miljørådet
 author: Europaposten-redaktionen
 summary: EU's klimaministre mødes fredag i Bruxelles for at enes om Rådets holdning til kvotehandlen frem mod 2040. Parlamentet har udskudt sin afstemning til 2027. Danmark står med Holland og Spanien om at fastholde ETS2-tidsplanen, mens Polen, Italien og Tjekkiet vil udskyde den – og dansk skibsfart og fjernvarme står i skudlinjen for de øvrige regler.
 featured: ja
-draft: ja
+draft: nej
 illustration: ets2-graf-2026.svg
 illustration_alt: "Diagram over ETS2-striden. Vil fastholde tidsplanen med start i 2028: Danmark, Holland og Spanien. Vil udskyde: Polen, Italien og Tjekkiet. Visegrad-landene Polen, Ungarn, Tjekkiet og Slovakiet krævede 24. november 2026 udskydelse til 2030. Tidslinje: første ETS2-auktion planlagt januar 2027, ETS2 starter 2028, målet er 42 pct. lavere udledninger fra bygninger og vejtransport i 2030 end i 2005."
 illustration_caption: "ETS2-striden: Danmark, Holland og Spanien vil fastholde start i 2028. Polen, Italien og Tjekkiet vil udskyde."
