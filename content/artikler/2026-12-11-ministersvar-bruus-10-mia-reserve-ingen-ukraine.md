@@ -17,6 +17,15 @@ illustration_license: CC BY-SA 4.0
 illustration_license_url: https://creativecommons.org/licenses/by-sa/4.0/
 illustration_source: https://commons.wikimedia.org/wiki/File:Jeppe_Bruus_(54843806553).jpg
 illustration_credit: Foto: Christian Ursilva via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jeppe_Bruus_(54843806553).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nedskaleret af Europaposten.
+kort_fortalt:
+  - Finansloven for 2026 afsatte 10 mia. kr. til forsvar, sikkerhed og militær støtte til Ukraine. Når aktstykke 124 er godkendt, er reserven brugt – uden at en krone er gået til Ukraine.
+  - Fordelingen: 7,7 mia. kr. til Arktis-aftalen, 0,5 mia. kr. til længererækkende præcisionsvåben og 1,8 mia. kr. til aktstykke 124.
+  - Ukraine har i stedet fået 5,9 mia. kr. ekstra i 2026 fra andre reserver, F-16-salget og mindreforbrug – i alt 18,9 mia. kr. i militær støtte i 2026.
+  - Ukraine står på dagsordenen ved EU-topmødet 17.–18. december 2026.
+faq:
+  - Går der penge fra 10-milliardersreserven til Ukraine? | Nej. Forsvarsminister Jeppe Bruus (S) bekræfter i et svar til Finansudvalget 10. december 2026, at der ikke vil være udmøntet midler til militær støtte til Ukraine fra reserven, hvis aktstykke 124 tiltrædes.
+  - Hvordan er de 10 mia. kr. så brugt? | 7,7 mia. kr. til Delaftale II om Arktis og Nordatlanten, 0,5 mia. kr. til længererækkende præcisionsvåben og 1,8 mia. kr. til aktstykke 124. Hvilke formål de 1,8 mia. kr. konkret går til, oplyser svaret ikke.
+  - Hvor meget har Ukraine fået i 2026? | Ifølge ministeren er der indtil videre omprioriteret 5,9 mia. kr. ekstra fra andre reserver, salget af F-16-fly og mindreforbrug. I alt er der udmøntet 18,9 mia. kr. i militær støtte til Ukraine i 2026.
 sources:
   - "Forsvarsministerens svar på spm. 1 vedr. aktstykke 124 (FIU, 10.12.2026) | https://www.ft.dk/samling/20261/aktstykke/aktstk.124/spm/1/svar/2265894/3245545.pdf"
   - "Rådet: Forward look 7.–20.12.2026 | https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/"

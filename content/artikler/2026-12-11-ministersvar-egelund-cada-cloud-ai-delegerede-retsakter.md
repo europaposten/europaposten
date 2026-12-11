@@ -17,6 +17,14 @@ illustration_license: CC BY-SA 4.0
 illustration_license_url: https://creativecommons.org/licenses/by-sa/4.0/
 illustration_source: https://commons.wikimedia.org/wiki/File:Foulum_datacenter,_panorama_mod_%C3%B8st,_2016-10-01.jpg
 illustration_credit: Foto: Finn Årup Nielsen via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foulum_datacenter,_panorama_mod_%C3%B8st,_2016-10-01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nedskaleret af Europaposten.
+kort_fortalt:
+  - Regeringen mener, væsentlige nye pligter for virksomheder i EU's cloud- og AI-lov (CADA) skal stå i selve forordningen – ikke pålægges senere af Kommissionen via delegerede retsakter.
+  - CADA forventes tidligst vedtaget i slutningen af 2027. En dansk datacenterstrategi kan lanceres før.
+  - Regeringen har endnu ikke fastlagt sin endelige holdning til bestemmelserne om spekulativ reservation af kapacitet, og et forhandlingsoplæg til Europaudvalget kommer senere.
+faq:
+  - Hvad er en delegeret retsakt? | Regler, som Europa-Kommissionen selv vedtager for at supplere eller ændre en EU-lov, når loven giver den lov til det. Rådet og Europa-Parlamentet kan gøre indsigelse, men retsakten skal ikke igennem den almindelige lovgivningsprocedure.
+  - Hvornår kan CADA blive vedtaget? | Ifølge digitaliseringsminister Christina Egelund (M) forventes forslaget tidligst vedtaget i slutningen af 2027. En dansk datacenterstrategi kan godt lanceres før da.
+  - Hvad er regeringens linje? | Væsentlige nye forpligtelser bør som udgangspunkt fastsættes i selve forordningen efter den almindelige lovgivningsprocedure, så Rådet træffer beslutning sammen med Europa-Parlamentet. Regeringen har endnu ikke fastlagt sin endelige holdning til bestemmelserne om spekulativ reservation.
 sources:
   - "Digitaliseringsministerens svar på ERU alm. del spm. 107 (10.12.2026) | https://www.ft.dk/samling/20261/almdel/eru/bilag/0/3245759.pdf"
   - "Svar på ERU alm. del spm. 108 (henviser til spm. 107) | https://www.ft.dk/samling/20261/almdel/eru/bilag/0/3245764.pdf"
