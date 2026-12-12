@@ -1,12 +1,13 @@
 ---
-title: "Parlamentet har sat kvotehandlen på pause. Fredag er det ministrenes tur – og Danmark vil ikke udskyde ETS2-regningen"
+title: "Ingen enighed om kvotehandlen: Ministrene forhandlede til lørdag morgen – og gik hver til sit"
 slug: ets-klimaministre-ets2-danmark
 date: 2026-12-11 06:08
+updated: 2026-12-12 06:55
 section: klima-miljoe
 type: Nyhed
 kicker: Miljørådet
 author: Europaposten-redaktionen
-summary: EU's klimaministre mødes fredag i Bruxelles for at enes om Rådets holdning til kvotehandlen frem mod 2040. Parlamentet har udskudt sin afstemning til 2027. Danmark står med Holland og Spanien om at fastholde ETS2-tidsplanen, mens Polen, Italien og Tjekkiet vil udskyde den – og dansk skibsfart og fjernvarme står i skudlinjen for de øvrige regler.
+summary: EU's klimaministre kunne ikke enes om Rådets holdning til kvotehandlen, selv efter forhandlinger ind i lørdag morgen. Arbejdet fortsætter i Rådet, oplyser det irske formandskab. Parlamentet har udskudt sin afstemning til 2027, og Danmark står med Holland og Spanien om at fastholde ETS2-tidsplanen, mens Polen og Italien vil udskyde den.
 featured: ja
 draft: nej
 illustration: ets2-graf-2026.svg
@@ -14,18 +15,18 @@ illustration_alt: "Diagram over ETS2-striden. Vil fastholde tidsplanen med start
 illustration_caption: "ETS2-striden: Danmark, Holland og Spanien vil fastholde start i 2028. Polen, Italien og Tjekkiet vil udskyde."
 illustration_credit: "Grafik: Europaposten. Data: Agence Europe og Reuters 8.–10. december 2026; Visegrad-brev 24. november 2026."
 kort_fortalt:
-  - Miljø- og klimaministrene mødes fredag 11. december 2026 for at enes om Rådets forhandlingsposition (generel indstilling) til revisionen af EU's kvotehandelssystem (ETS). Det er ikke endelig lov.
+  - Miljø- og klimaministrene kunne ikke enes om Rådets forhandlingsposition (generel indstilling) til revisionen af EU's kvotehandelssystem (ETS), selv efter forhandlinger ind i de tidlige morgentimer lørdag 12. december. Arbejdet fortsætter i Rådet med henblik på enighed senere, oplyser Rådet.
   - Revisionen tilpasser kvotemarkedet til 2040-målet om 90 pct. nettoreduktion. Loftet strammes efter 2030, og systemet udvides til bl.a. affaldsforbrænding og mere søtransport.
   - Parlamentets miljøudvalg vedtog 7. december sin position (54–31), men plenarafstemningen er udskudt til januar/februar 2027, fordi ENVI-teksten endnu ikke har flertal.
   - Rådets seneste kompromis fjerner udvidelsen til flyvninger ud af Europa og giver industrien 75 mio. ekstra gratiskvoter.
   - Danmark er blandt de lande, der vil fastholde tidsplanen for ETS2 (kvoter for opvarmning og transport), mens bl.a. Polen og Italien vil udskyde den.
-  - Næste skridt: Parlamentet stemmer i plenar i begyndelsen af 2027; trepartsforhandlinger ventes derefter.
+  - Næste skridt: Rådet arbejder videre mod en generel indstilling; Parlamentet stemmer i plenar i begyndelsen af 2027, og trepartsforhandlinger ventes derefter.
 faq:
   - Hvad er ETS2, og hvornår starter det? | ETS2 er det nye kvotemarked for brændstoffer til bygninger og vejtransport. Efter gældende lov starter det i 2028 (efter en allerede vedtaget etårig udskydelse fra 2027), og det skal bringe udledningerne fra de to sektorer ned med 42 pct. i 2030 i forhold til 2005. Polen, Italien og Tjekkiet vil udskyde starten yderligere; Danmark, Holland og Spanien vil fastholde tidsplanen.
   - Hvad beslutter ministrene fredag – er det endelig lov? | Nej. Ministrene skal enes om en generel indstilling, som er Rådets forhandlingsposition. Den endelige lov skal forhandles med Europa-Parlamentet, hvis plenarafstemning er udskudt til januar eller februar 2027. Trepartsforhandlingerne ventes derfor først i 2027, og de fleste ændringer gælder fra 2031.
   - Hvad betyder revisionen for dansk skibsfart og fjernvarme? | For skibsfarten indfører Rådets kompromis en anti-omgåelsesregel for store containerskibe på mindst 8.000 TEU med omlastning af mindst 200 TEU, og undtagelser for søtransport løber frem til 2040. For fjernvarmen er det nye, at resten af EU's affaldsforbrænding skal ind i kvotesystemet – danske anlæg har været omfattet siden 2013. Dansk Fjernvarme kræver fuld kvotepligt i hele EU senest fra 2031 uden nationale undtagelser.
 sources:
-  - Rådet for Den Europæiske Union, Miljørådet 11. december 2026 (mødeside og dagsorden CM 5171/26) | https://www.consilium.europa.eu/da/meetings/env/2026/12/11/
+  - Rådet for Den Europæiske Union, Miljørådets resultater 11.–12. december 2026: ingen enighed om ETS, arbejdet fortsætter i Rådet (mødeside, opdateret 12.12.2026) | https://www.consilium.europa.eu/en/meetings/env/2026/12/11/
   - Europa-Parlamentet, ENVI-position om ETS-revisionen (pressemeddelelse 7.12.2026, vedtaget 54–31) | https://www.europarl.europa.eu/news/da/press-room/20261204IPR49239/meps-reshape-commission-plan-for-eu-carbon-market-after-2030
   - Platts/S&P Global Energy via Legiseye, Parlamentets talsperson bekræfter udskydelse af plenarafstemning til januar/februar 2027; EUA-pris 82,86 euro 9.12.2026 | https://legiseye.com/esg/news/eu-parliament-delays-ets-review-vote-to-january-or-february-spokesperson-61d00451
   - Reuters 8.12.2026, Rådets kompromis fjerner luftfartsudvidelsen og giver 75 mio. ekstra gratiskvoter | https://live.euronext.com/en/financial-news/eu-draft-compromise-carbon-market-review-drops-aviation-extension
@@ -35,7 +36,11 @@ sources:
   - Danske Rederier om ETS-indtægter til grønne skibsbrændstoffer, gengivet af Bunker Index (november 2026) | https://www.bunkerindex.com/articles/article.php?a=21993&h=danish-shipping-calls-for-eu-to-invest-ets-revenues-in-green-marine-fuel-production
   - Europaposten, "Ugen i EU" 7.12.2026 (33 mia. kr.-skønnet med tilskrivning til regeringens notat)
 ---
-Parlamentet har sat kvotehandlen på pause. Fredag er det ministrenes tur. EU's miljø- og klimaministre mødes kl. 09:30 i Bruxelles for at enes om Rådets holdning til revisionen af EU's kvotehandelssystem (ETS) – det marked, der sætter prisen på CO2 for industri, el, skibe og fly frem mod 2040-målet om 90 pct. nettoreduktion. Det er årets sidste ETS-beslutning: Parlamentets plenarafstemning er udskudt til 2027, så ministrene kan blive de første med en fast forhandlingsposition. En generel indstilling er netop det – en forhandlingsposition, ikke endelig lov. Og ifølge en diplomatisk kilde citeret af [Agence Europe](https://agenceurope.eu/en/bulletin/article/14000/11/european-ministers-hope-to-reach-agreement-on-ets-revision-on-friday) venter ingen, at kompromisteksten vedtages uændret fredag. Der bliver lange forhandlinger.
+Der blev ingen enighed. EU's miljø- og klimaministre forhandlede fredag og ind i de tidlige morgentimer lørdag om Rådets holdning til revisionen af EU's kvotehandelssystem (ETS) – det marked, der sætter prisen på CO2 for industri, el, skibe og fly frem mod 2040-målet om 90 pct. nettoreduktion – men måtte give op uden en generel indstilling. Det oplyser [Rådet i sine møderesultater](https://www.consilium.europa.eu/en/meetings/env/2026/12/11/) lørdag morgen: ministrene kunne ikke nå enighed, og arbejdet fortsætter i Rådet med henblik på enighed på et senere tidspunkt.
+
+"Selv om vi ikke kunne nå enighed på dette møde, er jeg stolt af det betydelige arbejde, det irske formandskab har gjort for at bringe denne store reform af EU's kvotemarked fremad. Vi ønsker alle et afbalanceret resultat, der leverer for vores borgere, vores industri og vores klimaambition, og det arbejde fortsætter i den kommende periode," siger Irlands klima-, energi- og miljøminister Darragh O'Brien, der ledede mødet for formandskabet, ifølge Rådet.
+
+I første forhandlingsrunde fredag ville Polen og Italien udskyde aftalen og modsatte sig, at affaldsforbrænding kommer ind i ETS, og det irske formandskab lagde fredag aften et nyt kompromis på bordet. Det rakte ikke. Dermed har hverken Rådet eller Parlamentet en fast forhandlingsposition: Parlamentets plenarafstemning er udskudt til 2027, og Rådet skal nu arbejde videre uden en dato for en ny afgørelse. En generel indstilling er i øvrigt kun en forhandlingsposition, ikke endelig lov.
 
 ## ETS2-striden: Danmark vil ikke udskyde
 
@@ -94,6 +99,6 @@ Tallene i artiklen er hentet fra de kilder, der er angivet i teksten og kildelis
 
 ## Hvad sker der nu?
 
-Fredagens beslutning er Rådets forhandlingsposition, ikke den endelige lov. Parlamentet stemmer i plenar i januar eller februar 2027, og trepartsforhandlingerne ventes derefter – med politisk aftale tidligst i 2027. Ingen kvotepris og ingen dansk regning ændrer sig fredag morgen. Men linjerne bliver trukket: et Råd, der holder igen med luftfartsudvidelsen og giver industrien flere gratiskvoter, et Parlament på pause – og et Danmark, der i ETS2-striden har valgt side mod udskydelse.
+Der kom ingen beslutning fredag og lørdag morgen. Rådet arbejder videre mod en generel indstilling, Parlamentet stemmer i plenar i januar eller februar 2027, og trepartsforhandlingerne ventes først derefter – med politisk aftale tidligst i 2027. Ingen kvotepris og ingen dansk regning ændrer sig nu. Men linjerne er trukket: et Råd, der ikke kan enes, et Parlament på pause – og et Danmark, der i ETS2-striden har valgt side mod udskydelse.
 
 Torsdag vedtog energiministrene på samme måde [Rådets holdning til nye regler for nettariffer](/artikler/energiraadet-nettariffer-dansk-elnet/) – endnu en forhandlingsposition, der først bliver lov efter forhandling med Parlamentet.
