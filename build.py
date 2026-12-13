@@ -880,6 +880,7 @@ def render_index(site, sections, arts, now=None):
 </div>
 {ad_slot(site, "forside-banner")}
 {more}
+<p class="front-archive">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 {ad_slot(site, "forside-sidebar")}
 """
