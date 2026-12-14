@@ -11,7 +11,7 @@ summary: EU's topmøde skulle have handlet om langtidsbudgettet torsdag og freda
 draft: nej
 relateret: ugen-i-eu-uge-51
 illustration: 2026-12-14-budgettet-kommer-i-januar.jpg
-illustration_alt: Satirisk tegning. Til venstre sidder en EU-politiker med stor næse og serviet om halsen ved et langt bord med en tom tallerken, kniv og gaffel i hænderne og et bordkort, der siger »EU-TOPMØDE«. Til højre står en tjener med stor næse og holder et sølvfad med et stort rødt låg mærket »BUDGET« højt over hovedet og siger »Den kommer i januar!«.
+illustration_alt: "Satiretegning: En EU-politiker sidder med tom tallerken ved bordet, mens en tjener holder et fad med rødt låg højt over hovedet – budgettet serveres ikke endnu"
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 ---
 
