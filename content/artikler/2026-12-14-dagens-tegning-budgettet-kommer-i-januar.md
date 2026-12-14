@@ -1,7 +1,7 @@
 ---
 title: "Dagens tegning: Den kommer i januar"
 slug: dagens-tegning-budgettet-kommer-i-januar
-date: 2026-12-14 07:25
+date: 2026-12-14 07:05
 section: politik
 type: Dagens tegning
 kicker: Dagens tegning
