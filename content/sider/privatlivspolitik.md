@@ -1,12 +1,12 @@
 ---
 title: Privatlivspolitik
 summary: Europaposten indsamler så få personoplysninger som muligt. Sitet bruger ingen cookies; bidrag og nyhedsbrev håndteres med tydelige formål og mulighed for at sige nej.
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 
 ## 1. Dataansvarlig
 
-Dataansvarlig for europaposten.dk er {{redaktoer}}, som ejer og driver Europaposten som privatperson. Kontakt om privatliv og personoplysninger: [{{email}}](mailto:{{email}}).
+Dataansvarlig for europaposten.dk er FabGras Consulting ApS, CVR 40092781, som udgiver Europaposten. Ansvarshavende redaktør er {{redaktoer}}. Kontakt om privatliv og personoplysninger: [{{email}}](mailto:{{email}}).
 
 ## 2. Besøg på websitet
 

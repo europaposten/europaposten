@@ -1,12 +1,12 @@
 ---
 title: Vilkår for brug og bidrag
 summary: Europapostens artikler er gratis og åbne for alle. Læsere kan støtte med frivillige bidrag via Google; bidrag giver ikke adgang til ekstra indhold.
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 
 ## 1. Hvem står bag Europaposten?
 
-Europaposten (europaposten.dk) ejes og drives af {{redaktoer}} som privatperson. {{redaktoer}} er chefredaktør og ansvarshavende redaktør. Kontakt: [{{email}}](mailto:{{email}}).
+Europaposten (europaposten.dk) udgives af FabGras Consulting ApS, CVR 40092781. {{redaktoer}} er chefredaktør og ansvarshavende redaktør. Kontakt: [{{email}}](mailto:{{email}}).
 
 Europaposten er anmeldt til Pressenævnet og omfattet af medieansvarsloven. Redaktionelle klager følger [Rettelser og klager](/rettelser-og-klager/).
 

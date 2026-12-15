@@ -12,16 +12,20 @@ Vi fortæller, hvad Kommissionen foreslår, hvad Rådet og Europa-Parlamentet be
 
 ## Redaktionen
 
+!billede silas-grasoe.jpg | Silas Grasø, chefredaktør på Europaposten | Silas Grasø, chefredaktør og ansvarshavende redaktør på Europaposten siden oktober 2026. | Foto: Privat
+
+**Silas Grasø** er chefredaktør og ansvarshavende redaktør på Europaposten siden oktober 2026. Han dækker EU's beslutninger med dansk vinkel – fra de danske MEP'ers afstemninger og ministrenes svar til Folketinget til, hvad reglerne betyder for danskernes hverdag. Se også [forfattersiden](/forfatter/silas-grasoe/).
+
 - **Ansvarshavende redaktør og chefredaktør:** {{redaktoer}}
 - **Kontakt til redaktionen:** [{{email}}](mailto:{{email}}) – tips, rettelser, klager og spørgsmål.
 
-Europaposten er en lille, AI-assisteret redaktion ledet af en menneskelig redaktør. {{redaktoer}} vælger historierne og læser, redigerer og godkender hver eneste artikel – også efter udgivelse, hvis der skal rettes eller opdateres – og har det fulde redaktionelle ansvar. Kunstig intelligens bruges som værktøj til research, kildeovervågning og første udkast. Vi har ingen andre journalister eller korrespondenter ansat og udgiver os ikke for at have det. Læs mere på [Sådan bruger vi AI](/saadan-bruger-vi-ai/).
+Europaposten er en lille, AI-assisteret redaktion ledet af en menneskelig redaktør. {{redaktoer}} har det redaktionelle og juridiske ansvar for indholdet: Han fastlægger den redaktionelle linje, vælger historier og vinkler og følger op med rettelser og opdateringer efter udgivelse. Kunstig intelligens bruges som værktøj til research, kildeovervågning og første udkast. Vi har ingen andre journalister eller korrespondenter ansat og udgiver os ikke for at have det. Læs mere på [Sådan bruger vi AI](/saadan-bruger-vi-ai/).
 
 Europaposten er anmeldt til Pressenævnet (3. december 2026, sag nr. 2026-11672) og er dermed omfattet af medieansvarsloven og de vejledende regler for god presseskik. Se [Rettelser og klager](/rettelser-og-klager/).
 
 ## Udgivelse
 
-Europaposten udgiver nye artikler hver dag – typisk fem eller flere om dagen. Vi skelner tydeligt mellem artikeltyperne **Nyhed, Analyse, Forklaring, Faktatjek, Ministersvar og Long read**, og typen står over hver overskrift. Find artiklerne efter [emne og type](/emner/), i [arkivet](/arkiv/) eller i vores [EU-forklaringer](/om-eu/). Hidtil er der udgivet {{antal_artikler}} artikler.
+Europaposten udgiver nye artikler hver dag – typisk to-tre om dagen. Vi skelner tydeligt mellem artikeltyperne **Nyhed, Analyse, Forklaring, Faktatjek, Ministersvar og Long read**, og typen står over hver overskrift. Find artiklerne efter [emne og type](/emner/), i [arkivet](/arkiv/) eller i vores [EU-forklaringer](/om-eu/). Hidtil er der udgivet {{antal_artikler}} artikler.
 
 ## Upartiskhed
 
@@ -34,7 +38,7 @@ Europaposten er partipolitisk neutral og tager ikke stilling for eller imod EU, 
 
 ## Ejerskab, økonomi og uafhængighed
 
-Europaposten ejes og drives af {{redaktoer}} som privatperson. Mediet har ingen ejere eller investorer ud over ham og modtager i dag hverken offentlig støtte, annonceindtægter eller sponsorater. Læsere kan støtte med frivillige bidrag via Google Reader Revenue Manager, når funktionen er åben; bidrag giver ikke adgang til ekstra indhold og ingen indflydelse på redaktionen. Se [Vilkår for brug og bidrag](/vilkaar/). Driften (domæne, hosting og værktøjer) betales privat og af eventuelle læserbidrag.
+Europaposten udgives af FabGras Consulting ApS (CVR 40092781), som ejes af {{redaktoer}}. Mediet har ingen andre ejere eller investorer og modtager i dag hverken offentlig støtte, annonceindtægter eller sponsorater. Læsere kan støtte med frivillige bidrag via Google Reader Revenue Manager, når funktionen er åben; bidrag giver ikke adgang til ekstra indhold og ingen indflydelse på redaktionen. Se [Vilkår for brug og bidrag](/vilkaar/). Driften (domæne, hosting og værktøjer) betales af selskabet og af eventuelle læserbidrag.
 
 Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, interesseorganisationer eller virksomheder, og ingen udenforstående har indflydelse på, hvad vi skriver. Søger eller modtager vi støtte – fx fra offentlige puljer til EU-oplysning – oplyser vi det åbent her, og støtten må aldrig påvirke den redaktionelle linje. Skulle der komme annoncer eller sponsorater, vil de altid være tydeligt markeret og adskilt fra den redaktionelle dækning.
 
