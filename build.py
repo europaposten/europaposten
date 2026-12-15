@@ -1068,6 +1068,11 @@ def render_article(site, sections, a: Article, arts):
     if site.get("redaktoer"):
         ld["editor"] = {"@id": site["base_url"] + PERSON_ID}
     ld["dateModified"] = a.modified.isoformat()
+    entiteter = artikel_entiteter(a)
+    if entiteter:
+        ld["about"] = entiteter[0]
+        if len(entiteter) > 1:
+            ld["mentions"] = entiteter[1:]
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
 <meta property="og:type" content="article">
