@@ -538,7 +538,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     <p><strong>Ansvarshavende redaktør:</strong> {esc(site.get('redaktoer', ''))} · <strong>Kontakt:</strong> <a href="mailto:{esc(site['kontakt_email'])}">{esc(site['kontakt_email'])}</a></p>
     <p>{esc(site['navn'])} er anmeldt til Pressenævnet og omfattet af medieansvarsloven. Klager over indhold kan indbringes for <a href="https://www.pressenaevnet.dk/" rel="noopener" target="_blank">Pressenævnet</a> – se <a href="{root}rettelser-og-klager/">Rettelser og klager</a>.</p>
   </div>
-  <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør læser, redigerer og godkender hver artikel (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
+  <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør har det redaktionelle ansvar for indholdet (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
 </footer>
 {analytics_snippet(site)}
 </body>
@@ -584,6 +584,7 @@ def person_ld(site):
     """Redaktøren som selvstændig Person-entitet (samme @id overalt, defineret på forfattersiden)."""
     ld = {"@type": "Person", "@id": site["base_url"] + PERSON_ID, "name": site.get("redaktoer", ""),
           "jobTitle": site.get("redaktoer_titel", "Ansvarshavende redaktør"), "url": site["base_url"] + FORFATTER_STI,
+          "image": site["base_url"] + "/billeder/silas-grasoe.jpg",
           "worksFor": {"@id": site["base_url"] + "/#org"}}
     if PERSON_SAMEAS:
         ld["sameAs"] = PERSON_SAMEAS
@@ -1062,7 +1063,7 @@ def render_article(site, sections, a: Article, arts):
     {faq_html}
     {corr_html}
     {f'<section class="sources"><h2>Kilder</h2><ul>{sources}</ul></section>' if sources else ''}
-    <p class="ai-note">Artiklen er læst, redigeret og godkendt af ansvarshavende redaktør {esc(site.get('redaktoer', ''))}, som står inde for indholdet. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>
+    <p class="ai-note">Ansvarshavende redaktør {esc(site.get('redaktoer', ''))} står inde for indholdet og har det redaktionelle og juridiske ansvar. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>
     <p class="ai-note">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
   </footer>
 </article>
@@ -1226,7 +1227,8 @@ def render_forfatter(site, sections, arts):
 <article class="story about">
   <header class="story-head"><p class="kicker">Forfatter</p><h1>{esc(navn)} – ansvarshavende redaktør</h1></header>
   <div class="story-body">
-    <p>{esc(navn)} er ansvarshavende redaktør på Europaposten. Han læser, redigerer og godkender mediets artikler om EU-politik med dansk vinkel – fra ministersvar og EU-grafer til forklaringer af beslutninger i Kommissionen, Rådet og Europa-Parlamentet.</p>
+    <figure class="story-illustration inline-illustration"><img src="{root}billeder/silas-grasoe.jpg" alt="Silas Grasø, chefredaktør på Europaposten" width="400" height="400" loading="lazy" decoding="async"><figcaption class="illustration-credit"><span class="illustration-caption">{esc(navn)}, chefredaktør og ansvarshavende redaktør på Europaposten.</span> <span class="illustration-credit-line">Foto: Privat</span></figcaption></figure>
+    <p>{esc(navn)} er chefredaktør og ansvarshavende redaktør på Europaposten siden oktober 2026. Han dækker EU-politik med dansk vinkel – fra de danske MEP'ers afstemninger og ministrenes svar til Folketinget til EU-grafer og forklaringer af beslutninger i Kommissionen, Rådet og Europa-Parlamentet – og har det redaktionelle og juridiske ansvar for mediets indhold.</p>
     <p>Har du en rettelse eller et tip, så skriv til redaktionen på <a href="mailto:{esc(site['kontakt_email'])}">{esc(site['kontakt_email'])}</a>. Læs også <a href="{root}om-os/">om Europaposten og redaktionen</a> og <a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>.</p>
   </div>
 </article>
@@ -1241,11 +1243,11 @@ def render_forfatter_index(site, sections, arts):
     """Oversigt over forfattere (bruges som breadcrumb-niveau over forfattersiderne)."""
     root = "../"
     navn = site.get("redaktoer", "")
-    content = (f'<header class="page-head"><h1>Forfattere</h1><p>Europapostens artikler redigeres og godkendes af den ansvarshavende redaktør.</p></header>'
+    content = (f'<header class="page-head"><h1>Forfattere</h1><p>Europapostens ansvarshavende redaktør har det redaktionelle og juridiske ansvar for mediets artikler.</p></header>'
                f'<ul class="list"><li class="list-item"><div class="list-body"><a href="{root}forfatter/silas-grasoe/"><h3>{esc(navn)}</h3></a>'
                f'<p>Ansvarshavende redaktør · {len(arts)} artikler</p></div></li></ul>')
     return layout(site, sections, root, "Forfattere", content, canonical_path="forfatter/",
-                  description="Europapostens forfattere og redaktør: hvem der redigerer og godkender mediets EU-artikler med dansk vinkel.")
+                  description="Europapostens forfattere og redaktør: hvem der har ansvaret for mediets EU-artikler med dansk vinkel.")
 
 
 def render_rss(site, arts):
@@ -1314,7 +1316,7 @@ def render_llms(site, sections, arts) -> str:
     lines = [f"# {site['navn']}", "",
              f"> {site['seo_undertitel']}: ministersvar, EU-grafer, forklaringer og analyser om EU-politik. Gratis og uden login. Sproget er dansk. "
              f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Kunstig intelligens bruges som værktøj til research og udkast; "
-             "redaktøren læser, redigerer og godkender hver artikel.", "",
+             "chefredaktøren har det redaktionelle og juridiske ansvar for indholdet.", "",
              "## Om og troværdighed", "",
              f"- [Om Europaposten og redaktionen]({b}/om-os/): hvem der står bag, ejerskab og økonomi",
              f"- [Redaktionelle retningslinjer]({b}/redaktionelle-retningslinjer/): kildekritik, balance og faktatjek",
