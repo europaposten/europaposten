@@ -1,22 +1,21 @@
 ---
 title: Sådan bruger vi AI
-summary: Europaposten er en AI-assisteret redaktion med en menneskelig redaktør. AI er et værktøj til research og udkast – chefredaktøren læser, redigerer, godkender og står til ansvar for hver artikel.
+summary: Europaposten er en AI-assisteret redaktion med en menneskelig redaktør. AI er et værktøj til research og udkast – chefredaktøren har det redaktionelle og juridiske ansvar for indholdet.
 updated: 2026-12-15
 ---
 
 Europaposten er en lille redaktion. Kunstig intelligens (AI) er et af vores arbejdsredskaber, på samme måde som søgemaskiner og databaser – det gør det muligt at følge mange EU-kilder hver dag. Men det er chefredaktøren, der bestemmer, hvad der udgives, og hvordan det står. Du har krav på at vide præcis, hvordan arbejdsdelingen er.
 
-## Redaktøren: læser, redigerer og godkender alt
+## Redaktøren: ansvar og redaktionel linje
 
 Chefredaktør og ansvarshavende redaktør {{redaktoer}}:
 
-- vælger og prioriterer historierne og vinklerne,
-- læser hver eneste artikel igennem før udgivelse og redigerer i teksten, når der er behov for det,
-- kontrollerer tal, navne, titler, partier, datoer og citater mod kilderne og sikrer, at sagens placering i EU's beslutningsproces er korrekt,
+- fastlægger den redaktionelle linje og vælger og prioriterer historierne og vinklerne,
+- sætter kravene til kildekontrol: tal, navne, titler, partier, datoer og citater skal kunne føres tilbage til primærkilder, som artiklen linker til,
 - vurderer balance og upartiskhed efter vores [redaktionelle retningslinjer](/redaktionelle-retningslinjer/),
-- følger op efter udgivelse og retter eller opdaterer artikler, når det er nødvendigt.
+- følger op efter udgivelse og retter eller opdaterer artikler, når det er nødvendigt – fejl rettes åbent i [rettelsesloggen](/rettelser-og-klager/).
 
-Bylinen "Redigeret af {{redaktoer}}" over hver artikel betyder, at han har læst, redigeret og godkendt den og står inde for den.
+Bylinen "Redigeret af {{redaktoer}}" over hver artikel betyder, at han som ansvarshavende redaktør står inde for indholdet og bærer det redaktionelle og juridiske ansvar.
 
 ## AI: et værktøj til research og udkast
 
@@ -27,7 +26,7 @@ Bylinen "Redigeret af {{redaktoer}}" over hver artikel betyder, at han har læst
 
 ## Det gør AI ikke
 
-- AI træffer ikke redaktionelle beslutninger og udgiver intet uden redaktørens godkendelse.
+- AI træffer ikke redaktionelle beslutninger på egen hånd: Den redaktionelle linje, historievalg og ansvar ligger hos chefredaktøren.
 - AI finder ikke på citater, tal, kilder eller "unavngivne kilder". Citater gengives kun, når de står ordret i en kilde, vi linker til.
 - Europaposten har ingen opdigtede skribenter eller bylines.
 
