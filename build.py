@@ -76,6 +76,51 @@ SAGER = {
     "rusland": ("Rusland og hybride trusler", "Russisk påvirkning, valg og hybride angreb – og hvordan Danmark og EU svarer igen."),
     "inflation": ("Inflation", "Forbrugerpriserne i EU og Danmark, målt med det harmoniserede forbrugerprisindeks (HICP)."),
 }
+# Entiteter til NewsArticle-schema (about/mentions). Kun kerneinstitutioner
+# med Wikidata-sameAs (ID'er verificeret på wikidata.org 15. dec. 2026).
+# En entitet tages kun med, når den nævnes eksplicit i artiklens front
+# matter (kicker, titel, manchet, sag-navn eller sektion) - aldrig ud fra
+# brødteksten, så schemaet ikke påstår mere, end artiklen selv signalerer.
+ENTITETER = [
+    ("Europa-Kommissionen", "https://www.wikidata.org/wiki/Q8880",
+     ("europa-kommissionen", "eu-kommissionen", "kommissionen")),
+    ("Europa-Parlamentet", "https://www.wikidata.org/wiki/Q8889",
+     ("europa-parlamentet", "eu-parlamentet", "parlamentet")),
+    ("Det Europæiske Råd", "https://www.wikidata.org/wiki/Q8886",
+     ("det europæiske råd", "europæiske råd")),
+    ("Folketinget", "https://www.wikidata.org/wiki/Q209151",
+     ("folketinget", "folketing")),
+    ("Danmarks Nationalbank", "https://www.wikidata.org/wiki/Q683252",
+     ("danmarks nationalbank", "nationalbanken")),
+    ("Eurostat", "https://www.wikidata.org/wiki/Q217659",
+     ("eurostat",)),
+]
+
+
+def artikel_entiteter(a):
+    """Schema.org-entiteter fra front matter, i nævnelsesrækkefølge.
+
+    Første entitet bruges som 'about', resten som 'mentions'.
+    """
+    felter = [a.kicker, a.title, a.summary,
+              " ".join(SAGER[s][0] for s in a.sager if s in SAGER),
+              a.section_name]
+    fundne = []
+    for felt in felter:
+        tekst = (felt or "").casefold()
+        hits = []
+        for navn, same_as, aliaser in ENTITETER:
+            for alias in aliaser:
+                m = re.search(r"(?<![0-9a-zæøå-])" + re.escape(alias) + r"s?(?![0-9a-zæøå-])", tekst)
+                if m:
+                    hits.append((m.start(), navn, same_as))
+                    break
+        for _, navn, same_as in sorted(hits):
+            if navn not in [e["name"] for e in fundne]:
+                fundne.append({"@type": "Organization", "name": navn, "sameAs": same_as})
+    return fundne
+
+
 # Introtekst på sektionssider (valgfri). Sektioner uden tekst får standardteksten.
 SEKTION_BESKRIVELSE = {
     "bag-facaden": "Bag facaden graver i EU-maskinens kroge: lobbymøder, MEP'ernes løn og tillæg, interesseerklæringer, gaver, rejser og dyre projekter. Skarp i tonen, præcis i fakta: Alt bygger på offentlige registre, regnskaber og afstemninger, som vi linker til. Vi omtaler kun folks offentlige virke – aldrig deres privatliv – og den, historien handler om, får sin side med.",
