@@ -1,7 +1,7 @@
 ---
 title: Sådan bruger vi AI
 summary: Europaposten er en AI-assisteret redaktion med en menneskelig redaktør. AI er et værktøj til research og udkast – chefredaktøren læser, redigerer, godkender og står til ansvar for hver artikel.
-updated: 2026-10-11
+updated: 2026-12-15
 ---
 
 Europaposten er en lille redaktion. Kunstig intelligens (AI) er et af vores arbejdsredskaber, på samme måde som søgemaskiner og databaser – det gør det muligt at følge mange EU-kilder hver dag. Men det er chefredaktøren, der bestemmer, hvad der udgives, og hvordan det står. Du har krav på at vide præcis, hvordan arbejdsdelingen er.
@@ -30,6 +30,14 @@ Bylinen "Redigeret af {{redaktoer}}" over hver artikel betyder, at han har læst
 - AI træffer ikke redaktionelle beslutninger og udgiver intet uden redaktørens godkendelse.
 - AI finder ikke på citater, tal, kilder eller "unavngivne kilder". Citater gengives kun, når de står ordret i en kilde, vi linker til.
 - Europaposten har ingen opdigtede skribenter eller bylines.
+
+## Sociale medier og kommentarer
+
+Opslag, svar og kommentarer fra Europapostens egne konti på Facebook, X, Bluesky og LinkedIn er også udarbejdet med AI som værktøj. Det gælder både vores egne opslag og de svar, vi skriver til dem, der kommenterer.
+
+- Vi deler i Facebook-grupper fra Europapostens side. Vi udgiver os ikke for at være private personer, medlemmer, lokale eller eksperter.
+- Vi bruger ikke falske profiler og køber ikke følgere, likes eller anmeldelser.
+- Mener du, at et opslag eller et svar er forkert eller misvisende, så skriv til os i kommentarfeltet eller på [{{email}}](mailto:{{email}}). Fejl i artikler retter vi efter [Rettelser og klager](/rettelser-og-klager/).
 
 ## Ansvar
 

@@ -1,7 +1,7 @@
 ---
 title: Om Europaposten
 summary: Europaposten er et gratis, uafhængigt dansk netmedie, der gør EU-politik forståelig for alle danskere – upartisk og med dansk vinkel.
-updated: 2026-10-11
+updated: 2026-12-15
 ---
 
 ## Vores mission
@@ -43,6 +43,18 @@ Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, in
 - [Redaktionelle retningslinjer](/redaktionelle-retningslinjer/): kildekritik, primærkilder, citater, faktatjek og balance.
 - [Sådan bruger vi AI](/saadan-bruger-vi-ai/): hvad kunstig intelligens gør, og hvad redaktøren kontrollerer.
 - [Rettelser og klager](/rettelser-og-klager/): sådan retter vi fejl, vores offentlige rettelseslog og adgangen til at klage til Pressenævnet.
+
+## Find os
+
+Europapostens officielle konti, så du kan kontrollere, at du taler med os:
+
+- [Facebook-siden Europaposten](https://www.facebook.com/profile.php?id=61595407197608)
+- [X: @Europapostendk](https://x.com/Europapostendk)
+- [Bluesky: @europaposten.dk](https://bsky.app/profile/europaposten.dk)
+- [LinkedIn: Europaposten](https://www.linkedin.com/company/147039505)
+- E-mail: [{{email}}](mailto:{{email}})
+
+Vi er et nyt medie (første artikel udkom i oktober 2026), så vores konti er unge og har få følgere. Vi bruger også AI til opslag og svar på sociale medier. Se [Sådan bruger vi AI](/saadan-bruger-vi-ai/).
 
 ## Privatliv
 
