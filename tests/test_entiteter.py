@@ -1,22 +1,31 @@
 """Entiteter (about/mentions) i NewsArticle-schema."""
 import json
 import re
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from build import SITE, SECTIONS, Article, render_article
+import build
+
+SITE = {"title": "Europaposten", "base_url": "https://europaposten.dk",
+        "description": "Beskrivelse", "language": "da", "author": "Silas Graae"}
+SECTIONS = {"politik": "Politik", "oekonomi": "Økonomi"}
 
 
-def lav_artikel(**over):
-    fm = {
-        "title": "Parlamentet stemmer om nye regler",
-        "summary": "Eurostat har offentliggjort nye tal, og Kommissionen reagerer.",
-        "date": "2026-12-10",
-        "author": "Silas Graae",
-        "section": "politik",
-        "type": "nyhed",
-        "kicker": "Europa-Parlamentet",
-    }
-    fm.update(over)
-    return Article(path="test.md", fm=fm, body="Brødtekst uden entiteter.", slug="test")
+def lav_artikel(titel, kicker, summary):
+    indhold = ("---\n"
+               f"title: {titel}\n"
+               f"summary: {summary}\n"
+               "date: 2026-12-10\n"
+               "author: Silas Graae\n"
+               "section: politik\n"
+               "type: nyhed\n"
+               f"kicker: {kicker}\n"
+               "---\n\nBrødtekst uden entiteter.\n")
+    with TemporaryDirectory() as tmp:
+        sti = Path(tmp) / "2026-12-10-test.md"
+        sti.write_text(indhold, encoding="utf-8")
+        return build.parse_article(sti)
 
 
 def schema(html):
@@ -25,22 +34,28 @@ def schema(html):
     return json.loads(m.group(1))
 
 
-def test_about_og_mentions_fra_front_matter():
-    a = lav_artikel()
-    ld = schema(render_article(SITE, SECTIONS, a, [a]))
-    assert ld["about"] == {
-        "@type": "Organization",
-        "name": "Europa-Parlamentet",
-        "sameAs": "https://www.wikidata.org/wiki/Q8889",
-    }
-    assert [e["name"] for e in ld["mentions"]] == ["Eurostat", "Europa-Kommissionen"]
-    assert all(e["sameAs"].startswith("https://www.wikidata.org/wiki/Q")
-               for e in ld["mentions"])
+class EntiteterTest(unittest.TestCase):
+    def test_about_og_mentions_fra_front_matter(self):
+        a = lav_artikel("Parlamentet stemmer om nye regler", "Europa-Parlamentet",
+                        "Eurostat har offentliggjort nye tal, og Kommissionen reagerer.")
+        ld = schema(build.render_article(SITE, SECTIONS, a, [a]))
+        self.assertEqual(ld["about"], {
+            "@type": "Organization",
+            "name": "Europa-Parlamentet",
+            "sameAs": "https://www.wikidata.org/wiki/Q8889",
+        })
+        self.assertEqual([e["name"] for e in ld["mentions"]],
+                         ["Eurostat", "Europa-Kommissionen"])
+        for e in ld["mentions"]:
+            self.assertTrue(e["sameAs"].startswith("https://www.wikidata.org/wiki/Q"))
+
+    def test_ingen_entitet_ingen_felter(self):
+        a = lav_artikel("En stille uge i Bruxelles", "Baggrund",
+                        "Ingen institutioner nævnes her.")
+        ld = schema(build.render_article(SITE, SECTIONS, a, [a]))
+        self.assertNotIn("about", ld)
+        self.assertNotIn("mentions", ld)
 
 
-def test_ingen_entitet_ingen_felter():
-    a = lav_artikel(title="En stille uge i Bruxelles", kicker="Baggrund",
-                    summary="Ingen institutioner nævnes her.")
-    ld = schema(render_article(SITE, SECTIONS, a, [a]))
-    assert "about" not in ld
-    assert "mentions" not in ld
+if __name__ == "__main__":
+    unittest.main()
