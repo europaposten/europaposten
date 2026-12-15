@@ -1111,9 +1111,27 @@ PAGES = {
 }
 
 
+def _rettelse_dato_noegle(datotekst):
+    """Sorteringsnøgle for danske datotekster som '9. december 2026, 20.55'.
+
+    Rettelsernes datoer står som dansk tekst i front matter; sorteres der på
+    selve teksten, ender 9. november før 9. december. Parse derfor dag,
+    månedsnavn, år og evt. klokkeslæt til tal. Uigenkendelige tekster
+    sorteres sidst.
+    """
+    m = re.match(r"\s*(\d{1,2})\.\s+(\w+)\s+(\d{4})(?:,?\s*(?:kl\.\s*)?(\d{1,2})\.(\d{2}))?",
+                 str(datotekst).lower())
+    if not m or m.group(2) not in MAANEDER:
+        return (0, 0, 0, 0, 0)
+    dag, maaned, aar, time, minut = m.groups()
+    return (int(aar), MAANEDER.index(maaned) + 1, int(dag),
+            int(time or 0), int(minut or 0))
+
+
 def corrections_log(site, arts, root):
     """Offentlig rettelseslog: alle rettelser fra artiklernes front matter, nyeste først."""
-    rows = sorted(((d, t, a) for a in arts for d, t in a.corrections), key=lambda x: x[0], reverse=True)
+    rows = sorted(((d, t, a) for a in arts for d, t in a.corrections),
+                  key=lambda x: _rettelse_dato_noegle(x[0]), reverse=True)
     if not rows:
         return ('<p class="meta">Der er endnu ikke registreret rettelser. Når vi retter en faktuel fejl, '
                 'står rettelsen både nederst i artiklen og her.</p>')
