@@ -7,8 +7,8 @@ from tempfile import TemporaryDirectory
 
 import build
 
-SITE = {"title": "Europaposten", "base_url": "https://europaposten.dk",
-        "description": "Beskrivelse", "language": "da", "author": "Silas Graae"}
+SITE = {"navn": "Europaposten", "base_url": "https://europaposten.dk", "beskrivelse": "Test.",
+        "seo_undertitel": "EU-nyheder med dansk vinkel", "seo_beskrivelse": "Test.", "redaktoer": "Silas Graae", "redaktoer_titel": "Chefredaktør og ansvarshavende redaktør", "kontakt_email": "redaktion@europaposten.dk", "undertitel": "Europa set fra Danmark", "vis_annoncepladser": False, "cf_analytics_token": "", "sprog": "da"}
 SECTIONS = {"politik": "Politik", "oekonomi": "Økonomi"}
 
 
