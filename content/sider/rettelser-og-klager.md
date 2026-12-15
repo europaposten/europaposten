@@ -1,7 +1,7 @@
 ---
 title: Rettelser og klager
 summary: Sådan retter Europaposten fejl, sådan klager du – og her er vores offentlige log over rettelser.
-updated: 2026-10-11
+updated: 2026-12-15
 ---
 
 ## Har du fundet en fejl?
@@ -27,5 +27,7 @@ Mener du, at en artikel har overtrådt god presseskik, kan du klage til os på [
 Kendelser fra Pressenævnet om Europaposten offentliggøres her og i den berørte artikel.
 
 ## Rettelseslog
+
+**15. december 2026** — Vores egne sider om os selv var forældede. På Om os, Vilkår, Privatlivspolitik og Sådan bruger vi AI stod der, at Europaposten ejes af Silas Grasø som privatperson, og at redaktøren godkender hver eneste artikel, før den udkommer. Det første har ikke været rigtigt, siden Europaposten blev lagt ind under FabGras Consulting ApS (CVR 40092781), og det andet lovede mere, end en lille redaktion kan holde. Begge dele er nu rettet, og siderne beskriver ejerskab og redaktøransvar, som de faktisk er.
 
 {{rettelseslog}}
