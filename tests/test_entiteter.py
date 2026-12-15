@@ -25,7 +25,7 @@ def lav_artikel(titel, kicker, summary):
     with TemporaryDirectory() as tmp:
         sti = Path(tmp) / "2026-12-10-test.md"
         sti.write_text(indhold, encoding="utf-8")
-        return build.parse_article(sti)
+        return build.Article(sti, SECTIONS)
 
 
 def schema(html):
