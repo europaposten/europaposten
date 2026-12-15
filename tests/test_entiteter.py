@@ -29,9 +29,12 @@ def lav_artikel(titel, kicker, summary):
 
 
 def schema(html):
-    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
-    assert m, "JSON-LD mangler"
-    return json.loads(m.group(1))
+    for blok in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+        ld = json.loads(blok)
+        if ld.get("@type") == "NewsArticle":
+            return ld
+    raise AssertionError("NewsArticle-JSON-LD mangler")
+    # NewsArticle-blokken returneres ovenfor
 
 
 class EntiteterTest(unittest.TestCase):
