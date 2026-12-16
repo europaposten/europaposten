@@ -10,7 +10,7 @@ summary: Christel Schaldemose, Niels Fuglsang og Stine Bosse stemte tirsdag før
 draft: nej
 relateret: bilkrav-2035-danske-mep-ni-for-fire-imod
 illustration: dagens-tegning-tyve-minutter-u-vending-2026.jpg
-illustration_alt: Satiretegning. Tre politikere med store næser sidder presset sammen i en lille rød bil, der er midt i en skarp U-vending på hvid baggrund. Dækkene har tegnet en lukket løkke bag bilen, afstemningspapirer flyver ud ad vinduet, og en lille udstødningsky hænger bag bilen.
+illustration_alt: Satiretegning. En EU-politiker med stor næse sidder i en gul bil og giver tommelfinger ned bagud og tommelfinger op fremad på samme tid, mens en rød udstødningsky puffer ud bag bilen.
 illustration_credit: Tegning: Europaposten (AI-genereret satire)
 sources:
   - Europa-Parlamentet, Revised CO2 emission targets and more incentives for cleaner cars (15. december 2026) | https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars
