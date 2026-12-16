@@ -8,7 +8,7 @@ Europaposten publicerer de datasæt, der ligger bag vores artikler, så journali
 
 ## Danske MEP'ers stemmer om EU's langtidsbudget
 
-[Europaposten-mff-afstemning-dk-2026-04-28.csv](/static/data/europaposten-mff-afstemning-dk-2026-04-28.csv)
+[europaposten-mff-afstemning-dk-2026-04-28.csv](/static/data/europaposten-mff-afstemning-dk-2026-04-28.csv)
 
 De 15 danske medlemmer af Europa-Parlamentets stemmer ved afstemningen om Parlamentets position til EU's næste langtidsbudget (MFF 2028–2034) den 28. april 2026. Parlamentet vedtog positionen med 370 stemmer for, 201 imod og 84 undlod. De danske stemmer fordelte sig 5 for, 8 imod og 2 undlod.
 
@@ -16,7 +16,7 @@ De 15 danske medlemmer af Europa-Parlamentets stemmer ved afstemningen om Parlam
 
 ## Nordsøens fiskekvoter 2027
 
-[Europaposten-fiskekvoter-nordsoeen-2027.csv](/static/data/europaposten-fiskekvoter-nordsoeen-2027.csv)
+[europaposten-fiskekvoter-nordsoeen-2027.csv](/static/data/europaposten-fiskekvoter-nordsoeen-2027.csv)
 
 Totalkvoterne for de fælles bestande i Nordsøen for 2027, som EU, Norge og Storbritannien blev enige om den 10. december 2026: torsk, mørksej, kuller og nordsøsild med ændring i forhold til 2026.
 
