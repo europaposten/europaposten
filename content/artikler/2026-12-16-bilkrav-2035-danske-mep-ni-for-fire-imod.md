@@ -2,6 +2,7 @@
 title: "Ni danske MEP'er stemte for at lempe bilernes CO2-krav for 2035, fire stemte imod"
 slug: bilkrav-2035-danske-mep-ni-for-fire-imod
 date: 2026-12-16 05:52
+updated: 2026-12-16 06:05
 section: klima-miljoe
 type: Nyhed
 kicker: Hvem stemte hvordan
@@ -18,6 +19,8 @@ illustration_license_url: https://creativecommons.org/licenses/by-sa/4.0/
 illustration_source: https://commons.wikimedia.org/wiki/File:Clever_EV_Charging_Vordingborggade.jpg
 illustration_credit: Foto: Elgaard via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clever_EV_Charging_Vordingborggade.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nedskaleret og nummerplader sløret af Europaposten.
 relateret: bilpakke-afstemning-co2-875-danmark-elbiler
+rettelser:
+  - 16. december 2026, 06.05 | I den første version stod der, at tre SF'ere deltog og stemte imod lempelsen. Kun to deltog: Rasmus Nordqvist og Villy Søvndal stemte imod. Kira Marie Peter-Hansen stemte ikke.
 sources:
   - "Europa-Parlamentet, pressemeddelelse: Revised CO2 emission targets and more incentives for cleaner cars, 15.12.2026 | https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars"
   - "HowTheyVote.eu, CO2-krav til nye biler og varevogne (A10-0315/2026), afstemning om Kommissionens forslag, 15.12.2026 | https://howtheyvote.eu/votes/201984"
@@ -66,7 +69,7 @@ Forslaget om at forkaste det hele fik 92 stemmer for og 542 imod, [viser navneli
 
 Kilder: HowTheyVote.eu ([forkastelse](https://howtheyvote.eu/votes/202336), [CO2-krav](https://howtheyvote.eu/votes/201984), [rene firmabiler](https://howtheyvote.eu/votes/202056)) på baggrund af [Parlamentets afstemnings-XML](https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15-RCV_FR.xml). Navnelisten skelner ikke mellem fravær og andre grunde til ikke at stemme.
 
-Imod lempelsen stemte de tre SF'ere, der deltog, og Enhedslistens Per Clausen, som også stemte for at forkaste forslaget. Dansk Folkepartis Majbritt Birkholm stemte imod både forkastelsen og den endelige tekst. Ifølge [Agence Europe](https://agenceurope.eu/en/bulletin/article/14004/14/car-co2-emissions-european-parliament-adopts-negotiating-mandate-that-relaxes-emissions-reduction-targets) gik de ændringer igennem, som EPP, S&D og Renew havde forhandlet på plads, mens de konservative ECR's og Patrioternes (PfE) forslag faldt.
+Imod lempelsen stemte de to SF'ere, der deltog, og Enhedslistens Per Clausen, som også stemte for at forkaste forslaget. Dansk Folkepartis Majbritt Birkholm stemte imod både forkastelsen og den endelige tekst. Ifølge [Agence Europe](https://agenceurope.eu/en/bulletin/article/14004/14/car-co2-emissions-european-parliament-adopts-negotiating-mandate-that-relaxes-emissions-reduction-targets) gik de ændringer igennem, som EPP, S&D og Renew havde forhandlet på plads, mens de konservative ECR's og Patrioternes (PfE) forslag faldt.
 
 Samme formiddag stemte Parlamentet om krav til store virksomheders firmabiler. Den holdning blev vedtaget med 420 stemmer mod 209, og her stemte seks danskere for, tre imod og fire hverken for eller imod, [viser navnelisten](https://howtheyvote.eu/votes/202056).
 
