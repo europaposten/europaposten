@@ -1323,7 +1323,7 @@ def render_rss(site, arts):
     items = ""
     for a in arts[:30]:
         link = f"{site['base_url']}/{a.url}"
-        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary+(chr(32)+'Kort'+chr(32)+'fortalt:'+chr(32)+chr(32).join(a.kort_fortalt)if(a.kort_fortalt)else'')+(chr(32)+chr(32).join(a.body_md.replace('#','').split())[:400]if(len(a.summary)+sum(map(len,a.kort_fortalt))<320)else''))}</description><dc:creator>Silas Grasø</dc:creator>{rss_image(site, a)}</item>\n"""
+        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary+(chr(32)+'Kort'+chr(32)+'fortalt:'+chr(32)+chr(32).join(a.kort_fortalt)if(a.kort_fortalt)else'')+(chr(32)+chr(32).join(a.body_md.replace('#','').split())[:400]if(len(a.summary)+sum(map(len,a.kort_fortalt))<320)else''))}</description><dc:creator>Europaposten-redaktionen</dc:creator>{rss_image(site, a)}</item>\n"""
     last = format_datetime(arts[0].date if arts else dt.datetime.now(TZ))
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
