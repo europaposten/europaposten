@@ -1,7 +1,7 @@
 ---
 title: "Jessika Roswall har holdt 302 lobby-møder – flest af alle EU's kommissærer"
 slug: kommissaerer-lobbymoeder-302-roswall
-date: 2026-12-17 13:16
+date: 2026-12-18 10:47
 section: bag-facaden
 type: Nyhed
 kicker: Lobbymøder
@@ -18,7 +18,7 @@ Jessika Roswall, EU-kommissær for miljø, vand og en cirkulær økonomi, har m�
 
 Det viser Europapostens gennemgang af Kommissionens egen mødeoversigt, hentet 17. december 2026. Her offentliggør hver kommissær de møder, der har været med organisationer og virksomheder. I alt står der **3.459 møder** i de 27 oversigter fra 28. november 2024 til 11. december 2026.
 
-Efter Roswall følger kommissær for finansielle tjenester Maria Luís Albuquerque med 283 møder og executive vice-president for tech-suverænitet Henna Virkkunen med 264. Dan Jørgensen, kommissær for energi og bolig, ligger nummer seks med 196.
+Efter Roswall følger kommissær for finansielle tjenester Maria Luís Albuquerque med 283 møder og ledende næstformand for tech-suverænitet Henna Virkkunen med 264. Dan Jørgensen, kommissær for energi og bolig, ligger nummer seks med 196.
 
 | Kommissær | Møder i alt | Heraf i 2026 |
 |---|---|---|
@@ -43,11 +43,11 @@ I den anden ende af listen står kommissionsformand Ursula von der Leyen med 41 
 
 ## Danmark og danskerne
 
-Dan Jørgensen har også flest møder holdt i Danmark. I 2026 er 23 af de 1.414 registrerede møder foregået her i landet. 21 af dem er kommissær Dan Jørgensens. De to sidste er Jessika Roswalls møder med Grundfos i Bjerringbro og Carlsberg i Fredericia, begge 24. september.
+Dan Jørgensen har også holdt flest møder i Danmark. I 2026 er 23 af de 1.414 registrerede møder foregået her i landet. 21 af dem er kommissær Dan Jørgensens. De to sidste er Jessika Roswalls møder med Grundfos i Bjerringbro og Carlsberg i Fredericia, begge 24. september.
 
 ## BusinessEurope på toppen
 
-Den organisation, der har stået i flest møder i år, er ikke en dansk aktør. Det er den europæiske erhvervsorganisation BusinessEurope, som står i feltet »Interest representative(s) met« i 18 af årets møder. Derefter følger Google, BMW, Airbus og European Environmental Bureau med 11 møder hver.
+Den organisation, der har været med i flest møder i år, er ikke en dansk aktør. Det er den europæiske erhvervsorganisation BusinessEurope, som står i feltet »Interest representative(s) met« i 18 af årets møder. Derefter følger Google, BMW, Airbus og European Environmental Bureau med 11 møder hver.
 
 I hele perioden har BusinessEurope været i 35 møder, flest af alle. Bilproducenternes brancheorganisation ACEA ligger på 28 og Airbus på 27.
 
