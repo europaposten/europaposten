@@ -1,0 +1,113 @@
+diff --git a/build.py b/build.py
+index f1aa6b2..546085e 100644
+--- a/build.py
++++ b/build.py
+@@ -501,7 +501,7 @@ def ad_slot(site, name, label="Annonceplads"):
+     return f'{comment}<aside class="ad-slot" data-slot="{name}" aria-hidden="true"><span>{label} ({name})</span></aside>'
+ 
+ 
+-def layout(site, sections, root, title, content, description=None, active=None, extra_head="", canonical_path=None, seo_title=None):
++def layout(site, sections, root, title, content, description=None, active=None, extra_head="", canonical_path=None, seo_title=None, robots=None):
+     now = dt.datetime.now(TZ)
+     cur = ' aria-current="page"'
+     nav = "".join(
+@@ -537,8 +537,10 @@ def layout(site, sections, root, title, content, description=None, active=None,
+ <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
+ <link rel="icon" href="{root}static/logo-512.png" type="image/png" sizes="512x512">
+ <link rel="apple-touch-icon" href="{root}static/logo-512.png">
++<link rel="manifest" href="{root}manifest.webmanifest">
++<meta name="theme-color" content="#ffffff">
+ {website_ld}
+-<meta name="robots" content="max-image-preview:large">
++<meta name="robots" content="{robots or 'max-image-preview:large'}">
+ <meta name="msvalidate.01" content="1A2A1083C751D0C5DDF2DAA129D39614">
+ <meta property="og:site_name" content="{esc(site['navn'])}">
+ <meta name="twitter:card" content="summary_large_image">
+@@ -551,7 +553,7 @@ def layout(site, sections, root, title, content, description=None, active=None,
+ <header class="masthead">
+   <div class="topbar wrap">
+     <span class="today">{dansk_dato(now, med_ugedag=True)}</span>
+-    <span class="topbar-links"><a href="{root}arkiv/">Arkiv</a><a href="{root}om-eu/">Om EU</a><a href="{root}om-os/">Om os</a><a href="{root}rss.xml">RSS</a></span>
++    <span class="topbar-links"><a href="{root}soeg/">Søg</a><a href="{root}arkiv/">Arkiv</a><a href="{root}om-eu/">Om EU</a><a href="{root}om-os/">Om os</a><a href="{root}rss.xml">RSS</a></span>
+   </div>
+   <div class="brand wrap">
+     <a href="{root}" class="logo">{esc(site['navn'])}</a>
+@@ -1074,6 +1076,10 @@ def render_article(site, sections, a: Article, arts):
+         if len(entiteter) > 1:
+             ld["mentions"] = entiteter[1:]
+     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
++    breadcrumb_json = _json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<" + chr(92) + "/")
++    news_article_json = ('{"@context":"https://schema.org","@type":"NewsArticle","headline":' + json_str(a.title)
++                         + ',"description":' + json_str(meta_desc) + ',"datePublished":"' + a.date.isoformat()
++                         + '","inLanguage":"da",' + ld_extra + ld_image + '}')
+     head = f"""<link rel="canonical" href="{esc(abs_url)}">
+ <meta property="og:type" content="article">
+ <meta property="og:title" content="{esc(a.title)}">
+@@ -1085,8 +1091,8 @@ def render_article(site, sections, a: Article, arts):
+ <meta property="article:author" content="{esc(site['base_url'] + FORFATTER_STI)}">
+ <meta property="article:section" content="{esc(a.section_name)}">
+ <script src="{root}static/laes-op.js" defer></script>
+-<script type="application/ld+json">{_json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<\\/")}</script>
+-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsArticle","headline":{json_str(a.title)},"description":{json_str(meta_desc)},"datePublished":"{a.date.isoformat()}","inLanguage":"da",{ld_extra}{ld_image}}}</script>{faq_ld}
++<script type="application/ld+json">{breadcrumb_json}</script>
++<script type="application/ld+json">{news_article_json}</script>{faq_ld}
+ """
+     content = f"""
+ <article class="story">
+@@ -1319,6 +1325,46 @@ def render_forfatter_index(site, sections, arts):
+                   description="Europapostens forfattere og redaktør: hvem der har ansvaret for mediets EU-artikler med dansk vinkel.")
+ 
+ 
++def render_search_index(site, sections, arts):
++    """Søgeindeks som JSON: titel, manchet, emne, sektion, type og sag for hver artikel."""
++    import json as _json
++    items = []
++    for a in arts:
++        items.append({
++            "t": a.title, "u": a.url, "s": a.summary, "k": a.kicker or "",
++            "n": a.section_name, "y": a.type_name, "d": dansk_dato(a.date),
++            "g": [SAGER[sg][0] for sg in a.sager if sg in SAGER],
++        })
++    return _json.dumps({"artikler": items}, ensure_ascii=False, separators=(",", ":"))
++
++
++def render_search(site, sections, arts):
++    root = "../"
++    content = (f'<header class="page-head"><h1>Søg</h1>'
++               f'<p>Søg i alle {len(arts)} artikler på {esc(site["navn"])}. Skriv et eller flere ord.</p></header>'
++               f'<form id="soeg-form" class="soeg-form" role="search" action="{root}soeg/" method="get" data-index="{root}soeg-data.json">'
++               f'<label class="soeg-label" for="soeg-q">Søgeord</label>'
++               f'<div class="soeg-raekke"><input id="soeg-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Fx torsk, AI eller klimakvote">'
++               f'<button type="submit">Søg</button></div></form>'
++               f'<p id="soeg-status" class="soeg-status" aria-live="polite"></p>'
++               f'<ul id="soeg-resultater" class="list soeg-liste"></ul>'
++               f'<noscript><p>Søgningen kræver JavaScript. Alle artikler ligger i <a href="{root}arkiv/">arkivet</a>.</p></noscript>'
++               f'<script src="{root}static/soeg.js" defer></script>')
++    return layout(site, sections, root, "Søg", content, canonical_path="soeg/", robots="noindex, follow",
++                  description=f"Søg i alle artikler på {site['navn']} om EU-politik, økonomi, migration, klima og forsvar.")
++
++
++def render_manifest(site):
++    """Web-app-manifest, så sitet kan lægges på hjemskærmen på mobilen."""
++    import json as _json
++    return _json.dumps({
++        "name": site["navn"], "short_name": site["navn"], "description": site["beskrivelse"],
++        "lang": site.get("sprog", "da"), "start_url": "/", "scope": "/", "display": "standalone",
++        "background_color": "#ffffff", "theme_color": "#ffffff",
++        "icons": [{"src": "/static/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}],
++    }, ensure_ascii=False, indent=2) + "\n"
++
++
+ def render_rss(site, arts):
+     items = ""
+     for a in arts[:30]:
+@@ -1501,6 +1547,9 @@ def build():
+               render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}",
+                           canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"])))
+     write(OUT / "emner" / "index.html", render_topics(site, sections, arts))
++    write(OUT / "soeg" / "index.html", render_search(site, sections, arts))
++    write(OUT / "soeg-data.json", render_search_index(site, sections, arts))
++    write(OUT / "manifest.webmanifest", render_manifest(site))
+     if site.get("redaktoer"):
+         write(OUT / "forfatter" / "index.html", render_forfatter_index(site, sections, arts))
+         write(OUT / "forfatter" / "silas-grasoe" / "index.html", render_forfatter(site, sections, arts))
