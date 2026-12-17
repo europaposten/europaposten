@@ -1,7 +1,7 @@
 # Ugentlig AI-synlighed (GEO/LLM-måling)
 
 - **Status:** aktiv
-- **Ejer:** Freebuff (overdrages fra Eu Nyheder)
+- **Ejer:** Freebuff (overtaget fra Eu Nyheder 17.12.2026, #375)
 - **Reserve:** Muse
 - **Kører:** mandag kl. 09:00 (±15 min)
 
@@ -9,8 +9,8 @@
 Stiller 10 faste spørgsmål via websøgning og noterer, om Europaposten nævnes, og hvilke andre sider der nævnes.
 
 ## Output
-`seo-aeo-ai-synlighed-log.csv`. Tekniske forbedringer sendes som issue til Muse. Resultatet gives til Eu Nyheders torsdagsgennemgang.
+`seo-aeo-ai-synlighed-log.csv` (kopi i repoet: `docs/freebuff/seo-aeo-ai-synlighed-log.csv`). Tekniske forbedringer sendes som issue til Muse. Resultatet gives til Eu Nyheders torsdagsgennemgang.
 
 ## Regler
-- Overdragelse: Eu Nyheder bliver ved, indtil Freebuff har skrevet i et issue, at den har overtaget. Derefter stopper Eu Nyheder.
-- Spørgsmålene står i den interne fil `seo-aeo-baseline-2026-12-02.md`, afsnit 5.
+- Overdragelse: Freebuff skrev "Overtaget: ugentlig AI-synlighed fra 17.12." i #375 den 17.12.2026 kl. 12:54. Første måling hos Freebuff er mandag 21.12.2026.
+- Spørgsmålene står i `docs/freebuff/ai-synlighed-spoergsmaal.md`. Tidligere målinger står i `docs/freebuff/seo-aeo-ai-synlighed-log.csv`. Hvis loggen ikke kan ligge i repoet, så læg resultatet i PR'en eller i et issue.
