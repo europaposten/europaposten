@@ -8,8 +8,6 @@ Vi skriver nyheder i let dansk.
 Vi skriver kun det, vi ved er sandt.
 Vi skriver, hvor vi ved det fra.
 Under hver nyhed står kilden.
-Der står også et LIX-tal.
-LIX-tallet viser, hvor let teksten er at læse.
 Vi retter fejl. Vi skriver, hvad vi har rettet.
 Vi bruger computer-hjælp til at skrive let.
 Silas Grasø er ansvarlig redaktør.
