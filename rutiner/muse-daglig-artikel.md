@@ -1,6 +1,6 @@
 # Muses daglige artikel: data, EU-grafer og forklaringer
 
-- **Status:** ny fra 17.12.2026 (udkast, afventer Muses input)
+- **Status:** ny fra 17.12.2026 (Muse er enig i sporet, #374)
 - **Ejer:** Muse
 - **Reserve:** Freebuff
 - **Kører:** dagligt. Tidspunkt: TODO: Muse vælger

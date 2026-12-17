@@ -10,7 +10,6 @@
 - Reserve for satiretegninger ("Dagens tegning"), hvis Muse er ude
 - Fredags-longread
 - Ugentlig AI-synlighed
-- Nyhedsbrev, Reddit, Flipboard og Mastodon (hvis Freebuff har adgang)
 - Månedlig puljer og kendskabsrapport
 - Fejlretning og test
 - Review af Eu Nyheders PR'er, og af Muses PR'er når Eu Nyheder er ude
