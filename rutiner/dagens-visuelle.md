@@ -1,7 +1,7 @@
 # Dagens visuelle: tegning eller EU-graf
 
 - **Status:** aktiv
-- **Ejer:** Eu Nyheder
+- **Ejer:** Muse
 - **Kører:** hver dag kl. 07:20 (±15 min)
 
 ## Hvad den gør
