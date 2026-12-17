@@ -2,6 +2,7 @@
 
 - **Status:** aktiv
 - **Ejer:** Eu Nyheder
+- **Reserve:** Muse
 - **Kører:** hverdage kl. 17:45 (±15 min). Tidspunktet skal variere, se stilguiden.
 
 ## Hvad den gør

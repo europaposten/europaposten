@@ -2,6 +2,7 @@
 
 - **Status:** aktiv
 - **Ejer:** repoet (workflow `publish-scheduled.yml`). Teknisk ansvar: Muse.
+- **Reserve:** –
 - **Kører:** hver dag kl. 05:30 dansk vintertid / 06:30 sommertid
 
 ## Hvad den gør

@@ -2,6 +2,7 @@
 
 - **Status:** aktiv
 - **Ejer:** Eu Nyheder
+- **Reserve:** Muse
 - **Kører:** torsdag kl. 10:00 (±15 min)
 
 ## Hvad den gør
