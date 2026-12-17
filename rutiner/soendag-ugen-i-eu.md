@@ -3,7 +3,7 @@
 - **Status:** aktiv
 - **Ejer:** Muse (overdrages fra Eu Nyheder)
 - **Reserve:** Freebuff
-- **Kører:** søndag aften. Tidspunkt: TODO: Muse vælger (før kl. 19:40 hos Eu Nyheder)
+- **Kører:** søndag aften. Tidspunkt: søndag ca. kl. 19:35 (Muse, #374 kl. 12:27)
 
 ## Hvad den gør
 - Forbereder "Ugen i EU", som udgives mandag (`udkast-ugen-i-eu-uge-NN.md`).
@@ -12,5 +12,5 @@
 - Klargør LinkedIn-opslag om Ugen i EU til mandag (til Eu Nyheder).
 
 ## Regler
-- Overdragelse: Eu Nyheder bliver ved, indtil Muse har skrevet i et issue, at den har overtaget. Derefter stopper Eu Nyheder.
+- Overdragelse: Muse skrev i #374 kl. 12:27, at rutinen kører hos Muse søndag ca. kl. 19:35. Fra søndag 20.12.2026 kører den hos Muse, og Eu Nyheder stopper.
 - Ingen opdigtede tal. Ingen statistik (det er torsdagsgennemgangens opgave).

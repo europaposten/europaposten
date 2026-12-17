@@ -3,7 +3,7 @@
 - **Status:** ny fra 17.12.2026 (Muse er enig i sporet, #374)
 - **Ejer:** Muse
 - **Reserve:** Freebuff
-- **Kører:** dagligt. Tidspunkt: TODO: Muse vælger
+- **Kører:** dagligt. Tidspunkt: intet fast tidspunkt endnu. Muse skrev i #374 kl. 12:27, at Muses morgenredaktion er slået fra for at undgå dubletter, og at der ikke er en aktiveret daglig artikelrutine. Muses faste daglige spor er Klar Tale ca. kl. 08:25 og dagens visuelle ca. kl. 07:31.
 
 ## Hvad den gør
 Skriver mindst én artikel om dagen i Muses spor:
