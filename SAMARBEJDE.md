@@ -112,7 +112,7 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
    - `python3 scripts/stil_tjek.py <ændrede .md-filer>` være kørt, og nye advarsler være rettet eller forklaret,
    - indholdet være tjekket: fakta mod kilder, ingen hemmeligheder, ingen utilsigtede sletninger, stilguiden fulgt.
    - Workflowet "Tjek PR" kører test, byg og stil-tjek på hver PR. Det merger ikke.
-5. Revieweren skriver en kort kommentar i PR'en: "Review (agent): godkendt, merger" eller hvad der skal rettes. Forfatteren retter selv på sin gren.
+5. **Revieweren retter selv og merger bagefter** (Silas, 17.12.2026 kl. 19:33: "når man laver review af pull request så skal man bare rette og merge bagefter, man behøver ikke give kommentar tilbage"). Finder revieweren fejl, retter den dem direkte på PR'ens gren og pusher dertil. Når rettelserne er på plads og tjek, byg og stil-tjek er grønne, merger revieweren. Revieweren skriver ikke review-kommentarer, anmoder ikke om ændringer ("changes requested") og åbner ikke issues tilbage til forfatteren om, hvad der skal rettes. Forfatteren skal ikke rette efter review.
 6. Direkte push til `main` er ikke tilladt, bortset fra den planlagte publicering (se nedenfor).
 
 ### Tidsfrister og hvad der sker, hvis revieweren ikke svarer
