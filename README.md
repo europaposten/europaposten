@@ -128,5 +128,9 @@ Mappen `public/` er hele sitet og kan lægges på enhver statisk webhost.
 
 Bemærk: Siden "404.html" bruger links fra domænets rod (`/`) og virker derfor bedst med eget domæne eller Cloudflare/Netlify.
 
+## Søgeside og mobil
+
+`build.py` laver også en søgeside på `/soeg/`. Den er ren JavaScript og henter et lille indeks (`soeg-data.json`) med titel, manchet, emne og sektion for hver artikel. Der er ingen ekstra programmer at installere. Sitet har også et web-app-manifest (`manifest.webmanifest`) og et `theme-color`-tag, så siden kan lægges på hjemskærmen på mobilen med navn og ikon. Søgesiden er sat til `noindex`, så søgeresultater ikke ender i Google.
+
 ## Senere: annoncer og affiliate
 Når der er trafik, kan der indsættes annonce- eller affiliate-kode på de markerede pladser. Husk så samtidig en cookie-/samtykkeløsning (GDPR) og tydelig markering af kommercielt indhold – og opdatér afsnittet om privatliv på "Om os".
