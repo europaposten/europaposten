@@ -8,7 +8,7 @@ kicker: Long read
 author: Europaposten-redaktionen
 summary: "Ved det første direkte valg til Europa-Parlamentet i 1979 fik Folkebevægelsen mod EF fire af Danmarks 16 mandater. I 2024 var ingen liste, der gik til valg på dansk udmeldelse, på stemmesedlen. Europaposten har lagt de officielle valgresultater sammen. Det største nej kom i 1994, året efter at danskerne sagde ja til Maastricht med forbehold."
 featured: ja
-draft: nej
+draft: ja
 sources:
   - Folketingets EU-Oplysning: Resultater af de danske valg til Europa-Parlamentet 1979-2014 | https://euo.magenta.dk/spsv/off/alle/valgtilEP
   - Folketingets EU-Oplysning: Europaparlamentsvalg | https://www.eu.dk/da/danmark-i-eu/indflydelse-i-eu/europaparlamentsvalg
