@@ -1,10 +1,10 @@
 ---
 title: Klar Tale
-summary: Nyheder alle kan forstå. Vi skriver om kommunen, dine rettigheder og EU med korte sætninger og lette ord.
+summary: Nyheder skrevet i let dansk. Vi skriver om kommunen, dine rettigheder og EU med korte sætninger og lette ord.
 updated: 2026-12-17
 ---
 
-Nyheder alle kan forstå.
+Nyheder skrevet i let dansk.
 
 Vi skriver om kommunen.
 Vi skriver om dine rettigheder.
@@ -12,7 +12,7 @@ Vi skriver om EU.
 
 Vi skriver med korte sætninger.
 Vi bruger ord, som er lette at forstå.
-Du kan også lytte til nyhederne.
+Under hver nyhed står kilden.
 
 Klar Tale er lavet af Europaposten.
 Silas Grasø er ansvarlig redaktør.
