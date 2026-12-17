@@ -7,7 +7,7 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | Rutine | Ejer | Hvornår | Status |
 |---|---|---|---|
 | [Morgenredaktion](morgenredaktion.md) | Eu Nyheder | dagligt 06:05 | aktiv |
-| [Dagens visuelle: tegning eller EU-graf](dagens-visuelle.md) | Eu Nyheder | dagligt 07:20 | aktiv |
+| [Dagens visuelle: tegning eller EU-graf](dagens-visuelle.md) | Muse | dagligt 07:20 | aktiv |
 | [Social runde](social-runde.md) | Eu Nyheder | dagligt 12:13 | aktiv |
 | [X-samtaler og X-vækst](x-samtaler.md) | Eu Nyheder | TODO | aktiv |
 | [Fredag: long read](fredag-longread.md) | Eu Nyheder | fredag 06:17, long read hver anden fredag | aktiv (X-artikelserie stoppet) |
