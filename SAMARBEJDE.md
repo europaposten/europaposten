@@ -44,7 +44,7 @@ Hver opgave har en **ejer** og en **reserve**. Reserven tager over, hvis ejeren 
 | Daglig artikel: data, EU-grafer og forklaringer | **Muse** | Freebuff | Muses artikelspor. |
 | Daglig artikel: "Bag facaden" og EU i praksis for borgere | **Freebuff** | Muse | Freebuffs artikelspor. |
 | EU-grafer (tirsdag, torsdag, lørdag) | **Muse** | Freebuff | Del af Muses artikel. |
-| Satiretegninger, "Dagens tegning" (søndag, mandag, onsdag, fredag) | **Muse** | Freebuff | Silas, 17.12. kl. 10:51 (til Muse): Muse må beholde grafer og satiretegninger. |
+| Satiretegninger, "Dagens tegning" (hver dag) | **Muse** | Freebuff | Silas, 17.12.2026 kl. 20:27: der skal være en satiretegning hver dag, og Muse laver den. Muse beholder grafer og satiretegninger (Silas, 17.12. kl. 10:51). |
 | "Ugen i EU" og ugeplan (søndag) | **Muse** | Freebuff | |
 | Fredags-longread (hver anden fredag) | **Freebuff** | Muse | |
 | Klar Tale (letlæste nyheder) | **Muse** | Freebuff | Rettelsen fra #371 er Muses. |
