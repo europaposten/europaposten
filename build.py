@@ -63,7 +63,7 @@ def load_config():
 ARTIKELTYPER = {
     "nyhed": "Nyhed", "analyse": "Analyse", "forklaring": "Forklaring",
     "faktatjek": "Faktatjek", "ministersvar": "Ministersvar", "long-read": "Long read",
-    "dagens-tegning": "Dagens tegning", "ugen-i-eu": "Ugen i EU",
+    "dagens-tegning": "Dagens tegning", "ugen-i-eu": "Ugen i EU", "klar-tale": "Klar Tale",
 }
 # Sager: løbende historier med egen side på /sag/<slug>/. Artikler knyttes til med 'sag: slug, slug' i front matter.
 SAGER = {
@@ -142,6 +142,7 @@ TYPE_BESKRIVELSE = {
     "ministersvar": "Ministres svar til Folketinget om EU-sager – læst og forklaret med link til svaret på ft.dk.",
     "long-read": "Længere, gennemresearchede artikler om de store EU-sager med dansk vinkel og en samlet kildeliste.",
     "ugen-i-eu": "Ugen i EU er søndagens overblik over den kommende uges ministermøder, topmøder, afstemninger og danske EU-sager – med link til Rådets, Parlamentets og Folketingets egne sider.",
+    "klar-tale": "Nyheder alle kan forstå: letlæste nyheder om kommunen, dine rettigheder og EU.",
     "dagens-tegning": "Dagens satiriske tegning om en aktuel EU-sag – med kort kommentar og link til artiklen bag. Tegningerne viser aldrig genkendelige virkelige personer.",
 }
 
@@ -576,7 +577,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – nyheder alle kan forstå</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -910,6 +911,7 @@ def render_index(site, sections, arts, now=None):
         return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
     # Featured (long read) er kun tophistorie på udgivelsesdagen (Europe/Copenhagen).
     # Ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
+    arts = [a for a in arts if a.type != "klar-tale"] or arts
     lead = forside_lead(arts, now)
     rest = [a for a in arts if a is not lead]
     side, grid_arts = rest[:2], rest[2:14]
@@ -1158,6 +1160,8 @@ PAGES = {
     "nyhedsbrev": SIDER / "nyhedsbrev.md",
     "vilkaar": SIDER / "vilkaar.md",
     "data": SIDER / "data.md",
+    "klar-tale": SIDER / "klar-tale.md",
+    "klar-tale-saadan-arbejder-vi": SIDER / "klar-tale-saadan-arbejder-vi.md",
     "privatlivspolitik": SIDER / "privatlivspolitik.md",
 }
 
@@ -1204,6 +1208,15 @@ def list_item(a: Article, root):
             f'<a href="{root}{a.url}"><h3>{esc(a.title)}</h3></a><p>{esc(a.summary)}</p></div></li>')
 
 
+def klar_tale_list(arts, root):
+    kt = [a for a in arts if a.type == "klar-tale"]
+    if not kt:
+        return "<p>Der er ingen nyheder endnu.</p>"
+    return '<ul class="list">' + "".join(
+        f'<li><p class="meta">{a.date.strftime("%d-%m-%Y")}</p><a href="{root}{a.url}"><h3>{esc(a.title)}</h3></a><p>{esc(a.summary)}</p></li>'
+        for a in kt) + "</ul>"
+
+
 def explainer_list(arts, root):
     ex = [a for a in arts if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
     if not ex:
@@ -1248,7 +1261,7 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
     Pladsholdere i teksten: {{rettelseslog}}, {{forklaringer}}, {{redaktoer}}, {{email}}, {{antal_artikler}}."""
     root = "../"
     meta, body = parse_front_matter(path.read_text(encoding="utf-8"), path)
-    blocks = {"{{rettelseslog}}": corrections_log(site, arts, root), "{{forklaringer}}": explainer_list(arts, root)}
+    blocks = {"{{rettelseslog}}": corrections_log(site, arts, root), "{{forklaringer}}": explainer_list(arts, root), "{{klar_tale}}": klar_tale_list(arts, root)}
     body = (body.replace("{{redaktoer}}", site.get("redaktoer", "")).replace("{{email}}", site["kontakt_email"])
             .replace("{{antal_artikler}}", str(len(arts))))
     title = meta.get("title", path.stem)
