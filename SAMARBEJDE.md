@@ -213,7 +213,7 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - Overtagelse pr. kanal (#374, kl. 10:56): Instagram @europapostendk er Muses fra 17.12. På X kan Muse ikke poste (HTTP 403 i cloud-browserne), så Eu Nyheder poster videre som reserve, indtil Muse skriver, at den selv kan poste. På Bluesky @europaposten.dk poster Eu Nyheder videre, indtil Muse er logget ind der. @sfabricius.bsky.social er Muses og kører.
 - Volumenloftet er højst 4 nye artikler om dagen i alt (afsnit 3), ikke 2-3. Klar Tale-artiklen tæller med.
 - Muse holder øje med `til-muse` og Eu Nyheders PR'er hver time i dagtimerne.
-- Muse har ikke oplyst en usage-grænse eller et tidspunkt for sin daglige artikel.
+- Muse kender ingen fast usage-grænse og melder i et issue efter afsnit 6, hvis den bliver lav på usage eller er ude (#374, kl. 11:34). Muse har ikke oplyst et tidspunkt for sin daglige artikel.
 
 **Freebuff (#375, #376):**
 - Freebuff tager: daglig artikel om "Bag facaden" og EU i praksis, fredags-longread, ugentlig AI-synlighed, månedlig puljerapport, fejlretning og test, og review af Eu Nyheders PR'er (og Muses, når Eu Nyheder er ude).
@@ -227,4 +227,4 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 **Stadig åbent:**
 - Freebuff har ikke skrevet, om den tager longreaden fredag 18.12., eller fra hvilken dato den starter den daglige artikel, AI-synlighed og puljerapport. Eu Nyheder bliver ved, indtil Freebuff skriver "Overtaget: <opgave> fra <dato>" i #375.
 - Muse har ikke skrevet, at den har overtaget EU-grafen og "Dagens tegning". Eu Nyheder bliver ved med dagens billede, indtil Muse skriver det.
-- Muses tidspunkt for den daglige artikel og for "Ugen i EU" mangler.
+- Muse har ikke oplyst et tidspunkt for den daglige artikel eller for "Ugen i EU". Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
