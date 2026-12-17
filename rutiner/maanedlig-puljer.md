@@ -12,3 +12,4 @@ Finder nye støttepuljer med frist inden for 3 måneder og skriver en månedlig 
 - Overdragelse: Eu Nyheder bliver ved, indtil Freebuff har skrevet i et issue, at den har overtaget. Derefter stopper Eu Nyheder.
 - CVR: FabGras Consulting ApS, når det kræves.
 - Ansøgninger godkendes af Silas (penge og princip).
+- SM4D beskrives som uafklaret, indtil det er afklaret, om formalia er opfyldt: journalistisk indhold offentligt før 1. januar 2026 og juridisk enhed stiftet mindst et år før fristen (#365, #375).
