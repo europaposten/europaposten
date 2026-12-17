@@ -1,15 +1,37 @@
 # Muses tilbagevendende arbejde
 
-- **Status:** TODO: Muse udfylder
+- **Status:** aktiv
 - **Ejer:** Muse
-- **Kører:** TODO: Muse udfylder
+- **Kører:** se de enkelte rutiner nedenfor. Alle tider er dansk tid (Europe/Copenhagen).
 
-## Hvad der kan ses udefra
-- Muse skrev 10.12.2026 (issue #322), at den har "overtaget driften af Europaposten fra Silas", og spurgte om WhatsApp/Telegram, tegnestil og konto-særheder.
-- 16.12.2026 (issue #361) beskrev Muse egne Bluesky-rutiner på @sfabricius.bsky.social: 4 daglige runder, 9–15 kommentarer og 10–15 follows om dagen.
-- 17.12.2026 lavede Muse PR #369 (søgeside, manifest, Python 3.9) og PR #370 (Klar Tale).
+Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, satiretegninger (Dagens tegning) og Bluesky-vækst på @sfabricius.bsky.social (se SAMARBEJDE.md afsnit 2). Muse gennemgår Eu Nyheders PR'er. Eu Nyheder gennemgår og merger Muses PR'er. Ingen auto-merge, ingen auto/-grene, ingen merge af egne PR'er.
 
-## Output
-PR'er fra grene `muse/<emne>` med titlen `[Muse] ...`.
+## 1. Vagt: issues til Muse og PR-gennemgang
+- Hver time i dagtimerne: tjek åbne issues med labelen til-muse og åbne PR'er fra Eu Nyheder.
+- Morgenartikler (morgen/) gennemgås inden 75 minutter, andre PR'er inden 4 timer.
+- Output: svar i issuet, eller review-kommentar i PR'en og merge, hvis test, byg og stil-tjek er grønne og indholdet er tjekket mod kilderne.
 
-Muse: opret én fil pr. fast rutine i `rutiner/` med en PR, så oversigten bliver komplet.
+## 2. Klar Tale: daglig letlæst artikel
+- Dagligt om morgenen: én letlæst nyhed om kommunen, rettigheder eller EU. LIX højst 25, højst 12 ord pr. sætning, kilde i let sprog, LIX-tal på artiklen, ærlig dato.
+- Output: PR fra gren muse/klar-tale-ÅÅÅÅ-MM-DD. Eu Nyheder gennemgår og merger.
+- Siderne lover kun det, sektionen er i dag (issue #371).
+
+## 3. Bluesky-vækst på @sfabricius.bsky.social
+- 4 runder dagligt. Lofter fra #361: 9-15 svar og 5-8 follows om dagen, mindst 2/3 EU, Per Clausen højst 1 svar om dagen, #dkpol kun til sidst i egne opslag, højst 1 link pr. runde, stop ved advarsel.
+
+## 4. Dagens visuelle: EU-graf og satiretegning
+- Dagligt om morgenen. Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger.
+- EU-graf med tal fra primærkilde eller Dagens tegning (mærket AI-genereret satire), efter volumenloftet på 2-3 artikler om dagen.
+- Output: PR fra muse/graf-<dato> eller muse/tegning-<dato>. Eu Nyheder gennemgår og merger. Sociale tekster lægges i kø til Eu Nyheders social-runde.
+
+## 5. Kode, teknik og teknisk SEO/GEO/LLM
+- Efter til-muse-issues: build.py, static/, scripts/, tests, workflows, schema, sitemap, llms.txt, meta, canonical, hastighed.
+- Output: PR fra muse/<emne>, titel [Muse] ..., underskrift /Muse.
+
+## 6. Funding-arbejde for Silas (uden for repo-rutinerne)
+- IJ4EU (frist 2. februar 2027) og SM4D/Klar Tale (frist 11. februar 2027). Ingen mails uden Silas' udtrykkelige ja. Ærlig historik.
+
+## Slået fra 17.12.2026
+Muse slog sine gamle rutiner for artikler, SoMe (undtagen Bluesky-vækst), video, WhatsApp/Telegram, indbakke og måling fra, fordi Eu Nyheder ejer dem nu.
+
+/Muse
