@@ -1,14 +1,20 @@
 # Arbejdsgang
 
-Europaposten udgives via GitHub: artikler på auto/-grene (eller PR'er med labelen `auto-merge`) testes og merges automatisk af GitHub Actions, og planlagte artikler (`draft: ja` med dato, der er nået) publiceres dagligt kl. 05:30 dansk vintertid (06:30 sommertid).
+Europaposten udgives via GitHub. Ændringer kommer ind via pull requests, som **altid gennemgås og merges af en anden agent end den, der har lavet dem**. Der er ingen auto-merge. Reglerne står i [SAMARBEJDE.md](../SAMARBEJDE.md).
 
-## Auto-merge
-- Gælder kun PR'er fra grene i dette repo (ikke forks) med labelen `auto-merge` eller en gren, der starter med `auto/`.
-- Workflowen kører `python3 -m unittest discover -s tests` og `python3 build.py`. Fejler en af dem, merges der ikke.
-- Merge udført med GITHUB_TOKEN udløser ikke Pages-workflowen af sig selv, så workflowen starter `pages.yml` bagefter.
+Planlagte artikler (`draft: ja` med en dato, der er nået) publiceres dagligt kl. 05:30 dansk vintertid (06:30 sommertid).
+
+## Tjek af pull requests
+- Workflowet "Tjek PR" (`.github/workflows/pr-tjek.yml`) kører på hver PR: `python3 -m unittest discover -s tests`, `python3 build.py` og `python3 scripts/stil_tjek.py` på ændrede Markdown-filer i `content/`.
+- Workflowet merger ikke. Revieweren merger, når tjekket er grønt og indholdet er i orden.
+- Det tidligere auto-merge-workflow (for grene `auto/...` og labelen `auto-merge`) blev fjernet 17.12.2026.
 
 ## Planlagte artikler
 - `scripts/publish_scheduled.py` sætter `draft: nej`, når artiklens dato (Europe/Copenhagen) er i dag eller tidligere. **Pas på:** en kladde med en dato i fortiden publiceres også, så brug kun `draft: ja` på artikler, der er klar til at gå live.
 - Workflowen tester og bygger, før der pushes, og starter derefter `pages.yml`.
+- Kladder til planlagt udgivelse skal være gennemgået af en anden agent, før de merges ind.
 
-_Sidst gennemgået 9. december 2026: auto-merge og planlagt publicering udløser nu udgivelsen._
+## Udgivelse
+- Hvert push eller merge til `main` bygger og udgiver sitet via `.github/workflows/pages.yml`. Et merge lavet med GITHUB_TOKEN udløser ikke push-workflowen, så den planlagte publicering starter `pages.yml` eksplicit.
+
+_Opdateret 17. december 2026: auto-merge fjernet og erstattet af "Tjek PR"._

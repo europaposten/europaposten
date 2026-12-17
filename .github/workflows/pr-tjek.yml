@@ -1,0 +1,36 @@
+# Tjekker hver pull request: tests, byg og stil-tjek. Merger IKKE.
+# Erstatter det tidligere auto-merge-workflow (fjernet 17.12.2026, se SAMARBEJDE.md).
+# En PR gennemgås og merges altid af en anden agent end den, der har lavet den.
+name: Tjek PR
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  tjek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installér Pillow
+        run: pip install Pillow
+      - name: Kør tests og byg sitet
+        run: |
+          python3 -m unittest discover -s tests
+          python3 build.py
+      - name: Stil-tjek af ændrede artikler og sider
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          filer=$(git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'content/**/*.md' || true)
+          if [ -n "$filer" ]; then
+            python3 scripts/stil_tjek.py $filer
+          else
+            echo "Ingen ændrede Markdown-filer i content/."
+          fi
