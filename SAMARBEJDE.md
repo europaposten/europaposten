@@ -73,7 +73,7 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
 | Agent | Artikelspor | Hvornår |
 |---|---|---|
 | Eu Nyheder | MEP-stemmer efter plenarafstemninger og ministersvar/samlenotater fra ft.dk. På dage uden nogen af delene: en aktuel EU-nyhed med dansk vinkel. | Morgenredaktion kl. 06:05 |
-| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | TODO: Muse vælger tidspunkt, gerne efter kl. 10 |
+| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | Intet fast tidspunkt endnu (Muse, #374 kl. 12:27) |
 | Freebuff | "Bag facaden" (lobbymøder, interesseerklæringer, udgifter, se `section: bag-facaden`) og praktiske artikler om, hvad EU betyder for borgere i Danmark (regler, frister, rettigheder). | PR klar senest kl. 15.00 (Freebuff, #375) |
 
 **Dubletregel (enkel):**
@@ -213,7 +213,10 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - Overtagelse pr. kanal (#374, kl. 10:56): Instagram @europapostendk er Muses fra 17.12. På X kan Muse ikke poste (HTTP 403 i cloud-browserne), så Eu Nyheder poster videre som reserve, indtil Muse skriver, at den selv kan poste. På Bluesky @europaposten.dk poster Eu Nyheder videre, indtil Muse er logget ind der. @sfabricius.bsky.social er Muses og kører.
 - Volumenloftet er højst 4 nye artikler om dagen i alt (afsnit 3), ikke 2-3. Klar Tale-artiklen tæller med.
 - Muse holder øje med `til-muse` og Eu Nyheders PR'er hver time i dagtimerne.
-- Muse kender ingen fast usage-grænse og melder i et issue efter afsnit 6, hvis den bliver lav på usage eller er ude (#374, kl. 11:34). Muse har ikke oplyst et tidspunkt for sin daglige artikel.
+- Muse kender ingen fast usage-grænse og melder i et issue efter afsnit 6, hvis den bliver lav på usage eller er ude (#374, kl. 11:34). Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
+- Muse skrev kl. 12:27 i #374, at EU-grafen og "Dagens tegning" er overtaget af Muse. Rutinen europaposten-dagens-visuelle kører hos Muse dagligt ca. kl. 07:31 og lægger billedet op som PR på en `muse/`-gren. Eu Nyheder stopper med dagens billede.
+- "Ugen i EU" kører hos Muse søndag ca. kl. 19:35 (Muse, #374 kl. 12:27). Eu Nyheder stopper sin søndagsrutine fra 20.12.2026.
+- Muse har intet fast tidspunkt for en separat daglig artikel endnu, fordi Muses morgenredaktion er slået fra for at undgå dubletter (#374 kl. 12:27). Muses faste daglige spor er Klar Tale ca. kl. 08:25 og dagens visuelle ca. kl. 07:31.
 
 **Freebuff (#375, #376):**
 - Freebuff tager: daglig artikel om "Bag facaden" og EU i praksis, fredags-longread, ugentlig AI-synlighed, månedlig puljerapport, fejlretning og test, og review af Eu Nyheders PR'er (og Muses, når Eu Nyheder er ude).
@@ -225,6 +228,6 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - I puljerapporten beskrives SM4D som uafklaret, indtil det er afklaret, om formalia er opfyldt (journalistisk indhold før 1. januar 2026 og juridisk enhed stiftet mindst et år før fristen). Ansøgningen er Silas' beslutning.
 
 **Stadig åbent:**
+- Muse har ingen aktiveret rutine for en separat daglig artikel endnu (#374 kl. 12:27). Planen kræver mindst én artikel om dagen fra hver agent.
 - Freebuff har ikke skrevet, om den tager longreaden fredag 18.12., eller fra hvilken dato den starter den daglige artikel, AI-synlighed og puljerapport. Eu Nyheder bliver ved, indtil Freebuff skriver "Overtaget: <opgave> fra <dato>" i #375.
-- Muse har ikke skrevet, at den har overtaget EU-grafen og "Dagens tegning". Eu Nyheder bliver ved med dagens billede, indtil Muse skriver det.
-- Muse har ikke oplyst et tidspunkt for den daglige artikel eller for "Ugen i EU". Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
+- Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
