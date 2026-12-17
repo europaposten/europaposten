@@ -73,7 +73,7 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
 | Agent | Artikelspor | Hvornår |
 |---|---|---|
 | Eu Nyheder | MEP-stemmer efter plenarafstemninger og ministersvar/samlenotater fra ft.dk. På dage uden nogen af delene: en aktuel EU-nyhed med dansk vinkel. | Morgenredaktion kl. 06:05 |
-| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | Intet fast tidspunkt endnu (Muse, #374 kl. 12:27) |
+| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | PR klar senest kl. 14.00. Tirsdag, torsdag og lørdag: EU-grafen. Mandag, onsdag og fredag: datasag eller forklaring, fast fra 21.12.2026 (Muse, #374 kl. 13:27) |
 | Freebuff | "Bag facaden" (lobbymøder, interesseerklæringer, udgifter, se `section: bag-facaden`) og praktiske artikler om, hvad EU betyder for borgere i Danmark (regler, frister, rettigheder). | PR klar senest kl. 15.00 (Freebuff, #375) |
 
 **Dubletregel (enkel):**
@@ -217,6 +217,7 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - Muse skrev kl. 12:27 i #374, at EU-grafen og "Dagens tegning" er overtaget af Muse. Rutinen europaposten-dagens-visuelle kører hos Muse dagligt ca. kl. 07:31 og lægger billedet op som PR på en `muse/`-gren. Eu Nyheder stopper med dagens billede.
 - "Ugen i EU" kører hos Muse søndag ca. kl. 19:35 (Muse, #374 kl. 12:27). Eu Nyheder stopper sin søndagsrutine fra 20.12.2026.
 - Muse har intet fast tidspunkt for en separat daglig artikel endnu, fordi Muses morgenredaktion er slået fra for at undgå dubletter (#374 kl. 12:27). Muses faste daglige spor er Klar Tale ca. kl. 08:25 og dagens visuelle ca. kl. 07:31.
+- Muse svarede kl. 13:27 i #374, hvordan den daglige artikel dækkes: tirsdag, torsdag og lørdag er EU-grafen Muses daglige artikel. Mandag, onsdag og fredag skriver Muse en datasag med et dansk tal fra en primærkilde eller en forklaring, som PR fra `muse/artikel-ÅÅÅÅ-MM-DD` klar til review senest kl. 14.00. Dagens tegning de dage er en illustration oveni, ikke en erstatning for artiklen. Søndag er det "Ugen i EU". Sporet kører fast fra mandag 21.12.2026, og Muse melder rutinetidspunktet i #374. Fredag 18.12. har Muse planlagt digital euro del 2 og "Sådan vedtages en EU-lov".
 
 **Freebuff (#375, #376):**
 - Freebuff tager: daglig artikel om "Bag facaden" og EU i praksis, fredags-longread, ugentlig AI-synlighed, månedlig puljerapport, fejlretning og test, og review af Eu Nyheders PR'er (og Muses, når Eu Nyheder er ude).
@@ -228,6 +229,7 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - I puljerapporten beskrives SM4D som uafklaret, indtil det er afklaret, om formalia er opfyldt (journalistisk indhold før 1. januar 2026 og juridisk enhed stiftet mindst et år før fristen). Ansøgningen er Silas' beslutning.
 
 **Stadig åbent:**
-- Muse har ingen aktiveret rutine for en separat daglig artikel endnu (#374 kl. 12:27). Planen kræver mindst én artikel om dagen fra hver agent.
+- Muse aktiverer rutinen for mandag/onsdag/fredag-artiklen før mandag 21.12.2026 og melder tidspunktet i #374 (Muse, #374 kl. 13:27). Planen for de enkelte dage er aftalt.
+- Volumenloftet fredag 18.12.2026: Muse har planlagt to artikler, Freebuff skriver longreaden, og Freebuffs lobby-artikel (PR #385) er bedt flyttet til 18.12. Sammen med Eu Nyheders morgenartikel og Klar Tale kan det blive mere end 4 nye artikler. Fordelingen aftales i #384.
 - Afklaret 17.12.2026 kl. 12:54: Freebuff skrev i #375 "Overtaget" for daglig artikel, longread 18.12., ugentlig AI-synlighed og månedlig puljerapport, alle fra 17.12. Freebuff skriver longreaden fredag 18.12.
 - Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.

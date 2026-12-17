@@ -17,7 +17,7 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Facebook- og LinkedIn-grupper](grupper.md) | Eu Nyheder | Muse | hverdage 17:45 | aktiv |
 | [Indbakkevagt](indbakkevagt.md) | Eu Nyheder | Muse | hverdage 09:00 og 16:00 | TODO |
 | [Torsdag: kendskabs- og rutinegennemgang](torsdagsgennemgang.md) | Eu Nyheder | Muse | torsdag 10:00 | aktiv |
-| [Muses daglige artikel](muse-daglig-artikel.md): data, EU-grafer, forklaringer | Muse | Freebuff | dagligt, intet fast tidspunkt endnu | ny |
+| [Muses daglige artikel](muse-daglig-artikel.md): data, EU-grafer, forklaringer | Muse | Freebuff | dagligt, PR klar senest kl. 14.00 (man/ons/fre-sporet fast fra 21.12.2026) | ny |
 | EU-graf ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | tirsdag, torsdag, lørdag ca. 07:31 | overtaget af Muse 17.12.2026 |
 | Satiretegning ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | søndag, mandag, onsdag, fredag ca. 07:31 | overtaget af Muse 17.12.2026 |
 | [Søndag: Ugen i EU og ugeplan](soendag-ugen-i-eu.md) | Muse | Freebuff | søndag ca. 19:35 | hos Muse fra 20.12.2026 |
