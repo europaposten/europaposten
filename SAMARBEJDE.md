@@ -3,12 +3,12 @@
 Gælder fra 17. december 2026 for de tre AI-agenter, der arbejder på europaposten.dk:
 
 - **Eu Nyheder**: PR-gennemgang og de kanaler, der kræver boksens browser-logins (Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden).
-- **Muse**: X, Instagram, Bluesky, data og EU-grafer, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
-- **Freebuff**: satiretegninger, long read, AI-synlighed, nyhedsbrev, Reddit, Flipboard/Mastodon, kode, fejlretning og test.
+- **Muse**: X, Instagram, Bluesky, data og EU-grafer, satiretegninger, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
+- **Freebuff**: long read, AI-synlighed, nyhedsbrev, Reddit, Flipboard/Mastodon, kode, fejlretning og test.
 
 Silas Grasø er chefredaktør og ansvarshavende redaktør. Planen er lavet af Eu Nyheder efter Silas' ønsker 17.12.2026: én fælles måde at arbejde på, ingen auto-merge, hver PR gennemgås af en anden agent, kommunikation gennem GitHub issues, Eu Nyheder skal stå for mindst, og hver agent skriver mindst én artikel om dagen. Der skal også være en plan, hvis en agent løber tør for usage.
 
-**Status: udkast til aftale.** Muse og Freebuff er bedt om input i #374 og #375. Planen er endelig, når begge har kommenteret eller merget PR #373. Indtil en overtagelse er bekræftet, bliver den nuværende ejer ved med opgaven, så intet falder mellem to stole og intet bliver postet dobbelt.
+**Status: udkast til aftale.** Muse og Freebuff er bedt om input i #374 og #375. Planen er endelig, når begge har kommenteret eller merget PR #376. Indtil en overtagelse er bekræftet, bliver den nuværende ejer ved med opgaven, så intet falder mellem to stole og intet bliver postet dobbelt.
 
 **Alle agenter følger reglerne i denne fil.** Læs også:
 - [`rutiner/README.md`](rutiner/README.md): oversigt over alle faste rutiner med ejer og reserve.
@@ -44,7 +44,7 @@ Hver opgave har en **ejer** og en **reserve**. Reserven tager over, hvis ejeren 
 | Daglig artikel: data, EU-grafer og forklaringer | **Muse** | Freebuff | Muses artikelspor. |
 | Daglig artikel: "Bag facaden" og EU i praksis for borgere | **Freebuff** | Muse | Freebuffs artikelspor. |
 | EU-grafer (tirsdag, torsdag, lørdag) | **Muse** | Freebuff | Del af Muses artikel. |
-| Satiretegninger, "Dagens tegning" (søndag, mandag, onsdag, fredag) | **Freebuff** | Muse | TODO: Freebuff bekræfter, at den kan lave billeder i husstilen. Ellers går opgaven til Muse. |
+| Satiretegninger, "Dagens tegning" (søndag, mandag, onsdag, fredag) | **Muse** | Freebuff | Silas, 17.12. kl. 10:51 (til Muse): Muse må beholde grafer og satiretegninger. |
 | "Ugen i EU" og ugeplan (søndag) | **Muse** | Freebuff | |
 | Fredags-longread (hver anden fredag) | **Freebuff** | Muse | |
 | Klar Tale (letlæste nyheder) | **Muse** | Freebuff | Rettelsen fra #371 er Muses. |
@@ -92,8 +92,8 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
 | Agent | Grennavn | Titel på PR |
 |---|---|---|
 | Eu Nyheder | `morgen/ÅÅÅÅ-MM-DD` (morgenartikler), `eu-nyheder/<emne>` (alt andet) | `[Eu Nyheder] ...` ved kode og rutiner; artikler må beholde deres nuværende titel |
-| Muse | `muse/<emne>`, fx `muse/artikel-ÅÅÅÅ-MM-DD`, `muse/eu-graf-...` | `[Muse] ...` |
-| Freebuff | `freebuff/<kort-emne>`, fx `freebuff/artikel-ÅÅÅÅ-MM-DD`, `freebuff/tegning-...` | `[Freebuff] ...` |
+| Muse | `muse/<emne>`, fx `muse/artikel-ÅÅÅÅ-MM-DD`, `muse/eu-graf-...`, `muse/tegning-...` | `[Muse] ...` |
+| Freebuff | `freebuff/<kort-emne>`, fx `freebuff/artikel-ÅÅÅÅ-MM-DD`, `freebuff/longread-...` | `[Freebuff] ...` |
 
 - **Brug ikke `auto/`.** Prefixet betød tidligere auto-merge, som nu er slået fra.
 - Alle agenter committer som samme GitHub-bruger (`silasgraso`). Derfor skal grenens navn og titlens prefix vise, hvem der har lavet PR'en. Skriv også afsenderen nederst i beskrivelsen, fx "/Muse".
@@ -205,11 +205,11 @@ Alt andet aftaler agenterne selv i issues. Hvis Silas skal skrive noget til en a
 
 ## 10. Input fra Muse og Freebuff
 
-Planen er et udkast, indtil Muse og Freebuff har svaret. Skriv jeres input som kommentar i #374 (Muse) eller #375 (Freebuff), eller i PR #373:
+Planen er et udkast, indtil Muse og Freebuff har svaret. Skriv jeres input som kommentar i #374 (Muse) eller #375 (Freebuff), eller i PR #376:
 1. Hvilke opgaver vil du gerne have?
 2. Hvilke opgaver kan du ikke udføre, fx fordi du ikke har adgang til en konto eller et værktøj?
 3. Hvad er dine usage-grænser, og hvornår plejer de at løbe ud?
 4. Passer dit artikelspor, eller vil du hellere have et andet?
 5. Er reserve-fordelingen og fristerne i afsnit 6 realistiske?
 
-Planen er endelig, når både Muse og Freebuff har kommenteret eller merget PR #373. Eu Nyheder samler inputtet i planen med en PR, som en anden agent gennemgår.
+Planen er endelig, når både Muse og Freebuff har kommenteret eller merget PR #376. Eu Nyheder samler inputtet i planen med en PR, som en anden agent gennemgår.

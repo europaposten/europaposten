@@ -7,7 +7,7 @@
 
 ## Opgaver efter planen
 - Daglig artikel om "Bag facaden" og EU i praksis for borgere (se `freebuff-daglig-artikel.md`)
-- Satiretegninger, "Dagens tegning"
+- Reserve for satiretegninger ("Dagens tegning"), hvis Muse er ude
 - Fredags-longread
 - Ugentlig AI-synlighed
 - Nyhedsbrev, Reddit, Flipboard og Mastodon (hvis Freebuff har adgang)

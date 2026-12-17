@@ -9,6 +9,7 @@
 - X (@Europapostendk og X-vækst på @SilasGraso), Instagram og Bluesky, når overtagelsen er bekræftet
 - Daglig artikel om data, EU-grafer og forklaringer (se `muse-daglig-artikel.md`)
 - EU-graf tirsdag, torsdag og lørdag
+- Satiretegning, "Dagens tegning", søndag, mandag, onsdag og fredag
 - "Ugen i EU" og ugeplan om søndagen
 - Google Nyheder og Discover
 - Klar Tale (se `klar-tale.md`)

@@ -19,7 +19,7 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Torsdag: kendskabs- og rutinegennemgang](torsdagsgennemgang.md) | Eu Nyheder | Muse | torsdag 10:00 | aktiv |
 | [Muses daglige artikel](muse-daglig-artikel.md): data, EU-grafer, forklaringer | Muse | Freebuff | dagligt, TODO: Muse | ny |
 | EU-graf ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | tirsdag, torsdag, lørdag | overdrages fra Eu Nyheder |
-| Satiretegning ([Dagens visuelle](dagens-visuelle.md)) | Freebuff | Muse | søndag, mandag, onsdag, fredag | overdrages fra Eu Nyheder |
+| Satiretegning ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | søndag, mandag, onsdag, fredag | overdrages fra Eu Nyheder |
 | [Søndag: Ugen i EU og ugeplan](soendag-ugen-i-eu.md) | Muse | Freebuff | søndag aften | overdrages fra Eu Nyheder |
 | [Google Nyheder og Discover](google-nyheder.md) | Muse | Freebuff | mandage | overdrages fra Eu Nyheder |
 | [Klar Tale](klar-tale.md) | Muse | Freebuff | TODO: Muse | #371 mangler |
