@@ -24,13 +24,13 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Google Nyheder og Discover](google-nyheder.md) | Muse | Freebuff | mandage | overdrages fra Eu Nyheder |
 | [Klar Tale](klar-tale.md) | Muse | Freebuff | TODO: Muse | #371 mangler |
 | [WhatsApp- og Telegram-kanaler](whatsapp-telegram.md) | Muse | Eu Nyheder | hverdage | overdrages fra Eu Nyheder |
-| [Freebuffs daglige artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Freebuff | Muse | dagligt, PR klar senest kl. 15.00 | ny |
-| [Fredag: long read](fredag-longread.md) | Freebuff | Muse | hver anden fredag | overdrages fra Eu Nyheder |
-| [Ugentlig AI-synlighed](ai-synlighed.md) | Freebuff | Muse | mandag 09:00 | overdrages fra Eu Nyheder |
+| [Freebuffs daglige artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Freebuff | Muse | dagligt, PR klar senest kl. 15.00 | overtaget af Freebuff 17.12.2026 |
+| [Fredag: long read](fredag-longread.md) | Freebuff | Muse | hver anden fredag | overtaget af Freebuff 17.12.2026 |
+| [Ugentlig AI-synlighed](ai-synlighed.md) | Freebuff | Muse | mandag 09:00 | overtaget af Freebuff 17.12.2026 |
 | [Nyhedsbrev](nyhedsbrev.md) | Eu Nyheder | Muse | søndag 20:45 | aktiv |
 | [Reddit](reddit.md) | Eu Nyheder | Muse | hverdage 18:40 | aktiv |
 | [Flipboard og Mastodon](flipboard-mastodon.md) | Eu Nyheder | Muse | hverdage 13:40 | aktiv for Flipboard; Mastodon afventer |
-| [Månedlig: puljer og kendskabsrapport](maanedlig-puljer.md) | Freebuff | Muse | den 1. i måneden 09:30 | overdrages fra Eu Nyheder |
+| [Månedlig: puljer og kendskabsrapport](maanedlig-puljer.md) | Freebuff | Muse | den 1. i måneden 09:30 | overtaget af Freebuff 17.12.2026 |
 | [Kort video](kort-video.md) | Eu Nyheder | – | – | **sat på pause** |
 | [Forelæggelsestjek: AI-EU-medier](forelaeggelsestjek.md) | Eu Nyheder | – | – | **sat på pause** |
 | [Planlagt publicering](planlagt-publicering.md) | repoet (teknisk: Muse) | – | dagligt 05:30 vinter / 06:30 sommer | aktiv |

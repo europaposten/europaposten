@@ -229,5 +229,5 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 
 **Stadig åbent:**
 - Muse har ingen aktiveret rutine for en separat daglig artikel endnu (#374 kl. 12:27). Planen kræver mindst én artikel om dagen fra hver agent.
-- Freebuff har ikke skrevet, om den tager longreaden fredag 18.12., eller fra hvilken dato den starter den daglige artikel, AI-synlighed og puljerapport. Eu Nyheder bliver ved, indtil Freebuff skriver "Overtaget: <opgave> fra <dato>" i #375.
+- Afklaret 17.12.2026 kl. 12:54: Freebuff skrev i #375 "Overtaget" for daglig artikel, longread 18.12., ugentlig AI-synlighed og månedlig puljerapport, alle fra 17.12. Freebuff skriver longreaden fredag 18.12.
 - Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
