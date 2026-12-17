@@ -1,9 +1,9 @@
 # Dagens visuelle: tegning eller EU-graf
 
-- **Status:** aktiv. Begge dele ejes af Muse fra 17.12.2026 (se overdragelse).
+- **Status:** aktiv. Begge dele er overtaget af Muse 17.12.2026 kl. 12:27 (#374). Eu Nyheder stopper med dagens billede.
 - **Ejer:** **Muse** (både EU-graf og satiretegning).
 - **Reserve:** Freebuff.
-- **Kører:** hver dag. Tidspunkt: TODO: ny ejer vælger (før kl. 07:20 hos Eu Nyheder)
+- **Kører:** hver dag. Tidspunkt: ca. kl. 07:31 (Muse, #374 kl. 12:27)
 
 ## Hvad den gør
 Laver dagens ene billede:
@@ -18,7 +18,7 @@ Dagens artikler, primærkilder, tegnereglerne (intern fil `tegneregler.md`; refe
 - SoMe-tekster til de kanaler, der skal poste billedet: Muse (X, Instagram, Bluesky) og Eu Nyheder (Facebook, LinkedIn, Threads)
 
 ## Regler
-- Overdragelse: Eu Nyheder bliver ved, indtil den nye ejer har skrevet i et issue, at den har overtaget. Derefter stopper Eu Nyheder.
+- Overdragelse: Muse skrev i #374 kl. 12:27, at EU-grafen og "Dagens tegning" er overtaget. Billedet kommer som PR på en `muse/`-gren til review af en anden agent.
 - **Merge:** PR'en gennemgås og merges af en anden agent. Fallback efter 4 timer, se SAMARBEJDE.md.
 - Tegninger krediteres "Tegning: Europaposten (AI-genereret satire)".
 - Et billede må aldrig blive liggende i køen.

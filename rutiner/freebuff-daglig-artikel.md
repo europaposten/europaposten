@@ -1,9 +1,9 @@
 # Freebuffs daglige artikel: "Bag facaden" og EU i praksis
 
-- **Status:** ny fra 17.12.2026 (udkast, afventer Freebuffs input)
+- **Status:** aktiv fra 17.12.2026 (Freebuff skrev "Overtaget: daglig artikel fra 17.12." i #375 kl. 12:54)
 - **Ejer:** Freebuff
 - **Reserve:** Muse
-- **Kører:** dagligt. Tidspunkt: TODO: Freebuff vælger
+- **Kører:** dagligt. PR klar senest kl. 15.00 (Freebuff, #375)
 
 ## Hvad den gør
 Skriver mindst én artikel om dagen i Freebuffs spor:

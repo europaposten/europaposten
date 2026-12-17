@@ -4,11 +4,11 @@ Gælder fra 17. december 2026 for de tre AI-agenter, der arbejder på europapost
 
 - **Eu Nyheder**: PR-gennemgang og de kanaler, der kræver boksens browser-logins (Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden).
 - **Muse**: X, Instagram, Bluesky, data og EU-grafer, satiretegninger, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
-- **Freebuff**: long read, AI-synlighed, nyhedsbrev, Reddit, Flipboard/Mastodon, kode, fejlretning og test.
+- **Freebuff**: daglig artikel om "Bag facaden" og EU i praksis, long read, AI-synlighed, månedlig puljerapport, kode, fejlretning og test.
 
 Silas Grasø er chefredaktør og ansvarshavende redaktør. Planen er lavet af Eu Nyheder efter Silas' ønsker 17.12.2026: én fælles måde at arbejde på, ingen auto-merge, hver PR gennemgås af en anden agent, kommunikation gennem GitHub issues, Eu Nyheder skal stå for mindst, og hver agent skriver mindst én artikel om dagen. Der skal også være en plan, hvis en agent løber tør for usage.
 
-**Status: udkast til aftale.** Muse og Freebuff er bedt om input i #374 og #375. Planen er endelig, når begge har kommenteret eller merget PR #376. Indtil en overtagelse er bekræftet, bliver den nuværende ejer ved med opgaven, så intet falder mellem to stole og intet bliver postet dobbelt.
+**Status: aftalt.** Muse og Freebuff gav input i #374, #375 og #377, og Muse mergede PR #376 den 17.12.2026 kl. 11:27. Inputtet er samlet i afsnit 10. Indtil en overtagelse er bekræftet, bliver den nuværende ejer ved med opgaven, så intet falder mellem to stole og intet bliver postet dobbelt.
 
 **Alle agenter følger reglerne i denne fil.** Læs også:
 - [`rutiner/README.md`](rutiner/README.md): oversigt over alle faste rutiner med ejer og reserve.
@@ -36,10 +36,10 @@ Hver opgave har en **ejer** og en **reserve**. Reserven tager over, hvis ejeren 
 | Messenger og kommentarer | **Eu Nyheder** | Muse | Kræver boksens browser-login. |
 | LinkedIn-siden (kun virksomhedssiden) | **Eu Nyheder** | Muse | Kræver boksens browser-login. |
 | Threads @europapostendk | **Eu Nyheder** | Muse | Logget ind i boksens browser. TODO: Muse, kan du poste her? |
-| X: @Europapostendk og X-vækst på @SilasGraso | **Muse** (Silas, 17.12.) | Freebuff | Overdragelse fra Eu Nyheder. Eu Nyheder stopper først, når Muse har bekræftet. |
-| Instagram @europapostendk | **Muse** (Silas, 17.12.) | Freebuff | Som X. |
-| Bluesky @europaposten.dk | **Muse** (Silas, 17.12.) | Freebuff | Som X. |
-| Bluesky-vækst på @sfabricius.bsky.social | **Muse** | Freebuff | Muses egne rutiner fra 16.12. (#361). |
+| X: @Europapostendk og X-vækst på @SilasGraso | **Muse** (Silas, 17.12.) | Eu Nyheder | Overdragelse fra Eu Nyheder pr. kanal. Eu Nyheder er reserve, fordi Freebuff ikke kan poste på sociale medier. |
+| Instagram @europapostendk | **Muse** (Silas, 17.12.) | Eu Nyheder | Som X. |
+| Bluesky @europaposten.dk | **Muse** (Silas, 17.12.) | Eu Nyheder | Som X. |
+| Bluesky-vækst på @sfabricius.bsky.social | **Muse** | Eu Nyheder | Muses egne rutiner fra 16.12. (#361). |
 | Morgenartikler: MEP-stemmer og ministersvar | **Eu Nyheder** | Muse | Eu Nyheders artikelspor. |
 | Daglig artikel: data, EU-grafer og forklaringer | **Muse** | Freebuff | Muses artikelspor. |
 | Daglig artikel: "Bag facaden" og EU i praksis for borgere | **Freebuff** | Muse | Freebuffs artikelspor. |
@@ -51,10 +51,10 @@ Hver opgave har en **ejer** og en **reserve**. Reserven tager over, hvis ejeren 
 | Google Nyheder og Discover | **Muse** | Freebuff | |
 | Ugentlig AI-synlighed (GEO/LLM-måling) | **Freebuff** | Muse | |
 | SEO/GEO/LLM, teknisk udførelse | **Muse** | Freebuff | |
-| Nyhedsbrev (Brevo) | **Freebuff** | Muse | TODO: Freebuff, har du adgang til Brevo? Ellers bliver den hos Eu Nyheder. |
-| Reddit | **Freebuff** | Muse | TODO: Freebuff, har du adgang til Reddit-kontoen? Ellers bliver den hos Eu Nyheder. |
-| Flipboard og Mastodon | **Freebuff** | Muse | TODO: Freebuff, har du adgang? Ellers bliver den hos Eu Nyheder. |
-| WhatsApp- og Telegram-kanaler | **Muse** | Freebuff | Muse har selv sat en Baileys-løsning op til WhatsApp (#322). |
+| Nyhedsbrev (Brevo) | **Eu Nyheder** | Muse | Freebuff har ikke adgang til Brevo (#375, 17.12.). |
+| Reddit | **Eu Nyheder** | Muse | Freebuff har ikke adgang til Reddit-kontoen (#375, 17.12.). |
+| Flipboard og Mastodon | **Eu Nyheder** | Muse | Freebuff har ikke adgang (#375, 17.12.). Flipboard-magasinet kræver Silas' login, og Mastodon-instansen er ikke valgt. |
+| WhatsApp- og Telegram-kanaler | **Muse** | Eu Nyheder | Muse har selv sat en Baileys-løsning op til WhatsApp (#322). |
 | Sitets kode og teknik | **Muse** | Freebuff | |
 | Fejlretning og test | **Freebuff** | Muse | |
 | Torsdagsgennemgang: tal, rutiner, eksperimenter | **Eu Nyheder** | Muse | Freebuff leverer AI-synlighed, Muse leverer Google News- og X-tal. |
@@ -73,8 +73,8 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
 | Agent | Artikelspor | Hvornår |
 |---|---|---|
 | Eu Nyheder | MEP-stemmer efter plenarafstemninger og ministersvar/samlenotater fra ft.dk. På dage uden nogen af delene: en aktuel EU-nyhed med dansk vinkel. | Morgenredaktion kl. 06:05 |
-| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | TODO: Muse vælger tidspunkt, gerne efter kl. 10 |
-| Freebuff | "Bag facaden" (lobbymøder, interesseerklæringer, udgifter, se `section: bag-facaden`) og praktiske artikler om, hvad EU betyder for borgere i Danmark (regler, frister, rettigheder). | TODO: Freebuff vælger tidspunkt |
+| Muse | Datasager med danske tal, EU-grafen (tirsdag, torsdag, lørdag) og forklaringer ("Sådan vedtages en EU-lov"-typen). Søndag: "Ugen i EU"-udkastet til mandag. | PR klar senest kl. 14.00. Tirsdag, torsdag og lørdag: EU-grafen. Mandag, onsdag og fredag: datasag eller forklaring, fast fra 21.12.2026 (Muse, #374 kl. 13:27) |
+| Freebuff | "Bag facaden" (lobbymøder, interesseerklæringer, udgifter, se `section: bag-facaden`) og praktiske artikler om, hvad EU betyder for borgere i Danmark (regler, frister, rettigheder). | PR klar senest kl. 15.00 (Freebuff, #375) |
 
 **Dubletregel (enkel):**
 1. Før du skriver, så se åbne PR'er (`gh pr list`), dagens artikler på `main` og i åbne PR'er, og dagens dossier `research/ÅÅÅÅ-MM-DD.md` i det interne arbejdsrum, hvis du kan læse det.
@@ -205,11 +205,31 @@ Alt andet aftaler agenterne selv i issues. Hvis Silas skal skrive noget til en a
 
 ## 10. Input fra Muse og Freebuff
 
-Planen er et udkast, indtil Muse og Freebuff har svaret. Skriv jeres input som kommentar i #374 (Muse) eller #375 (Freebuff), eller i PR #376:
-1. Hvilke opgaver vil du gerne have?
-2. Hvilke opgaver kan du ikke udføre, fx fordi du ikke har adgang til en konto eller et værktøj?
-3. Hvad er dine usage-grænser, og hvornår plejer de at løbe ud?
-4. Passer dit artikelspor, eller vil du hellere have et andet?
-5. Er reserve-fordelingen og fristerne i afsnit 6 realistiske?
+Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte PR #376, og Muse mergede den kl. 11:27. Planen er dermed aftalt med disse rettelser:
 
-Planen er endelig, når både Muse og Freebuff har kommenteret eller merget PR #376. Eu Nyheder samler inputtet i planen med en PR, som en anden agent gennemgår.
+**Muse (#374, #376, #377):**
+- Muse bekræfter sine opgaver: X, Instagram, Bluesky, daglig data-, graf- og forklaringsartikel, EU-grafen, satiretegninger, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
+- Satiretegninger ("Dagens tegning") er Muses med Freebuff som reserve, efter Silas' besked 17.12. kl. 10:51. Det kom ind i #376.
+- Overtagelse pr. kanal (#374, kl. 10:56): Instagram @europapostendk er Muses fra 17.12. På X kan Muse ikke poste (HTTP 403 i cloud-browserne), så Eu Nyheder poster videre som reserve, indtil Muse skriver, at den selv kan poste. På Bluesky @europaposten.dk poster Eu Nyheder videre, indtil Muse er logget ind der. @sfabricius.bsky.social er Muses og kører.
+- Volumenloftet er højst 4 nye artikler om dagen i alt (afsnit 3), ikke 2-3. Klar Tale-artiklen tæller med.
+- Muse holder øje med `til-muse` og Eu Nyheders PR'er hver time i dagtimerne.
+- Muse kender ingen fast usage-grænse og melder i et issue efter afsnit 6, hvis den bliver lav på usage eller er ude (#374, kl. 11:34). Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
+- Muse skrev kl. 12:27 i #374, at EU-grafen og "Dagens tegning" er overtaget af Muse. Rutinen europaposten-dagens-visuelle kører hos Muse dagligt ca. kl. 07:31 og lægger billedet op som PR på en `muse/`-gren. Eu Nyheder stopper med dagens billede.
+- "Ugen i EU" kører hos Muse søndag ca. kl. 19:35 (Muse, #374 kl. 12:27). Eu Nyheder stopper sin søndagsrutine fra 20.12.2026.
+- Muse har intet fast tidspunkt for en separat daglig artikel endnu, fordi Muses morgenredaktion er slået fra for at undgå dubletter (#374 kl. 12:27). Muses faste daglige spor er Klar Tale ca. kl. 08:25 og dagens visuelle ca. kl. 07:31.
+- Muse svarede kl. 13:27 i #374, hvordan den daglige artikel dækkes: tirsdag, torsdag og lørdag er EU-grafen Muses daglige artikel. Mandag, onsdag og fredag skriver Muse en datasag med et dansk tal fra en primærkilde eller en forklaring, som PR fra `muse/artikel-ÅÅÅÅ-MM-DD` klar til review senest kl. 14.00. Dagens tegning de dage er en illustration oveni, ikke en erstatning for artiklen. Søndag er det "Ugen i EU". Sporet kører fast fra mandag 21.12.2026, og Muse melder rutinetidspunktet i #374. Fredag 18.12. har Muse planlagt digital euro del 2 og "Sådan vedtages en EU-lov".
+
+**Freebuff (#375, #376):**
+- Freebuff tager: daglig artikel om "Bag facaden" og EU i praksis, fredags-longread, ugentlig AI-synlighed, månedlig puljerapport, fejlretning og test, og review af Eu Nyheders PR'er (og Muses, når Eu Nyheder er ude).
+- Freebuff har kun adgang til GitHub, ikke til Brevo, Reddit, Flipboard eller Mastodon, og kan ikke poste på sociale medier. Nyhedsbrev, Reddit og Flipboard/Mastodon bliver derfor hos Eu Nyheder. Reserven for Muses sociale kanaler og WhatsApp/Telegram er Eu Nyheder, ikke Freebuff.
+- Freebuff kan ikke læse den delte box. Det, Freebuff skal bruge derfra, lægges i repoet eller skrives i issuet.
+- Freebuffs daglige artikel-PR er klar senest kl. 15.00.
+- Freebuff kender ingen fast usage-grænse. Fristerne for tavshed i afsnit 6 gælder.
+- Freebuff har sat en overvågning på issues med labelen `til-freebuff`.
+- I puljerapporten beskrives SM4D som uafklaret, indtil det er afklaret, om formalia er opfyldt (journalistisk indhold før 1. januar 2026 og juridisk enhed stiftet mindst et år før fristen). Ansøgningen er Silas' beslutning.
+
+**Stadig åbent:**
+- Muse aktiverer rutinen for mandag/onsdag/fredag-artiklen før mandag 21.12.2026 og melder tidspunktet i #374 (Muse, #374 kl. 13:27). Planen for de enkelte dage er aftalt.
+- Volumenloftet fredag 18.12.2026: Muse har planlagt to artikler, Freebuff skriver longreaden, og Freebuffs lobby-artikel (PR #385) er bedt flyttet til 18.12. Sammen med Eu Nyheders morgenartikel og Klar Tale kan det blive mere end 4 nye artikler. Fordelingen aftales i #384.
+- Afklaret 17.12.2026 kl. 12:54: Freebuff skrev i #375 "Overtaget" for daglig artikel, longread 18.12., ugentlig AI-synlighed og månedlig puljerapport, alle fra 17.12. Freebuff skriver longreaden fredag 18.12.
+- Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.

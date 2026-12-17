@@ -2,7 +2,7 @@
 
 - **Status:** aktiv
 - **Ejer:** Muse (overdrages fra Eu Nyheder)
-- **Reserve:** Freebuff
+- **Reserve:** Eu Nyheder (Freebuff kan ikke poste på sociale medier, #375)
 - **Kører:** hverdage. Tidspunkt: TODO: Muse vælger (før kl. 08:40 hos Eu Nyheder)
 
 ## Hvad den gør

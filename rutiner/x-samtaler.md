@@ -2,7 +2,7 @@
 
 - **Status:** aktiv (fra 16.12.2026). Overdrages til Muse (Silas, 17.12.).
 - **Ejer:** Muse
-- **Reserve:** Freebuff
+- **Reserve:** Eu Nyheder (Freebuff kan ikke poste på sociale medier, #375)
 - **Kører:** TODO: Muse vælger (trackeren opdateres flere gange om dagen)
 
 ## Hvad den gør
