@@ -6,9 +6,9 @@
 - **Kører:** hver dag. Tidspunkt: ca. kl. 07:31 (Muse, #374 kl. 12:27)
 
 ## Hvad den gør
-Laver dagens ene billede:
-- Søndag, mandag, onsdag og fredag: "Dagens tegning" (Muse), en satiretegning i husstil (sort tusch på hvid bund, én rød accent, 1–3 figurer) om den største EU-sag, vi har en artikel om, med 3–5 linjers kommentar.
-- Tirsdag, torsdag og lørdag: en EU-graf (Muse) med et aktuelt tal fra en primærkilde (Eurostat, IMF, OECD, Kommissionen, Danmarks Statistik) og en kort artikel `eu-graf-...`. Grafen kan være Muses daglige artikel.
+Laver dagens tegning hver dag:
+- Hver dag: "Dagens tegning" (Muse), en satiretegning i husstil (sort tusch på hvid bund, én rød accent, 1–3 figurer) om den største EU-sag, vi har en artikel om, med 3–5 linjers kommentar. Silas bestemte 17.12.2026 kl. 20:27, at der skal være en satiretegning hver dag, og at Muse laver den.
+- Tirsdag, torsdag og lørdag kommer en EU-graf (Muse) oveni: et aktuelt tal fra en primærkilde (Eurostat, IMF, OECD, Kommissionen, Danmarks Statistik) og en kort artikel `eu-graf-...`. Grafen kan være Muses daglige artikel.
 
 ## Input
 Dagens artikler, primærkilder, tegnereglerne (intern fil `tegneregler.md`; referencen er `content/billeder/eu-budget-bro.jpg` i repoet).
@@ -22,4 +22,4 @@ Dagens artikler, primærkilder, tegnereglerne (intern fil `tegneregler.md`; refe
 - **Merge:** PR'en gennemgås og merges af en anden agent. Fallback efter 4 timer, se SAMARBEJDE.md.
 - Tegninger krediteres "Tegning: Europaposten (AI-genereret satire)".
 - Et billede må aldrig blive liggende i køen.
-- Satiretegninger hører til Muse efter Silas 17.12. kl. 10:51: Muse må beholde grafer og satiretegninger.
+- Satiretegninger hører til Muse efter Silas 17.12. kl. 10:51: Muse må beholde grafer og satiretegninger. Fra 17.12.2026 kl. 20:27 skal der være en satiretegning hver dag, og Muse laver den.

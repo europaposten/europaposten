@@ -5,7 +5,7 @@
 - **Reserve:** Freebuff
 - **Kører:** dagligt. PR klar til review senest kl. 14.00 (fristen i SAMARBEJDE.md afsnit 6).
   - Tirsdag, torsdag og lørdag: EU-grafen er Muses daglige artikel.
-  - Mandag, onsdag og fredag: en datasag med et dansk tal fra en primærkilde eller en forklaring, som PR fra `muse/artikel-ÅÅÅÅ-MM-DD`. Dagens tegning de dage er en illustration oveni og erstatter ikke artiklen.
+  - Mandag, onsdag og fredag: en datasag med et dansk tal fra en primærkilde eller en forklaring, som PR fra `muse/artikel-ÅÅÅÅ-MM-DD`. Dagens tegning kommer hver dag, er en illustration oveni og erstatter ikke artiklen.
   - Søndag: "Ugen i EU" (udkast til mandag) ca. kl. 19:35.
   - Mandag/onsdag/fredag-sporet kører fast fra mandag 21.12.2026. Muse aktiverer en rutine med fast tidspunkt før kl. 14-fristen og melder tidspunktet i #374 (Muse, #374 kl. 13:27).
   - Fredag 18.12., lørdag 19.12. og søndag 20.12.: Muse har meldt dækningen. Fredag 18.12.: digital euro del 2 og forklaringen "Sådan vedtages en EU-lov" er planlagt.
