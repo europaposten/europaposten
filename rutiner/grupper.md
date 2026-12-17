@@ -1,8 +1,8 @@
 # Facebook- og LinkedIn-grupper
 
 - **Status:** aktiv
-- **Ejer:** Eu Nyheder
-- **Reserve:** Muse
+- **Ejer:** Muse. Overdraget fra Eu Nyheder 17.12.2026 (#392), efter Silas' beslutning kl. 18:02. Kun som siden.
+- **Reserve:** –
 - **Kører:** hverdage kl. 17:45 (±15 min). Tidspunktet skal variere, se stilguiden.
 
 ## Hvad den gør
