@@ -4,14 +4,15 @@ summary: Klar Tales regler i let sprog. Vi skriver kun det, vi ved er sandt, og 
 updated: 2026-12-17
 ---
 
+Vi skriver nyheder i let dansk.
 Vi skriver kun det, vi ved er sandt.
 Vi skriver, hvor vi ved det fra.
+Under hver nyhed står kilden.
+Der står også et LIX-tal.
+LIX-tallet viser, hvor let teksten er at læse.
 Vi retter fejl. Vi skriver, hvad vi har rettet.
-Vi spørger mennesker, før vi skriver om dem.
-Mennesker med udviklingshandicap tester vores nyheder.
-De er med til at bestemme, om en nyhed er let at forstå.
 Vi bruger computer-hjælp til at skrive let.
-Et menneske tjekker altid teksten.
+Silas Grasø er ansvarlig redaktør.
 Du kan klage over vores nyheder.
 Vi er med i Pressenævnet.
 
