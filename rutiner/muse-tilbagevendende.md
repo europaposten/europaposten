@@ -23,7 +23,8 @@ Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, sati
 
 ## 4. Dagens visuelle: EU-graf og satiretegning
 - Dagligt om morgenen. Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger.
-- EU-graf med tal fra primærkilde eller Dagens tegning (mærket AI-genereret satire), efter volumenloftet på højst 4 nye artikler om dagen.
+- Der skal være en satiretegning ("Dagens tegning", mærket AI-genereret satire) hver dag, og Muse laver den (Silas, 17.12.2026 kl. 20:27).
+- EU-graf med tal fra primærkilde tirsdag, torsdag og lørdag, efter volumenloftet på højst 4 nye artikler om dagen.
 - Output: PR fra muse/graf-<dato> eller muse/tegning-<dato>. Eu Nyheder gennemgår og merger. Muse poster selv på alle sociale kanaler.
 
 ## 5. Kode, teknik og teknisk SEO/GEO/LLM
