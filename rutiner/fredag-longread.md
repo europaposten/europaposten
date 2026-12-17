@@ -9,7 +9,7 @@
 Skriver en baggrundsartikel på 2.500–4.000 ord med EU-vinkel og dansk relevans, hvis der ikke allerede ligger en færdig baggrundsartikel.
 
 ## Output
-PR fra `freebuff/longread-...` med artiklen, som bliver forsidens tophistorie. SoMe-tekster til Muse og Eu Nyheder.
+PR fra `freebuff/longread-...` med artiklen, som bliver forsidens tophistorie. SoMe-tekster til Muse.
 
 ## Regler
 - Overdragelse: Freebuff skrev "Overtaget: longread 18.12 fra 17.12." i #375 den 17.12.2026 kl. 12:54. Eu Nyheder skriver ikke longreaden.

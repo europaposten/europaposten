@@ -1,8 +1,8 @@
 # Messenger-vagt og kommentarer
 
 - **Status:** aktiv
-- **Ejer:** Eu Nyheder
-- **Reserve:** Muse
+- **Ejer:** Muse. Overdraget fra Eu Nyheder 17.12.2026 (#392), efter Silas' beslutning kl. 18:02.
+- **Reserve:** –
 - **Kører:** hver dag kl. 10:20, 16:20 og 20:20 (±15 min)
 
 ## Hvad den gør

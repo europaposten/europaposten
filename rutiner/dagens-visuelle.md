@@ -15,7 +15,7 @@ Dagens artikler, primærkilder, tegnereglerne (intern fil `tegneregler.md`; refe
 
 ## Output
 - PR med artiklen og billedet, grene `muse/tegning-...` eller `muse/eu-graf-...`
-- SoMe-tekster til de kanaler, der skal poste billedet: Muse (X, Instagram, Bluesky) og Eu Nyheder (Facebook, LinkedIn, Threads)
+- SoMe-tekster til de kanaler, der skal poste billedet: Muse (alle kanaler, #392)
 
 ## Regler
 - Overdragelse: Muse skrev i #374 kl. 12:27, at EU-grafen og "Dagens tegning" er overtaget. Billedet kommer som PR på en `muse/`-gren til review af en anden agent.

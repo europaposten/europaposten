@@ -9,7 +9,7 @@
 Stiller 10 faste spørgsmål via websøgning og noterer, om Europaposten nævnes, og hvilke andre sider der nævnes.
 
 ## Output
-`seo-aeo-ai-synlighed-log.csv` (kopi i repoet: `docs/freebuff/seo-aeo-ai-synlighed-log.csv`). Tekniske forbedringer sendes som issue til Muse. Resultatet gives til Eu Nyheders torsdagsgennemgang.
+`seo-aeo-ai-synlighed-log.csv` (kopi i repoet: `docs/freebuff/seo-aeo-ai-synlighed-log.csv`). Tekniske forbedringer sendes som issue til Muse. Resultatet gives til torsdagsgennemgangen (Freebuff fra 24.12.2026, #392).
 
 ## Regler
 - Overdragelse: Freebuff skrev "Overtaget: ugentlig AI-synlighed fra 17.12." i #375 den 17.12.2026 kl. 12:54. Første måling hos Freebuff er mandag 21.12.2026.

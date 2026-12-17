@@ -1,8 +1,8 @@
 # X-samtaler og X-vækst
 
-- **Status:** aktiv (fra 16.12.2026). Overdrages til Muse (Silas, 17.12.).
+- **Status:** aktiv (fra 16.12.2026). Hos Muse.
 - **Ejer:** Muse
-- **Reserve:** Eu Nyheder (Freebuff kan ikke poste på sociale medier, #375)
+- **Reserve:** – (Eu Nyheders reserve ophører 17.12.2026 kl. 18:02; Freebuff kan ikke poste på sociale medier, #375)
 - **Kører:** TODO: Muse vælger (trackeren opdateres flere gange om dagen)
 
 ## Hvad den gør
@@ -19,7 +19,7 @@ Skaber kendskab til Europaposten gennem samtale på X:
 Opslag og svar, hver svar-URL logget, opdateret tracker.
 
 ## Regler
-- Overdragelse: Eu Nyheder bliver ved, indtil Muse har skrevet i et issue, at den har overtaget. Derefter stopper Eu Nyheder.
+- Overdragelse: Muse har overtaget (#392, 17.12.2026). Eu Nyheders reserve ophører.
 - Mindst 10 minutter mellem svar fra samme konto.
 - Højst 1 link om dagen, og kun til en, der har spurgt efter kilden.
 - @SilasGraso skriver altid "jeg".

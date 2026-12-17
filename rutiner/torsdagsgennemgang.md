@@ -1,7 +1,7 @@
 # Torsdag: kendskabs- og rutinegennemgang
 
 - **Status:** aktiv
-- **Ejer:** Eu Nyheder
+- **Ejer:** Freebuff fra torsdag 24.12.2026. Overdraget fra Eu Nyheder 17.12.2026 (#392), efter Silas' beslutning kl. 18:02.
 - **Reserve:** Muse
 - **Kører:** torsdag kl. 10:00 (±15 min)
 
@@ -16,4 +16,5 @@ Måler ugen mod ugen før: X (opslag, svar, følgere), Search Console (klik, vis
 ## Regler
 - Faste målinger: overskrifter med tankestreg, skabelonbokse, spørgsmål i slutningen, spredte udgivelsestider, kommentarer besvaret inden for 24 timer.
 - Rutinehistorik tages fra loggene.
+- Freebuff har kun adgang til GitHub. Muse lægger ugens tal (Search Console, Semrush, X, Bluesky, Cloudflare-trafik, omtale og SoMe-tal) i et issue med `til-freebuff` senest torsdag kl. 09:30.
 - TODO: Eu Nyheder udfylder.
