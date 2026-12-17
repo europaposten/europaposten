@@ -50,7 +50,7 @@ Folkebevægelsen var blevet dannet i 1972 og stillede for første gang op, da de
 > Folkebevægelsen mod EU er et tværpolitisk samarbejde mellem organisationer og lokale komitéer med det formål at hindre en tættere unionsdannelse i EU, at få Danmark udmeldt af EU samt at påvise alternative samarbejdsmuligheder uden for EU.
 > — [Lars Bille og Palle Svensson i Lex](https://lex.dk/Folkebev%C3%A6gelsen_mod_EU)
 
-Ved valget 7. juni 1979 fik bevægelsen 365.760 stemmer og 21,0 procent af stemmerne. Det gav fire mandater, og den var dermed den største danske gruppe i Parlamentet, [skriver Lex](https://lex.dk/Folkebev%C3%A6gelsen_mod_EU). I 1989 sad de fire medlemmer i Regnbuegruppen sammen med grønne og regionalistiske partier, [viser Europa-Parlamentets valgportal](https://results.elections.europa.eu/da/v%C3%A6rkt%C3%B8jer/widget-land/danmark/1989-1994/konstituerende-session/).
+Ved valget 7. juni 1979 fik bevægelsen 365.760 stemmer og 21,0 procent af stemmerne. Det gav fire mandater, og den var dermed den største danske gruppe i Parlamentet, [skriver Lex](https://lex.dk/Folkebev%C3%A6gelsen_mod_EU).
 
 Valgdeltagelsen var 47,8 procent. I de ni daværende medlemslande var den gennemsnitlige deltagelse 62,0 procent, [viser de officielle europæiske valgresultater](https://results.elections.europa.eu/da/v%C3%A6rkt%C3%B8jer/widget-land/danmark/2019-2024/konstituerende-session/). Danmark lå altså et pænt stykke under gennemsnittet ved det første valg.
 
@@ -58,9 +58,9 @@ Valgdeltagelsen var 47,8 procent. I de ni daværende medlemslande var den gennem
 
 Ved valget 14. juni 1984 fik Folkebevægelsen 413.808 stemmer, 20,8 procent og igen fire mandater. Valgdeltagelsen steg til 52,4 procent.
 
-To år senere, 27. februar 1986, blev danskerne igen bedt om at stemme om EF. 56,2 procent stemte ja til EF-pakken, og stemmeprocenten var 75,4, [viser EU-Oplysningen](https://euo.magenta.dk/dkeu/dk/afstemninger/afstemning/). Ved det næste valg til Europa-Parlamentet i 1989 var Folkebevægelsen fortsat den største danske gruppe med fire mandater.
+To år senere, 27. februar 1986, blev danskerne igen bedt om at stemme om EF. 56,2 procent stemte ja til EF-pakken, og stemmeprocenten var 75,4, [viser EU-Oplysningen](https://euo.magenta.dk/dkeu/dk/afstemninger/afstemning/).
 
-Fem år senere, 15. juni 1989, fik bevægelsen 338.953 stemmer og 18,9 procent. Det gav fortsat fire mandater. Valgdeltagelsen faldt til 46,2 procent, den laveste ved et dansk valg til Europa-Parlamentet, før og efter, [viser EU-Oplysningens oversigt](https://euo.magenta.dk/spsv/off/alle/valgtilEP).
+Ved det næste valg, 15. juni 1989, fik bevægelsen 338.953 stemmer og 18,9 procent. Det gav fortsat fire mandater. Valgdeltagelsen faldt til 46,2 procent, den laveste ved et dansk valg til Europa-Parlamentet, før og efter, [viser EU-Oplysningens oversigt](https://euo.magenta.dk/spsv/off/alle/valgtilEP).
 
 I alle ti år havde Folkebevægelsen haft fire af de danske mandater. Samtidig havde uenigheden ulmet i bevægelsen. Ifølge [Lex' artikel om JuniBevægelsen](https://lex.dk/JuniBev%C3%A6gelsen) havde der i Folkebevægelsen været ophedede debatter om, hvorvidt dens medlemmer af Europa-Parlamentet skulle forholde sig til andet end at bekæmpe EU's indflydelse på dansk politik.
 
@@ -78,7 +78,7 @@ Nej-siden var dog ikke længere én bevægelse. Den 1. december 1991 var Danmark
 
 Forskellen mellem de to var ikke bare et spørgsmål om navn. JuniBevægelsens stiftere gik ifølge [Lex](https://lex.dk/JuniBev%C3%A6gelsen) ind for, at man skulle støtte visse EU-tiltag, som eksempelvis var til gavn for miljøet, også selv om de ville øge unionens magt. Fra nytår 1993 repræsenterede tre af Folkebevægelsens fire medlemmer af Europa-Parlamentet den nye bevægelse: Jens-Peter Bonde, Ulla Sandbæk og Birgit Bjørnvig. Ib Christensen fortsatte som repræsentant for Folkebevægelsen.
 
-Den 18. maj 1993 sagde danskerne ja til Maastricht-traktaten suppleret med Edinburgh-afgørelsen. 56,7 procent stemte ja, 43,3 procent stemte nej, og stemmeprocenten var 86,5, [viser EU-Oplysningen](https://euo.magenta.dk/dkeu/dk/afstemninger/afstemning/). Danmark kunne dermed gå ind i EU med fire forbehold.
+Den 18. maj 1993 sagde danskerne ja til Maastricht-traktaten suppleret med Edinburgh-afgørelsen. 56,7 procent stemte ja, 43,3 procent stemte nej, og stemmeprocenten var 86,5, [viser EU-Oplysningen](https://euo.magenta.dk/dkeu/dk/afstemninger/afstemning/). Danmark kunne dermed tiltræde Maastricht-traktaten med fire forbehold.
 
 ## Det største nej
 
@@ -88,7 +88,7 @@ Til sammenligning fik Socialdemokratiet 15,8 procent og tre mandater ved samme v
 
 Det er den største tilslutning, som lister, der kæmpede mod dansk medlemskab af EF og EU, har fået ved et valg til Europa-Parlamentet. Det er også flere stemmer end i 1979, da Folkebevægelsen alene fik 365.760.
 
-Alligevel gav valget samme antal mandater som i 1979: fire af 16. Stemmerne var fordelt på to lister, og mandaterne fordeles efter d'Hondts metode, som giver store lister flest mandater, [forklarer Danmarks Statistik i opgørelsen fra 2024](http://www.dst.dk/Valg/Valg2546524/other/EPvalg-SE2024.pdf). Valgdeltagelsen var 52,9 procent.
+Alligevel gav valget samme antal mandater som i 1979: fire af 16. Mandaterne fordeles efter d'Hondts metode, [forklarer Danmarks Statistik i opgørelsen fra 2024](http://www.dst.dk/Valg/Valg2546524/other/EPvalg-SE2024.pdf). Valgdeltagelsen var 52,9 procent.
 
 ## Tre mandater og en skuespiller
 
@@ -151,15 +151,15 @@ Danmark valgte 15 medlemmer. Stemmeprocenten blev 58,25, et fald på næsten ott
 
 Europaposten har lagt de officielle stemmetal og mandattal sammen. Tallene for 1979 til 2014 kommer fra Folketingets EU-Oplysnings oversigt, og tallene for 2019 og 2024 kommer fra Danmarks Statistik. Tilsammen og antallet af mandater til nej-listerne er vores egne beregninger.
 
-Tabellen har tre faser. Fra 1979 til 1989 gav nej-listerne omkring hvert femte mandat eller lidt under. Fire mandater hver gang og en stemmeandel, der langsomt faldt fra 21,0 til 18,9 procent.
+Tabellen har tre faser i stemmeandelen. Fra 1979 til 1989 fik nej-listerne mellem 18,9 og 21,0 procent af stemmerne og fire mandater hver gang, altså hvert fjerde mandat.
 
-Den anden fase er kort og ligger efter de to folkeafstemninger om Maastricht. I 1994 og 1999 fik de to lister henholdsvis 25,5 og 23,4 procent af stemmerne og fire mandater hver gang. Det er de eneste to valg, hvor nej-listerne har fået mere end hvert femte mandat.
+Den anden fase er kort og ligger efter de to folkeafstemninger om Maastricht. I 1994 og 1999 fik de to lister henholdsvis 25,5 og 23,4 procent af stemmerne og fire mandater hver gang. Det er de to højeste stemmeandele, nej-listerne har fået ved et valg til Europa-Parlamentet.
 
 Den tredje fase begynder i 2004. Her falder stemmeandelen til 14,3 procent og mandaterne til to. Derefter går det kun nedad: ét mandat i 2009 og 2014, ingen i 2019 og ingen i 2024.
 
 Tallene rummer en anden oplysning, som mandattallene skjuler. Fra 1979 til 1999 fik nej-listerne fire mandater ved hvert eneste valg. Alligevel var stemmerne bag dem langt større i 1994 og 1999 end i de første tre valg. 531.422 stemmer i 1994 mod 365.760 i 1979.
 
-Forklaringen ligger i fordelingen af stemmerne. I 1994 og 1999 var stemmerne delt mellem to lister, og mandaterne blev fordelt efter d'Hondts metode, hvor store lister favoriseres. I 1979 var der kun én nej-liste at stemme på. Da der blev to, blev flere vælgere talt med, uden at mandattallet fulgte med.
+I 1994 svarede 25,5 procent af stemmerne til fire af 16 mandater, altså næsten samme andel af pladserne som af stemmerne. I 1979 gav 21,0 procent derimod også fire mandater, en større andel af pladserne end af stemmerne. Flere stemmer til nej-listerne gav altså ikke flere mandater, efter at stemmerne blev delt på to lister.
 
 De ti valg har tilsammen givet 24 mandater til de to lister. Ingen af dem sidder i Europa-Parlamentet i dag. I 2019 mistede Folkebevægelsen det sidste mandat, fem år efter at Dansk Folkeparti med 26,7 procent og fire mandater havde været valgets store vinder, og ti år efter at JuniBevægelsen blev nedlagt.
 
@@ -167,7 +167,7 @@ Personlige stemmer har også præget valgene. Det højeste personlige stemmetal 
 
 Også Dansk Folkeparti gik mod strømmen i en årrække. Partiet fik 5,8 procent og et mandat i 1999, 6,8 procent og et mandat i 2004, 15,3 procent og to mandater i 2009 og 26,7 procent og fire mandater i 2014. I 2019 faldt partiet til 10,8 procent og et mandat, og i 2024 til 6,4 procent og et mandat.
 
-Stemmeprocenterne peger i samme retning. I 1994 og 1999, hvor nej-listerne fik deres største opbakning, var deltagelsen omkring 50 procent. I 2009 og 2019, hvor de fik deres mindste tilslutning, var den omkring 60 procent eller mere. Om det er en forklaring eller et sammenfald, kan tallene ikke afgøre.
+Stemmeprocenterne peger i samme retning. I 1994 og 1999, hvor nej-listerne fik deres største opbakning, var deltagelsen omkring 50 procent. I 2014 og 2019, hvor tilslutningen var mindst, var den 56,3 og 66,08 procent. Om det er en forklaring eller et sammenfald, kan tallene ikke afgøre.
 
 Siden 2019 har der ikke været valgt nogen på en liste med dansk udmeldelse som formål. Ved valget i 2024 stod 11 partier på stemmesedlen. Ingen af dem var Folkebevægelsen eller JuniBevægelsen.
 
