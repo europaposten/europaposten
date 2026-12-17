@@ -1,14 +1,14 @@
 ---
 title: "Jessika Roswall har holdt 302 lobby-møder – flest af alle EU's kommissærer"
 slug: kommissaerer-lobbymoeder-302-roswall
-date: 2026-12-18 10:47
+date: 2026-12-19 10:47
 section: bag-facaden
 type: Nyhed
 kicker: Lobbymøder
 author: Europaposten-redaktionen
 summary: De 27 kommissærer har registreret 3.459 møder med interesseorganisationer siden december 2024. Miljøkommissær Jessika Roswall står for 302, og Dan Jørgensen for 196. I år er antallet af registrerede møder 546 lavere end på samme tid sidste år.
 featured: nej
-draft: nej
+draft: ja
 sources:
   - Europa-Kommissionen, Transparency on meetings (mødeoversigter for alle 27 kommissærer, xlsx-udtræk hentet 17.12.2026) | https://ec.europa.eu/transparency-initiative/meetings/
   - Europa-Kommissionen, Åbenhedsregistret | https://transparency-register.europa.eu/
@@ -35,7 +35,7 @@ Efter Roswall følger kommissær for finansielle tjenester Maria Luís Albuquerq
 
 ## Færre møder i år
 
-I 2025 registrerede kommissærerne 1.977 møder. Frem til 11. december i år er tallet 1.414. Det er 546 færre end i samme periode sidste år, en nedgang på knap 28 procent, viser Europapostens opgørelse.
+I hele 2025 registrerede kommissærerne 1.977 møder. Frem til 11. december i år er tallet 1.414. Det er 546 færre end de 1.960 møder i samme periode sidste år, en nedgang på knap 28 procent, viser Europapostens opgørelse.
 
 Faldet er ikke lige stort for alle. Dan Jørgensen har haft 55 møder i år mod 140 i hele 2025, og Henna Virkkunen har haft 111 mod 150. Jessika Roswall har derimod allerede flere møder i år, 151, end i hele 2025, hvor tallet var 146.
 
