@@ -1,11 +1,14 @@
 # Morgenredaktion
 
+Artikelspor for Eu Nyheder: MEP-stemmer og ministersvar. Se SAMARBEJDE.md afsnit 3 om de tre artikelspor og dubletreglen.
+
 - **Status:** aktiv
 - **Ejer:** Eu Nyheder
+- **Reserve:** Muse
 - **Kører:** hver dag kl. 06:05 (dansk tid, ±15 min)
 
 ## Hvad den gør
-Skriver og udgiver dagens nyhedsartikler om EU med dansk vinkel. Højst 4 nye artikler om dagen.
+Skriver Eu Nyheders daglige artikel (mindst én) om EU med dansk vinkel. Højst 4 nye artikler om dagen i alt fra alle tre agenter.
 
 Prioritet: 1) danske MEP-stemmer efter plenarafstemninger, 2) ministersvar og samlenotater fra ft.dk, 3) sager med levende dansk debat på X, 4) én datasag om ugen, 5) "Bag facaden" én gang om ugen. Mandag udgives "Ugen i EU" fra søndagens udkast.
 

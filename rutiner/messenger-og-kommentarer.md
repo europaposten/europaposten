@@ -2,6 +2,7 @@
 
 - **Status:** aktiv
 - **Ejer:** Eu Nyheder
+- **Reserve:** Muse
 - **Kører:** hver dag kl. 10:20, 16:20 og 20:20 (±15 min)
 
 ## Hvad den gør

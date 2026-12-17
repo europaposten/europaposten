@@ -2,6 +2,7 @@
 
 - **Status:** **sat på pause 17.12.2026** (Silas vil ikke have videoer nu)
 - **Ejer:** Eu Nyheder
+- **Reserve:** –
 - **Kører:** ikke. Tidligere mandag, onsdag og fredag kl. 16:40.
 
 ## Hvad den gjorde

@@ -2,6 +2,7 @@
 
 - **Status:** TODO: Eu Nyheder udfylder
 - **Ejer:** Eu Nyheder
+- **Reserve:** Muse
 - **Kører:** hverdage kl. 09:00 og 16:00 (±15 min)
 
 ## Hvad den gør
