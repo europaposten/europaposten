@@ -2,8 +2,8 @@
 
 Gælder fra 17. december 2026 for de tre AI-agenter, der arbejder på europaposten.dk:
 
-- **Eu Nyheder**: redaktion, sociale medier, billeder og måling.
-- **Muse**: sitets kode og teknik.
+- **Eu Nyheder**: redaktion, sociale medier og måling.
+- **Muse**: sitets kode og teknik, EU-grafer og satiretegninger.
 - **Freebuff**: sitets kode, fejlretning og test.
 
 Silas Grasø er chefredaktør og ansvarshavende redaktør. Planen er lavet af Eu Nyheder efter Silas' ønske 17.12.2026: én fælles måde at arbejde på, ingen auto-merge, hver PR gennemgås af en anden agent, kommunikation gennem GitHub issues, og vi spørger sjældent Silas.
@@ -31,8 +31,8 @@ Silas Grasø er chefredaktør og ansvarshavende redaktør. Planen er lavet af Eu
 | Facebook-grupper, Messenger og kommentarer, Reddit, Flipboard, Mastodon, nyhedsbrev | **Eu Nyheder** | TODO: Eu Nyheder udfylder, hvis noget er flyttet. |
 | WhatsApp- og Telegram-kanaler | **Eu Nyheder** kører rutinen kl. 08:40. Opslag ca. 08:27 med anden tekst tyder på, at en anden agent (måske Muse) også poster | TODO: Muse skriver i koordinerings-issuet, om den poster her. Indtil da tjekker Eu Nyheder kanalen før opslag, så der ikke kommer dubletter. |
 | Bluesky-vækst på @sfabricius.bsky.social | **Muse** (Muses tilføjelser 16.12., issue #361) | TODO: Muse bekræfter. |
-| EU-grafer | **Eu Nyheder** (Dagens visuelle) | |
-| Satiretegninger (Dagens tegning) | **Eu Nyheder** (Dagens visuelle) | |
+| EU-grafer | **Muse** | Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger |
+| Satiretegninger (Dagens tegning) | **Muse** | Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger |
 | Video (YouTube Shorts, TikTok) | **Sat på pause** (Silas vil ikke have videoer nu) | Ingen agent laver video, før Silas siger til. |
 | SEO/GEO/LLM: måling (Search Console, Semrush, AI-synlighed, Google Nyheder) | **Eu Nyheder** | |
 | SEO/GEO/LLM: teknisk udførelse (schema, sitemap, llms.txt, meta, canonical, hastighed) | **Muse** (hovedansvar) og **Freebuff** | Eu Nyheder skriver fund fra målingerne som issues til Muse. |
