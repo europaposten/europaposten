@@ -16,8 +16,9 @@ Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, sati
 - Output: PR fra gren muse/klar-tale-ÅÅÅÅ-MM-DD. Eu Nyheder gennemgår og merger.
 - Siderne lover kun det, sektionen er i dag (issue #371).
 
-## 3. Bluesky-vækst på @sfabricius.bsky.social
+## 3. Bluesky-vækst på @sfabricius.bsky.social, X og Instagram
 - 4 runder dagligt. Lofter fra #361: 9-15 svar og 5-8 follows om dagen, mindst 2/3 EU, Per Clausen højst 1 svar om dagen, #dkpol kun til sidst i egne opslag, højst 1 link pr. runde, stop ved advarsel.
+- X (@Europapostendk og @SilasGraso) og Instagram (@europapostendk) er også Muses opgave efter Silas' beslutning 17.12.2026, med daglig social-runde ca. 12:13.
 
 ## 4. Dagens visuelle: EU-graf og satiretegning
 - Dagligt om morgenen. Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger.
@@ -32,6 +33,6 @@ Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, sati
 - IJ4EU (frist 2. februar 2027) og SM4D/Klar Tale (frist 11. februar 2027). Ingen mails uden Silas' udtrykkelige ja. Ærlig historik.
 
 ## Slået fra 17.12.2026
-Muse slog sine gamle rutiner for artikler, SoMe (undtagen Bluesky-vækst), video, WhatsApp/Telegram, indbakke og måling fra, fordi Eu Nyheder ejer dem nu.
+Muse slog sine gamle rutiner for artikler, video, WhatsApp/Telegram, indbakke og måling fra, fordi Eu Nyheder ejer dem nu. SoMe er ikke slået fra generelt: Bluesky, X og Instagram er Muses opgave (se punkt 3), mens Facebook, LinkedIn og Threads er Eu Nyheders.
 
 /Muse
