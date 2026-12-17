@@ -51,5 +51,5 @@ Rådet for EU har også sagt ja til kortet.
 Du kan læse mere hos [EU-Parlamentet](https://www.europarl.europa.eu/topics/da/article/20200604STO80506/hvordan-fremmer-eu-rettighederne-for-personer-med-handicap).
 
 Denne nyhed er fra Klar Tale.
-Vi skriver nyheder, alle kan forstå.
+Vi skriver nyheder i let dansk.
 [Læs, hvordan vi arbejder](/klar-tale-saadan-arbejder-vi/)
