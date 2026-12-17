@@ -29,7 +29,7 @@ sources:
   - "Agence Europe, Medical devices and in vitro diagnostic medical devices: European Parliament adopts position on revision of regulations, 16.12.2026 | https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations"
 ---
 
-SF's Rasmus Nordqvist og Villy Søvndal stemte onsdag for EU's nye frihandelsaftale med Indonesien. Det gjorde 27 af deres grønne kolleger i Parlamentet også, men 11 stemte imod og 8 undlod, [viser navnelisten](https://howtheyvote.eu/votes/203095). I venstrefløjsgruppen stemte 37 imod og 3 for. Gruppens danske medlem, Enhedslistens Per Clausen, stemte ikke.
+SF's Rasmus Nordqvist og Villy Søvndal stemte onsdag for EU's nye frihandelsaftale med Indonesien. Det gjorde 25 af deres grønne kolleger i Parlamentet også, men 11 stemte imod og 8 undlod, [viser navnelisten](https://howtheyvote.eu/votes/203095). I venstrefløjsgruppen stemte 37 imod og 3 for. Gruppens danske medlem, Enhedslistens Per Clausen, stemte ikke.
 
 Aftalen blev vedtaget med 471 stemmer for, 91 imod og 80, der hverken stemte for eller imod. Den tilhørende aftale om beskyttelse af investeringer fik 528 stemmer for, 75 imod og 40 hverken-eller, [oplyser Parlamentet](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335).
 
