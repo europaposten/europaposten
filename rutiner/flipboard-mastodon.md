@@ -1,0 +1,12 @@
+# Flipboard og Mastodon
+
+- **Status:** aktiv for Flipboard. Mastodon afventer godkendelse.
+- **Ejer:** Eu Nyheder
+- **Kører:** hverdage kl. 13:40 (±15 min)
+
+## Hvad den gør
+Flipper dagens 1–2 bedste artikler på Flipboard. Poster på Mastodon, når kontoen er godkendt.
+
+## Regler
+- Log i `kanal-flipboard-mastodon-log.csv`.
+- TODO: Eu Nyheder udfylder.

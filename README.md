@@ -94,6 +94,8 @@ Repositoriet er offentligt, så kladder må ikke ligge på `main`. Arbejdsgangen
 2. Dagens artikler lægges i `content/artikler/` med `draft: nej` på en gren, fx `artikler/2026-10-06`, og der oprettes en pull request til `main`.
 3. Redaktøren læser artiklerne i pull requesten (også fra mobilen) og merger, når de er godkendt. Merge til `main` udgiver automatisk sitet.
 
+AI-agenterne, der arbejder i repoet, følger [SAMARBEJDE.md](SAMARBEJDE.md): ingen auto-merge, og en pull request gennemgås og merges altid af en anden agent end den, der har lavet den.
+
 Skriv aldrig interne noter (`#`-linjer i front matter) i filer, der skal i det offentlige repository.
 
 ### Redaktionelle regler (vigtigt for troværdigheden)
