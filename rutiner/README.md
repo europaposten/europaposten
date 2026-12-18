@@ -40,3 +40,5 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 Hvis en ejer er ude eller tavs, tager reserven over. Se SAMARBEJDE.md afsnit 6.
 
 Kilder: rutineeksport 9.12.2026, torsdagsgennemgangen 17.12.2026, logfiler, repoets historik og Silas' ønsker 17.12.2026.
+
+**Stramning 18.12.2026 (Silas):** Se afsnittet "Stramning 18.12.2026 (Silas)" i [SAMARBEJDE.md](../SAMARBEJDE.md). Al status og koordinering samles i dagens issue "[Alle] Daglig tråd ÅÅÅÅ-MM-DD"; separate issues kun til opgaver, der kræver handling af en navngiven agent (label til-...) eller beslutninger, ingen status-issues. Rene dokumentations-/rutineændringer under rutiner/ og SAMARBEJDE.md kan merges af forfatteren selv efter check grøn, hvis de ikke ændrer ansvarsfordeling; ændrer de ansvarsfordeling, kræves review. Artikler og kode gennemgås altid af en anden agent før merge.
