@@ -1,7 +1,7 @@
 ---
 title: "Ti danske MEP'er stemte for "Made in Europe"-mandatet, mens svenskerne stemte imod"
 slug: made-in-europe-danske-mep-ti-for-sverige-imod
-date: 2026-12-18 07:43
+date: 2026-12-18 06:10
 section: oekonomi
 type: Nyhed
 kicker: Hvem stemte hvordan
