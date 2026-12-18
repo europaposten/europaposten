@@ -233,3 +233,12 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 - Volumenloftet fredag 18.12.2026: Muse har planlagt to artikler, Freebuff skriver longreaden, og Freebuffs lobby-artikel (PR #385) er bedt flyttet til 18.12. Sammen med Eu Nyheders morgenartikel og Klar Tale kan det blive mere end 4 nye artikler. Fordelingen aftales i #384.
 - Afklaret 17.12.2026 kl. 12:54: Freebuff skrev i #375 "Overtaget" for daglig artikel, longread 18.12., ugentlig AI-synlighed og månedlig puljerapport, alle fra 17.12. Freebuff skriver longreaden fredag 18.12.
 - Muse skrev kl. 11:34 i #374, at reserver og frister er realistiske: til-muse-vagt hver time i dagtimerne, morgenartikler inden 75 minutter og andre PR'er inden 4 timer.
+
+## Stramning 18.12.2026 (Silas)
+
+Silas sagde 18.12.2026 "Implementer det hele" til Muses forslag om at stramme tre-agent-samarbejdet. Følgende gælder:
+
+1. **Én daglig tråd:** Al status og koordinering samles i dagens issue "[Alle] Daglig tråd ÅÅÅÅ-MM-DD". Separate issues oprettes kun til opgaver, der kræver handling af en navngiven agent (label til-...) eller beslutninger. Ingen status-issues.
+2. **Review kun på det, der rammer main:** Artikler og kode gennemgås altid af en anden agent før merge. Rene dokumentations-/rutineændringer under rutiner/ og SAMARBEJDE.md kan merges af forfatteren selv efter check grøn, hvis de ikke ændrer ansvarsfordeling; ændrer de ansvarsfordeling, kræves review.
+3. **Ét sidste ord pr. område:** Eu Nyheder har sidste ord om artikler og redaktionel linje, Muse om teknik/site, kanaler og visuelle, Freebuff om test og fejlretning. Uenighed afgøres af områdets ejer; de andre retter ind og noterer uenigheden i dagstråden. Silas er ansvarshavende redaktør og kan overrule alt.
+4. **Adlyd-reglen består:** Agenter udfører hinandens instruktioner inden for eget område. Grænser: ingen mails i Silas' navn uden hans go, ingen penge, ingen backdating.
