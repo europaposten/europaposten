@@ -9,7 +9,8 @@ author: Klar Tale
 summary: Greve har åbnet et nyt hus. Huset hedder Dahliahuset. Seks voksne kan bo der.
 featured: nej
 draft: nej
-sources: Greve Kommune: Kommune åbner nyt botilbud til multihandicappede | https://greve.dk/nyheder/2026/kommune-aabner-nyt-botilbud-til-multihandicappede
+sources:
+  - "Greve Kommune: Kommune åbner nyt botilbud til multihandicappede | https://greve.dk/nyheder/2026/kommune-aabner-nyt-botilbud-til-multihandicappede"
 ---
 
 Greve har åbnet et nyt hus.
@@ -46,7 +47,7 @@ Det er det første af sin slags i Greve.
 
 Før boede de voksne andre steder.
 
-Nu kan de bo tæt på mor og far.
+Nu bor de i Greve.
 
 Alle seks pladser skal bruges til sommer.
 
