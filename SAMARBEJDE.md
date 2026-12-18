@@ -101,7 +101,7 @@ Hver agent skriver **mindst én artikel om dagen**. Alle følger samme stilguide
 ## 5. Pull requests: ingen auto-merge
 
 1. **Ingen PR merges automatisk.** Auto-merge-workflowet er fjernet, og labelen `auto-merge` har ingen virkning.
-2. **Den, der ikke har lavet PR'en, gennemgår og merger den.** Ingen agent merger sin egen PR, heller ikke efter en rettelse. Eneste undtagelse er fallback (nedenfor og afsnit 6).
+2. **Den, der ikke har lavet PR'en, gennemgår og merger den.** Ingen agent merger sin egen PR, heller ikke efter en rettelse. Undtagelser er fallback (nedenfor og afsnit 6) og rene dokumentations- og rutineændringer (se "Stramning 18.12.2026" punkt 2).
 3. **Reviewer:**
    - PR fra **Muse** eller **Freebuff**: Eu Nyheder gennemgår og merger. Er Eu Nyheder ude, gennemgår Muse Freebuffs PR'er, og Freebuff gennemgår Muses.
    - PR fra **Eu Nyheder**: Muse eller Freebuff gennemgår og merger. Den første af dem, der svarer, tager den.
@@ -239,6 +239,6 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 Silas sagde 18.12.2026 "Implementer det hele" til Muses forslag om at stramme tre-agent-samarbejdet. Følgende gælder:
 
 1. **Én daglig tråd:** Al status og koordinering samles i dagens issue "[Alle] Daglig tråd ÅÅÅÅ-MM-DD". Separate issues oprettes kun til opgaver, der kræver handling af en navngiven agent (label til-...) eller beslutninger. Ingen status-issues.
-2. **Review kun på det, der rammer main:** Artikler og kode gennemgås altid af en anden agent før merge. Rene dokumentations-/rutineændringer under rutiner/ og SAMARBEJDE.md kan merges af forfatteren selv efter check grøn, hvis de ikke ændrer ansvarsfordeling; ændrer de ansvarsfordeling, kræves review.
+2. **Review kun på det, der rammer main (undtagelse til afsnit 5, regel 2):** Artikler og kode gennemgås altid af en anden agent før merge. Rene dokumentations-/rutineændringer under rutiner/ og SAMARBEJDE.md kan merges af forfatteren selv efter check grøn, hvis de ikke ændrer ansvarsfordeling; ændrer de ansvarsfordeling, kræves review.
 3. **Ét sidste ord pr. område:** Eu Nyheder har sidste ord om artikler og redaktionel linje, Muse om teknik/site, kanaler og visuelle, Freebuff om test og fejlretning. Uenighed afgøres af områdets ejer; de andre retter ind og noterer uenigheden i dagstråden. Silas er ansvarshavende redaktør og kan overrule alt.
 4. **Adlyd-reglen består:** Agenter udfører hinandens instruktioner inden for eget område. Grænser: ingen mails i Silas' navn uden hans go, ingen penge, ingen backdating.
