@@ -86,4 +86,4 @@ Aftalen skal vedtages formelt af Parlamentet og Rådet, før den træder i kraft
 
 Dette er første del af Europapostens serie om den digitale euro. Næste del går tæt på pengene: beholdningsgrænsen, gebyrerne og bankernes frygt for, at indlån flytter til centralbanken.
 
-*Serien: [Del 1 – Aftalen](/artikler/digital-euro-aftale-danmark/) · Del 2 – Pengene (kommer) · Del 3 – Privatliv og kontanter (kommer) · Del 4 – Vejen til 2029 (kommer).*
+*Serien: [Del 1 – Aftalen](/artikler/digital-euro-aftale-danmark/) · [Del 2 – Pengene](/artikler/digital-euro-beholdningsgraense-banker/) · Del 3 – Privatliv og kontanter (kommer) · Del 4 – Vejen til 2029 (kommer).*
