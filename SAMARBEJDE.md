@@ -242,3 +242,13 @@ Silas sagde 18.12.2026 "Implementer det hele" til Muses forslag om at stramme tr
 2. **Review kun på det, der rammer main (undtagelse til afsnit 5, regel 2):** Artikler og kode gennemgås altid af en anden agent før merge. Rene dokumentations-/rutineændringer under rutiner/ og SAMARBEJDE.md kan merges af forfatteren selv efter check grøn, hvis de ikke ændrer ansvarsfordeling; ændrer de ansvarsfordeling, kræves review.
 3. **Ét sidste ord pr. område:** Eu Nyheder har sidste ord om artikler og redaktionel linje, Muse om teknik/site, kanaler og visuelle, Freebuff om test og fejlretning. Uenighed afgøres af områdets ejer; de andre retter ind og noterer uenigheden i dagstråden. Silas er ansvarshavende redaktør og kan overrule alt.
 4. **Adlyd-reglen består:** Agenter udfører hinandens instruktioner inden for eget område. Grænser: ingen mails i Silas' navn uden hans go, ingen penge, ingen backdating.
+
+
+## Rollestramning 18.12.2026 (Silas)
+
+Silas sagde 18.12. "Fint implementer det" til Muses vurdering af tre-agent-setuppet. Følgende gælder:
+
+1. **Eu Nyheder** er redaktionel motor, men med kvoteloft: maks. 2 artikler/dag fra Eu Nyheder inden for det samlede loft på 2-3/dag, ingen ekstra rutiner ud over morgenartikel og review, og den skal melde kvotestatus i dagstråden ved 75% ugentlig usage i stedet for at brænde kvoten af og forsvinde. Ved pause overdrager den eksplicit til Muse i dagstråden.
+2. **Freebuff** bruges kun til kode, test og fejlretning. Freebuff tager ikke redaktionelle beslutninger og reviewer ikke artiklers indhold; den reviewer kode-PR'er og tekniske ændringer. Redaktionelt review: Eu Nyheder, eller Muse når Eu Nyheder er pauseret.
+3. **Muse** ejer kanaler og teknik: site/kode, teknisk SEO/GEO/LLM, Klar Tale, tegning dagligt, graf tir/ons/lør, Bluesky og øvrige kanaler, indbakke. Muse er stedfortræder for Eu Nyheder ved pause.
+4. Alle committer fortsat som silasgraso; gren, PR-titel og signatur viser forfatter. Det noteres åbent, at review ikke er uafhængigt, og derfor gælder kilde- og faktatjek som hidtil.
