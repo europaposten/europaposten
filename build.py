@@ -518,7 +518,8 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     cur = ' aria-current="page"'
     nav = "".join(
         f'<li><a href="{root}sektion/{slug}/"{cur if slug == active else ""}>{esc(name)}</a></li>'
-        for slug, name in sections.items())
+        for slug, name in sections.items() if slug != "klar-tale")
+    nav += f'<li><a href="{root}klar-tale/">Klar Tale</a></li>'
     nav += f'<li><a href="{root}type/ugen-i-eu/"{cur if active == "type-ugen-i-eu" else ""}>Ugen i EU</a></li>'
     nav += f'<li><a href="{root}type/ministersvar/"{cur if active == "type-ministersvar" else ""}>Ministersvar</a></li>'
     page_title = seo_title or (seo_titel(title, site['navn']) if title != site["navn"] else f"{site['navn']} – {site['undertitel']}")
@@ -586,7 +587,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Sektioner</strong></p>
-      <ul>{''.join(f'<li><a href="{root}sektion/{s}/">{esc(n)}</a></li>' for s, n in sections.items())}</ul>
+      <ul>{''.join(f'<li><a href="{root}sektion/{s}/">{esc(n)}</a></li>' for s, n in sections.items() if s != "klar-tale")}</ul>
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
