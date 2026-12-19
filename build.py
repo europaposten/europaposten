@@ -997,7 +997,7 @@ def breadcrumb_ld(site, a: Article, abs_url: str):
 def render_article(site, sections, a: Article, arts):
     root = "../../"
     # Læs også: først samme emne (kicker), så samme sektion, så de nyeste
-    others = [x for x in arts if x is not a]
+    others = [x for x in arts if x is not a and er_klar_tale(x) == er_klar_tale(a)]
     related = [x for x in others if set(a.sager) & set(x.sager)][:3]
     related += [x for x in others if a.kicker and x.kicker == a.kicker and x not in related][: 3 - len(related)]
     related += [x for x in others if x.section == a.section and x not in related][: 3 - len(related)]
