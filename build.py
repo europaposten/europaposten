@@ -1150,6 +1150,7 @@ def json_str(s):
 
 
 def render_list(site, sections, root, title, intro, arts, active=None, canonical_path=None, seo_title=None, description=None):
+    arts = uden_klar_tale(arts)
     by_day = {}
     for a in arts:
         by_day.setdefault(a.date.date(), []).append(a)
