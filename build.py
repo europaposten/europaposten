@@ -65,6 +65,17 @@ ARTIKELTYPER = {
     "faktatjek": "Faktatjek", "ministersvar": "Ministersvar", "long-read": "Long read",
     "dagens-tegning": "Dagens tegning", "ugen-i-eu": "Ugen i EU", "klar-tale": "Klar Tale",
 }
+
+# Klar Tale (løsning 1): kun /klar-tale/ og egne URL'er, ikke
+# forside/arkiv/kategori-lister/hoved-RSS.
+def er_klar_tale(a):
+    return (a.type == "klar-tale" or a.section == "klar-tale"
+            or a.slug.startswith("klar-tale-"))
+
+def uden_klar_tale(arts):
+    return [a for a in arts if not er_klar_tale(a)]
+
+
 # Sager: løbende historier med egen side på /sag/<slug>/. Artikler knyttes til med 'sag: slug, slug' i front matter.
 SAGER = {
     "budgetregler": ("Gæld og budgetregler", "EU's budgetregler, den danske budgetlov og hvordan oprustningen presser de offentlige finanser."),
@@ -908,12 +919,12 @@ def forside_lead(arts, now=None):
 
 def render_index(site, sections, arts, now=None):
     root = ""
-    if not arts:
+    if not uden_klar_tale(arts):
         content = "<p>Der er endnu ingen artikler.</p>"
         return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
     # Featured (long read) er kun tophistorie på udgivelsesdagen (Europe/Copenhagen).
     # Ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
-    arts = [a for a in arts if a.type != "klar-tale"] or arts
+    arts = uden_klar_tale(arts)
     lead = forside_lead(arts, now)
     rest = [a for a in arts if a is not lead]
     side, grid_arts = rest[:2], rest[2:14]
@@ -1647,3 +1658,4 @@ if __name__ == "__main__":
         serve(int(args[1]) if len(args) > 1 else 8080)
     else:
         print(__doc__)
+        
