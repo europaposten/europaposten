@@ -65,6 +65,17 @@ ARTIKELTYPER = {
     "faktatjek": "Faktatjek", "ministersvar": "Ministersvar", "long-read": "Long read",
     "dagens-tegning": "Dagens tegning", "ugen-i-eu": "Ugen i EU", "klar-tale": "Klar Tale",
 }
+
+# Klar Tale (løsning 1): kun /klar-tale/ og egne URL'er, ikke
+# forside/arkiv/kategori-lister/hoved-RSS.
+def er_klar_tale(a):
+    return (a.type == "klar-tale" or a.section == "klar-tale"
+            or a.slug.startswith("klar-tale-"))
+
+def uden_klar_tale(arts):
+    return [a for a in arts if not er_klar_tale(a)]
+
+
 # Sager: løbende historier med egen side på /sag/<slug>/. Artikler knyttes til med 'sag: slug, slug' i front matter.
 SAGER = {
     "budgetregler": ("Gæld og budgetregler", "EU's budgetregler, den danske budgetlov og hvordan oprustningen presser de offentlige finanser."),
@@ -507,7 +518,8 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     cur = ' aria-current="page"'
     nav = "".join(
         f'<li><a href="{root}sektion/{slug}/"{cur if slug == active else ""}>{esc(name)}</a></li>'
-        for slug, name in sections.items())
+        for slug, name in sections.items() if slug != "klar-tale")
+    nav += f'<li><a href="{root}klar-tale/">Klar Tale</a></li>'
     nav += f'<li><a href="{root}type/ugen-i-eu/"{cur if active == "type-ugen-i-eu" else ""}>Ugen i EU</a></li>'
     nav += f'<li><a href="{root}type/ministersvar/"{cur if active == "type-ministersvar" else ""}>Ministersvar</a></li>'
     page_title = seo_title or (seo_titel(title, site['navn']) if title != site["navn"] else f"{site['navn']} – {site['undertitel']}")
@@ -575,7 +587,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Sektioner</strong></p>
-      <ul>{''.join(f'<li><a href="{root}sektion/{s}/">{esc(n)}</a></li>' for s, n in sections.items())}</ul>
+      <ul>{''.join(f'<li><a href="{root}sektion/{s}/">{esc(n)}</a></li>' for s, n in sections.items() if s != "klar-tale")}</ul>
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
@@ -908,12 +920,12 @@ def forside_lead(arts, now=None):
 
 def render_index(site, sections, arts, now=None):
     root = ""
-    if not arts:
+    if not uden_klar_tale(arts):
         content = "<p>Der er endnu ingen artikler.</p>"
         return layout(site, sections, root, site["navn"], content, active="forside", canonical_path="")
     # Featured (long read) er kun tophistorie på udgivelsesdagen (Europe/Copenhagen).
     # Ellers er forsidens lead den nyeste artikel (arts er sorteret nyeste først).
-    arts = [a for a in arts if a.type != "klar-tale"] or arts
+    arts = uden_klar_tale(arts)
     lead = forside_lead(arts, now)
     rest = [a for a in arts if a is not lead]
     side, grid_arts = rest[:2], rest[2:14]
@@ -986,7 +998,7 @@ def breadcrumb_ld(site, a: Article, abs_url: str):
 def render_article(site, sections, a: Article, arts):
     root = "../../"
     # Læs også: først samme emne (kicker), så samme sektion, så de nyeste
-    others = [x for x in arts if x is not a]
+    others = [x for x in arts if x is not a and er_klar_tale(x) == er_klar_tale(a)]
     related = [x for x in others if set(a.sager) & set(x.sager)][:3]
     related += [x for x in others if a.kicker and x.kicker == a.kicker and x not in related][: 3 - len(related)]
     related += [x for x in others if x.section == a.section and x not in related][: 3 - len(related)]
@@ -1139,6 +1151,7 @@ def json_str(s):
 
 
 def render_list(site, sections, root, title, intro, arts, active=None, canonical_path=None, seo_title=None, description=None):
+    arts = uden_klar_tale(arts)
     by_day = {}
     for a in arts:
         by_day.setdefault(a.date.date(), []).append(a)
@@ -1215,7 +1228,7 @@ def list_item(a: Article, root):
 
 
 def klar_tale_list(arts, root):
-    kt = [a for a in arts if a.type == "klar-tale"]
+    kt = [a for a in arts if er_klar_tale(a)]
     if not kt:
         return "<p>Der er ingen nyheder endnu.</p>"
     return '<ul class="list">' + "".join(
@@ -1224,7 +1237,7 @@ def klar_tale_list(arts, root):
 
 
 def explainer_list(arts, root):
-    ex = [a for a in arts if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
+    ex = [a for a in uden_klar_tale(arts)  if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
     if not ex:
         return "<p>Der er endnu ingen forklaringer.</p>"
     return '<div class="cards">' + "".join(card(a, root, "list") for a in ex) + "</div>"
@@ -1233,7 +1246,7 @@ def explainer_list(arts, root):
 def render_sag(site, sections, slug, arts):
     root = "../../"
     name, intro = SAGER[slug]
-    sa = [a for a in arts if slug in a.sager]
+    sa = [a for a in uden_klar_tale(arts)  if slug in a.sager]
     grid = "".join(card(a, root) for a in sa) or "<p>Der er endnu ingen artikler i sagen.</p>"
     content = (f'<header class="page-head"><p class="kicker">Sag</p><h1>{esc(name)}</h1><p>{esc(intro)}</p>'
                f'<p class="meta">{len(sa)} artikler · senest opdateret {dansk_dato(sa[0].date, med_tid=True) if sa else ""}</p></header>'
@@ -1243,15 +1256,16 @@ def render_sag(site, sections, slug, arts):
 
 def render_topics(site, sections, arts):
     root = "../"
+    arts = uden_klar_tale(arts)
     sag = "".join(
         f'<li><a href="{root}sag/{k}/"><h3>{esc(n)}</h3></a><p>{esc(d)} ({sum(1 for a in arts if k in a.sager)} artikler)</p></li>'
         for k, (n, d) in SAGER.items())
     sec = "".join(
         f'<li><a href="{root}sektion/{s}/"><h3>{esc(n)}</h3></a><p>{sum(1 for a in arts if a.section == s)} artikler</p></li>'
-        for s, n in sections.items())
+        for s, n in sections.items() if s != "klar-tale")
     typ = "".join(
         f'<li><a href="{root}type/{t}/"><h3>{esc(n)}</h3></a><p>{esc(TYPE_BESKRIVELSE[t])} ({sum(1 for a in arts if a.type == t)} artikler)</p></li>'
-        for t, n in ARTIKELTYPER.items())
+        for t, n in ARTIKELTYPER.items() if t != "klar-tale")
     content = (f'<header class="page-head"><h1>Emner og artikeltyper</h1><p>Find artikler efter emne eller efter type. '
                f'Alle artikler ligger også i <a href="{root}arkiv/">arkivet</a>.</p></header>'
                f'<section><h2 class="rubric">Sager vi følger</h2><ul class="list">{sag}</ul></section>'
@@ -1310,7 +1324,7 @@ def render_forfatter(site, sections, arts):
                                   f"{navn} er ansvarshavende redaktør på Europaposten og redigerer mediets artikler om EU-politik med dansk vinkel.")
             + "\n" + '<script type="application/ld+json">' + _json.dumps(profile, ensure_ascii=False).replace("</", "<\\/") + "</script>"
             + "\n" + '<script type="application/ld+json">' + _json.dumps(crumbs, ensure_ascii=False).replace("</", "<\\/") + "</script>")
-    seneste = "".join(card(a, root, "list") for a in arts[:12])
+    seneste = "".join(card(a, root, "list") for a in uden_klar_tale(arts)[:12])
     content = f"""
 <article class="story about">
   <header class="story-head"><p class="kicker">Forfatter</p><h1>{esc(navn)} – ansvarshavende redaktør</h1></header>
@@ -1379,6 +1393,7 @@ def render_manifest(site):
 
 
 def render_rss(site, arts):
+    arts = uden_klar_tale(arts)
     items = ""
     for a in arts[:30]:
         link = f"{site['base_url']}/{a.url}"
@@ -1440,7 +1455,7 @@ def render_llms(site, sections, arts) -> str:
     """llms.txt: kort, maskinlæsbar guide til sitet (llmstxt.org-format)."""
     b = site["base_url"]
     forkl = [a for a in arts if a.type == "forklaring"][:10]
-    senest = arts[:10]
+    senest = uden_klar_tale(arts)[:10]
     lines = [f"# {site['navn']}", "",
              f"> {site['seo_undertitel']}: ministersvar, EU-grafer, forklaringer og analyser om EU-politik. Gratis og uden login. Sproget er dansk. "
              f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Kunstig intelligens bruges som værktøj til research og udkast; "
@@ -1647,3 +1662,4 @@ if __name__ == "__main__":
         serve(int(args[1]) if len(args) > 1 else 8080)
     else:
         print(__doc__)
+        
