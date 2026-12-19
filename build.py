@@ -1392,6 +1392,7 @@ def render_manifest(site):
 
 
 def render_rss(site, arts):
+    arts = uden_klar_tale(arts)
     items = ""
     for a in arts[:30]:
         link = f"{site['base_url']}/{a.url}"
@@ -1453,7 +1454,7 @@ def render_llms(site, sections, arts) -> str:
     """llms.txt: kort, maskinlæsbar guide til sitet (llmstxt.org-format)."""
     b = site["base_url"]
     forkl = [a for a in arts if a.type == "forklaring"][:10]
-    senest = arts[:10]
+    senest = uden_klar_tale(arts)[:10]
     lines = [f"# {site['navn']}", "",
              f"> {site['seo_undertitel']}: ministersvar, EU-grafer, forklaringer og analyser om EU-politik. Gratis og uden login. Sproget er dansk. "
              f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Kunstig intelligens bruges som værktøj til research og udkast; "
