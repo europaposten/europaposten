@@ -8,7 +8,7 @@ kicker: Lobbymøder
 author: Europaposten-redaktionen
 summary: De 27 kommissærer har registreret 3.459 møder med interesseorganisationer siden december 2024. Miljøkommissær Jessika Roswall står for 302, og Dan Jørgensen for 196. I år er antallet af registrerede møder 546 lavere end på samme tid sidste år.
 featured: nej
-draft: ja
+draft: nej
 sources:
   - Europa-Kommissionen, Transparency on meetings (mødeoversigter for alle 27 kommissærer, xlsx-udtræk hentet 17.12.2026) | https://ec.europa.eu/transparency-initiative/meetings/
   - Europa-Kommissionen, Åbenhedsregistret | https://transparency-register.europa.eu/
