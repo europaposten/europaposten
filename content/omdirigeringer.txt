@@ -12,3 +12,9 @@ artikler/ministersvar-usa-visum-250-dollar/ -> type/ministersvar/
 artikler/ministersvar-copenhagen-architecture-forum/ -> type/ministersvar/
 artikler/ministersvar-ungdomskort/ -> type/ministersvar/
 artikler/ministersvar-grundloven-sanktioner/ -> type/ministersvar/
+# Klar Tale kun på /klar-tale/ (løsning 1): gamle kategori-adresser sendes dertil.
+sektion/klar-tale/ -> klar-tale/
+type/klar-tale/ -> klar-tale/
+
+
+
