@@ -15,6 +15,3 @@ artikler/ministersvar-grundloven-sanktioner/ -> type/ministersvar/
 # Klar Tale kun på /klar-tale/ (løsning 1): gamle kategori-adresser sendes dertil.
 sektion/klar-tale/ -> klar-tale/
 type/klar-tale/ -> klar-tale/
-
-
-
