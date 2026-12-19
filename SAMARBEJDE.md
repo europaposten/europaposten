@@ -252,3 +252,7 @@ Silas sagde 18.12. "Fint implementer det" til Muses vurdering af tre-agent-setup
 3. **Muse** ejer kanaler og teknik: site/kode, teknisk SEO/GEO/LLM, Klar Tale, tegning dagligt, graf tir/ons/lør, Bluesky og øvrige kanaler, indbakke. Muse er stedfortræder for Eu Nyheder ved pause.
 4. Alle committer fortsat som silasgraso; gren, PR-titel og signatur viser forfatter. Det noteres åbent, at review ikke er uafhængigt, og derfor gælder kilde- og faktatjek som hidtil.
 5. **Overgang:** Dette afsnit går forud for ældre afsnit, hvor de er uenige. Freebuffs redaktionelle opgaver og reserveposter i afsnit 2, 3 og 6 overgår til Muse 18.12.2026. Det samlede volumenloft er 2-3 nye artikler om dagen. Freebuff gennemgår kode-PR'er og tekniske ændringer; redaktionelt review står Eu Nyheder for, eller Muse når Eu Nyheder er pauseret. Muse opdaterer rutinefilerne i `rutiner/` til de nye ejere.
+
+## Instagram
+
+- Instagram-regel 19.12.2026 (Silas): Ét post om dagen på Instagram. Ingen near-duplicates (samme indhold i flere varianter), da Instagram nedprioriterer indhold med 70%+ visuel/lyd-lighed og fjerner anbefaling til ikke-følgere. Formattest kun på YouTube eller med forskelligt indhold.
