@@ -1323,7 +1323,7 @@ def render_forfatter(site, sections, arts):
                                   f"{navn} er ansvarshavende redaktør på Europaposten og redigerer mediets artikler om EU-politik med dansk vinkel.")
             + "\n" + '<script type="application/ld+json">' + _json.dumps(profile, ensure_ascii=False).replace("</", "<\\/") + "</script>"
             + "\n" + '<script type="application/ld+json">' + _json.dumps(crumbs, ensure_ascii=False).replace("</", "<\\/") + "</script>")
-    seneste = "".join(card(a, root, "list") for a in arts[:12])
+    seneste = "".join(card(a, root, "list") for a in uden_klar_tale(arts)[:12])
     content = f"""
 <article class="story about">
   <header class="story-head"><p class="kicker">Forfatter</p><h1>{esc(navn)} – ansvarshavende redaktør</h1></header>
