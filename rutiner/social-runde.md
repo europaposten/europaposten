@@ -20,3 +20,7 @@ Opslag pr. kanal, logget med URL.
 - Overdragelse: Muse har skrevet "Overtaget" for nr. 1–14 i #392 (17.12.2026 kl. 18:19). Eu Nyheders sociale runde er sat på pause. Kan Muse ikke poste på en kanal (fx X med HTTP 403, eller Bluesky @europaposten.dk uden login), køer Muse teksterne med dublet-tjek og skriver adgangsproblemet i et issue. Der er ingen reserve hos Eu Nyheder.
 - Ingen identiske krydsposteringer; hver kanal får sin egen tekst.
 - Facebook kun som siden, LinkedIn kun som virksomhedssiden.
+
+## Instagram
+
+- Instagram-regel 19.12.2026 (Silas): Ét post om dagen på Instagram. Ingen near-duplicates (samme indhold i flere varianter), da Instagram nedprioriterer indhold med 70%+ visuel/lyd-lighed og fjerner anbefaling til ikke-følgere. Formattest kun på YouTube eller med forskelligt indhold.
