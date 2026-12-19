@@ -5,6 +5,7 @@ Klar Tale-artikler må ikke dukke op på forsiden, i arkivet, på
 kategori-lister eller i hoved-RSS'en. Markeringen er type/sektion
 'klar-tale' eller slug 'klar-tale-*'. Kør: python3 -m unittest discover -s tests
 """
+import datetime
 import os
 import sys
 import unittest
@@ -17,7 +18,8 @@ import build  # noqa: E402
 def _a(slug="almindelig-artikel", type="nyhed", section="politik"):
     return SimpleNamespace(slug=slug, type=type, section=section,
                            title=slug, url="artikel/" + slug + "/",
-                           summary="Resumé.")
+                           summary="Resumé.",
+                           date=datetime.datetime(2026, 12, 19, 8, 0))
 
 
 class TestErKlarTale(unittest.TestCase):
