@@ -1226,7 +1226,7 @@ def list_item(a: Article, root):
 
 
 def klar_tale_list(arts, root):
-    kt = [a for a in arts if a.type == "klar-tale"]
+    kt = [a for a in arts if er_klar_tale(a)]
     if not kt:
         return "<p>Der er ingen nyheder endnu.</p>"
     return '<ul class="list">' + "".join(
@@ -1235,7 +1235,7 @@ def klar_tale_list(arts, root):
 
 
 def explainer_list(arts, root):
-    ex = [a for a in arts if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
+    ex = [a for a in uden_klar_tale(arts)  if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
     if not ex:
         return "<p>Der er endnu ingen forklaringer.</p>"
     return '<div class="cards">' + "".join(card(a, root, "list") for a in ex) + "</div>"
@@ -1244,7 +1244,7 @@ def explainer_list(arts, root):
 def render_sag(site, sections, slug, arts):
     root = "../../"
     name, intro = SAGER[slug]
-    sa = [a for a in arts if slug in a.sager]
+    sa = [a for a in uden_klar_tale(arts)  if slug in a.sager]
     grid = "".join(card(a, root) for a in sa) or "<p>Der er endnu ingen artikler i sagen.</p>"
     content = (f'<header class="page-head"><p class="kicker">Sag</p><h1>{esc(name)}</h1><p>{esc(intro)}</p>'
                f'<p class="meta">{len(sa)} artikler · senest opdateret {dansk_dato(sa[0].date, med_tid=True) if sa else ""}</p></header>'
@@ -1254,15 +1254,16 @@ def render_sag(site, sections, slug, arts):
 
 def render_topics(site, sections, arts):
     root = "../"
+    arts = uden_klar_tale(arts)
     sag = "".join(
         f'<li><a href="{root}sag/{k}/"><h3>{esc(n)}</h3></a><p>{esc(d)} ({sum(1 for a in arts if k in a.sager)} artikler)</p></li>'
         for k, (n, d) in SAGER.items())
     sec = "".join(
         f'<li><a href="{root}sektion/{s}/"><h3>{esc(n)}</h3></a><p>{sum(1 for a in arts if a.section == s)} artikler</p></li>'
-        for s, n in sections.items())
+        for s, n in sections.items() if s != "klar-tale")
     typ = "".join(
         f'<li><a href="{root}type/{t}/"><h3>{esc(n)}</h3></a><p>{esc(TYPE_BESKRIVELSE[t])} ({sum(1 for a in arts if a.type == t)} artikler)</p></li>'
-        for t, n in ARTIKELTYPER.items())
+        for t, n in ARTIKELTYPER.items() if t != "klar-tale")
     content = (f'<header class="page-head"><h1>Emner og artikeltyper</h1><p>Find artikler efter emne eller efter type. '
                f'Alle artikler ligger også i <a href="{root}arkiv/">arkivet</a>.</p></header>'
                f'<section><h2 class="rubric">Sager vi følger</h2><ul class="list">{sag}</ul></section>'
