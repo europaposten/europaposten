@@ -261,6 +261,14 @@ def render_quote(lines) -> str:
 
 
 FAKTA_RE = re.compile(r"^:::fakta[ \t]*(.*?)[ \t]*\n(.*?)\n:::[ \t]*$", re.M | re.S)
+# Kun lokale grafpakker under /data/eu-platform/. Fremmede URL'er bliver ved med at være escaped tekst.
+EU_DATA_CHART_RE = re.compile(
+    r'^<div class="eu-data-chart" data-src="(/data/eu-platform/[A-Za-z0-9._/-]+\.json)"></div>$'
+)
+EU_DATA_BOARD_RE = re.compile(
+    r'^<div class="eu-data-board" data-eu-data-board'
+    r'(?: data-manifest="/data/eu-platform/manifest\.json")?></div>$'
+)
 # "Det ved vi – og det ved vi ikke" og "Det ved vi / Det ved vi ikke".
 VIDEN_TITLE_RE = re.compile(r"^det ved vi\b", re.I)
 VIDEN_ITEM_RE = re.compile(
@@ -368,6 +376,13 @@ def markdown(md: str) -> str:
         elif re.fullmatch(r"@@FAKTABOKS\d+@@", st):
             flush()
             out.append(boxes[int(st[11:-2])])
+        elif EU_DATA_CHART_RE.fullmatch(st):
+            flush()
+            src = EU_DATA_CHART_RE.fullmatch(st).group(1)
+            out.append(f'<div class="eu-data-chart" data-src="{esc(src)}"></div>')
+        elif EU_DATA_BOARD_RE.fullmatch(st):
+            flush()
+            out.append('<div class="eu-data-board" data-eu-data-board data-manifest="/data/eu-platform/manifest.json"></div>')
         elif st.startswith("!billede "):
             # Billede i brødteksten: !billede fil.jpg | alt-tekst | billedtekst | kreditering (markdown)
             flush()
@@ -545,6 +560,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description or site['beskrivelse'])}">
 <link rel="stylesheet" href="{root}static/style.css">
+<link rel="stylesheet" href="{root}static/eu-data-charts.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['navn'])}" href="{root}rss.xml">
 <link rel="icon" href="{root}favicon.ico" sizes="48x48">
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
@@ -600,6 +616,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
   </div>
   <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør har det redaktionelle ansvar for indholdet (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
 </footer>
+<script src="{root}static/js/eu-data-charts.js" defer></script>
 {analytics_snippet(site)}
 </body>
 </html>
@@ -1550,6 +1567,9 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(STATIC, OUT / "static")
+    eu_data = STATIC / "data" / "eu-platform"
+    if eu_data.exists():
+        shutil.copytree(eu_data, OUT / "data" / "eu-platform")
     if (STATIC / "favicon.ico").exists():
         shutil.copyfile(STATIC / "favicon.ico", OUT / "favicon.ico")
     if IMAGES.exists():

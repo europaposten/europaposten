@@ -17,7 +17,7 @@ Skriver mindst én artikel om dagen i Muses spor:
 - forklaringer af EU-regler og EU-processer.
 
 ## Input
-Åbne PR'er, dagens artikler og dagens dossier (dubletregel i SAMARBEJDE.md afsnit 3).
+Åbne PR'er, dagens artikler og dagens dossier (dubletregel i SAMARBEJDE.md afsnit 3). Til datasager og EU-grafer: `docs/eu-data-signals/news_signals.md` og grafpakkerne under `/data/eu-platform/`. En graf kan sættes ind i artiklen med `<div class="eu-data-chart" data-src="/data/eu-platform/charts/dk_hicp_vs_eu.json"></div>`. Se `docs/eu-data-signals/README.md`.
 
 ## Output
 PR fra `muse/artikel-ÅÅÅÅ-MM-DD` med titlen `[Muse] ...`. SoMe-tekster til de kanaler, der poster artiklen.

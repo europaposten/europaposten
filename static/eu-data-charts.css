@@ -1,0 +1,23 @@
+/* EU-datagrafer: Danmark og EU, samme papir/blæk som resten af sitet. */
+.eu-data-board{display:grid;gap:28px;margin:8px 0 28px}
+.eu-data-chart{margin:1.4em 0;padding:16px 16px 12px;border:1px solid var(--line);border-top:3px solid var(--ink);background:#fff}
+.story-body .eu-data-chart,.about .eu-data-chart{font-family:var(--sans)}
+.eu-data-chart-head{margin:0 0 8px}
+.eu-data-chart-title{font-family:var(--serif);font-size:1.35rem;line-height:1.2;margin:0}
+.eu-data-chart-unit{margin:4px 0 0;font-size:.82rem;color:var(--muted)}
+.eu-data-chart-legend{list-style:none;display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 8px;padding:0;font-size:.82rem}
+.eu-data-chart-readout{margin:0 0 8px;min-height:1.4em;font-size:.86rem;line-height:1.4;color:var(--ink)}
+.eu-data-chart-legend li{display:flex;align-items:center;gap:6px}
+.eu-data-chart-swatch{width:12px;height:12px;border-radius:2px;display:inline-block}
+.eu-data-chart-plot{position:relative}
+.eu-data-chart svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.eu-data-chart-grid{stroke:#ece8e1;stroke-width:1}
+.eu-data-chart-axis{fill:var(--muted);font-size:12px;font-family:var(--sans)}
+.eu-data-chart-hover{stroke:#bbb;stroke-width:1;stroke-dasharray:3 3}
+.eu-data-chart-source,.eu-data-chart-updated,.eu-data-chart-fejl{margin:8px 0 0;font-size:.78rem;line-height:1.45;color:var(--muted)}
+.eu-data-chart-fejl{color:var(--accent)}
+@media (max-width:600px){
+  .eu-data-chart{padding:12px 10px 10px}
+  .eu-data-chart-title{font-size:1.2rem}
+  .eu-data-chart-readout{font-size:.82rem}
+}
