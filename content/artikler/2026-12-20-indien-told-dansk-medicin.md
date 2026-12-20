@@ -34,7 +34,7 @@ Parlamentet kan sige ja eller nej, men ikke ændre aftalen. En godkendelse vente
 
 Efter medicin er maskiner den vigtigste danske varegruppe i handlen med Indien. Danmark eksporterede maskiner for 764 mio. kr. til Indien i 2025, og Indiens told på maskiner er op til 44 procent. Den falder til nul for næsten alle produkter.
 
-Også danske instrumenter og medicinsk udstyr får lettere adgang. Her er tolden op til 27,5 procent, og den forsvinder med det samme for 90 procent af varerne, når aftalen træder i kraft.
+Også danske instrumenter og medicinsk udstyr får lettere adgang. Her er tolden op til 27,5 procent, og ifølge Europa-Kommissionens faktark trappes den ned over op til ti år — for de fleste varer ved ikrafttræden, for andre over 5 eller 7 år — til 0 pct. for 90 pct. af produkterne.
 
 | Dansk vareeksport til Indien, 2025 | Beløb | Indiens told i dag | Told efter aftalen |
 | --- | --- | --- | --- |
