@@ -1,0 +1,8 @@
+{
+  "synced_at": "2026-12-20T21:00:00+00:00",
+  "source": "snapshot",
+  "files": [
+    "charts/dk_hicp_vs_eu.json",
+    "charts/dk_unemployment_vs_eu.json"
+  ]
+}

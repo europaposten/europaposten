@@ -9,6 +9,9 @@ on:
   # altså altid efter midnat i Europe/Copenhagen.
   schedule:
     - cron: "15 23 * * *"
+    # Efter eu-data-platformens daglige kørsel kl. 05:00 UTC: hent nye
+    # grafpakker og nyhedssignaler, så europaposten.dk viser morgenens tal.
+    - cron: "30 5 * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,6 +35,14 @@ jobs:
           python-version: "3.12"
       - name: Installér Pillow (responsive billedstørrelser)
         run: pip install pillow
+      - name: Hent EU-data fra R2
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_EXPORT_PREFIX: ${{ secrets.R2_EXPORT_PREFIX }}
+        run: python3 scripts/sync_eu_data.py
       - run: python3 build.py
       - name: Læg IndexNow-nøgle i siteroden
         run: cp indexnow/*.txt public/

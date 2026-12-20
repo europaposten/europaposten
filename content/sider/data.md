@@ -1,10 +1,18 @@
 ---
 title: Åbne data fra Europaposten
-summary: Download de tal, vi bygger vores artikler på: danske MEP'ers afstemninger og Nordsøens fiskekvoter som CSV-filer med kilde og metode. Brug dem frit med kreditering.
-updated: 2026-12-16
+summary: Grafer, der sammenligner Danmark og EU, og de CSV-filer vi bygger artiklerne på. Tallene kan efterprøves hos kilden og bruges frit med kreditering.
+updated: 2026-12-20
 ---
 
-Europaposten publicerer de datasæt, der ligger bag vores artikler, så journalister, studerende og debattører kan bruge og efterprøve tallene. Alle datasæt kan downloades som CSV og bruges frit under [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da) – det eneste krav er kreditering: "Kilde: Europaposten.dk" med link til denne side.
+Europaposten viser her de seneste sammenligninger mellem Danmark og EU og de datasæt, der ligger bag vores artikler. Graferne hentes fra vores dataplatform og opdateres, når nye officielle tal kommer ind. CSV-filerne kan downloades og bruges frit under [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). Det eneste krav er kreditering: "Kilde: Europaposten.dk" med link til denne side.
+
+## Danmark og EU i tal
+
+Graferne viser Danmark og EU for inflation og ledighed. Hold musen eller fingeren over en måned for at se tallene. Kilden står under hver graf.
+
+<div class="eu-data-board" data-eu-data-board data-manifest="/data/eu-platform/manifest.json"></div>
+
+Uden JavaScript kan du hente de samme tal som JSON: [inflation](/data/eu-platform/charts/dk_hicp_vs_eu.json) og [ledighed](/data/eu-platform/charts/dk_unemployment_vs_eu.json).
 
 ## Danske MEP'ers stemmer om EU's langtidsbudget
 

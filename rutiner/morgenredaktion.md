@@ -15,6 +15,7 @@ Prioritet: 1) danske MEP-stemmer efter plenarafstemninger, 2) ministersvar og sa
 ## Input
 - Ugeplanen `daekning-uge-*.md` og dagens dossier `research/ÅÅÅÅ-MM-DD.md` (internt arbejdsrum)
 - Primærkilder: EP, Rådet, Kommissionen, ft.dk, officielle afstemningslister
+- Dagens statistiske signaler i `docs/eu-data-signals/news_signals.md` (se `docs/eu-data-signals/README.md`). Tjek tallet mod primærkilden, før det kommer i artiklen.
 
 ## Output
 - PR fra grenen `morgen/ÅÅÅÅ-MM-DD` med dagens artikler
