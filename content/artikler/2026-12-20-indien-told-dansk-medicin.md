@@ -24,7 +24,7 @@ Indien tager i dag 11 procent i told på europæisk medicin. Den told forsvinder
 
 ## Aftalen er skrevet under, ikke i kraft
 
-Handelskommissær Maroš Šefčovič og Indiens handelsminister Piyush Goyal satte deres navne på aftalen i Bruxelles 16. december. Ursula von der Leyen, Narendra Modi og Antonio Costa stod ved siden af.
+Handelskommissær Maroš Šefčovič og Indiens handelsminister Piyush Goyal satte deres navne på aftalen i Bruxelles 16. december. Ursula von der Leyen, Narendra Modi og António Costa stod ved siden af.
 
 Siden mangler der stadig tre skridt. Europa-Parlamentet skal godkende aftalen, Rådet skal vedtage den formelt, og Indien skal ratificere den. Kommissionen har ingen dato for, hvornår det er sket. Indtil da gælder de gamle toldsatser.
 
