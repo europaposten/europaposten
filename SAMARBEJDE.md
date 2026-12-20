@@ -256,3 +256,13 @@ Silas sagde 18.12. "Fint implementer det" til Muses vurdering af tre-agent-setup
 ## Instagram
 
 - Instagram-regel 19.12.2026 (Silas): Ét post om dagen på Instagram. Ingen near-duplicates (samme indhold i flere varianter), da Instagram nedprioriterer indhold med 70%+ visuel/lyd-lighed og fjerner anbefaling til ikke-følgere. Formattest kun på YouTube eller med forskelligt indhold.
+
+
+## Datafokus (Silas, 20.12.2026)
+
+Silas: Europaposten skal være endnu mere datafokuseret — i artikler, grafer og redaktionel profil.
+
+- Historier forankres i friske, verificerede primærdata med klare sammenligninger (Danmark vs. EU-27/nabolande), ikke kun referat af udmeldinger.
+- Kilder roteres bevidst ud over Eurostat: ECB Data Portal (renter, realkredit, inflation), OECD Data Explorer (skat, arbejdstid, produktivitet, sundhed), Europa-Parlamentet/HowTheyVote.eu (MEP-afstemninger), EU's Åbenhedsregister/Integrity Watch EU (lobby-møder og budgetter), EEA (klima, CO2, miljø), ENTSO-E/Energi Data Service (elpriser og elmix), Eurobarometer, NATO/SIPRI (forsvar), EUAA/Frontex (asyl/migration), EPO (patenter), IMF, Verdensbanken, DG ECFIN og Danmarks Statistik.
+- Eu Nyheder tager det med i morgenredaktionen; Muse i EU-grafer (tir/tor/lør) og dataartikler (man/ons/fre). Primærkilde og metode angives altid i artiklen.
+- Freebuff melder ind, hvor genbrugelige datatræk eller graf-komponenter i build/scripts/data-helpers kan gøres nemmere og mere driftssikre.
