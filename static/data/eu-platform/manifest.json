@@ -4,5 +4,10 @@
   "files": [
     "charts/dk_hicp_vs_eu.json",
     "charts/dk_unemployment_vs_eu.json"
+  ],
+  "packs": [
+    "packs/ted.json",
+    "packs/lobby.json",
+    "packs/sanctions.json"
   ]
 }

@@ -7,8 +7,11 @@ Valgfri prefix: R2_EXPORT_PREFIX (standard: exports/europaposten/).
 Uden de fire R2-variabler afsluttes scriptet med kode 0, så lokal udvikling
 og PR-CI kan bygge sitet med de committede fallback-filer.
 
-Med nøgler hentes alle .json-filer til static/data/eu-platform/ (plus
-manifest.json) og news_signals.md til docs/eu-data-signals/news_signals.md.
+Med nøgler hentes graf-JSON fra exports/europaposten/ til
+static/data/eu-platform/, news_signals.md til docs/eu-data-signals/ og de
+nye gold-marts (TED, lobbyregister, sanktioner) som kompakte pakker under
+static/data/eu-platform/packs/. Manglende valgfri filer springes over, så
+sitet aldrig knækker.
 
 Kun Python-standardbiblioteket. Signering er AWS Signature Version 4 mod
 R2's S3-kompatible API (path-style, region auto).
@@ -29,11 +32,73 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 JSON_DIR = ROOT / "static" / "data" / "eu-platform"
+PACK_DIR = JSON_DIR / "packs"
 SIGNALS_PATH = ROOT / "docs" / "eu-data-signals" / "news_signals.md"
 DEFAULT_PREFIX = "exports/europaposten/"
 REQUIRED = ("R2_ENDPOINT", "R2_BUCKET", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY")
 EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
 S3_NS = {"s3": "http://s3.amazonaws.com/doc/2006-03-01/"}
+CHART_FILES = (
+    "charts/dk_hicp_vs_eu.json",
+    "charts/dk_unemployment_vs_eu.json",
+)
+PACK_FILES = (
+    "packs/ted.json",
+    "packs/lobby.json",
+    "packs/sanctions.json",
+)
+OPTIONAL_MARTS = (
+    "ted_dk_eu_tenders",
+    "ted_procurement_summary",
+    "eu_lobby_register_summary",
+    "eu_sanctions_summary",
+)
+MART_KEY_CANDIDATES = (
+    "exports/europaposten/{name}.json",
+    "exports/{name}.json",
+    "gold/{name}.json",
+)
+SPEND_OUTLIER_EUR = 50_000_000
+TED_NOTICE_LIMIT = 40
+LOBBY_TOP_LIMIT = 15
+LOBBY_DK_LIMIT = 40
+CPV_NAVN = {
+    "03": "Landbrug",
+    "09": "Energi",
+    "14": "Råstoffer",
+    "15": "Fødevarer",
+    "22": "Tryksager",
+    "30": "Kontorudstyr",
+    "33": "Medicinsk udstyr",
+    "34": "Transportudstyr",
+    "35": "Sikkerhedsudstyr",
+    "38": "Laboratorieudstyr",
+    "39": "Møbler",
+    "42": "Industrimaskiner",
+    "44": "Byggematerialer",
+    "45": "Bygge og anlæg",
+    "48": "Software",
+    "50": "Reparation",
+    "55": "Hotel og restauration",
+    "60": "Transport",
+    "63": "Hjælpetransport",
+    "64": "Post og tele",
+    "65": "Forsyning",
+    "66": "Finans",
+    "70": "Ejendomme",
+    "71": "Arkitekt og teknik",
+    "72": "IT-tjenester",
+    "73": "Forskning",
+    "75": "Offentlig administration",
+    "76": "Olie og gas",
+    "77": "Miljø",
+    "79": "Erhvervstjenester",
+    "80": "Uddannelse",
+    "85": "Sundhed",
+    "90": "Kloak og renovation",
+    "92": "Kultur",
+    "98": "Andre tjenester",
+}
 
 
 def env_config():
@@ -130,6 +195,15 @@ def signed_get(url: str, access_key: str, secret_key: str, timeout: int = 60) ->
         raise RuntimeError(f"R2 GET fejlede ({exc.code}) for {url}: {body}") from exc
 
 
+def signed_get_optional(url: str, access_key: str, secret_key: str, timeout: int = 60) -> bytes | None:
+    try:
+        return signed_get(url, access_key, secret_key, timeout=timeout)
+    except RuntimeError as exc:
+        if " (404) " in str(exc) or " (403) " in str(exc):
+            return None
+        raise
+
+
 def parse_list_xml(xml_bytes: bytes) -> tuple[list[str], str | None]:
     root = ET.fromstring(xml_bytes)
     keys = []
@@ -186,6 +260,436 @@ def write_bytes(path: Path, payload: bytes) -> None:
     tmp.replace(path)
 
 
+def write_json(path: Path, payload: dict) -> None:
+    write_bytes(path, (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+
+
+def extract_rows(payload) -> list[dict]:
+    if isinstance(payload, list):
+        return [row for row in payload if isinstance(row, dict)]
+    if isinstance(payload, dict):
+        for key in ("rows", "data", "results"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                return [row for row in value if isinstance(row, dict)]
+    raise ValueError("JSON-pakken har ingen rækker")
+
+
+def payload_meta(payload) -> dict:
+    if not isinstance(payload, dict):
+        return {}
+    meta = payload.get("meta") if isinstance(payload.get("meta"), dict) else {}
+    return {
+        "source_line": payload.get("source_line") or meta.get("source_line") or meta.get("attribution") or "",
+        "updated_at": payload.get("updated_at") or meta.get("updated_at") or "",
+        "dataset": payload.get("dataset") or "",
+    }
+
+
+def _as_float(value):
+    if value is None or value == "":
+        return None
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    if number != number:  # NaN
+        return None
+    return number
+
+
+def _as_int(value) -> int:
+    number = _as_float(value)
+    return int(number) if number is not None else 0
+
+
+def _truthy(value) -> bool:
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (int, float)):
+        return bool(value)
+    return str(value or "").strip().lower() in {"1", "true", "yes", "ja", "dk"}
+
+
+def _source_from_rows(rows: list[dict], fallback: str) -> str:
+    lines = sorted({
+        str(row.get("_source_attribution") or row.get("source_attribution") or "").strip()
+        for row in rows
+    })
+    lines = [line for line in lines if line]
+    return " | ".join(lines) if lines else fallback
+
+
+def _updated_from_rows(rows: list[dict], fallback: str = "") -> str:
+    stamps = [
+        str(row.get("_ingested_at") or row.get("updated_at") or row.get("_access_date") or "")
+        for row in rows
+    ]
+    stamps = [stamp for stamp in stamps if stamp]
+    return max(stamps) if stamps else fallback
+
+
+def cpv_navn(division: str) -> str:
+    kode = str(division or "").strip()
+    return CPV_NAVN.get(kode, f"CPV {kode}" if kode else "Ukendt sektor")
+
+
+def is_chart_pack(relative: str, payload) -> bool:
+    if relative.startswith("charts/") and relative.endswith(".json"):
+        return True
+    return isinstance(payload, dict) and isinstance(payload.get("series"), dict)
+
+
+def looks_like_signals_markdown(text: str) -> bool:
+    stripped = (text or "").strip()
+    if len(stripped) < 40:
+        return False
+    lowered = stripped[:200].lower()
+    if lowered.startswith("<!doctype") or lowered.startswith("<html") or lowered.startswith("<?xml"):
+        return False
+    return stripped.startswith("#") or "kilde" in stripped.lower() or "nyhedstip" in stripped.lower()
+
+
+def build_ted_pack(tenders_payload, summary_payload=None) -> dict:
+    notices = extract_rows(tenders_payload)
+    summary_rows = extract_rows(summary_payload) if summary_payload is not None else []
+    meta = payload_meta(tenders_payload if isinstance(tenders_payload, dict) else {})
+    source_line = meta.get("source_line") or _source_from_rows(
+        notices, "Tenders Electronic Daily (TED), notices."
+    )
+    updated_at = meta.get("updated_at") or _updated_from_rows(notices)
+    danish = [row for row in notices if _truthy(row.get("is_danish")) or str(row.get("geo_iso2") or "").upper() == "DK"]
+    dates = [str(row.get("publication_date") or "") for row in notices if row.get("publication_date")]
+    valued = [row for row in danish if _as_float(row.get("estimated_value")) is not None]
+    valued.sort(key=lambda row: _as_float(row.get("estimated_value")) or 0, reverse=True)
+    largest = valued[0] if valued else None
+
+    def notice_view(row: dict) -> dict:
+        division = str(row.get("cpv_division") or "")
+        return {
+            "notice_id": row.get("notice_id"),
+            "publication_date": row.get("publication_date"),
+            "buyer_country": row.get("buyer_country"),
+            "geo_iso2": row.get("geo_iso2"),
+            "buyer_name": row.get("buyer_name"),
+            "cpv_code": row.get("cpv_code"),
+            "cpv_division": division,
+            "cpv_label": cpv_navn(division),
+            "title": row.get("title"),
+            "estimated_value": _as_float(row.get("estimated_value")),
+            "currency": row.get("currency"),
+            "notice_type": row.get("notice_type"),
+            "is_danish": _truthy(row.get("is_danish")) or str(row.get("geo_iso2") or "").upper() == "DK",
+        }
+
+    ranked = sorted(
+        notices,
+        key=lambda row: (
+            0 if (_truthy(row.get("is_danish")) or str(row.get("geo_iso2") or "").upper() == "DK") else 1,
+            str(row.get("publication_date") or ""),
+        ),
+        reverse=False,
+    )
+    ranked = sorted(
+        ranked,
+        key=lambda row: str(row.get("publication_date") or ""),
+        reverse=True,
+    )
+    ranked = sorted(
+        ranked,
+        key=lambda row: 0 if (_truthy(row.get("is_danish")) or str(row.get("geo_iso2") or "").upper() == "DK") else 1,
+    )
+    sectors = []
+    if summary_rows:
+        for row in summary_rows:
+            geo = str(row.get("geo_iso2") or "").upper()
+            if geo and geo != "DK":
+                continue
+            division = str(row.get("cpv_division") or "")
+            sectors.append({
+                "geo_iso2": geo or "DK",
+                "cpv_division": division,
+                "cpv_label": cpv_navn(division),
+                "notice_count": _as_int(row.get("danish_notice_count") or row.get("notice_count")),
+                "estimated_value_sum": _as_float(row.get("estimated_value_sum")),
+                "estimated_value_max": _as_float(row.get("estimated_value_max")),
+                "latest_publication_date": row.get("latest_publication_date"),
+            })
+    else:
+        buckets: dict[str, dict] = {}
+        for row in danish:
+            division = str(row.get("cpv_division") or "")
+            bucket = buckets.setdefault(division, {
+                "geo_iso2": "DK",
+                "cpv_division": division,
+                "cpv_label": cpv_navn(division),
+                "notice_count": 0,
+                "estimated_value_sum": 0.0,
+                "estimated_value_max": None,
+                "latest_publication_date": "",
+            })
+            bucket["notice_count"] += 1
+            value = _as_float(row.get("estimated_value"))
+            if value is not None:
+                bucket["estimated_value_sum"] += value
+                current_max = bucket["estimated_value_max"]
+                bucket["estimated_value_max"] = value if current_max is None else max(current_max, value)
+            published = str(row.get("publication_date") or "")
+            if published > str(bucket["latest_publication_date"] or ""):
+                bucket["latest_publication_date"] = published
+        sectors = list(buckets.values())
+    sectors.sort(key=lambda row: (-row["notice_count"], row["cpv_division"]))
+    countries = sorted({str(row.get("geo_iso2") or "") for row in notices if row.get("geo_iso2")})
+    return {
+        "pack_id": "ted",
+        "title": "EU-udbud i Danmark (TED)",
+        "source_line": source_line,
+        "updated_at": updated_at,
+        "kpis": {
+            "notice_count": len(notices),
+            "danish_notice_count": len(danish),
+            "latest_publication_date": max(dates) if dates else "",
+            "largest_danish_value": _as_float(largest.get("estimated_value")) if largest else None,
+            "largest_danish_currency": largest.get("currency") if largest else None,
+            "largest_danish_title": largest.get("title") if largest else None,
+        },
+        "notices": [notice_view(row) for row in ranked[:TED_NOTICE_LIMIT]],
+        "sectors": sectors,
+        "countries": countries,
+        "meta": {
+            "source_line": source_line,
+            "updated_at": updated_at,
+            "datasets": ["ted_dk_eu_tenders", "ted_procurement_summary"],
+        },
+    }
+
+
+def _spend_rank_value(row: dict):
+    spend = _as_float(row.get("lobby_spend_eur"))
+    if spend is None or spend < 0 or spend > SPEND_OUTLIER_EUR:
+        return None
+    return spend
+
+
+def build_lobby_pack(payload) -> dict:
+    rows = extract_rows(payload)
+    meta = payload_meta(payload if isinstance(payload, dict) else {})
+    source_line = meta.get("source_line") or _source_from_rows(
+        rows, "EU Transparency Register, organisations."
+    )
+    updated_at = meta.get("updated_at") or _updated_from_rows(rows)
+    danish = [
+        row for row in rows
+        if _truthy(row.get("is_danish")) or str(row.get("country_code") or "").upper() == "DK"
+    ]
+    ranked_source = [row for row in rows if _spend_rank_value(row) is not None]
+    ranked_source.sort(key=lambda row: _spend_rank_value(row) or 0, reverse=True)
+    danish_ranked = [row for row in danish if _spend_rank_value(row) is not None]
+    danish_ranked.sort(key=lambda row: _spend_rank_value(row) or 0, reverse=True)
+    danish_rest = [row for row in danish if row not in danish_ranked]
+    danish_rest.sort(key=lambda row: str(row.get("name") or ""))
+
+    def org_view(row: dict) -> dict:
+        spend = _as_float(row.get("lobby_spend_eur"))
+        return {
+            "organisation_id": row.get("organisation_id"),
+            "name": row.get("name"),
+            "acronym": row.get("acronym"),
+            "country": row.get("country"),
+            "country_code": row.get("country_code"),
+            "city": row.get("city"),
+            "category": row.get("category"),
+            "interest_represented": row.get("interest_represented"),
+            "lobby_spend_eur": spend,
+            "members_fte": _as_float(row.get("members_fte")),
+            "ep_accredited_persons": _as_int(row.get("ep_accredited_persons")),
+            "registration_date": row.get("registration_date"),
+            "last_update_date": row.get("last_update_date"),
+            "website": row.get("website"),
+            "spend_rank": row.get("spend_rank"),
+            "country_spend_rank": row.get("country_spend_rank"),
+            "is_danish": _truthy(row.get("is_danish")) or str(row.get("country_code") or "").upper() == "DK",
+            "spend_outlier": spend is not None and spend > SPEND_OUTLIER_EUR,
+        }
+
+    danish_spend = sum(_spend_rank_value(row) or 0 for row in danish)
+    categories = sorted({str(row.get("category") or "") for row in danish if row.get("category")})
+    return {
+        "pack_id": "lobby",
+        "title": "Danske organisationer i EU's lobbyregister",
+        "source_line": source_line,
+        "updated_at": updated_at,
+        "kpis": {
+            "organisation_count": len(rows),
+            "danish_organisation_count": len(danish),
+            "danish_spend_eur": danish_spend,
+            "danish_ep_accredited": sum(_as_int(row.get("ep_accredited_persons")) for row in danish),
+            "danish_fte": round(sum(_as_float(row.get("members_fte")) or 0 for row in danish), 2),
+        },
+        "top_eu": [org_view(row) for row in ranked_source[:LOBBY_TOP_LIMIT]],
+        "danish": [org_view(row) for row in (danish_ranked + danish_rest)[:LOBBY_DK_LIMIT]],
+        "categories": categories,
+        "meta": {
+            "source_line": source_line,
+            "updated_at": updated_at,
+            "datasets": ["eu_lobby_register_summary"],
+            "spend_rank_cap_eur": SPEND_OUTLIER_EUR,
+        },
+    }
+
+
+def build_sanctions_pack(payload) -> dict:
+    rows = extract_rows(payload)
+    meta = payload_meta(payload if isinstance(payload, dict) else {})
+    source_line = meta.get("source_line") or _source_from_rows(
+        rows, "EU Sanctions Map / Financial Sanctions Files, consolidated."
+    )
+    updated_at = meta.get("updated_at") or _updated_from_rows(rows)
+    regimes: dict[str, dict] = {}
+    entity_types = set()
+    for row in rows:
+        programme = str(row.get("programme") or "").strip() or "ukendt"
+        entity_type = str(row.get("entity_type") or "ukendt")
+        entity_types.add(entity_type)
+        bucket = regimes.setdefault(programme, {
+            "programme": programme,
+            "regime_title": row.get("regime_title") or programme,
+            "listing_count": 0,
+            "recent_additions_90d": 0,
+            "latest_listed_on": "",
+            "entity_types": {},
+            "entity_recent_90d": {},
+        })
+        if row.get("regime_title"):
+            bucket["regime_title"] = row.get("regime_title")
+        count = _as_int(row.get("listing_count") if row.get("listing_count") is not None else 1)
+        recent = _as_int(row.get("recent_additions_90d"))
+        bucket["listing_count"] += count
+        bucket["recent_additions_90d"] += recent
+        listed = str(row.get("latest_listed_on") or row.get("listed_on") or "")
+        if listed > str(bucket["latest_listed_on"] or ""):
+            bucket["latest_listed_on"] = listed
+        bucket["entity_types"][entity_type] = bucket["entity_types"].get(entity_type, 0) + count
+        bucket["entity_recent_90d"][entity_type] = bucket["entity_recent_90d"].get(entity_type, 0) + recent
+    regime_list = sorted(
+        regimes.values(),
+        key=lambda item: (-item["listing_count"], -item["recent_additions_90d"], item["programme"]),
+    )
+    return {
+        "pack_id": "sanctions",
+        "title": "EU-sanktioner",
+        "source_line": source_line,
+        "updated_at": updated_at,
+        "kpis": {
+            "regime_count": len(regime_list),
+            "listing_count": sum(item["listing_count"] for item in regime_list),
+            "recent_additions_90d": sum(item["recent_additions_90d"] for item in regime_list),
+            "latest_listed_on": max((item["latest_listed_on"] for item in regime_list), default=""),
+        },
+        "regimes": regime_list,
+        "entity_types": sorted(entity_types),
+        "meta": {
+            "source_line": source_line,
+            "updated_at": updated_at,
+            "datasets": ["eu_sanctions_summary"],
+        },
+    }
+
+
+def parse_json_bytes(payload: bytes):
+    return json.loads(payload.decode("utf-8"))
+
+
+def fetch_optional_json(endpoint: str, bucket: str, access_key: str, secret_key: str,
+                        keys_seen: set[str], name: str):
+    candidates = []
+    for template in MART_KEY_CANDIDATES:
+        key = template.format(name=name)
+        if key not in candidates:
+            candidates.append(key)
+    for key in candidates:
+        if keys_seen and key not in keys_seen and not key.startswith("exports/europaposten/"):
+            # Stadig prøv direkte GET: listen kan være begrænset til eksport-prefixet.
+            pass
+        payload = signed_get_optional(r2_url(endpoint, bucket, key), access_key, secret_key)
+        if payload is None:
+            continue
+        try:
+            parsed = parse_json_bytes(payload)
+            extract_rows(parsed)
+        except (ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+            print(f"Advarsel: {key} kunne ikke læses ({exc}); springer over.")
+            continue
+        return key, parsed
+    return None, None
+
+
+def sync_news_signals(endpoint: str, bucket: str, prefix: str, access_key: str, secret_key: str,
+                      listed_key: str | None) -> None:
+    candidates = []
+    if listed_key:
+        candidates.append(listed_key)
+    default_key = f"{prefix}news_signals.md"
+    if default_key not in candidates:
+        candidates.append(default_key)
+    if "exports/europaposten/news_signals.md" not in candidates:
+        candidates.append("exports/europaposten/news_signals.md")
+    for key in candidates:
+        payload = signed_get_optional(r2_url(endpoint, bucket, key), access_key, secret_key)
+        if payload is None:
+            continue
+        try:
+            text = payload.decode("utf-8")
+        except UnicodeDecodeError:
+            print(f"Advarsel: {key} er ikke gyldig UTF-8; beholder committed news_signals.md.")
+            continue
+        if not looks_like_signals_markdown(text):
+            print(f"Advarsel: {key} ligner ikke news_signals.md; beholder den committede fil.")
+            continue
+        write_bytes(SIGNALS_PATH, text.encode("utf-8") if text.endswith("\n") else (text + "\n").encode("utf-8"))
+        print(f"Hentede news_signals.md til {SIGNALS_PATH.relative_to(ROOT)}")
+        return
+    print("Advarsel: news_signals.md blev ikke fundet i R2; den committede fil er uændret.")
+
+
+def existing_chart_files() -> list[str]:
+    found = []
+    for relative in CHART_FILES:
+        if (JSON_DIR / relative).exists():
+            found.append(relative)
+    charts_dir = JSON_DIR / "charts"
+    if charts_dir.exists():
+        for path in sorted(charts_dir.glob("*.json")):
+            relative = path.relative_to(JSON_DIR).as_posix()
+            if relative not in found:
+                found.append(relative)
+    return found
+
+
+def existing_pack_files() -> list[str]:
+    found = []
+    for relative in PACK_FILES:
+        if (JSON_DIR / relative).exists():
+            found.append(relative)
+    if PACK_DIR.exists():
+        for path in sorted(PACK_DIR.glob("*.json")):
+            relative = path.relative_to(JSON_DIR).as_posix()
+            if relative not in found:
+                found.append(relative)
+    return found
+
+
+def write_manifest(prefix: str, source: str, files: list[str], packs: list[str]) -> None:
+    manifest = {
+        "synced_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        "source": source,
+        "prefix": prefix,
+        "files": files,
+        "packs": packs,
+    }
+    write_json(JSON_DIR / "manifest.json", manifest)
+
+
 def sync(values: dict[str, str], prefix: str) -> int:
     endpoint = values["R2_ENDPOINT"]
     bucket = values["R2_BUCKET"]
@@ -194,6 +698,7 @@ def sync(values: dict[str, str], prefix: str) -> int:
     keys = list_keys(endpoint, bucket, prefix, access_key, secret_key)
     json_relatives = []
     signals_key = None
+    listed = set(keys)
     for key in keys:
         relative = safe_relative(prefix, key)
         if not relative:
@@ -207,33 +712,54 @@ def sync(values: dict[str, str], prefix: str) -> int:
 
     JSON_DIR.mkdir(parents=True, exist_ok=True)
     written = []
+    chart_files = []
     for key, relative in sorted(json_relatives, key=lambda item: item[1]):
         payload = signed_get(r2_url(endpoint, bucket, key), access_key, secret_key)
-        json.loads(payload.decode("utf-8"))  # afvis ugyldig JSON før filen lander
+        parsed = parse_json_bytes(payload)  # afvis ugyldig JSON før filen lander
         dest = JSON_DIR / relative
         write_bytes(dest, payload)
         written.append(relative.replace("\\", "/"))
+        if is_chart_pack(relative.replace("\\", "/"), parsed):
+            chart_files.append(relative.replace("\\", "/"))
 
-    keep = set(written) | {"manifest.json"}
+    keep = set(written) | {"manifest.json"} | set(existing_pack_files()) | set(CHART_FILES)
     for existing in JSON_DIR.rglob("*.json"):
         rel = existing.relative_to(JSON_DIR).as_posix()
-        if rel not in keep:
+        if rel not in keep and not rel.startswith("packs/"):
             existing.unlink()
 
-    if signals_key:
-        markdown = signed_get(r2_url(endpoint, bucket, signals_key), access_key, secret_key)
-        write_bytes(SIGNALS_PATH, markdown)
-        print(f"Hentede news_signals.md til {SIGNALS_PATH.relative_to(ROOT)}")
-    else:
-        print("Advarsel: news_signals.md blev ikke fundet i R2; den committede fil er uændret.")
+    try:
+        sync_news_signals(endpoint, bucket, prefix, access_key, secret_key, signals_key)
+    except Exception as exc:
+        print(f"Advarsel: news_signals.md kunne ikke synkroniseres ({exc}); den committede fil er uændret.")
 
-    manifest = {
-        "synced_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
-        "source": "r2",
-        "prefix": prefix,
-        "files": written,
-    }
-    write_bytes(JSON_DIR / "manifest.json", (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+    marts = {}
+    for name in OPTIONAL_MARTS:
+        try:
+            key, parsed = fetch_optional_json(
+                endpoint, bucket, access_key, secret_key, listed, name
+            )
+        except Exception as exc:
+            print(f"Advarsel: {name} kunne ikke hentes ({exc}); beholder fallback-pakken.")
+            continue
+        if parsed is None:
+            print(f"Advarsel: {name} blev ikke fundet i R2; beholder fallback-pakken.")
+            continue
+        marts[name] = parsed
+        print(f"Hentede {name} fra {key}")
+
+    PACK_DIR.mkdir(parents=True, exist_ok=True)
+    if "ted_dk_eu_tenders" in marts:
+        pack = build_ted_pack(marts["ted_dk_eu_tenders"], marts.get("ted_procurement_summary"))
+        write_json(PACK_DIR / "ted.json", pack)
+    if "eu_lobby_register_summary" in marts:
+        write_json(PACK_DIR / "lobby.json", build_lobby_pack(marts["eu_lobby_register_summary"]))
+    if "eu_sanctions_summary" in marts:
+        write_json(PACK_DIR / "sanctions.json", build_sanctions_pack(marts["eu_sanctions_summary"]))
+
+    files = chart_files or existing_chart_files()
+    packs = existing_pack_files()
+    write_manifest(prefix, "r2", files, packs)
     print(f"Synkroniserede {len(written)} JSON-filer fra R2 til {JSON_DIR.relative_to(ROOT)}")
     return 0
 

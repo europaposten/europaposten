@@ -301,7 +301,7 @@
     var manifestUrl = board.getAttribute("data-manifest") || "/data/eu-platform/manifest.json";
     hent(manifestUrl).then(function (manifest) {
       var filer = (manifest.files || []).filter(function (f) {
-        return /\.json$/.test(f) && f !== "manifest.json";
+        return f.indexOf("charts/") === 0 && /\.json$/.test(f);
       });
       if (!filer.length) {
         visFejl(board, "Der er ingen grafpakker at vise endnu.");

@@ -1,0 +1,110 @@
+{
+  "pack_id": "sanctions",
+  "title": "EU-sanktioner",
+  "source_line": "EU Sanctions Map / Financial Sanctions Files, consolidated, accessed 2026-12-21.",
+  "updated_at": "2026-12-21T07:51:00+00:00",
+  "kpis": {
+    "regime_count": 6,
+    "listing_count": 8,
+    "recent_additions_90d": 4,
+    "latest_listed_on": "2026-12-01"
+  },
+  "regimes": [
+    {
+      "programme": "UKR",
+      "regime_title": "Restrictive measures in respect of actions undermining Ukraine",
+      "listing_count": 2,
+      "recent_additions_90d": 2,
+      "latest_listed_on": "2026-11-16",
+      "entity_types": {
+        "person": 1,
+        "entity": 1
+      },
+      "entity_recent_90d": {
+        "person": 1,
+        "entity": 1
+      }
+    },
+    {
+      "programme": "IRN",
+      "regime_title": "Restrictive measures in view of the situation in Iran",
+      "listing_count": 2,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-04-23",
+      "entity_types": {
+        "person": 1,
+        "entity": 1
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "CYB",
+      "regime_title": "Restrictive measures against cyber-attacks",
+      "listing_count": 1,
+      "recent_additions_90d": 1,
+      "latest_listed_on": "2026-11-16",
+      "entity_types": {
+        "person": 1
+      },
+      "entity_recent_90d": {
+        "person": 1
+      }
+    },
+    {
+      "programme": "HR",
+      "regime_title": "Global human rights sanctions regime",
+      "listing_count": 1,
+      "recent_additions_90d": 1,
+      "latest_listed_on": "2026-12-01",
+      "entity_types": {
+        "person": 1
+      },
+      "entity_recent_90d": {
+        "person": 1
+      }
+    },
+    {
+      "programme": "BLR",
+      "regime_title": "Restrictive measures in view of the situation in Belarus",
+      "listing_count": 1,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-07-23",
+      "entity_types": {
+        "person": 1
+      },
+      "entity_recent_90d": {
+        "person": 0
+      }
+    },
+    {
+      "programme": "TAQA",
+      "regime_title": "ISIL (Da'esh) and Al-Qaida",
+      "listing_count": 1,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2022-03-30",
+      "entity_types": {
+        "group": 1
+      },
+      "entity_recent_90d": {
+        "group": 0
+      }
+    }
+  ],
+  "entity_types": [
+    "entity",
+    "group",
+    "person"
+  ],
+  "meta": {
+    "source_line": "EU Sanctions Map / Financial Sanctions Files, consolidated, accessed 2026-12-21.",
+    "updated_at": "2026-12-21T07:51:00+00:00",
+    "datasets": [
+      "eu_sanctions_summary"
+    ],
+    "snapshot": true,
+    "note": "Committed fallback fra dataplatformens fixtures, indtil R2-sync har kørt."
+  }
+}
