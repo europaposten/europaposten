@@ -270,7 +270,7 @@ EU_DATA_BOARD_RE = re.compile(
     r'(?: data-manifest="/data/eu-platform/manifest\.json")?></div>$'
 )
 EU_DATA_PACK_RE = re.compile(
-    r'^<div class="eu-data-pack" data-eu-data-pack="(ted|lobby|sanctions)"'
+    r'^<div class="eu-data-pack" data-eu-data-pack="(energy|ted|lobby|sanctions)"'
     r' data-src="(/data/eu-platform/packs/[A-Za-z0-9._/-]+\.json)"></div>$'
 )
 # "Det ved vi – og det ved vi ikke" og "Det ved vi / Det ved vi ikke".

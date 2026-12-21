@@ -35,9 +35,10 @@ jobs:
           python-version: "3.12"
       - name: Installér Pillow (responsive billedstørrelser)
         run: pip install pillow
-      # R2 kan være nede, eller nøglerne kan være udløbet. Så bygger vi videre
-      # med de committede fallback-filer i stedet for at holde dagens artikler tilbage.
-      - name: Hent EU-data fra R2
+      # R2 kan være nede, eller nøglerne kan være udløbet. Så henter scriptet
+      # offentlige preview-rækker fra api.europaposten.dk. Fejler det også,
+      # bygger vi videre med de committede fallback-filer.
+      - name: Hent EU-data fra R2 eller preview-API
         continue-on-error: true
         env:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}

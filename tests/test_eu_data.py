@@ -26,6 +26,7 @@ class SyncEuDataTests(unittest.TestCase):
         env = os.environ.copy()
         for name in sync_eu_data.REQUIRED:
             env.pop(name, None)
+        env["EU_DATA_SKIP_PREVIEW"] = "1"
         fallback = ROOT / "static" / "data" / "eu-platform" / "charts" / "dk_hicp_vs_eu.json"
         pack = ROOT / "static" / "data" / "eu-platform" / "packs" / "ted.json"
         før = fallback.read_text(encoding="utf-8")
@@ -36,6 +37,7 @@ class SyncEuDataTests(unittest.TestCase):
         )
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("Springer R2-sync over", proc.stdout)
+        self.assertIn("Springer preview-API over", proc.stdout)
         self.assertEqual(fallback.read_text(encoding="utf-8"), før)
         self.assertEqual(pack.read_text(encoding="utf-8"), pack_før)
 
@@ -68,6 +70,23 @@ class SyncEuDataTests(unittest.TestCase):
         )
         self.assertTrue(headers["Authorization"].startswith("AWS4-HMAC-SHA256 Credential=AKIAEXAMPLE/"))
         self.assertIn("SignedHeaders=host;x-amz-content-sha256;x-amz-date", headers["Authorization"])
+
+    def test_bygger_energipakke_fra_gold_skema(self):
+        energy = sync_eu_data.build_energy_pack(_fixture("eu_energy_flows.json"))
+        self.assertEqual(energy["pack_id"], "energy")
+        self.assertEqual(energy["kpis"]["latest_period"], "2026-12-20T23:45:00Z")
+        self.assertIn("DE_to_DK", energy["series"])
+        latest_de = [row for row in energy["latest"] if row["direction_id"] == "DE_to_DK"]
+        self.assertEqual(len(latest_de), 2)
+        summed = next(point for point in energy["series"]["DE_to_DK"] if point["period"] == "2026-12-20T23:45:00Z")
+        self.assertEqual(summed["n"], 2)
+        self.assertAlmostEqual(summed["value"], 1523.839)
+        self.assertIn("CC BY 4.0", energy["source_line"])
+        mixed = _fixture("eu_energy_flows.json")
+        mixed["meta"] = {"attribution": "ENTSO-E Transparency Platform, load_forecast_da, CC BY 4.0, accessed 2026-12-21."}
+        mixed_pack = sync_eu_data.build_energy_pack(mixed)
+        self.assertIn("physical_flows", mixed_pack["source_line"])
+        self.assertNotIn("load_forecast_da", mixed_pack["source_line"])
 
     def test_bygger_ted_lobby_og_sanktionspakker_fra_gold_skema(self):
         ted = sync_eu_data.build_ted_pack(_fixture("ted_dk_eu_tenders.json"), _fixture("ted_procurement_summary.json"))
@@ -169,6 +188,7 @@ class SyncEuDataTests(unittest.TestCase):
             "gold/ted_procurement_summary.json": (FIXTURES / "ted_procurement_summary.json").read_bytes(),
             "gold/eu_lobby_register_summary.json": (FIXTURES / "eu_lobby_register_summary.json").read_bytes(),
             "gold/eu_sanctions_summary.json": (FIXTURES / "eu_sanctions_summary.json").read_bytes(),
+            "gold/eu_energy_flows.json": (FIXTURES / "eu_energy_flows.json").read_bytes(),
         }
 
         def fake_list(*_args, **_kwargs):
@@ -222,6 +242,9 @@ class SyncEuDataTests(unittest.TestCase):
             self.assertEqual(ted["kpis"]["danish_notice_count"], 3)
             self.assertEqual(lobby["kpis"]["danish_organisation_count"], 3)
             self.assertEqual(sanctions["kpis"]["regime_count"], 6)
+            energy = json.loads((pack_dir / "energy.json").read_text(encoding="utf-8"))
+            self.assertEqual(energy["kpis"]["latest_period"], "2026-12-20T23:45:00Z")
+            self.assertIn("DE_to_DK", energy["series"])
 
 
 class EuDataSiteTests(unittest.TestCase):
@@ -241,16 +264,20 @@ class EuDataSiteTests(unittest.TestCase):
         mappe = ROOT / "static" / "data" / "eu-platform"
         manifest = json.loads((mappe / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["packs"], [
+            "packs/energy.json",
             "packs/ted.json",
             "packs/lobby.json",
             "packs/sanctions.json",
         ])
+        energy = json.loads((mappe / "packs" / "energy.json").read_text(encoding="utf-8"))
         ted = json.loads((mappe / "packs" / "ted.json").read_text(encoding="utf-8"))
         lobby = json.loads((mappe / "packs" / "lobby.json").read_text(encoding="utf-8"))
         sanctions = json.loads((mappe / "packs" / "sanctions.json").read_text(encoding="utf-8"))
+        self.assertTrue(energy["source_line"] and energy["series"] and energy["latest"])
         self.assertTrue(ted["source_line"] and ted["notices"] and ted["kpis"]["danish_notice_count"])
         self.assertTrue(lobby["source_line"] and lobby["danish"] and lobby["top_eu"])
         self.assertTrue(sanctions["source_line"] and sanctions["regimes"])
+        self.assertIn("DE_to_DK", energy["series"])
         self.assertIn("notice_id", ted["notices"][0])
         self.assertIn("organisation_id", lobby["danish"][0])
         self.assertIn("listing_count", sanctions["regimes"][0])
@@ -274,6 +301,10 @@ class EuDataSiteTests(unittest.TestCase):
         )
         self.assertIn('data-eu-data-pack="ted"', html)
         self.assertIn("/data/eu-platform/packs/ted.json", html)
+        energy_html = build.markdown(
+            '<div class="eu-data-pack" data-eu-data-pack="energy" data-src="/data/eu-platform/packs/energy.json"></div>'
+        )
+        self.assertIn('data-eu-data-pack="energy"', energy_html)
         fremmed = build.markdown(
             '<div class="eu-data-pack" data-eu-data-pack="ted" data-src="https://evil.example/ted.json"></div>'
         )
@@ -289,6 +320,9 @@ class EuDataSiteTests(unittest.TestCase):
         self.assertIn("EU-udbud i Danmark (TED)", html)
         self.assertIn("Danske organisationer i EU", html)
         self.assertIn("EU-sanktioner", html)
+        self.assertIn("Elstrømme over Danmarks grænser", html)
+        self.assertIn("https://api.europaposten.dk", html)
+        self.assertIn('data-eu-data-pack="energy"', html)
         self.assertIn('data-eu-data-pack="ted"', html)
         self.assertIn('data-eu-data-pack="lobby"', html)
         self.assertIn('data-eu-data-pack="sanctions"', html)

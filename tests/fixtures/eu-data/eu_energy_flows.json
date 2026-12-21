@@ -1,0 +1,92 @@
+{
+  "dataset": "eu_energy_flows",
+  "source_line": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+  "updated_at": "2026-12-21T16:36:15+00:00",
+  "row_count": 6,
+  "rows": [
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:DE-DK:DK:DE",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "DE-DK",
+      "geo_iso2": "DE",
+      "in_domain": "DK",
+      "out_domain": "DE",
+      "period": "2026-12-20T23:45:00Z",
+      "unit_code": "MAW",
+      "obs_value": 1523.679,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    },
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:DE-DK:DK:DE",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "DE-DK",
+      "geo_iso2": "DE",
+      "in_domain": "DK",
+      "out_domain": "DE",
+      "period": "2026-12-20T23:45:00Z",
+      "unit_code": "MAW",
+      "obs_value": 0.16,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    },
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:DK-DE:DE:DK",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "DK-DE",
+      "geo_iso2": "DK",
+      "in_domain": "DE",
+      "out_domain": "DK",
+      "period": "2026-12-20T23:45:00Z",
+      "unit_code": "MAW",
+      "obs_value": 149.787,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    },
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:NO-DK:DK:NO",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "NO-DK",
+      "geo_iso2": "NO",
+      "in_domain": "DK",
+      "out_domain": "NO",
+      "period": "2026-12-20T23:30:00Z",
+      "unit_code": "MAW",
+      "obs_value": 12.5,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    },
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:SE-DK:DK:SE",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "SE-DK",
+      "geo_iso2": "SE",
+      "in_domain": "DK",
+      "out_domain": "SE",
+      "period": "2026-12-20T23:45:00Z",
+      "unit_code": "MAW",
+      "obs_value": 1229.86,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    },
+    {
+      "series_id": "entsoe:physical_flows:physical_flow:DK-NO:NO:DK",
+      "dataset_code": "physical_flows",
+      "indicator": "physical_flow",
+      "geo_code": "DK-NO",
+      "geo_iso2": "DK",
+      "in_domain": "NO",
+      "out_domain": "DK",
+      "period": "2026-12-19T10:15:00Z",
+      "unit_code": "MAW",
+      "obs_value": 1605.688652,
+      "_source_attribution": "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0, accessed 2026-12-21.",
+      "_ingested_at": "2026-12-21T16:36:15.000Z"
+    }
+  ]
+}
