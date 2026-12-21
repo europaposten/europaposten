@@ -1,0 +1,174 @@
+{
+  "pack_id": "ted",
+  "title": "EU-udbud i Danmark (TED)",
+  "source_line": "Tenders Electronic Daily (TED), notices, accessed 2026-12-21.",
+  "updated_at": "2026-12-21T07:51:00+00:00",
+  "kpis": {
+    "notice_count": 8,
+    "danish_notice_count": 3,
+    "latest_publication_date": "2026-12-18",
+    "largest_danish_value": 185000000.0,
+    "largest_danish_currency": "DKK",
+    "largest_danish_title": "Danmark – Anlægsarbejde – Ny hospitalbygning i Hillerød"
+  },
+  "notices": [
+    {
+      "notice_id": "880001-2026",
+      "publication_date": "2026-12-18",
+      "buyer_country": "DNK",
+      "geo_iso2": "DK",
+      "buyer_name": "Region Hovedstaden",
+      "cpv_code": "45000000",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "Danmark – Anlægsarbejde – Ny hospitalbygning i Hillerød",
+      "estimated_value": 185000000.0,
+      "currency": "DKK",
+      "notice_type": "cn-standard",
+      "is_danish": true
+    },
+    {
+      "notice_id": "880002-2026",
+      "publication_date": "2026-12-17",
+      "buyer_country": "DNK",
+      "geo_iso2": "DK",
+      "buyer_name": "Banedanmark",
+      "cpv_code": "45234100",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "Danmark – Jernbaneanlæg – Sporfornyelse Vestfyn",
+      "estimated_value": 92000000.0,
+      "currency": "DKK",
+      "notice_type": "cn-standard",
+      "is_danish": true
+    },
+    {
+      "notice_id": "880003-2026",
+      "publication_date": "2026-12-16",
+      "buyer_country": "DNK",
+      "geo_iso2": "DK",
+      "buyer_name": "Københavns Kommune",
+      "cpv_code": "72000000",
+      "cpv_division": "72",
+      "cpv_label": "IT-tjenester",
+      "title": "Danmark – IT-tjenester – Fælleskommunal cloudplatform",
+      "estimated_value": 41000000.0,
+      "currency": "DKK",
+      "notice_type": "cn-standard",
+      "is_danish": true
+    },
+    {
+      "notice_id": "880004-2026",
+      "publication_date": "2026-12-18",
+      "buyer_country": "DEU",
+      "geo_iso2": "DE",
+      "buyer_name": "Bundesministerium der Verteidigung",
+      "cpv_code": "35000000",
+      "cpv_division": "35",
+      "cpv_label": "Sikkerhedsudstyr",
+      "title": "Deutschland – Sicherheitsausrüstung – Geschützte Fahrzeuge",
+      "estimated_value": 240000000.0,
+      "currency": "EUR",
+      "notice_type": "cn-standard",
+      "is_danish": false
+    },
+    {
+      "notice_id": "880005-2026",
+      "publication_date": "2026-12-15",
+      "buyer_country": "FRA",
+      "geo_iso2": "FR",
+      "buyer_name": "SNCF Réseau",
+      "cpv_code": "45234100",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "France – Travaux ferroviaires – LGV Sud-Ouest",
+      "estimated_value": 310000000.0,
+      "currency": "EUR",
+      "notice_type": "cn-standard",
+      "is_danish": false
+    },
+    {
+      "notice_id": "880006-2026",
+      "publication_date": "2026-12-14",
+      "buyer_country": "POL",
+      "geo_iso2": "PL",
+      "buyer_name": "PKP Polskie Linie Kolejowe",
+      "cpv_code": "45234100",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "Polska – Roboty kolejowe – Modernizacja linii E20",
+      "estimated_value": 128000000.0,
+      "currency": "EUR",
+      "notice_type": "cn-standard",
+      "is_danish": false
+    },
+    {
+      "notice_id": "880007-2026",
+      "publication_date": "2026-12-13",
+      "buyer_country": "NLD",
+      "geo_iso2": "NL",
+      "buyer_name": "Rijkswaterstaat",
+      "cpv_code": "45000000",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "Nederland – Bouwwerkzaamheden – Afsluitdijk renovatie",
+      "estimated_value": 175000000.0,
+      "currency": "EUR",
+      "notice_type": "cn-standard",
+      "is_danish": false
+    },
+    {
+      "notice_id": "880008-2026",
+      "publication_date": "2026-12-12",
+      "buyer_country": "SWE",
+      "geo_iso2": "SE",
+      "buyer_name": "Trafikverket",
+      "cpv_code": "45233000",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "title": "Sverige – Anläggningsarbete – E4 Stockholm bypass",
+      "estimated_value": 99000000.0,
+      "currency": "EUR",
+      "notice_type": "cn-standard",
+      "is_danish": false
+    }
+  ],
+  "sectors": [
+    {
+      "geo_iso2": "DK",
+      "cpv_division": "45",
+      "cpv_label": "Bygge og anlæg",
+      "notice_count": 2,
+      "estimated_value_sum": 277000000.0,
+      "estimated_value_max": 185000000.0,
+      "latest_publication_date": "2026-12-18"
+    },
+    {
+      "geo_iso2": "DK",
+      "cpv_division": "72",
+      "cpv_label": "IT-tjenester",
+      "notice_count": 1,
+      "estimated_value_sum": 41000000.0,
+      "estimated_value_max": 41000000.0,
+      "latest_publication_date": "2026-12-16"
+    }
+  ],
+  "countries": [
+    "DE",
+    "DK",
+    "FR",
+    "NL",
+    "PL",
+    "SE"
+  ],
+  "meta": {
+    "source_line": "Tenders Electronic Daily (TED), notices, accessed 2026-12-21.",
+    "updated_at": "2026-12-21T07:51:00+00:00",
+    "datasets": [
+      "ted_dk_eu_tenders",
+      "ted_procurement_summary"
+    ],
+    "snapshot": true,
+    "note": "Committed fallback fra dataplatformens fixtures, indtil R2-sync har kørt."
+  }
+}

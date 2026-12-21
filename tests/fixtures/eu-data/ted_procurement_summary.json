@@ -1,0 +1,30 @@
+{
+  "dataset": "ted_procurement_summary",
+  "source_line": "Tenders Electronic Daily (TED), notices, accessed 2026-12-21.",
+  "updated_at": "2026-12-21T07:51:00+00:00",
+  "row_count": 2,
+  "rows": [
+    {
+      "geo_iso2": "DK",
+      "buyer_country": "DNK",
+      "cpv_division": "45",
+      "notice_count": 2,
+      "danish_notice_count": 2,
+      "estimated_value_sum": 277000000.0,
+      "estimated_value_max": 185000000.0,
+      "latest_publication_date": "2026-12-18",
+      "_source_attribution": "Tenders Electronic Daily (TED), notices, accessed 2026-12-21."
+    },
+    {
+      "geo_iso2": "DK",
+      "buyer_country": "DNK",
+      "cpv_division": "72",
+      "notice_count": 1,
+      "danish_notice_count": 1,
+      "estimated_value_sum": 41000000.0,
+      "estimated_value_max": 41000000.0,
+      "latest_publication_date": "2026-12-16",
+      "_source_attribution": "Tenders Electronic Daily (TED), notices, accessed 2026-12-21."
+    }
+  ]
+}

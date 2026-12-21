@@ -269,6 +269,10 @@ EU_DATA_BOARD_RE = re.compile(
     r'^<div class="eu-data-board" data-eu-data-board'
     r'(?: data-manifest="/data/eu-platform/manifest\.json")?></div>$'
 )
+EU_DATA_PACK_RE = re.compile(
+    r'^<div class="eu-data-pack" data-eu-data-pack="(ted|lobby|sanctions)"'
+    r' data-src="(/data/eu-platform/packs/[A-Za-z0-9._/-]+\.json)"></div>$'
+)
 # "Det ved vi – og det ved vi ikke" og "Det ved vi / Det ved vi ikke".
 VIDEN_TITLE_RE = re.compile(r"^det ved vi\b", re.I)
 VIDEN_ITEM_RE = re.compile(
@@ -383,6 +387,13 @@ def markdown(md: str) -> str:
         elif EU_DATA_BOARD_RE.fullmatch(st):
             flush()
             out.append('<div class="eu-data-board" data-eu-data-board data-manifest="/data/eu-platform/manifest.json"></div>')
+        elif EU_DATA_PACK_RE.fullmatch(st):
+            flush()
+            pack = EU_DATA_PACK_RE.fullmatch(st)
+            out.append(
+                f'<div class="eu-data-pack" data-eu-data-pack="{esc(pack.group(1))}"'
+                f' data-src="{esc(pack.group(2))}"></div>'
+            )
         elif st.startswith("!billede "):
             # Billede i brødteksten: !billede fil.jpg | alt-tekst | billedtekst | kreditering (markdown)
             flush()
@@ -617,6 +628,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
   <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør har det redaktionelle ansvar for indholdet (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
 </footer>
 <script src="{root}static/js/eu-data-charts.js" defer></script>
+<script src="{root}static/js/eu-data-packs.js" defer></script>
 {analytics_snippet(site)}
 </body>
 </html>
