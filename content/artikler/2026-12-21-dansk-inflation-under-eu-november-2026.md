@@ -1,7 +1,7 @@
 ---
 title: "Danske priser stiger langsomt: Inflationen er 1,4 procentpoint under EU-niveau"
 slug: dansk-inflation-under-eu-november-2026
-date: 2026-12-21 12:00
+date: 2026-12-21 08:25
 section: oekonomi
 type: Nyhed
 kicker: Tal fra Eurostat
