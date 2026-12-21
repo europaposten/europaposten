@@ -1,10 +1,12 @@
 ---
 title: Åbne data fra Europaposten
-summary: Grafer, der sammenligner Danmark og EU, plus udbud, lobbyregister og sanktioner. Tallene kan efterprøves hos kilden og bruges frit med kreditering.
+summary: Grafer, der sammenligner Danmark og EU, plus elstrømme, udbud, lobbyregister og sanktioner. Tallene kan efterprøves hos kilden og bruges frit med kreditering.
 updated: 2026-12-21
 ---
 
 Europaposten viser her de seneste sammenligninger mellem Danmark og EU og de datasæt, der ligger bag vores artikler. Graferne og tabellerne hentes fra vores dataplatform og opdateres, når nye officielle tal kommer ind. CSV-filerne kan downloades og bruges frit under [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). Det eneste krav er kreditering: "Kilde: Europaposten.dk" med link til denne side.
+
+Hele kataloget med Gold-tabeller ligger i [Catalog Explorer på api.europaposten.dk](https://api.europaposten.dk). Preview-rækkerne er offentlige. Fulde udtræk kræver en API-nøgle.
 
 ## Danmark og EU i tal
 
@@ -14,9 +16,19 @@ Graferne viser Danmark og EU for inflation og ledighed. Hold musen eller fingere
 
 Uden JavaScript kan du hente de samme tal som JSON: [inflation](/data/eu-platform/charts/dk_hicp_vs_eu.json) og [ledighed](/data/eu-platform/charts/dk_unemployment_vs_eu.json).
 
+## Elstrømme over Danmarks grænser
+
+ENTSO-E måler den fysiske elstrøm mellem budzoner. Grafen viser megawatt over de danske forbindelser til Tyskland, Norge og Sverige. Du kan filtrere på grænse og retning. Tidspunktet er den seneste måling i udsnittet.
+
+<div class="eu-data-pack" data-eu-data-pack="energy" data-src="/data/eu-platform/packs/energy.json"></div>
+
+Uden JavaScript kan du hente udsnittet som JSON: [elstrømme](/data/eu-platform/packs/energy.json).
+
+**Kilde og metode:** ENTSO-E Transparency Platform, physical flows, artikel 12.1.g. Enheden er megawatt (MAW i kilden). Retningen følger ENTSO-E: out_domain er den zone, strømmen går fra, og in_domain er den zone, den går til. Når samme retning har to målinger på samme tidspunkt, viser grafen summen. Summen er Europapostens beregning. Tidspunkterne vises i dansk tid. Tallene må bruges frit med kreditering under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). De kan efterprøves på [transparency.entsoe.eu](https://transparency.entsoe.eu/) og i [vores katalog](https://api.europaposten.dk).
+
 ## EU-udbud i Danmark (TED)
 
-TED er EU's database over offentlige udbud. Tabellen viser nylige bekendtgørelser med dansk ordregiver og, hvis du slår filteret fra, også andre EU-lande. Overslaget er det beløb, ordregiveren selv har angivet, og valutaen følger udbuddet.
+TED er EU's database over offentlige udbud. Tabellen viser nylige bekendtgørelser med dansk ordregiver og, hvis du slår filteret fra, også andre EU-lande. Overslaget er det beløb, ordregiveren selv har angivet, og valutaen følger udbuddet. Søjlerne viser antal bekendtgørelser efter land eller sektor.
 
 <div class="eu-data-pack" data-eu-data-pack="ted" data-src="/data/eu-platform/packs/ted.json"></div>
 
@@ -26,7 +38,7 @@ Uden JavaScript kan du hente udsnittet som JSON: [EU-udbud i Danmark](/data/eu-p
 
 ## Danske organisationer i EU's lobbyregister
 
-EU's åbenhedsregister viser, hvem der forsøger at påvirke Kommissionen, Parlamentet og Rådet. Her står de danske registranter og de organisationer, der har opgivet de højeste lobbyudgifter.
+EU's åbenhedsregister viser, hvem der forsøger at påvirke Kommissionen, Parlamentet og Rådet. Her står de danske registranter og de organisationer, der har opgivet de højeste lobbyudgifter. Du kan skifte mellem danske organisationer og de største EU-udgifter.
 
 <div class="eu-data-pack" data-eu-data-pack="lobby" data-src="/data/eu-platform/packs/lobby.json"></div>
 

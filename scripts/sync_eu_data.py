@@ -4,14 +4,16 @@
 Læser R2_ENDPOINT, R2_BUCKET, R2_ACCESS_KEY_ID og R2_SECRET_ACCESS_KEY.
 Valgfri prefix: R2_EXPORT_PREFIX (standard: exports/europaposten/).
 
-Uden de fire R2-variabler afsluttes scriptet med kode 0, så lokal udvikling
-og PR-CI kan bygge sitet med de committede fallback-filer.
+Uden de fire R2-variabler forsøger scriptet den offentlige preview-API på
+https://api.europaposten.dk. Hvis preview heller ikke kan hentes, afsluttes
+scriptet med kode 0, så lokal udvikling og PR-CI kan bygge sitet med de
+committede fallback-filer.
 
 Med nøgler hentes graf-JSON fra exports/europaposten/ til
-static/data/eu-platform/, news_signals.md til docs/eu-data-signals/ og de
-nye gold-marts (TED, lobbyregister, sanktioner) som kompakte pakker under
-static/data/eu-platform/packs/. Manglende valgfri filer springes over, så
-sitet aldrig knækker.
+static/data/eu-platform/, news_signals.md til docs/eu-data-signals/ og
+gold-marts (elstrømme, TED, lobbyregister, sanktioner) som kompakte pakker
+under static/data/eu-platform/packs/. Manglende valgfri filer springes
+over, så sitet aldrig knækker.
 
 Kun Python-standardbiblioteket. Signering er AWS Signature Version 4 mod
 R2's S3-kompatible API (path-style, region auto).
@@ -20,6 +22,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+import time
 import hmac
 import json
 import os
@@ -43,25 +46,32 @@ CHART_FILES = (
     "charts/dk_unemployment_vs_eu.json",
 )
 PACK_FILES = (
+    "packs/energy.json",
     "packs/ted.json",
     "packs/lobby.json",
     "packs/sanctions.json",
 )
 OPTIONAL_MARTS = (
+    "eu_energy_flows",
     "ted_dk_eu_tenders",
     "ted_procurement_summary",
     "eu_lobby_register_summary",
     "eu_sanctions_summary",
 )
+PREVIEW_MARTS = OPTIONAL_MARTS
+PREVIEW_BASE = "https://api.europaposten.dk/v1/marts/"
+PREVIEW_PAGE = 20
+PREVIEW_MAX_OFFSET = 25000
 MART_KEY_CANDIDATES = (
     "exports/europaposten/{name}.json",
     "exports/{name}.json",
     "gold/{name}.json",
 )
 SPEND_OUTLIER_EUR = 50_000_000
-TED_NOTICE_LIMIT = 40
+TED_NOTICE_LIMIT = 500
 LOBBY_TOP_LIMIT = 15
-LOBBY_DK_LIMIT = 40
+LOBBY_DK_LIMIT = 80
+ENERGY_TABLE_LIMIT = 48
 CPV_NAVN = {
     "03": "Landbrug",
     "09": "Energi",
@@ -456,6 +466,7 @@ def build_ted_pack(tenders_payload, summary_payload=None) -> dict:
         "notices": [notice_view(row) for row in ranked[:TED_NOTICE_LIMIT]],
         "sectors": sectors,
         "countries": countries,
+        "country_stats": ted_country_stats(notices),
         "meta": {
             "source_line": source_line,
             "updated_at": updated_at,
@@ -596,8 +607,271 @@ def build_sanctions_pack(payload) -> dict:
     }
 
 
+LAND_NAVN = {
+    "DK": "Danmark",
+    "DE": "Tyskland",
+    "NO": "Norge",
+    "SE": "Sverige",
+}
+
+
+def land_navn(kode: str) -> str:
+    kode = str(kode or "").upper()
+    return LAND_NAVN.get(kode, kode or "ukendt")
+
+
+def energy_direction_id(out_domain: str, in_domain: str) -> str:
+    return f"{str(out_domain or '').upper()}_to_{str(in_domain or '').upper()}"
+
+
+def build_energy_pack(payload) -> dict:
+    rows = extract_rows(payload)
+    meta = payload_meta(payload if isinstance(payload, dict) else {})
+    flows = [
+        row for row in rows
+        if str(row.get("indicator") or row.get("dataset_code") or "") in {"physical_flow", "physical_flows"}
+        or str(row.get("dataset_code") or "") == "physical_flows"
+    ]
+    if not flows:
+        flows = [row for row in rows if row.get("in_domain") and row.get("out_domain")]
+    source_line = _source_from_rows(
+        flows, ""
+    ) or meta.get("source_line") or "ENTSO-E Transparency Platform, physical_flows, CC BY 4.0."
+    updated_at = meta.get("updated_at") or _updated_from_rows(flows or rows)
+    grouped: dict[str, dict[str, list[float]]] = {}
+    direction_meta: dict[str, dict] = {}
+    latest_rows = []
+    for row in flows:
+        out_domain = str(row.get("out_domain") or "").upper()
+        in_domain = str(row.get("in_domain") or "").upper()
+        period = str(row.get("period") or "")
+        value = _as_float(row.get("obs_value"))
+        if not out_domain or not in_domain or not period or value is None:
+            continue
+        direction_id = energy_direction_id(out_domain, in_domain)
+        border = in_domain if out_domain == "DK" else out_domain if in_domain == "DK" else (row.get("geo_iso2") or out_domain)
+        direction_meta[direction_id] = {
+            "id": direction_id,
+            "border": str(border or "").upper(),
+            "from": out_domain,
+            "to": in_domain,
+            "from_name": land_navn(out_domain),
+            "to_name": land_navn(in_domain),
+            "label": f"{land_navn(out_domain)} til {land_navn(in_domain)}",
+            "geo_code": row.get("geo_code"),
+        }
+        grouped.setdefault(direction_id, {}).setdefault(period, []).append(value)
+        latest_rows.append({
+            "period": period,
+            "direction_id": direction_id,
+            "border": str(border or "").upper(),
+            "from": out_domain,
+            "to": in_domain,
+            "from_name": land_navn(out_domain),
+            "to_name": land_navn(in_domain),
+            "label": f"{land_navn(out_domain)} til {land_navn(in_domain)}",
+            "obs_value": value,
+            "unit": "MW",
+            "geo_code": row.get("geo_code"),
+        })
+
+    series = {}
+    peaks = []
+    for direction_id, by_period in grouped.items():
+        points = []
+        peak_obs = None
+        peak_sum = None
+        for period in sorted(by_period):
+            observations = by_period[period]
+            total = round(sum(observations), 6)
+            point = {
+                "period": period,
+                "value": total,
+                "observations": observations,
+                "n": len(observations),
+            }
+            points.append(point)
+            for obs in observations:
+                if peak_obs is None or obs > peak_obs["obs_value"]:
+                    peak_obs = {"period": period, "obs_value": obs, "direction_id": direction_id}
+            if peak_sum is None or total > peak_sum["value"]:
+                peak_sum = {"period": period, "value": total, "observations": observations, "direction_id": direction_id}
+        series[direction_id] = points
+        info = direction_meta[direction_id]
+        peaks.append({
+            **info,
+            "peak_observation": peak_obs,
+            "peak_sum": peak_sum,
+        })
+
+    latest_period = max((row["period"] for row in latest_rows), default="")
+    latest = [row for row in latest_rows if row["period"] == latest_period]
+    latest.sort(key=lambda row: (row["border"], row["from"], row["to"], -row["obs_value"]))
+    table_rows = sorted(latest_rows, key=lambda row: (row["period"], row["direction_id"]), reverse=True)[:ENERGY_TABLE_LIMIT]
+    directions = sorted(direction_meta.values(), key=lambda item: (item["border"], item["from"], item["to"]))
+    borders = sorted({item["border"] for item in directions if item["border"]})
+    peak_obs_all = None
+    for item in peaks:
+        obs = item.get("peak_observation")
+        if obs and (peak_obs_all is None or obs["obs_value"] > peak_obs_all["obs_value"]):
+            peak_obs_all = {**obs, "label": item["label"], "border": item["border"]}
+    return {
+        "pack_id": "energy",
+        "title": "Elstrømme over Danmarks grænser",
+        "unit": "MW",
+        "source_line": source_line,
+        "updated_at": updated_at,
+        "kpis": {
+            "observation_count": len(latest_rows),
+            "direction_count": len(directions),
+            "latest_period": latest_period,
+            "peak_observation_mw": peak_obs_all["obs_value"] if peak_obs_all else None,
+            "peak_observation_period": peak_obs_all["period"] if peak_obs_all else "",
+            "peak_observation_label": peak_obs_all["label"] if peak_obs_all else "",
+        },
+        "borders": borders,
+        "directions": directions,
+        "series": series,
+        "latest": latest,
+        "peaks": peaks,
+        "rows": table_rows,
+        "meta": {
+            "source_line": source_line,
+            "updated_at": updated_at,
+            "datasets": ["eu_energy_flows"],
+            "license": "CC BY 4.0",
+            "note": "Når samme retning har to målinger på samme tidspunkt, viser grafen summen. Summen er Europapostens beregning.",
+        },
+    }
+
+
+def ted_country_stats(notices: list[dict]) -> list[dict]:
+    buckets: dict[str, dict] = {}
+    for row in notices:
+        geo = str(row.get("geo_iso2") or "").upper() or "ukendt"
+        bucket = buckets.setdefault(geo, {
+            "geo_iso2": geo,
+            "notice_count": 0,
+            "valued_count": 0,
+            "estimated_value_sum": 0.0,
+        })
+        bucket["notice_count"] += 1
+        value = _as_float(row.get("estimated_value"))
+        if value is not None:
+            bucket["valued_count"] += 1
+            bucket["estimated_value_sum"] += value
+    stats = list(buckets.values())
+    stats.sort(key=lambda row: (-row["notice_count"], row["geo_iso2"]))
+    return stats
+
+
 def parse_json_bytes(payload: bytes):
     return json.loads(payload.decode("utf-8"))
+
+
+def preview_enabled() -> bool:
+    flag = (os.environ.get("EU_DATA_SKIP_PREVIEW") or "").strip().lower()
+    return flag not in {"1", "true", "yes", "ja"}
+
+
+def public_get(url: str, timeout: int = 60, tries: int = 6) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "Europaposten-sync/1.0"}, method="GET")
+    last_error = None
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:400]
+            last_error = RuntimeError(f"Preview GET fejlede ({exc.code}) for {url}: {body}")
+            if exc.code not in {429, 500, 502, 503, 504} or attempt == tries - 1:
+                raise last_error from exc
+        except urllib.error.URLError as exc:
+            last_error = RuntimeError(f"Preview GET fejlede for {url}: {exc}")
+            if attempt == tries - 1:
+                raise last_error from exc
+        time.sleep(min(20, 1.5 * (2 ** attempt)))
+    raise last_error or RuntimeError(f"Preview GET fejlede for {url}")
+
+
+def fetch_preview_mart(name: str) -> dict:
+    rows: list[dict] = []
+    meta = {}
+    offset = 0
+    source_line = ""
+    updated_at = ""
+    while offset <= PREVIEW_MAX_OFFSET:
+        url = f"{PREVIEW_BASE}{name}?preview=true&offset={offset}"
+        parsed = parse_json_bytes(public_get(url))
+        if not isinstance(parsed, dict):
+            raise ValueError(f"{name} preview er ikke et JSON-objekt")
+        batch = extract_rows(parsed)
+        meta = parsed.get("meta") if isinstance(parsed.get("meta"), dict) else meta
+        if meta.get("attribution") and not source_line:
+            source_line = str(meta.get("attribution") or "")
+        if not batch:
+            break
+        rows.extend(batch)
+        stamps = [str(row.get("_ingested_at") or "") for row in batch if row.get("_ingested_at")]
+        if stamps:
+            updated_at = max([updated_at, max(stamps)])
+        limit = parsed.get("limit") or PREVIEW_PAGE
+        if len(batch) < int(limit):
+            break
+        offset += len(batch)
+        time.sleep(0.25)
+    if not rows:
+        raise ValueError(f"{name} preview havde ingen rækker")
+    return {
+        "dataset": name,
+        "rows": rows,
+        "row_count": len(rows),
+        "source_line": source_line,
+        "updated_at": updated_at,
+        "meta": {
+            "source_line": source_line,
+            "updated_at": updated_at,
+            "attribution": source_line,
+        },
+    }
+
+
+def write_mart_packs(marts: dict) -> list[str]:
+    PACK_DIR.mkdir(parents=True, exist_ok=True)
+    written = []
+    if "eu_energy_flows" in marts:
+        write_json(PACK_DIR / "energy.json", build_energy_pack(marts["eu_energy_flows"]))
+        written.append("packs/energy.json")
+    if "ted_dk_eu_tenders" in marts:
+        pack = build_ted_pack(marts["ted_dk_eu_tenders"], marts.get("ted_procurement_summary"))
+        write_json(PACK_DIR / "ted.json", pack)
+        written.append("packs/ted.json")
+    if "eu_lobby_register_summary" in marts:
+        write_json(PACK_DIR / "lobby.json", build_lobby_pack(marts["eu_lobby_register_summary"]))
+        written.append("packs/lobby.json")
+    if "eu_sanctions_summary" in marts:
+        write_json(PACK_DIR / "sanctions.json", build_sanctions_pack(marts["eu_sanctions_summary"]))
+        written.append("packs/sanctions.json")
+    return written
+
+
+def sync_preview() -> int:
+    marts = {}
+    for name in PREVIEW_MARTS:
+        try:
+            marts[name] = fetch_preview_mart(name)
+            print(f"Hentede {name} fra preview-API ({marts[name]['row_count']} rækker)")
+        except Exception as exc:
+            print(f"Advarsel: {name} preview kunne ikke hentes ({exc}); beholder fallback-pakken.")
+    if not marts:
+        print("Preview-API gav ingen marts. Beholder committede fallback-filer.")
+        return 0
+    written = write_mart_packs(marts)
+    files = existing_chart_files()
+    packs = existing_pack_files()
+    write_manifest("preview", "preview", files, packs)
+    print(f"Opdaterede {len(written)} datapakker fra preview-API til {PACK_DIR.relative_to(ROOT)}")
+    return 0
 
 
 def fetch_optional_json(endpoint: str, bucket: str, access_key: str, secret_key: str,
@@ -748,14 +1022,7 @@ def sync(values: dict[str, str], prefix: str) -> int:
         marts[name] = parsed
         print(f"Hentede {name} fra {key}")
 
-    PACK_DIR.mkdir(parents=True, exist_ok=True)
-    if "ted_dk_eu_tenders" in marts:
-        pack = build_ted_pack(marts["ted_dk_eu_tenders"], marts.get("ted_procurement_summary"))
-        write_json(PACK_DIR / "ted.json", pack)
-    if "eu_lobby_register_summary" in marts:
-        write_json(PACK_DIR / "lobby.json", build_lobby_pack(marts["eu_lobby_register_summary"]))
-    if "eu_sanctions_summary" in marts:
-        write_json(PACK_DIR / "sanctions.json", build_sanctions_pack(marts["eu_sanctions_summary"]))
+    write_mart_packs(marts)
 
     files = chart_files or existing_chart_files()
     packs = existing_pack_files()
@@ -767,8 +1034,15 @@ def sync(values: dict[str, str], prefix: str) -> int:
 def main() -> int:
     values, prefix, missing = env_config()
     if missing:
-        print("Springer R2-sync over: " + ", ".join(missing) + " mangler. Beholder committede fallback-filer.")
-        return 0
+        print("Springer R2-sync over: " + ", ".join(missing) + " mangler.")
+        if not preview_enabled():
+            print("Springer preview-API over. Beholder committede fallback-filer.")
+            return 0
+        try:
+            return sync_preview()
+        except Exception as exc:
+            print(f"Preview-sync fejlede: {exc}. Beholder committede fallback-filer.")
+            return 0
     try:
         return sync(values, prefix)
     except Exception as exc:

@@ -2,37 +2,423 @@
   "pack_id": "sanctions",
   "title": "EU-sanktioner",
   "source_line": "EU Sanctions Map / Financial Sanctions Files, consolidated, accessed 2026-12-21.",
-  "updated_at": "2026-12-21T07:51:00+00:00",
+  "updated_at": "2026-12-21T16:36:15.000Z",
   "kpis": {
-    "regime_count": 6,
-    "listing_count": 8,
-    "recent_additions_90d": 4,
-    "latest_listed_on": "2026-12-01"
+    "regime_count": 34,
+    "listing_count": 8009,
+    "recent_additions_90d": 1603,
+    "latest_listed_on": "2026-11-16"
   },
   "regimes": [
     {
       "programme": "UKR",
-      "regime_title": "Restrictive measures in respect of actions undermining Ukraine",
-      "listing_count": 2,
-      "recent_additions_90d": 2,
-      "latest_listed_on": "2026-11-16",
+      "regime_title": "UKR",
+      "listing_count": 4697,
+      "recent_additions_90d": 1598,
+      "latest_listed_on": "2026-10-12",
       "entity_types": {
-        "person": 1,
-        "entity": 1
+        "person": 2868,
+        "entity": 1829
       },
       "entity_recent_90d": {
-        "person": 1,
-        "entity": 1
+        "person": 754,
+        "entity": 844
       }
     },
     {
       "programme": "IRN",
-      "regime_title": "Restrictive measures in view of the situation in Iran",
-      "listing_count": 2,
+      "regime_title": "IRN",
+      "listing_count": 709,
       "recent_additions_90d": 0,
-      "latest_listed_on": "2025-04-23",
+      "latest_listed_on": "2026-07-30",
       "entity_types": {
-        "person": 1,
+        "person": 368,
+        "entity": 341
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "SYR",
+      "regime_title": "SYR",
+      "listing_count": 380,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-05-28",
+      "entity_types": {
+        "entity": 58,
+        "person": 322
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "BLR",
+      "regime_title": "BLR",
+      "listing_count": 374,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-07-23",
+      "entity_types": {
+        "person": 312,
+        "entity": 62
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "TAQA",
+      "regime_title": "TAQA",
+      "listing_count": 340,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-08-26",
+      "entity_types": {
+        "person": 251,
+        "entity": 89
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "PRK",
+      "regime_title": "PRK",
+      "listing_count": 255,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2024-12-16",
+      "entity_types": {
+        "person": 159,
+        "entity": 96
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "HR",
+      "regime_title": "HR",
+      "listing_count": 179,
+      "recent_additions_90d": 2,
+      "latest_listed_on": "2026-11-16",
+      "entity_types": {
+        "entity": 43,
+        "person": 136
+      },
+      "entity_recent_90d": {
+        "entity": 2,
+        "person": 0
+      }
+    },
+    {
+      "programme": "AFG",
+      "regime_title": "AFG",
+      "listing_count": 140,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2019-02-19",
+      "entity_types": {
+        "person": 135,
+        "entity": 5
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "MMR",
+      "regime_title": "MMR",
+      "listing_count": 128,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-04-28",
+      "entity_types": {
+        "person": 106,
+        "entity": 22
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "RUSDA",
+      "regime_title": "RUSDA",
+      "listing_count": 97,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-06-15",
+      "entity_types": {
+        "person": 79,
+        "entity": 18
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "COD",
+      "regime_title": "COD",
+      "listing_count": 86,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-12-09",
+      "entity_types": {
+        "entity": 11,
+        "person": 75
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "RUS",
+      "regime_title": "RUS",
+      "listing_count": 86,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-07-13",
+      "entity_types": {
+        "person": 83,
+        "entity": 3
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "IRQ",
+      "regime_title": "IRQ",
+      "listing_count": 76,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-08-13",
+      "entity_types": {
+        "person": 66,
+        "entity": 10
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "VEN",
+      "regime_title": "VEN",
+      "listing_count": 69,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-01-10",
+      "entity_types": {
+        "person": 69
+      },
+      "entity_recent_90d": {
+        "person": 0
+      }
+    },
+    {
+      "programme": "LBY",
+      "regime_title": "LBY",
+      "listing_count": 51,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2024-02-27",
+      "entity_types": {
+        "entity": 17,
+        "person": 34
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "TERR",
+      "regime_title": "TERR",
+      "listing_count": 35,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-01-31",
+      "entity_types": {
+        "entity": 22,
+        "person": 13
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "CHEM",
+      "regime_title": "CHEM",
+      "listing_count": 31,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-05-20",
+      "entity_types": {
+        "person": 25,
+        "entity": 6
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "MDA",
+      "regime_title": "MDA",
+      "listing_count": 28,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-07-15",
+      "entity_types": {
+        "entity": 5,
+        "person": 23
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "CYB",
+      "regime_title": "CYB",
+      "listing_count": 27,
+      "recent_additions_90d": 1,
+      "latest_listed_on": "2026-11-16",
+      "entity_types": {
+        "entity": 8,
+        "person": 19
+      },
+      "entity_recent_90d": {
+        "entity": 1,
+        "person": 0
+      }
+    },
+    {
+      "programme": "TUN",
+      "regime_title": "TUN",
+      "listing_count": 27,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-01-29",
+      "entity_types": {
+        "person": 27
+      },
+      "entity_recent_90d": {
+        "person": 0
+      }
+    },
+    {
+      "programme": "SDNZ",
+      "regime_title": "SDNZ",
+      "listing_count": 25,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-01-29",
+      "entity_types": {
+        "entity": 8,
+        "person": 17
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "NIC",
+      "regime_title": "NIC",
+      "listing_count": 24,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2024-10-09",
+      "entity_types": {
+        "entity": 3,
+        "person": 21
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "SOM",
+      "regime_title": "SOM",
+      "listing_count": 24,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2024-06-17",
+      "entity_types": {
+        "entity": 1,
+        "person": 23
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "EUAQ",
+      "regime_title": "EUAQ",
+      "listing_count": 23,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-06-26",
+      "entity_types": {
+        "entity": 7,
+        "person": 16
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "HAM",
+      "regime_title": "HAM",
+      "listing_count": 17,
+      "recent_additions_90d": 2,
+      "latest_listed_on": "2026-11-16",
+      "entity_types": {
+        "entity": 4,
+        "person": 13
+      },
+      "entity_recent_90d": {
+        "entity": 1,
+        "person": 1
+      }
+    },
+    {
+      "programme": "HTI",
+      "regime_title": "HTI",
+      "listing_count": 16,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2025-12-15",
+      "entity_types": {
+        "person": 14,
+        "entity": 2
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "CAF",
+      "regime_title": "CAF",
+      "listing_count": 15,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2022-01-10",
+      "entity_types": {
+        "entity": 1,
+        "person": 14
+      },
+      "entity_recent_90d": {
+        "entity": 0,
+        "person": 0
+      }
+    },
+    {
+      "programme": "YEM",
+      "regime_title": "YEM",
+      "listing_count": 11,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2022-10-24",
+      "entity_types": {
+        "person": 10,
         "entity": 1
       },
       "entity_recent_90d": {
@@ -41,70 +427,95 @@
       }
     },
     {
-      "programme": "CYB",
-      "regime_title": "Restrictive measures against cyber-attacks",
-      "listing_count": 1,
-      "recent_additions_90d": 1,
-      "latest_listed_on": "2026-11-16",
-      "entity_types": {
-        "person": 1
-      },
-      "entity_recent_90d": {
-        "person": 1
-      }
-    },
-    {
-      "programme": "HR",
-      "regime_title": "Global human rights sanctions regime",
-      "listing_count": 1,
-      "recent_additions_90d": 1,
-      "latest_listed_on": "2026-12-01",
-      "entity_types": {
-        "person": 1
-      },
-      "entity_recent_90d": {
-        "person": 1
-      }
-    },
-    {
-      "programme": "BLR",
-      "regime_title": "Restrictive measures in view of the situation in Belarus",
-      "listing_count": 1,
+      "programme": "GTM",
+      "regime_title": "GTM",
+      "listing_count": 9,
       "recent_additions_90d": 0,
-      "latest_listed_on": "2026-07-23",
+      "latest_listed_on": "2026-01-09",
       "entity_types": {
-        "person": 1
+        "person": 8,
+        "entity": 1
+      },
+      "entity_recent_90d": {
+        "person": 0,
+        "entity": 0
+      }
+    },
+    {
+      "programme": "SDN",
+      "regime_title": "SDN",
+      "listing_count": 9,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-03-05",
+      "entity_types": {
+        "person": 9
       },
       "entity_recent_90d": {
         "person": 0
       }
     },
     {
-      "programme": "TAQA",
-      "regime_title": "ISIL (Da'esh) and Al-Qaida",
-      "listing_count": 1,
+      "programme": "SSD",
+      "regime_title": "SSD",
+      "listing_count": 9,
       "recent_additions_90d": 0,
-      "latest_listed_on": "2022-03-30",
+      "latest_listed_on": "2024-06-18",
       "entity_types": {
-        "group": 1
+        "person": 9
       },
       "entity_recent_90d": {
-        "group": 0
+        "person": 0
+      }
+    },
+    {
+      "programme": "GIN",
+      "regime_title": "GIN",
+      "listing_count": 5,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2021-08-07",
+      "entity_types": {
+        "person": 5
+      },
+      "entity_recent_90d": {
+        "person": 0
+      }
+    },
+    {
+      "programme": "MLI",
+      "regime_title": "MLI",
+      "listing_count": 4,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2024-12-13",
+      "entity_types": {
+        "person": 4
+      },
+      "entity_recent_90d": {
+        "person": 0
+      }
+    },
+    {
+      "programme": "UNLI",
+      "regime_title": "UNLI",
+      "listing_count": 3,
+      "recent_additions_90d": 0,
+      "latest_listed_on": "2026-02-24",
+      "entity_types": {
+        "person": 3
+      },
+      "entity_recent_90d": {
+        "person": 0
       }
     }
   ],
   "entity_types": [
     "entity",
-    "group",
     "person"
   ],
   "meta": {
     "source_line": "EU Sanctions Map / Financial Sanctions Files, consolidated, accessed 2026-12-21.",
-    "updated_at": "2026-12-21T07:51:00+00:00",
+    "updated_at": "2026-12-21T16:36:15.000Z",
     "datasets": [
       "eu_sanctions_summary"
-    ],
-    "snapshot": true,
-    "note": "Committed fallback fra dataplatformens fixtures, indtil R2-sync har kørt."
+    ]
   }
 }
