@@ -61,7 +61,10 @@ OPTIONAL_MARTS = (
 PREVIEW_MARTS = OPTIONAL_MARTS
 PREVIEW_BASE = "https://api.europaposten.dk/v1/marts/"
 PREVIEW_PAGE = 20
-PREVIEW_MAX_OFFSET = 25000
+# Preview er kun til at se de første rækker. Fuld eksport sker via R2.
+# Loftet her forhindrer, at et manuelt kald paginerer tusindvis af
+# 20-rækkers svar og rammer Worker'ens CPU-grænse.
+PREVIEW_MAX_OFFSET = 100
 MART_KEY_CANDIDATES = (
     "exports/europaposten/{name}.json",
     "exports/{name}.json",
@@ -774,7 +777,7 @@ def preview_enabled() -> bool:
     return flag not in {"1", "true", "yes", "ja"}
 
 
-def public_get(url: str, timeout: int = 60, tries: int = 6) -> bytes:
+def public_get(url: str, timeout: int = 60, tries: int = 2) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "Europaposten-sync/1.0"}, method="GET")
     last_error = None
     for attempt in range(tries):
