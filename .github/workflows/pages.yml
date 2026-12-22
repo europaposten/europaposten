@@ -41,6 +41,10 @@ jobs:
       - name: Hent EU-data fra R2 eller preview-API
         continue-on-error: true
         env:
+# Preview-API er 20 rækker/kald og må ikke bruges som fuld
+          # eksport i CI: det hamrer Worker'ens CPU-grænse (22.12.2026).
+          # Uden R2-nøgler bygger vi med committede fallback-packs.
+          EU_DATA_SKIP_PREVIEW: "1"
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
