@@ -24,3 +24,9 @@ Opslag pr. kanal, logget med URL.
 ## Instagram
 
 - Instagram-regel 19.12.2026 (Silas): Ét post om dagen på Instagram. Ingen near-duplicates (samme indhold i flere varianter), da Instagram nedprioriterer indhold med 70%+ visuel/lyd-lighed og fjerner anbefaling til ikke-følgere. Formattest kun på YouTube eller med forskelligt indhold.
+
+## Nye regler 22. december 2026 (Silas)
+- Mere SoMe: Bluesky/X-runder hver halve time kl. 8-22 den 22.-23. december 2026 som test, kommentarer først, 3-5 svar pr. kanal pr. runde, måling af hvad der virker. Loft ophævet af Silas 16:38.
+- Data + humor sommetider: seriøst datasæt + sjov sidehistorie i samme data + spørgsmål som hook (eksempel: Altingets daginstitutionsnavne). Egne opslag fra vores datasæt (lobbyregister, sanktioner, TED-udbud, energi), maks. 1 pr. dag pr. kanal, kun verificeret tal fra primærdata.
+- Humanize sproget: skriv som et menneske, ikke en skabelon. Blandede sætningslængder, konkret detalje, personlig vinkel. Ingen faste åbninger ("Det er netop", "Et tal nuancerer billedet"), ingen enten-eller-slutspørgsmål, ingen pressemeddelelse-ord. Lyder det som en AI, skriv det om.
+- Brandopslag på X er godkendt af Silas, når kontoen er tilgængelig.
