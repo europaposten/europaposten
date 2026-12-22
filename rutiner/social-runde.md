@@ -30,3 +30,16 @@ Opslag pr. kanal, logget med URL.
 - Data + humor sommetider: seriøst datasæt + sjov sidehistorie i samme data + spørgsmål som hook (eksempel: Altingets daginstitutionsnavne). Egne opslag fra vores datasæt (lobbyregister, sanktioner, TED-udbud, energi), maks. 1 pr. dag pr. kanal, kun verificeret tal fra primærdata.
 - Humanize sproget: skriv som et menneske, ikke en skabelon. Blandede sætningslængder, konkret detalje, personlig vinkel. Ingen faste åbninger ("Det er netop", "Et tal nuancerer billedet"), ingen enten-eller-slutspørgsmål, ingen pressemeddelelse-ord. Lyder det som en AI, skriv det om.
 - Brandopslag på X er godkendt af Silas, når kontoen er tilgængelig.
+
+
+## Nye regler 22. december 2026 aften (Silas)
+
+- **Øverste regel:** Kommentarer må aldrig kunne genkendes som AI. Det er det vigtigste udover reach og følgere. Skriv som Silas selv: kort, konkret, personlig, ufuldkommen. Hellere færre ægte svar end mange polerede.
+- Aldrig den lange tankestreg (`—`). Brug komma, punktum eller almindelig bindestreg.
+- Variér formen radikalt: alle kommentarer har haft ca. samme opbygning. Nogle gange én sætning, nogle gange kun et spørgsmål, en uenighed, en personlig detalje, en reaktion helt uden faktum. Aldrig samme opbygning to gange i træk, ingen fast længde.
+- Ingen jokes i kommentarer.
+- Ingen belæring af folk der kender emnet, ingen selvpromovering/startpakke-reklame i samtaler.
+- Fortsæt ikke altid samtalerne. Kun når det giver mening: reel uenighed eller et spørgsmål der er stillet. Ellers lad samtalen ligge, et like er nok.
+- Rasmus Munch er fjernet fra listen over faste X-mål.
+- Dansk publikum (fra 18:57): Prioritér det danske publikum og gentagen synlighed omkring den samme danske cirkel.
+- Blokering (fra 18:49): Hvis en kanal er blokeret to runder i træk, meldes det til Silas.
