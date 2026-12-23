@@ -50,3 +50,8 @@ Opslag pr. kanal, logget med URL.
 
 - https://x.com/SilasGraso/status/2135483330204172336 - hvorfor det er dårligt: lang tankestreg, defensiv undskyldningsåbning, faktum som skabelon, "min pointe er bare" som fast vending og belærende tone.
 
+
+- Dårligt eksempel 23.12.: Svar til Søren Pind, der kun havde postet en smiley til en joke, blev skrevet, som om han troede på den.
+- Regel: Et citatopslag med smiley/grin er humor, ikke en påstand. Ved tvivl om ironi svares der ikke.
+
+
