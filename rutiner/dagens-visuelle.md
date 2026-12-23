@@ -23,3 +23,4 @@ Dagens artikler, primærkilder, tegnereglerne (intern fil `tegneregler.md`; refe
 - Tegninger krediteres "Tegning: Europaposten (AI-genereret satire)".
 - Et billede må aldrig blive liggende i køen.
 - Satiretegninger hører til Muse efter Silas 17.12. kl. 10:51: Muse må beholde grafer og satiretegninger. Fra 17.12.2026 kl. 20:27 skal der være en satiretegning hver dag, og Muse laver den.
+- Alle satiretegninger skal forestille en offentlig kendt person (Silas 23.12.2026): hovedfiguren skal være en genkendelig, navngiven offentlig person (politiker, kommissær, MEP, minister eller tilsvarende), aldrig en anonym/generisk figur. Ikke genkendelig = regenerér.
