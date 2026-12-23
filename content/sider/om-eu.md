@@ -1,7 +1,7 @@
 ---
 title: Om EU – forklaret
 summary: Hvem bestemmer hvad i EU, og hvordan bliver en EU-lov til? Europapostens indgang til at forstå EU – med links til vores forklaringer og analyser.
-updated: 2026-10-11
+updated: 2026-12-23
 ---
 
 ## EU's institutioner på to minutter
@@ -24,6 +24,8 @@ Pas på forvekslingen: **Europarådet** i Strasbourg og **Den Europæiske Mennes
 - **Gennemførelse:** En forordning gælder direkte i Danmark. Et direktiv skal skrives ind i dansk lov.
 
 Danmarks retsforbehold betyder, at nogle regler på retsområdet ikke gælder i Danmark. Forsvarsforbeholdet blev afskaffet ved folkeafstemningen 1. juni 2022.
+
+Hele vejen fra forslag til dansk hverdag, med triloger, frister og danske eksempler, gennemgår vi i forklaringen [Sådan vedtages en EU-lov](/artikler/forklaring-saadan-vedtages-en-eu-lov/).
 
 ## Følg med i EU-sagerne
 
