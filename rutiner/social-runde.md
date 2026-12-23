@@ -43,3 +43,8 @@ Opslag pr. kanal, logget med URL.
 - Rasmus Munch er fjernet fra listen over faste X-mål.
 - Dansk publikum (fra 18:57): Prioritér det danske publikum og gentagen synlighed omkring den samme danske cirkel.
 - Blokering (fra 18:49): Hvis en kanal er blokeret to runder i træk, meldes det til Silas.
+
+### Dårligt eksempel (Silas 23.12.)
+
+- https://x.com/SilasGraso/status/2135483330204172336 - hvorfor det er dårligt: lang tankestreg, defensiv undskyldningsåbning, faktum som skabelon, "min pointe er bare" som fast vending og belærende tone.
+
