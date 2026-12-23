@@ -2,7 +2,7 @@
 title: "Dagens tegning: Stor sæk, lille kurv"
 slug: dagens-tegning-stor-saek-lille-kurv
 date: 2026-12-23 07:40
-section: økonomi
+section: oekonomi
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
