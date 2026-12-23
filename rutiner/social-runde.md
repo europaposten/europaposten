@@ -55,3 +55,5 @@ Opslag pr. kanal, logget med URL.
 - Regel: Et citatopslag med smiley/grin er humor, ikke en påstand. Ved tvivl om ironi svares der ikke.
 
 
+
+- Præcisering (Silas 23.12.): Pind-opslaget var en repost/citat, ikke et rigtigt hovedopslag. Regel: Kommentér kun originale hovedopslag, ikke reposts eller citatopslag.
