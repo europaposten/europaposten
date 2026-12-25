@@ -15,15 +15,13 @@ sources:
   - "Eurostat, virksomheders brug af AI-teknologier (isoc_e_aits), DOI: 10.2908/isoc_e_aits. Eurostat har intet ansvar for Europapostens bearbejdning | https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
 ---
 
-# Næsten seks ud af ti danske virksomheder bruger AI, næsten dobbelt så mange som i EU
-
 Danmark ligger helt i toppen af EU, når det gælder virksomheders brug af kunstig intelligens. I 2026 brugte 58,8 procent af de danske virksomheder med mindst ti ansatte mindst én AI-teknologi, viser nye tal fra Eurostat. Til sammenligning var gennemsnittet for hele EU 32,5 procent.
 
 Kun fire EU-lande har passeret halvdelen. Danmark deler førstepladsen med Nederlandene, som også ligger på 58,8 procent, efterfulgt af Finland med 55,1 procent og Belgien med 50,3 procent. I den anden ende ligger Rumænien med 12,0 procent, Bulgarien med 17,2 procent samt Polen og Ungarn med hver 17,5 procent. Afstanden mellem toppen og bunden af EU er dermed 46,8 procentpoint.
 
 ## Nederlandene indhentede Danmark på ét år
 
-Det er ikke Danmark, der har rykket sig mest. Den største stigning i EU stod Nederlandene for med 25,5 procentpoint på ét år, foran Østrig med 18,2 procentpoint og Tjekkiet med 17,8 procentpoint. Alle EU-lande øgede deres AI-brug fra 2025 til 2026.
+Det er ikke Danmark, der har rykket sig mest. Den største stigning i EU stod Nederlandene for med 25,5 procentpoint på et år, foran Østrig med 18,2 procentpoint og Tjekkiet med 17,8 procentpoint. Alle EU-lande øgede deres AI-brug fra 2025 til 2026.
 
 For EU som helhed er udviklingen gået stærkt. Andelen af virksomheder, der bruger AI, er steget fra 13,5 procent i 2024 til 20,0 procent i 2025 og 32,5 procent i 2026. På to år er AI altså gået fra at være noget, hver syvende virksomhed brugte, til noget, hver tredje bruger.
 
