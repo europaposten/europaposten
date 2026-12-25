@@ -44,6 +44,7 @@ Version 15.12.2026, justeret 17.12.2026 efter første måling (se afsnittet "Må
 - Overskrift: aktiv, konkret, med person eller tal. Højst hver tredje overskrift må have tankestreg. Ingen "– men"-konstruktion to dage i træk.
 - Første afsnit må ikke ligne manchetten. Skriv manchetten bagefter.
 - Hver artikel skal have mindst én ting, en maskine ikke finder i dokumentet: et opkald til en kilde, en kommentar fra en presseafdeling, et tal, vi selv har regnet (markér: "Europapostens beregning"), eller et konkret billede fra et møde.
+- **Alle artikler skal have et billede (regel fra Silas, 25.12.2026).** Ingen artikel udgives uden et billede: en graf, en satiretegning eller et stockfoto med brugsret. Mangler en udgivet artikel et billede, skal det efterfyldes.
 - Udgivelsestidspunkter spredes (i dag 53 % mellem kl. 06 og 08, mange på 05.58–06.05). Max 4 nye artikler om dagen, medmindre en sag fylder.
 - Konkret: højst én artikel pr. dag må have et tidspunkt mellem 05.45 og 06.30. De øvrige får tidspunkter med mindst 40 minutters mellemrum, og mindst én artikel om dagen udgives efter kl. 10. Brug ikke hele og halve timer eller de samme minuttal to dage i træk. (16.–17.12. lå 4 af 8 artikler mellem 05.52 og 05.58: formlen er bare flyttet fem minutter.)
 - Front matter-tidspunktet skal ligge mindst 5 minutter før merge (eller være en planlagt udgivelse), ellers kommer artiklen ikke i news-sitemap.
