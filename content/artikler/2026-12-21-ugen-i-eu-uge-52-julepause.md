@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: Der er ingen plenarsamling, ingen ministermøder og intet topmøde i juleugen. Til gengæld er kalenderen efter nytår allerede fyldt. Litauen overtager EU-formandskabet 1. januar, skovrydningsreglerne begynder at gælde 30. december, og EU-lederne skal i anden halvdel af januar afgøre det syvårsbudget, de udsatte i december. Her er ugen, dag for dag – og det, der venter.
 featured: ja
 draft: nej
+illustration: berlaymont-bruxelles.jpg
+illustration_alt: "Berlaymont-bygningen i Bruxelles, Europa-Kommissionens hovedkvarter, med en række EU-flag foran."
+illustration_caption: "Berlaymont i Bruxelles. I uge 52 går EU-institutionerne på julepause."
+illustration_credit: "Foto: Wikimedia Commons, CC0 (offentligt domæne)."
 kort_fortalt:
   - Mandag mødes EU-landenes ambassadører i Coreper II i Bruxelles. Det er ugens eneste faste møde i Rådets kalender, og der er ingen ministermøder annonceret i hele juleugen.
   - Europa-Parlamentet har hverken plenar eller udvalgsmøder. Tre delegationer er ude mandag til onsdag, blandt andet en til Hamborg om boligkrisen i EU.

@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: Danmark kan stemmes ned i Bruxelles og alligevel få loven hjem. Omkring 80 procent af Rådets lovgivning vedtages med kvalificeret flertal, hvor 15 af 27 lande med 65 procent af befolkningen kan binde resten. Her er hele vejen fra Kommissionens forslag til dansk hverdag, med mandat i Europaudvalget, triloger og de frister, der afgør, om en lov lever eller falder.
 featured: nej
 draft: nej
+illustration: plenarsal-strasbourg-2025.jpg
+illustration_alt: "Ursula von der Leyen taler fra talerstolen i Europa-Parlamentets plenarsal i Strasbourg, mens medlemmer lytter fra deres pladser."
+illustration_caption: "Europa-Parlamentets plenarsal i Strasbourg. En EU-lov skal vedtages af både Parlamentet og Rådet. (Arkivfoto, juli 2025)"
+illustration_credit: "Foto: CC-BY-4.0: © European Union 2025 – Source: EP, via Wikimedia Commons."
 faq:
   - Hvem kan foreslå en ny EU-lov? | Som udgangspunkt kun Europa-Kommissionen. Parlamentet og Rådet kan bede Kommissionen om at fremsætte et forslag, men de kan ikke selv lægge et lovforslag på bordet i den almindelige procedure.
   - Hvad er en trilog? | En uformel forhandling mellem Europa-Parlamentet, Rådet og Kommissionen om den endelige tekst. Den står ikke i traktaten, men de fleste EU-love bliver reelt afgjort her, før Parlamentet og Rådet godkender aftalen formelt.
