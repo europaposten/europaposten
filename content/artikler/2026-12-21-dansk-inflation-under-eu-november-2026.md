@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: Forbrugerpriserne i Danmark steg 2,3 procent i november målt over tolv måneder, mens tallet for EU var 3,7 procent. Danmark har ligget under EU-gennemsnittet i hver eneste måned i 2026.
 featured: nej
 draft: nej
+illustration: inflation-danmark-eu-2026-graf.png
+illustration_alt: "Søjlediagram over inflationen i Danmark og EU i januar, september, oktober og november 2026. Danmark ligger under EU i alle fire måneder, i november 2,3 procent mod EU's 3,7 procent."
+illustration_caption: "Den danske inflation har ligget under EU-gennemsnittet hele året."
+illustration_credit: "Grafik: Europaposten. Data: Eurostat (prc_hicp_minr)."
 sources:
   - "Eurostat, HICP – månedlige ændringsrater (prc_hicp_minr), DOI: 10.2908/prc_hicp_minr, opdateret 17.12.2026. Eurostat har intet ansvar for Europapostens bearbejdning | https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
 ---
