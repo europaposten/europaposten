@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: Den seneste måling i ENTSO-E's fysiske elstrømme viser 1.523,679 megawatt fra Tyskland til Danmark kl. 00.45 mandag. Samtidig kom 1.229,86 megawatt fra Sverige. Tallene kan filtreres på Europapostens dataside.
 featured: nej
 draft: nej
+illustration: elstroem-danmark-2026-12-21-graf.png
+illustration_alt: "Liggende søjlediagram over fysisk elstrøm 21. december 2026 kl. 00.45. Tyskland til Danmark 1.524 megawatt og Sverige til Danmark 1.232 megawatt. Den anden vej gik 150 megawatt fra Danmark til Tyskland og 123 megawatt fra Danmark til Norge."
+illustration_caption: "Natten til mandag kom der langt mere strøm ind i Danmark, end der gik ud."
+illustration_credit: "Grafik: Europaposten. Data: ENTSO-E Transparency Platform, CC BY 4.0."
 sources:
   - "ENTSO-E Transparency Platform, physical flows, artikel 12.1.g, CC BY 4.0, hentet 21.12.2026 via Europapostens dataplatform | https://transparency.entsoe.eu/"
   - "Europaposten Catalog Explorer, gold-tabellen eu_energy_flows | https://api.europaposten.dk"
