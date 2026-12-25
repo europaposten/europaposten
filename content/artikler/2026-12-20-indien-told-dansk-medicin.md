@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: "EU og Indien underskrev en frihandelsaftale 16. december. Indiens told på medicin på 11 procent forsvinder, og netop medicin fylder 35 procent af den danske vareeksport til Indien. Aftalen træder i kraft først, når Parlamentet og Indien har sagt ja."
 featured: nej
 draft: nej
+illustration: indien-told-dansk-eksport-graf.png
+illustration_alt: "Liggende søjlediagram over Indiens told i dag på danske varegrupper: medicin 11 procent, maskiner op til 44 procent, kemiske produkter op til 22 procent, elektriske maskiner op til 44 procent og instrumenter op til 27,5 procent. Efter aftalen falder tolden til nul for næsten alle varer."
+illustration_caption: "Indiens told på dansk medicin er 11 procent i dag. Den forsvinder med aftalen."
+illustration_credit: "Grafik: Europaposten. Data: Europa-Kommissionen."
 sources:
   - "Europa-Kommissionen, pressemeddelelse: EU and India sign landmark Free Trade Agreement (IP/26/2838), 16.12.2026 | https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
   - "Europa-Kommissionen, Questions and answers on the EU-India Free Trade Agreement (QANDA/26/185), 16.12.2026 | https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_185"
