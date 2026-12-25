@@ -9,6 +9,10 @@ author: Europaposten-redaktionen
 summary: I 2026 brugte 58,8 procent af de danske virksomheder med mindst ti ansatte mindst én AI-teknologi, viser nye tal fra Eurostat. Til sammenligning var gennemsnittet for hele EU 32,5 procent, og kun fire EU-lande har passeret halvdelen.
 featured: nej
 draft: nej
+illustration: ai-virksomheder-eu-2026-graf.png
+illustration_alt: "Liggende søjlediagram over andelen af virksomheder med mindst ti ansatte, der bruger mindst én AI-teknologi i 2026. Danmark og Nederlandene ligger øverst med 58,8 procent, derefter Finland 55,1 og Belgien 50,3. EU-gennemsnittet er 32,5 procent. Nederst ligger Rumænien med 12,0 procent."
+illustration_caption: "58,8 procent af de danske virksomheder bruger AI. Kun Nederlandene ligger lige så højt i EU."
+illustration_credit: "Grafik: Europaposten. Data: Eurostat."
 sources:
   - "Eurostat: 1 in 3 EU businesses used AI in 2026 (15. december 2026) | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
   - "Eurostat: Use of artificial intelligence in enterprises (Statistics Explained, data udtrukket december 2026) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises"
