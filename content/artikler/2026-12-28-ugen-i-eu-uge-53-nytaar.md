@@ -23,7 +23,7 @@ sources:
   - Rådet, Coreper II 6. januar 2027 (næste møde efter nytår) | https://www.consilium.europa.eu/en/meetings/mpo/2027/1/coreper-2-permanent-representatives-committee-(368521)/
 kort_fortalt:
   - Onsdag 30. december begynder EU's skovrydningsforordning at gælde for store og mellemstore virksomheder. Kaffe, kakao, soja, palmeolie, gummi, kvæg og træ skal kunne spores til den konkrete mark.
-  - Fredag 1. januar overtager Litauen EU-formandskabet fra Irland for et halvt år, med udvidelse, forsvar og det næste syvårsbudget øverst på programmet.
+  - Fredag 1. januar overtager Litauen EU-formandskabet fra Irland for et halvt år, med udvidelse, forsvar og det næste langtidsbudget øverst på programmet.
   - Samme dag træder forbuddet mod import af russisk LNG på gamle langtidskontrakter i kraft. Korttidskontrakterne blev lukket allerede i foråret.
   - Første reelle arbejdsuge i Bruxelles bliver ugen fra 4. januar, hvor Kommissionen rejser til Vilnius 7.–8. januar.
 ---
@@ -32,7 +32,7 @@ Der er ingen plenarsamling, ingen ministermøder og intet topmøde i ugen mellem
 
 ## Onsdag: kaffen skal kunne spores til marken
 
-Skovrydningsforordningen har været udsat to gange, i december 2024 og igen i december 2025. Nu gælder den: Fra 30. december skal store og mellemstore virksomheder, der sætter kvæg, kakao, kaffe, palmeolie, gummi, soja eller træ på EU-markedet, kunne dokumentere, at varen ikke kommer fra jord, der er ryddet efter 31. december 2020. Dokumentationen er ikke en generel erklæring – virksomheden skal indberette geolokationen for den konkrete mark eller skovparcel, hvor råvaren er høstet, i Kommissionens informationssystem.
+Skovrydningsforordningen har været udsat to gange, i december 2024 og igen i december 2025. Nu gælder den: Fra 30. december skal store og mellemstore virksomheder, der sætter kvæg, kakao, kaffe, palmeolie, gummi, soja eller træ på EU-markedet, kunne dokumentere, at varen ikke kommer fra jord, der er ryddet efter 31. december 2020. Dokumentationen er ikke en generel erklæring – virksomheden skal indberette geolokationen for den konkrete mark eller det konkrete skovareal, hvor råvaren er høstet, i Kommissionens informationssystem.
 
 Mikro- og små virksomheder følger først 30. juni 2027. For danske importører af kaffe, chokolade og fodersoja er onsdag derfor den dag, hvor papirarbejdet holder op med at være en forberedelse og bliver en betingelse for at sælge varen.
 
