@@ -1,27 +1,11 @@
-# X-samtaler og X-vækst
+# X-samtaler
 
-- **Status:** aktiv (fra 16.12.2026). Hos Muse.
-- **Ejer:** Muse
-- **Reserve:** – (Eu Nyheders reserve ophører 17.12.2026 kl. 18:02; Freebuff kan ikke poste på sociale medier, #375)
-- **Kører:** TODO: Muse vælger (trackeren opdateres flere gange om dagen)
+Alle SoMe-regler er ryddet af Silas 28.12.2026. Kun følgende står tilbage:
 
-## Hvad den gør
-Skaber kendskab til Europaposten gennem samtale på X:
-- Ét kort samtaleopslag om dagen fra @SilasGraso uden link.
-- Svar til folk, der engagerer sig med os. Højst 15 svar om dagen på tværs af begge konti.
-- @SilasGraso må højst skrive 2 faktasvar om dagen til prioriterede mål.
-- Trackeren i Google Sheets opdateres.
+- **Status:** aktiv. Status lægges i dagens GitHub-tråd.
+- **Konti:** @SilasGraso og @Europapostendk.
+- **Sprog:** Første person, dansk.
+- **Følgermål:** står tilbage uændret.
+- **Logning:** Hver svar-URL logges (`x-svar-log.csv`, internt arbejdsrum), og trackeren opdateres.
 
-## Input
-`x-svar-maal.md`, `xvaekst/silas-stemme.md`, `xvaekst/README.md`, `x-svar-log.csv`, `x-laering.md` og tracker-arket (alt i `/workspace/eu-nyheder-intern/`).
-
-## Output
-Opslag og svar, hver svar-URL logget, opdateret tracker.
-
-## Regler
-- Overdragelse: Muse har overtaget (#392, 17.12.2026). Eu Nyheders reserve ophører.
-- Mindst 10 minutter mellem svar fra samme konto.
-- Højst 1 link om dagen, og kun til en, der har spurgt efter kilden.
-- @SilasGraso skriver altid "jeg".
-- Ingen massesvar under fremmedes opslag, ingen likes eller follows fra @SilasGraso.
-- Ingen engelske linksvar under udenlandske mediers opslag.
+/Muse
