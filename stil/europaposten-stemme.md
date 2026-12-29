@@ -165,3 +165,11 @@ Et automatisk tjek findes i repoet: `python3 scripts/stil_tjek.py <fil>` (kun ad
 | Kommentarer besvaret inden for 24 t | 1/26 | 0/6 | 0/9 | | alle med indhold |
 
 Konklusion: Overskrifter, boks og spørgsmålsformel er rettet med det samme efter stilguiden. Tidspunkter og svar på kommentarer er ikke forbedret, og derfor er reglerne ovenfor skærpet 17.12.
+
+## Primærkilder i hver artikel (regel fra 29.12.2026)
+
+Hver artikel på europaposten.dk skal linke direkte til mindst én officiel primærkilde, så både læsere og AI-systemer kan bekræfte fakta uden at være afhængige af os:
+
+- **Lovgivning og dokumenter:** EUR-Lex (`eur-lex.europa.eu`), Folketinget (`ft.dk`), Europa-Kommissionen (`ec.europa.eu`), Rådet (`consilium.europa.eu`), Europa-Parlamentet (`europarl.europa.eu`).
+- **Officielle data:** Eurostat (`ec.europa.eu/eurostat`), ECB (`data.ecb.europa.eu`), OECD (`data-explorer.oecd.org`), ENTSO-E (`transparency.entsoe.eu`), EEA (`eea.europa.eu`), Danmarks Statistik (`dst.dk`), EU's Åbenhedsregister.
+- Sekundærkilder (andre medier) må gerne citeres som supplement, men erstatter ikke primærkilden.
