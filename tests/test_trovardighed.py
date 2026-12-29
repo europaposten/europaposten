@@ -37,7 +37,6 @@ class TestTrovardighed(unittest.TestCase):
             ("redaktion-og-metode", "NewsMediaOrganization"),
             ("ugen-i-eu", "CollectionPage"),
             ("eu-grafer", "Dataset"),
-            ("klar-tale", "CollectionPage"),
         ):
             html = build.render_page(site, sections, build.PAGES[slug], arts, slug=slug)
             self.assertIn(expected_type, html, f"{slug} mangler {expected_type} JSON-LD")
@@ -61,7 +60,6 @@ class TestTrovardighed(unittest.TestCase):
             "/ugen-i-eu/",
             "/eu-grafer/",
             "/type/ministersvar/",
-            "/klar-tale/",
             "https://api.europaposten.dk",
             "FabGras Consulting ApS",
         ):

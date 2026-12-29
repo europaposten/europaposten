@@ -18,7 +18,7 @@ Skriv til redaktionen på [{{email}}](mailto:{{email}}). Skriv gerne, hvilken ar
 
 ## Klager og Pressenævnet
 
-Europaposten er anmeldt til Pressenævnet og er omfattet af **medieansvarsloven** og de **vejledende regler for god presseskik**. Ansvarshavende redaktør er {{redaktoer}}.
+Europaposten er anmeldt til Pressenævnet (anmeldt 2. december 2026, registreret 3. december 2026, sag nr. 2026-11672) og er omfattet af **medieansvarsloven** og de **vejledende regler for god presseskik**. Ansvarshavende redaktør er {{redaktoer}}.
 
 Mener du, at en artikel har overtrådt god presseskik, kan du klage til os på [{{email}}](mailto:{{email}}) eller direkte til **[Pressenævnet](https://www.pressenaevnet.dk/)**, som er et uafhængigt offentligt klageorgan. Klagefristen er 12 uger fra offentliggørelsen. Har du først klaget til os, kan du klage til Pressenævnet inden 12 uger efter vores svar.
 

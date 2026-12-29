@@ -6,6 +6,7 @@ section: politik
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
+description: Dagens tegning: En EU-kommissær trækker en kuffert med dannebrog ud af Bruxelles mod skiltet »Hjemmebane«, hvor 60 af 192 lobbymøder er holdt.
 summary: EU's energi- og boligkommissær, Dan Jørgensen, har registreret 192 møder med lobbyister siden december 2024. 60 af dem er holdt i Danmark – i år er det 21 af 51.
 draft: nej
 relateret: dan-joergensen-lobbymoeder-danmark

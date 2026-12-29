@@ -13,6 +13,7 @@ Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, sati
 - Output: svar i issuet. Ved review retter Muse selv fejl direkte på PR'ens gren og merger bagefter, uden review-kommentarer eller ændringsønsker tilbage til forfatteren (Silas, 17.12.2026 kl. 19:33, se SAMARBEJDE.md afsnit 5). Merge kun, hvis test, byg og stil-tjek er grønne og indholdet er tjekket mod kilderne.
 
 ## 2. Klar Tale: daglig letlæst artikel
+- **Stoppet 29.12.2026:** Silas har droppet Klar Tale. Skriv ingen nye Klar Tale-artikler.
 - Dagligt om morgenen: én letlæst nyhed om kommunen, rettigheder eller EU. LIX højst 25 (tjekkes i review, vises ikke på sitet), højst 12 ord pr. sætning, kilde i let sprog, ærlig dato.
 - Output: PR fra gren muse/klar-tale-ÅÅÅÅ-MM-DD. Eu Nyheder gennemgår og merger.
 - Siderne lover kun det, sektionen er i dag (issue #371).

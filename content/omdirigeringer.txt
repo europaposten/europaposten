@@ -12,6 +12,9 @@ artikler/ministersvar-usa-visum-250-dollar/ -> type/ministersvar/
 artikler/ministersvar-copenhagen-architecture-forum/ -> type/ministersvar/
 artikler/ministersvar-ungdomskort/ -> type/ministersvar/
 artikler/ministersvar-grundloven-sanktioner/ -> type/ministersvar/
-# Klar Tale kun på /klar-tale/ (løsning 1): gamle kategori-adresser sendes dertil.
-sektion/klar-tale/ -> klar-tale/
-type/klar-tale/ -> klar-tale/
+# Klar Tale er droppet 29.12.2026: hub og gamle kategori-adresser sendes til arkivet.
+# De seks eksisterende Klar Tale-artikler bliver på deres egne adresser.
+klar-tale/ -> arkiv/
+klar-tale-saadan-arbejder-vi/ -> arkiv/
+sektion/klar-tale/ -> arkiv/
+type/klar-tale/ -> arkiv/

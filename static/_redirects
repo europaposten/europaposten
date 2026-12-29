@@ -1,0 +1,12 @@
+# Klar Tale er droppet 29.12.2026. Hub- og kategoriadresserne sendes til arkivet.
+# Virker kun, hvis sitet udgives via Cloudflare Pages. Nu udgives det via GitHub Pages,
+# som ikke kan sende HTTP 301; dér bruges omdirigeringssiderne fra content/omdirigeringer.txt
+# (canonical + noindex + øjeblikkelig viderestilling).
+/klar-tale /arkiv/ 301
+/klar-tale/ /arkiv/ 301
+/type/klar-tale /arkiv/ 301
+/type/klar-tale/ /arkiv/ 301
+/sektion/klar-tale /arkiv/ 301
+/sektion/klar-tale/ /arkiv/ 301
+/klar-tale-saadan-arbejder-vi /arkiv/ 301
+/klar-tale-saadan-arbejder-vi/ /arkiv/ 301

@@ -89,7 +89,7 @@ Europaposten er en AI-assisteret redaktion. Kunstig intelligens er et værktøj 
 
 ## 14. Fejl, rettelser og klager
 
-Vi retter fejl hurtigt og markerer rettelsen med dato i artiklen og i vores offentlige rettelseslog. Europaposten er omfattet af medieansvarsloven og Pressenævnet. Se [Rettelser og klager](/rettelser-og-klager/).
+Vi retter fejl hurtigt og markerer rettelsen med dato i artiklen og i vores offentlige rettelseslog. Europaposten er omfattet af medieansvarsloven og anmeldt til Pressenævnet (registreret 3. december 2026, sag nr. 2026-11672). Se [Rettelser og klager](/rettelser-og-klager/).
 
 ## Inspiration og kilder til retningslinjerne
 

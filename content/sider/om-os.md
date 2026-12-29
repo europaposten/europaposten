@@ -25,7 +25,7 @@ Europaposten er udgivet af FabGras Consulting ApS (CVR 40092781, København V) o
 
 ## Udgivelse
 
-Europaposten udgiver nye artikler hver dag – typisk to-tre om dagen. Vi skelner tydeligt mellem artikeltyperne **Nyhed, Analyse, Forklaring, Faktatjek, Ministersvar og Long read**, og typen står over hver overskrift. Find artiklerne efter [emne og type](/emner/), i [arkivet](/arkiv/) eller i vores [EU-forklaringer](/om-eu/). Hidtil er der udgivet {{antal_artikler}} artikler.
+Europaposten udgiver nye artikler hver dag, {{udgivelsestakt}}. Vi skelner tydeligt mellem artikeltyperne **Nyhed, Analyse, Forklaring, Faktatjek, Ministersvar og Long read**, og typen står over hver overskrift. Find artiklerne efter [emne og type](/emner/), i [arkivet](/arkiv/) eller i vores [EU-forklaringer](/om-eu/). Hidtil er der udgivet {{antal_artikler}} artikler.
 
 ## Upartiskhed
 
@@ -46,7 +46,7 @@ Europaposten har ingen tilknytning til EU-institutionerne, politiske partier, in
 
 - [Redaktionelle retningslinjer](/redaktionelle-retningslinjer/): kildekritik, primærkilder, citater, faktatjek og balance.
 - [Sådan bruger vi AI](/saadan-bruger-vi-ai/): hvad kunstig intelligens gør, og hvad redaktøren kontrollerer.
-- [Rettelser og klager](/rettelser-og-klager/): sådan retter vi fejl, vores offentlige rettelseslog og adgangen til at klage til Pressenævnet.
+- [Rettelser og klager](/rettelser-og-klager/): sådan retter vi fejl, vores offentlige rettelseslog og adgangen til at klage til Pressenævnet (Europaposten blev registreret der 3. december 2026, sag nr. 2026-11672).
 
 ## Find os
 

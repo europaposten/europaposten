@@ -14,7 +14,9 @@ Graferne viser Danmark og EU for inflation og ledighed. Hold musen eller fingere
 
 <div class="eu-data-board" data-eu-data-board data-manifest="/data/eu-platform/manifest.json"></div>
 
-Uden JavaScript kan du hente de samme tal som JSON: [inflation](/data/eu-platform/charts/dk_hicp_vs_eu.json) og [ledighed](/data/eu-platform/charts/dk_unemployment_vs_eu.json).
+{{data_tabeller_inflation_ledighed}}
+
+Tallene kan også hentes som JSON: [inflation](/data/eu-platform/charts/dk_hicp_vs_eu.json) og [ledighed](/data/eu-platform/charts/dk_unemployment_vs_eu.json).
 
 ## Elstrømme over Danmarks grænser
 
@@ -22,7 +24,9 @@ ENTSO-E måler den fysiske elstrøm mellem budzoner. Grafen viser megawatt over 
 
 <div class="eu-data-pack" data-eu-data-pack="energy" data-src="/data/eu-platform/packs/energy.json"></div>
 
-Uden JavaScript kan du hente udsnittet som JSON: [elstrømme](/data/eu-platform/packs/energy.json).
+{{data_tabel_el}}
+
+Udsnittet kan også hentes som JSON: [elstrømme](/data/eu-platform/packs/energy.json).
 
 **Kilde og metode:** ENTSO-E Transparency Platform, physical flows, artikel 12.1.g. Enheden er megawatt (MAW i kilden). Retningen følger ENTSO-E: out_domain er den zone, strømmen går fra, og in_domain er den zone, den går til. Når samme retning har to målinger på samme tidspunkt, viser grafen summen. Summen er Europapostens beregning. Tidspunkterne vises i dansk tid. Tallene må bruges frit med kreditering under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). De kan efterprøves på [transparency.entsoe.eu](https://transparency.entsoe.eu/) og i [vores katalog](https://api.europaposten.dk).
 
@@ -32,7 +36,9 @@ TED er EU's database over offentlige udbud. Tabellen viser nylige bekendtgørels
 
 <div class="eu-data-pack" data-eu-data-pack="ted" data-src="/data/eu-platform/packs/ted.json"></div>
 
-Uden JavaScript kan du hente udsnittet som JSON: [EU-udbud i Danmark](/data/eu-platform/packs/ted.json).
+{{data_tabel_ted}}
+
+Udsnittet kan også hentes som JSON: [EU-udbud i Danmark](/data/eu-platform/packs/ted.json).
 
 **Kilde og metode:** Tenders Electronic Daily (TED) via EU's Search API. Vi viser notice-id, dato, ordregiver, CPV-sektor og anslået værdi. Danske udbud er dem, hvor køberlandet er Danmark. Tallene kan efterprøves på [ted.europa.eu](https://ted.europa.eu/).
 
@@ -42,7 +48,9 @@ EU's åbenhedsregister viser, hvem der forsøger at påvirke Kommissionen, Parla
 
 <div class="eu-data-pack" data-eu-data-pack="lobby" data-src="/data/eu-platform/packs/lobby.json"></div>
 
-Uden JavaScript kan du hente udsnittet som JSON: [lobbyregister](/data/eu-platform/packs/lobby.json).
+{{data_tabel_lobby}}
+
+Udsnittet kan også hentes som JSON: [lobbyregister](/data/eu-platform/packs/lobby.json).
 
 **Kilde og metode:** EU Transparency Register, officielt XML-udtræk. Udgifter er de beløb, organisationerne selv har indberettet, i euro. Rangeringen ser bort fra beløb over 50 mio. euro. EP-adgang er antal akkrediterede personer. Tallene kan efterprøves i [åbenhedsregistret](https://transparency-register.europa.eu/).
 
@@ -52,13 +60,17 @@ EU fører en konsolideret liste over personer, enheder og grupper under de enkel
 
 <div class="eu-data-pack" data-eu-data-pack="sanctions" data-src="/data/eu-platform/packs/sanctions.json"></div>
 
-Uden JavaScript kan du hente udsnittet som JSON: [EU-sanktioner](/data/eu-platform/packs/sanctions.json).
+{{data_tabel_sanktioner}}
+
+Udsnittet kan også hentes som JSON: [EU-sanktioner](/data/eu-platform/packs/sanctions.json).
 
 **Kilde og metode:** EU Sanctions Map og EU's konsoliderede finansielle sanktionsliste. Hver række er et regime, fx UKR for foranstaltninger over for Ruslands krig mod Ukraine. Tallene kan efterprøves på [sanctionsmap.eu](https://www.sanctionsmap.eu/).
 
 ## Danske MEP'ers stemmer om EU's langtidsbudget
 
 [europaposten-mff-afstemning-dk-2026-04-28.csv](/static/data/europaposten-mff-afstemning-dk-2026-04-28.csv)
+
+{{data_tabel_mff}}
 
 De 15 danske medlemmer af Europa-Parlamentets stemmer ved afstemningen om Parlamentets position til EU's næste langtidsbudget (MFF 2028–2034) den 28. april 2026. Parlamentet vedtog positionen med 370 stemmer for, 201 imod og 84 undlod. De danske stemmer fordelte sig 5 for, 8 imod og 2 undlod.
 
@@ -67,6 +79,8 @@ De 15 danske medlemmer af Europa-Parlamentets stemmer ved afstemningen om Parlam
 ## Nordsøens fiskekvoter 2027
 
 [europaposten-fiskekvoter-nordsoeen-2027.csv](/static/data/europaposten-fiskekvoter-nordsoeen-2027.csv)
+
+{{data_tabel_fisk}}
 
 Totalkvoterne for de fælles bestande i Nordsøen for 2027, som EU, Norge og Storbritannien blev enige om den 10. december 2026: torsk, mørksej, kuller og nordsøsild med ændring i forhold til 2026.
 
