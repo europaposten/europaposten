@@ -1,12 +1,13 @@
 ---
-title: "Finlands præsident spår AI-katastrofe inden for et halvt år: »Vi ved bare ikke, hvad det bliver«"
+title: "Stubb på G20: AI-katastrofe inden for et halvt år"
 slug: stubb-spaar-ai-katastrofe-g20-miami
 date: 2026-12-14 20:05
+updated: 2026-12-29 10:21
 section: politik
 type: Nyhed
 kicker: Kunstig intelligens
 author: Europaposten-redaktionen
-summary: På G20-topmødet i Miami forudsagde Finlands præsident, Alexander Stubb, mandag, at verden inden for seks måneder får "en AI-katastrofe i en eller anden form". Hvad den bliver, ved han ikke – men han nævnte cyberangreb og AI-agenter, der løber løbsk. Herhjemme er AI-forordningens tilsyn stadig på vej gennem Folketinget.
+summary: Finland er ikke medlem af G20. Stubb var inviteret af Donald Trump til topmødet i Miami, hvor han advarede om en AI-katastrofe inden for seks måneder. Hvad den bliver, ved han ikke, men han nævnte cyberangreb og AI-agenter, der løber løbsk.
 featured: nej
 draft: nej
 illustration: stubb-g20-ai-2026.jpg
@@ -31,6 +32,7 @@ faq:
 sources:
   - "TV 2 (Marie Amtoft Maillet): Finlands præsident forventer AI-katastrofe inden længe, 14.12.2026 (tip) | https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai"
   - "Steve Holland (Reuters) på X: Stubbs udtalelse ordret, 14.12.2026 kl. 17.35 UTC | https://x.com/steveholland1/status/2132529810396360721"
+  - "Republiken Finlands presidents kansli: President Stubb to attend G20 Leaders’ Summit in Miami, 9.12.2026 | https://www.presidentti.fi/en/president-stubb-to-attend-g20-leaders-summit-in-miami/"
   - "Ilta-Sanomat: Suora lähetys: Stubb ennustaa katastrofia puolen vuoden sisällä (liveblog fra Miami), 14.12.2026 | https://www.is.fi/politiikka/art-2000012476974.html"
   - "Australian Associated Press (AAP): Finnish leader expects 'AI catastrophe' within months, 14.-15.12.2026 | https://www.canberratimes.com.au/story/9409148/finnish-leader-expects-ai-catastrophe-within-months/"
   - "The Independent: G20 leader warns of 'AI catastrophe' within 6 months at summit, 14.12.2026 | https://www.independent.co.uk/bulletin/news/ai-catastrophe-warning-g20-summit-finnish-president-b3102577.html"
@@ -41,7 +43,7 @@ sources:
   - "Folketinget: L 3 (2026-27) AI-loven, sagsgang | https://www.ft.dk/samling/20261/lovforslag/l3/index.htm"
 ---
 
-Hold fast: Mens verdens mægtigste ledere mødtes i Miami, kom Finlands præsident, Alexander Stubb, med en dyster spådom. Ikke om krig eller told, men om en AI-katastrofe. Og den kommer inden for et halvt år, forudser han.
+Finlands præsident Alexander Stubb venter »en AI-katastrofe i en eller anden form« inden for et halvt år. Det sagde han mandag på G20-topmødet i Miami. Hvad den bliver, ved han ikke selv.
 
 »I predict that within the next 6 months, we will get an AI catastrophe in one form or another«, sagde Stubb mandag på G20-topmødet, ifølge [Reuters' korrespondent Steve Holland](https://x.com/steveholland1/status/2132529810396360721), som citerede ham på X. Tippet om historien kommer fra [TV 2](https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai), og Europaposten har kontrolleret ordlyden mod flere kilder.
 
@@ -56,6 +58,10 @@ På dansk (Europaposten oversætter): *Jeg forudser, at vi inden for de næste s
 - **Vi ved ikke:** Hvad "katastrofen" konkret er. Stubb sagde selv: »We just don't know what it's going to be«, ifølge [AAP](https://www.canberratimes.com.au/story/9409148/finnish-leader-expects-ai-catastrophe-within-months/). TV 2 skriver, at han ikke kan præcisere det.
 - **Vi ved ikke:** Hvad han bygger forudsigelsen på. Det fremgår ikke af de gengivelser, Europaposten har set.
 :::
+
+## Hvorfor var Finland med til G20?
+
+Finland er ikke medlem af G20. Gruppen består af 19 lande samt EU og Den Afrikanske Union, og værtslandet kan invitere andre lande med til topmødet. Stubb deltog i Miami efter invitation fra USA's præsident, Donald Trump, fordi USA har G20-formandskabet i 2026, [skriver præsidentens kontor](https://www.presidentti.fi/en/president-stubb-to-attend-g20-leaders-summit-in-miami/). Det var anden gang, en finsk præsident var med til et G20-topmøde. Første gang var i Johannesburg i 2025 efter invitation fra Sydafrikas præsident, Cyril Ramaphosa.
 
 ## Fra reklamepause til advarsel
 
