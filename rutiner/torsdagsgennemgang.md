@@ -30,3 +30,12 @@ Grundlag: Cloudflare Web Analytics 1.–28.12. og Search Console 29.11.–26.12.
 - Discover og Google News: 0 klik. Billedsøgning: 20 klik af 6.334 visninger.
 - AI-chats (mest ChatGPT) sendte 70 sidevisninger i december, 0 i november.
 - Log trafikken ugentligt: sidevisninger, besøg, kilder, Google-klik, visninger, CTR og søgninger med visninger uden klik.
+
+## Månedlig AI-troværdighedsmåling (første torsdag i måneden)
+
+Den første torsdag i hver måned indgår resultaterne fra `rutiner/ai-synlighed.md` direkte i torsdagsgennemgangen sammen med Cloudflare- og Search Console-tallene:
+
+- Nævnelsesrate (N=9 i ChatGPT), placering blandt danske EU-aktører og antal læste sider på `europaposten.dk`.
+- Fordeling på spor (særligt EU-nyheder, "Ugen i EU", EU-grafer, ministersvar og Klar Tale).
+- Navnesøgning: andel eksterne kilder vs. egne sider, samt om troværdighedsdommen ("brug som supplement") har rykket sig.
+- **Ejer:** Muse (måling og rapportering). **Reserve:** Freebuff (log/CSV/teknik i GitHub).
