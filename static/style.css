@@ -285,3 +285,17 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .cookie-knap:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .footer button.cookie-link, .footer [data-cookie-indstillinger]{cursor:pointer}
 @media (max-width:640px){.cookie-knap{flex:1 1 100%}}
+
+/* Kronikker (gæsteindlæg) */
+.kronik-skribent{display:flex;gap:16px;align-items:flex-start;margin:14px 0 6px;padding:12px 14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kronik-skribent .kronik-portraet{width:96px;height:120px;object-fit:cover;object-position:top;border:1px solid var(--line);flex:0 0 auto}
+.kronik-skribent p{margin:0 0 4px}
+.kronik-skribent-navn{font-weight:700}
+.kronik-skribent-titel{font-size:.9rem;color:var(--muted)}
+.kronik-skribent-bio{font-size:.9rem}
+.kronik-note{margin-top:24px;padding:10px 12px;border-left:3px solid var(--accent);font-style:italic}
+.kronik-forfatter-portraet img{max-width:240px}
+.type-label.type-kronik{font-style:italic}
+.card:has(.type-kronik) .card-media img{object-position:top}
+/* Portrættet vises i skribentboksen; lead-billedet bruges kun til kort og deling */
+.story:has(.type-kronik) .story-head > .story-illustration{display:none}
