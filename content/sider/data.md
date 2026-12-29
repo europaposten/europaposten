@@ -1,12 +1,12 @@
 ---
 title: Åbne data fra Europaposten
 summary: Grafer, der sammenligner Danmark og EU, plus elstrømme, udbud, lobbyregister og sanktioner. Tallene kan efterprøves hos kilden og bruges frit med kreditering.
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 Europaposten viser her de seneste sammenligninger mellem Danmark og EU og de datasæt, der ligger bag vores artikler. Graferne og tabellerne hentes fra vores dataplatform og opdateres, når nye officielle tal kommer ind. CSV-filerne kan downloades og bruges frit under [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). Det eneste krav er kreditering: "Kilde: Europaposten.dk" med link til denne side.
 
-Hele kataloget med Gold-tabeller ligger i [Catalog Explorer på api.europaposten.dk](https://api.europaposten.dk). Preview-rækkerne er offentlige. Fulde udtræk kræver en API-nøgle.
+Hele kataloget med 11 åbne EU-datasæt ligger frit tilgængeligt uden API-nøgle på [api.europaposten.dk](https://api.europaposten.dk) (inklusive `/v1/ontology` og `/v1/datapackage.json`). Se også alle redaktionelle grafer samlet på [EU-grafer](/eu-grafer/).
 
 ## Danmark og EU i tal
 
