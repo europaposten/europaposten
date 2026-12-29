@@ -1,7 +1,7 @@
 ---
 title: Om Europaposten
 summary: Europaposten er et gratis, uafhængigt dansk netmedie, der gør EU-politik forståelig for alle danskere – upartisk og med dansk vinkel.
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ## Vores mission
@@ -62,4 +62,4 @@ Vi er et nyt medie (første artikel udkom i oktober 2026), så vores konti er un
 
 ## Privatliv
 
-Europaposten sætter ingen cookies på sitet i dag og bruger ingen eksterne skrifttyper. Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke følger dig på tværs af sites. Når bidragsfunktionen åbner, kan artikelsider indeholde Googles Reader Revenue-kode, så læsere kan bidrage eller tilmelde sig nyhedsbrev; indholdet er åbent, uanset om du bruger funktionerne. Læs mere i [Privatlivspolitikken](/privatlivspolitik/).
+Vi tæller besøg med Cloudflare Web Analytics, som er cookiefri og ikke følger dig på tværs af sites. Hvis du siger ja til statistik i cookie-banneret, bruger vi også Google Analytics 4, som sætter cookies. Google Analytics indlæses ikke, før du har sagt ja, og du kan altid ændre dit valg under Cookieindstillinger nederst på siden. Vi bruger ingen eksterne skrifttyper. Når bidragsfunktionen åbner, kan artikelsider indeholde Googles Reader Revenue-kode, så læsere kan bidrage eller tilmelde sig nyhedsbrev; indholdet er åbent, uanset om du bruger funktionerne. Læs mere i [Privatlivspolitikken](/privatlivspolitik/#3-cookies-og-google-analytics).

@@ -50,6 +50,7 @@ def load_config():
     site["base_url"] = site.get("base_url", "").rstrip("/")
     site["vis_annoncepladser"] = site.get("vis_annoncepladser", "nej").lower() in ("ja", "yes", "true", "1")
     site["cf_analytics_token"] = site.get("cf_analytics_token", "").strip()
+    site["ga4_measurement_id"] = site.get("ga4_measurement_id", "").strip()
     site.setdefault("seo_undertitel", "EU-nyheder med dansk vinkel")
     site.setdefault("seo_beskrivelse", site["beskrivelse"])
     sections = dict(cp["sektioner"])
@@ -156,6 +157,30 @@ TYPE_BESKRIVELSE = {
     "klar-tale": "Nyheder skrevet i let dansk: letlæste nyheder om kommunen, dine rettigheder og EU.",
     "dagens-tegning": "Dagens satiriske tegning om en aktuel EU-sag – med kort kommentar og link til artiklen bag. Tegningerne viser aldrig genkendelige virkelige personer.",
 }
+
+
+def cookie_banner(site, root) -> str:
+    """Samtykkebanner til Google Analytics 4. Skjult som udgangspunkt; cookie-samtykke.js viser det,
+    hvis den besøgende ikke har valgt endnu. GA4 indlæses kun efter 'Accepter statistik'."""
+    if not site.get("ga4_measurement_id"):
+        return ""
+    mid = esc(site["ga4_measurement_id"])
+    return (
+        '<div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" '
+        'aria-labelledby="cookie-banner-titel" aria-describedby="cookie-banner-tekst" hidden>'
+        '<div class="cookie-banner-indhold">'
+        '<h2 id="cookie-banner-titel" tabindex="-1">Cookies til statistik</h2>'
+        '<p id="cookie-banner-tekst">Vi tæller besøg med Cloudflare Web Analytics, som ikke bruger cookies. '
+        'Hvis du siger ja, bruger vi også Google Analytics til at se, hvilke sider der bliver læst, og hvor besøgene kommer fra. '
+        'Google Analytics sætter cookies i din browser. Siger du nej, virker sitet præcis som ellers. '
+        'Du kan altid ændre dit valg under Cookieindstillinger nederst på siden. '
+        f'<a href="{root}privatlivspolitik/#3-cookies-og-google-analytics">Læs om cookies og privatliv</a></p>'
+        '<div class="cookie-banner-knapper">'
+        '<button type="button" class="cookie-knap" data-cookie-accepter>Accepter statistik</button>'
+        '<button type="button" class="cookie-knap" data-cookie-afvis>Afvis</button>'
+        '</div></div></div>\n'
+        f'<script src="{root}static/cookie-samtykke.js" data-maale-id="{mid}" defer></script>'
+    )
 
 
 def analytics_snippet(site) -> str:
@@ -618,7 +643,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – Nyheder skrevet i let dansk</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li><li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – Nyheder skrevet i let dansk</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -630,6 +655,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <script src="{root}static/js/eu-data-charts.js" defer></script>
 <script src="{root}static/js/eu-data-packs.js" defer></script>
 {analytics_snippet(site)}
+{cookie_banner(site, root)}
 </body>
 </html>
 """
