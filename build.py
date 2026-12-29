@@ -69,6 +69,7 @@ ARTIKELTYPER = {
     "nyhed": "Nyhed", "analyse": "Analyse", "forklaring": "Forklaring",
     "faktatjek": "Faktatjek", "ministersvar": "Ministersvar", "long-read": "Long read",
     "dagens-tegning": "Dagens tegning", "ugen-i-eu": "Ugen i EU", "klar-tale": "Klar Tale",
+    "kronik": "Kronik",
 }
 
 # Klar Tale (løsning 1): kun /klar-tale/ og egne URL'er, ikke
@@ -159,6 +160,7 @@ TYPE_BESKRIVELSE = {
     "long-read": "Længere, gennemresearchede artikler om de store EU-sager med dansk vinkel og en samlet kildeliste.",
     "ugen-i-eu": "Ugen i EU er søndagens overblik over den kommende uges ministermøder, topmøder, afstemninger og danske EU-sager – med link til Rådets, Parlamentets og Folketingets egne sider.",
     "klar-tale": "Nyheder skrevet i let dansk: letlæste nyheder om kommunen, dine rettigheder og EU.",
+    "kronik": "Kronikker er gæsteindlæg fra eksterne skribenter. De udtrykker skribentens egen holdning, ikke Europapostens. Kronikkerne samles på siden Kronikker.",
     "dagens-tegning": "Dagens satiriske tegning om en aktuel EU-sag – med kort kommentar og link til artiklen bag. Tegningerne viser aldrig genkendelige virkelige personer.",
 }
 
@@ -648,7 +650,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -723,7 +725,26 @@ PERSON_SAMEAS = ["https://x.com/SilasGraso"]
 
 # Navngivne eksterne skribenter / gæsteskribenter (slug -> metadata).
 # Tilføj nye skribenter og partnerjournalister her, når samarbejder er aftalt.
-EKSTERNE_FORFATTERE: dict[str, dict] = {}
+EKSTERNE_FORFATTERE: dict[str, dict] = {
+    "milton-madriz": {
+        "navn": "Milton Madriz",
+        "titel": "M.Sc., politolog og universitetsunderviser fra Costa Rica",
+        "bio": "Milton Madriz er costaricansk politolog og universitetsunderviser fra San José i Costa Rica. Han har tidligere skrevet for flere europæiske medier.",
+        "billede": "milton-madriz.jpg",
+        "billede_alt": "Portræt af Milton Madriz",
+    },
+}
+
+KRONIK_NOTE = "Kronikker og debatindlæg udtrykker skribentens egen holdning, ikke Europapostens."
+KRONIK_STI = "kronik/"  # kronikker samles på /kronik/ (ikke /type/kronik/)
+
+
+def er_kronik(a) -> bool:
+    return getattr(a, "type", "") == "kronik"
+
+
+def type_sti(t: str) -> str:
+    return KRONIK_STI if t == "kronik" else f"type/{t}/"
 
 REDAKTOER = ""  # sættes i build()
 
@@ -743,7 +764,11 @@ def ekstern_person_ld(site, slug: str, info: dict):
     sti = f"/forfatter/{slug}/"
     ld = {"@type": "Person", "@id": site["base_url"] + sti + "#person",
           "name": info["navn"], "jobTitle": info.get("titel", "Gæsteskribent"),
-          "url": site["base_url"] + sti, "worksFor": {"@id": site["base_url"] + "/#org"}}
+          "url": site["base_url"] + sti}
+    if info.get("billede"):
+        ld["image"] = site["base_url"] + "/billeder/" + info["billede"]
+    if info.get("beskrivelse") or info.get("bio"):
+        ld["description"] = info.get("beskrivelse") or info.get("bio")
     if info.get("sameAs"):
         ld["sameAs"] = info["sameAs"]
     return ld
@@ -790,7 +815,7 @@ def type_label(a: Article, root=None) -> str:
     """Lille mærke med artikeltypen (Nyhed, Analyse ...)."""
     inner = esc(a.type_name)
     if root is not None:
-        inner = f'<a href="{root}type/{a.type}/">{inner}</a>'
+        inner = f'<a href="{root}{type_sti(a.type)}">{inner}</a>'
     return f'<span class="type-label type-{a.type}">{inner}</span> '
 
 
@@ -1092,6 +1117,76 @@ def breadcrumb_ld(site, a: Article, abs_url: str):
         {"@type": "ListItem", "position": 3, "name": a.title, "item": abs_url}]}
 
 
+def kronik_skribent_html(a: Article, root: str) -> str:
+    """Skribentboks under bylinen på kronikker: portræt, navn, titel og kort bio."""
+    if not er_kronik(a):
+        return ""
+    ekst = ekstern_forfatter_for(a)
+    if not ekst:
+        return ""
+    slug, info = ekst
+    img = ""
+    if info.get("billede") and (IMAGES / info["billede"]).exists():
+        img = (f'<img class="kronik-portraet" src="{root}billeder/{esc(info["billede"])}" '
+               f'alt="{esc(info.get("billede_alt") or "Portræt af " + info["navn"])}" width="96" height="120" loading="eager" decoding="async">')
+    return (f'<aside class="kronik-skribent" aria-label="Om skribenten">{img}<div>'
+            f'<p class="kronik-skribent-navn"><a href="{root}forfatter/{slug}/">{esc(info["navn"])}</a></p>'
+            f'<p class="kronik-skribent-titel">{esc(info.get("titel", "Gæsteskribent"))}</p>'
+            + (f'<p class="kronik-skribent-bio">{esc(info["bio"])}</p>' if info.get("bio") else "")
+            + '</div></aside>')
+
+
+def kronik_note_html(site, a: Article, root: str) -> str:
+    return (f'<p class="kronik-note">{esc(KRONIK_NOTE)}</p>'
+            f'<p class="ai-note">Kronikken er skrevet af en ekstern skribent og er kun rettet sprogligt af redaktionen. '
+            f'Ansvarshavende redaktør {esc(site.get("redaktoer", ""))} har det redaktionelle og juridiske ansvar for indholdet på Europaposten. '
+            f'Har du fundet en fejl? <a href="mailto:{esc(site["kontakt_email"])}">Skriv til os</a> · '
+            f'<a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}kronik/">Alle kronikker</a>.</p>')
+
+
+def render_kronik_liste(site, sections, arts):
+    """Oversigt over kronikker på /kronik/."""
+    ka = [a for a in arts if er_kronik(a)]
+    intro = ("Kronikker på Europaposten er gæsteindlæg fra eksterne skribenter om Europa og EU. "
+             + KRONIK_NOTE + " Vil du skrive en kronik, så send den til " + site["kontakt_email"] + ".")
+    html = render_list(site, sections, "../", "Kronikker", intro, ka, active="kronik",
+                       canonical_path=KRONIK_STI, seo_title=seo_titel("Kronikker: gæsteindlæg om Europa", site["navn"]),
+                       description="Kronikker på Europaposten: gæsteindlæg fra eksterne skribenter om Europa og EU. Kronikker udtrykker skribentens egen holdning.",
+                       extra_head=collection_page_ld(site, "Kronikker", intro, KRONIK_STI))
+    return html
+
+
+def render_ekstern_forfatter(site, sections, slug, info, arts):
+    """Forfatterside for en ekstern skribent/gæstekronikør."""
+    root = "../../"
+    abs_url = f"{site['base_url']}/forfatter/{slug}/"
+    import json as _json
+    profile = {"@context": "https://schema.org", "@type": "ProfilePage", "@id": abs_url + "#profile",
+               "url": abs_url, "name": info["navn"], "mainEntity": ekstern_person_ld(site, slug, info)}
+    head = (f'<link rel="canonical" href="{esc(abs_url)}">\n<meta property="og:url" content="{esc(abs_url)}">\n'
+            + '<script type="application/ld+json">' + _json.dumps(profile, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    egne = [a for a in arts if (ekstern_forfatter_for(a) or (None,))[0] == slug]
+    img = ""
+    if info.get("billede") and (IMAGES / info["billede"]).exists():
+        img = (f'<figure class="story-illustration inline-illustration kronik-forfatter-portraet"><img src="{root}billeder/{esc(info["billede"])}" '
+               f'alt="{esc(info.get("billede_alt") or "Portræt af " + info["navn"])}" width="240" height="300" loading="lazy" decoding="async"></figure>')
+    liste = "".join(card(a, root, "list") for a in egne) or "<p>Der er endnu ingen udgivne artikler.</p>"
+    desc = info.get("bio") or info.get("titel", "")
+    content = f"""
+<article class="story about">
+  <header class="story-head"><p class="kicker">Gæsteskribent</p><h1>{esc(info["navn"])}</h1></header>
+  <div class="story-body">
+    {img}
+    <p><strong>{esc(info.get("titel", "Gæsteskribent"))}</strong></p>
+    {f'<p>{esc(info["bio"])}</p>' if info.get("bio") else ''}
+    <p>{esc(KRONIK_NOTE)} Se alle <a href="{root}kronik/">kronikker</a>.</p>
+  </div>
+</article>
+<section class="related"><h2 class="rubric">Artikler af {esc(info["navn"])}</h2><div class="cards">{liste}</div></section>
+"""
+    return layout(site, sections, root, f"{info['navn']} – gæsteskribent", content, description=desc, extra_head=head)
+
+
 def render_article(site, sections, a: Article, arts):
     root = "../../"
     # Læs også: først samme emne (kicker), så samme sektion, så de nyeste
@@ -1190,7 +1285,8 @@ def render_article(site, sections, a: Article, arts):
             ld["mentions"] = entiteter[1:]
     ld_extra = _json.dumps(ld, ensure_ascii=False)[1:-1].replace("</", "<\\/")
     breadcrumb_json = _json.dumps(breadcrumb_ld(site, a, abs_url), ensure_ascii=False).replace("</", "<" + chr(92) + "/")
-    news_article_json = ('{"@context":"https://schema.org","@type":"NewsArticle","headline":' + json_str(a.title)
+    _ld_type = "OpinionNewsArticle" if er_kronik(a) else "NewsArticle"
+    news_article_json = ('{"@context":"https://schema.org","@type":"' + _ld_type + '","headline":' + json_str(a.title)
                          + ',"description":' + json_str(meta_desc) + ',"datePublished":"' + a.date.isoformat()
                          + '","inLanguage":"da",' + ld_extra + ld_image + '}')
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
@@ -1201,7 +1297,7 @@ def render_article(site, sections, a: Article, arts):
 <meta property="og:locale" content="da_DK">{og_image}
 <meta property="article:published_time" content="{a.date.isoformat()}">
 <meta property="article:modified_time" content="{a.modified.isoformat()}">
-<meta property="article:author" content="{esc(site['base_url'] + FORFATTER_STI)}">
+<meta property="article:author" content="{esc(site['base_url'] + (f"/forfatter/{ekst[0]}/" if ekst else FORFATTER_STI))}">
 <meta property="article:section" content="{esc(a.section_name)}">
 <script src="{root}static/laes-op.js" defer></script>
 <script type="application/ld+json">{breadcrumb_json}</script>
@@ -1215,6 +1311,7 @@ def render_article(site, sections, a: Article, arts):
     {illustration_html(a, root)}
     <p class="standfirst">{esc(a.summary)}</p>
     <p class="meta">{byline(a, root)}{updated}{rettet} · {a.minutes} min. læsning</p>
+    {kronik_skribent_html(a, root)}
     <div class="laes-op" role="group" aria-label="Oplæsning af artiklen" hidden>
       <button type="button" class="laes-op-knap" aria-label="Læs artiklen op" aria-pressed="false"><svg class="laes-op-ikon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" fill="currentColor"/></svg><span class="laes-op-tekst">Læs op</span></button>
       <button type="button" class="laes-op-stop" aria-label="Stop oplæsningen" hidden>Stop</button>
@@ -1232,7 +1329,7 @@ def render_article(site, sections, a: Article, arts):
     {faq_html}
     {corr_html}
     {f'<section class="sources"><h2>Kilder</h2><ul>{sources}</ul></section>' if sources else ''}
-    <p class="ai-note">Ansvarshavende redaktør {esc(site.get('redaktoer', ''))} står inde for indholdet og har det redaktionelle og juridiske ansvar. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>
+    {kronik_note_html(site, a, root) if er_kronik(a) else f'<p class="ai-note">Ansvarshavende redaktør {esc(site.get('redaktoer', ''))} står inde for indholdet og har det redaktionelle og juridiske ansvar. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>'}
     <p class="ai-note">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
   </footer>
 </article>
@@ -1403,7 +1500,7 @@ def render_topics(site, sections, arts):
         f'<li><a href="{root}sektion/{s}/"><h3>{esc(n)}</h3></a><p>{sum(1 for a in arts if a.section == s)} artikler</p></li>'
         for s, n in sections.items() if s != "klar-tale")
     typ = "".join(
-        f'<li><a href="{root}type/{t}/"><h3>{esc(n)}</h3></a><p>{esc(TYPE_BESKRIVELSE[t])} ({sum(1 for a in arts if a.type == t)} artikler)</p></li>'
+        f'<li><a href="{root}{type_sti(t)}"><h3>{esc(n)}</h3></a><p>{esc(TYPE_BESKRIVELSE[t])} ({sum(1 for a in arts if a.type == t)} artikler)</p></li>'
         for t, n in ARTIKELTYPER.items() if t != "klar-tale")
     content = (f'<header class="page-head"><h1>Emner og artikeltyper</h1><p>Find artikler efter emne eller efter type. '
                f'Alle artikler ligger også i <a href="{root}arkiv/">arkivet</a>.</p></header>'
@@ -1628,7 +1725,7 @@ def render_rss(site, arts):
     items = ""
     for a in arts[:30]:
         link = f"{site['base_url']}/{a.url}"
-        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary+(chr(32)+'Kort'+chr(32)+'fortalt:'+chr(32)+chr(32).join(a.kort_fortalt)if(a.kort_fortalt)else'')+(chr(32)+chr(32).join(a.body_md.replace('#','').split())[:400]if(len(a.summary)+sum(map(len,a.kort_fortalt))<320)else''))}</description><dc:creator>Europaposten-redaktionen</dc:creator>{rss_image(site, a)}</item>\n"""
+        items += f"""<item><title>{esc(a.title)}</title><link>{esc(link)}</link><guid isPermaLink="true">{esc(link)}</guid><pubDate>{format_datetime(a.date)}</pubDate><category>{esc(a.section_name)}</category><description>{esc(a.summary+(chr(32)+'Kort'+chr(32)+'fortalt:'+chr(32)+chr(32).join(a.kort_fortalt)if(a.kort_fortalt)else'')+(chr(32)+chr(32).join(a.body_md.replace('#','').split())[:400]if(len(a.summary)+sum(map(len,a.kort_fortalt))<320)else''))}</description><dc:creator>{esc((ekstern_forfatter_for(a) or (None, {"navn": "Europaposten-redaktionen"}))[1]["navn"])}</dc:creator>{rss_image(site, a)}</item>\n"""
     last = format_datetime(arts[0].date if arts else dt.datetime.now(TZ))
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -1901,10 +1998,12 @@ def _side_dato(path: Path) -> str | None:
 
 
 def render_sitemap(site, sections, arts):
-    urls = (["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER]
+    urls = (["", "arkiv/", "emner/", KRONIK_STI] + [f"type/{t}/" for t in ARTIKELTYPER if t != "kronik"]
             + [f"{k}/" for k, v in PAGES.items() if v.exists()]
             + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER]
             + (["forfatter/", "forfatter/silas-grasoe/"] if site.get("redaktoer") else [])
+            + [f"forfatter/{sl}/" for sl in EKSTERNE_FORFATTERE
+               if any((ekstern_forfatter_for(a) or (None,))[0] == sl for a in arts)]
             + [a.url for a in arts] + data_filer())
     # Klar Tale er droppet 29.12.2026: hub- og kategoriadresserne omdirigeres og står ikke i sitemap'en.
     # De eksisterende Klar Tale-artikler bliver på deres egne adresser.
@@ -1923,6 +2022,10 @@ def render_sitemap(site, sections, arts):
             continue
         if u in ("", "arkiv/", "emner/", "forfatter/", "forfatter/silas-grasoe/"):
             lastmod[u] = seneste_s
+        elif u == KRONIK_STI:
+            lastmod[u] = nyeste([a for a in arts if er_kronik(a)])
+        elif u.startswith("forfatter/"):
+            lastmod[u] = nyeste([a for a in arts if (ekstern_forfatter_for(a) or (None,))[0] == u.split("/")[1]])
         elif u.startswith("type/"):
             lastmod[u] = nyeste([a for a in arts if a.type == u.split("/")[1]])
         elif u.startswith("sektion/"):
@@ -2078,12 +2181,21 @@ def build():
                       description=("Arkivet med alle Europapostens artikler om EU-politik, nyeste først: nyheder, ministersvar, "
                                    "forklaringer, analyser og EU-grafer med dansk vinkel.")))
     for t, name in ARTIKELTYPER.items():
+        if t == "kronik":
+            # Kronikker har deres egen oversigt på /kronik/; den gamle type-adresse sender videre dertil.
+            dest = f"{site['base_url']}/{KRONIK_STI}"
+            write(OUT / "type" / "kronik" / "index.html",
+                  f'<!doctype html><html lang="da"><meta charset="utf-8"><title>Siden er flyttet</title>'
+                  f'<meta http-equiv="refresh" content="0; url={esc(dest)}"><link rel="canonical" href="{esc(dest)}">'
+                  f'<meta name="robots" content="noindex"><p>Siden er flyttet: <a href="{esc(dest)}">{esc(dest)}</a></p></html>')
+            continue
         ta = [a for a in arts if a.type == t]
         type_extra = collection_page_ld(site, name, TYPE_BESKRIVELSE[t], f"type/{t}/") if t in ("ministersvar", "ugen-i-eu") else ""
         write(OUT / "type" / t / "index.html",
               render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}",
                           canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"]),
                           extra_head=type_extra))
+    write(OUT / "kronik" / "index.html", render_kronik_liste(site, sections, arts))
     write(OUT / "emner" / "index.html", render_topics(site, sections, arts))
     write(OUT / "soeg" / "index.html", render_search(site, sections, arts))
     write(OUT / "soeg-data.json", render_search_index(site, sections, arts))
@@ -2092,6 +2204,9 @@ def build():
         write(OUT / "forfatter" / "index.html", render_forfatter_index(site, sections, arts))
         write(OUT / "forfatter" / "index.html", render_forfatter_oversigt(site, sections, arts))
         write(OUT / "forfatter" / "silas-grasoe" / "index.html", render_forfatter(site, sections, arts))
+    for sl, info in EKSTERNE_FORFATTERE.items():
+        if any((ekstern_forfatter_for(a) or (None,))[0] == sl for a in arts):
+            write(OUT / "forfatter" / sl / "index.html", render_ekstern_forfatter(site, sections, sl, info, arts))
     for sg in SAGER:
         write(OUT / "sag" / sg / "index.html", render_sag(site, sections, sg, arts))
     write(OUT / "redaktionen" / "index.html",
