@@ -3,7 +3,7 @@ title: "EU-graf: Danmark har skov på 15,2 pct. af landet, nr. 24 i EU"
 slug: eu-graf-skovandel-danmark-152
 date: 2026-12-29 07:45
 section: klima-miljoe
-type: EU-graf
+type: Nyhed
 kicker: EU-graf
 author: Europaposten-redaktionen
 summary: 15,2 procent af Danmarks landareal er skov. Det giver en plads som nr. 24 af 27 i EU, hvor gennemsnittet er 39,0 procent. Kun Malta, Nederlandene og Irland har mindre skov end Danmark.
