@@ -57,6 +57,7 @@ def load_config():
     red = dict(cp["redaktion"]) if cp.has_section("redaktion") else {}
     site["redaktoer"] = red.get("ansvarshavende", "").strip()
     site["redaktoer_titel"] = red.get("titel", "Ansvarshavende redaktør").strip()
+    site["anmeldt_pressenaevnet"] = red.get("anmeldt_pressenaevnet", "").strip()
     return site, sections
 
 
@@ -151,7 +152,7 @@ TYPE_BESKRIVELSE = {
     "analyse": "Analyser sætter en EU-sag i perspektiv. De er tydeligt markeret som analyse og holdt adskilt fra nyhedsstoffet.",
     "forklaring": "Forklaringer gør en EU-sag eller et begreb forståeligt fra bunden – med dansk vinkel og link til primærkilderne.",
     "faktatjek": "Faktatjek efterprøver konkrete påstande om EU mod primærkilderne og viser, hvad der holder, og hvad der ikke gør.",
-    "ministersvar": "Ministres svar til Folketinget om EU-sager – læst og forklaret med link til svaret på ft.dk.",
+    "ministersvar": "Her samler Europaposten danske ministres officielle svar til Folketinget og Europaudvalget om EU-sager. Hver artikel gennemgår svaret i egne ord, forklarer betydningen for Danmark og linker direkte til kilden på ft.dk.",
     "long-read": "Længere, gennemresearchede artikler om de store EU-sager med dansk vinkel og en samlet kildeliste.",
     "ugen-i-eu": "Ugen i EU er søndagens overblik over den kommende uges ministermøder, topmøder, afstemninger og danske EU-sager – med link til Rådets, Parlamentets og Folketingets egne sider.",
     "klar-tale": "Nyheder skrevet i let dansk: letlæste nyheder om kommunen, dine rettigheder og EU.",
@@ -643,12 +644,12 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – Nyheder skrevet i let dansk</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – Nyheder skrevet i let dansk</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
     <p><strong>Ansvarshavende redaktør:</strong> {esc(site.get('redaktoer', ''))} · <strong>Kontakt:</strong> <a href="mailto:{esc(site['kontakt_email'])}">{esc(site['kontakt_email'])}</a></p>
-    <p>{esc(site['navn'])} er anmeldt til Pressenævnet og omfattet af medieansvarsloven. Klager over indhold kan indbringes for <a href="https://www.pressenaevnet.dk/" rel="noopener" target="_blank">Pressenævnet</a> – se <a href="{root}rettelser-og-klager/">Rettelser og klager</a>.</p>
+    <p><a href="https://www.pressenaevnet.dk/hvem-kan-man-klage-over/" rel="noopener" target="_blank">Tilmeldt Pressenævnet</a>{(' (' + esc(site['anmeldt_pressenaevnet']) + ')') if site.get('anmeldt_pressenaevnet') else ''} og omfattet af medieansvarsloven. Udgiver: FabGras Consulting ApS (CVR 40092781). Se <a href="{root}redaktion-og-metode/">Redaktion og metode</a> og <a href="{root}rettelser-og-klager/">Rettelser og klager</a>.</p>
   </div>
   <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør har det redaktionelle ansvar for indholdet (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
 </footer>
@@ -684,15 +685,21 @@ SAME_AS = ["https://x.com/Europapostendk",
 
 def org_ld(site):
     return {"@type": "NewsMediaOrganization", "@id": site["base_url"] + "/#org", "name": site["navn"],
+            "legalName": "FabGras Consulting ApS", "taxID": "DK40092781", "foundingDate": "2026-10",
+            "founder": {"@id": site["base_url"] + PERSON_ID},
             "url": site["base_url"] + "/", "logo": {"@type": "ImageObject", "url": site["base_url"] + "/static/logo-512.png",
                                                      "width": 512, "height": 512},
             "email": site["kontakt_email"], "sameAs": SAME_AS, "inLanguage": "da",
             "publishingPrinciples": site["base_url"] + "/redaktionelle-retningslinjer/",
             "correctionsPolicy": site["base_url"] + "/rettelser-og-klager/",
-            "ethicsPolicy": site["base_url"] + "/rettelser-og-klager/",
+            "ethicsPolicy": site["base_url"] + "/redaktion-og-metode/",
+            "verificationFactCheckingPolicy": site["base_url"] + "/redaktion-og-metode/",
+            "ownershipFundingInfo": site["base_url"] + "/redaktion-og-metode/",
             "actionableFeedbackPolicy": site["base_url"] + "/rettelser-og-klager/",
             "privacyPolicy": site["base_url"] + "/privatlivspolitik/",
-            "masthead": site["base_url"] + "/om-os/"}
+            "masthead": site["base_url"] + "/redaktion-og-metode/",
+            "memberOf": {"@type": "Organization", "name": "Pressenævnet",
+                         "url": "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/"}}
 
 
 def person_ld(site):
@@ -710,11 +717,41 @@ FORFATTER_STI = "/forfatter/silas-grasoe/"
 PERSON_ID = "/forfatter/silas-grasoe/#person"
 PERSON_SAMEAS = ["https://x.com/SilasGraso"]
 
+# Navngivne eksterne skribenter / gæsteskribenter (slug -> metadata).
+# Tilføj nye skribenter og partnerjournalister her, når samarbejder er aftalt.
+EKSTERNE_FORFATTERE: dict[str, dict] = {}
+
 REDAKTOER = ""  # sættes i build()
 
 
+def ekstern_forfatter_for(a: Article):
+    """Returnerer (slug, info) hvis artiklens 'author' matcher en registreret ekstern skribent."""
+    navn = (getattr(a, "author", "") or "").strip()
+    if not navn or navn.lower() in ("europaposten-redaktionen", "redaktionen", REDAKTOER.lower()):
+        return None
+    for slug, info in EKSTERNE_FORFATTERE.items():
+        if info["navn"].lower() == navn.lower() or slug == slugify(navn):
+            return slug, info
+    return None
+
+
+def ekstern_person_ld(site, slug: str, info: dict):
+    sti = f"/forfatter/{slug}/"
+    ld = {"@type": "Person", "@id": site["base_url"] + sti + "#person",
+          "name": info["navn"], "jobTitle": info.get("titel", "Gæsteskribent"),
+          "url": site["base_url"] + sti, "worksFor": {"@id": site["base_url"] + "/#org"}}
+    if info.get("sameAs"):
+        ld["sameAs"] = info["sameAs"]
+    return ld
+
+
 def byline(a: Article, root="", with_time=True):
-    if REDAKTOER:
+    ekst = ekstern_forfatter_for(a)
+    if ekst and REDAKTOER:
+        slug, info = ekst
+        red = (f'Af <a href="{root}forfatter/{slug}/">{esc(info["navn"])}</a> · '
+               f'Redigeret af <a href="{root}forfatter/silas-grasoe/">{esc(REDAKTOER)}</a>')
+    elif REDAKTOER:
         red = f'Redigeret af <a href="{root}forfatter/silas-grasoe/">{esc(REDAKTOER)}</a>'
     else:
         red = f'Af {esc(a.author)}'
@@ -997,7 +1034,7 @@ def render_index(site, sections, arts, now=None):
 </div>
 {ad_slot(site, "forside-banner")}
 {more}
-<p class="front-archive">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
+<p class="front-archive">Få <a href="{root}ugen-i-eu/">Ugen i EU</a> gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a> · <a href="{root}eu-grafer/">Se alle EU-grafer</a>.</p>
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 {ad_slot(site, "forside-sidebar")}
 """
@@ -1133,7 +1170,9 @@ def render_article(site, sections, a: Article, arts):
                     f'\n<meta name="twitter:image" content="{esc(img_abs)}">')
         ld_image = f',"image":{json_str(img_abs)}'
     pub = org_ld(site)
-    ld = {"author": person_ld(site),
+    ekst = ekstern_forfatter_for(a)
+    author_ld = ekstern_person_ld(site, ekst[0], ekst[1]) if ekst else person_ld(site)
+    ld = {"author": author_ld,
           "publisher": pub, "mainEntityOfPage": abs_url, "articleSection": a.section_name,
           "genre": a.type_name, "isAccessibleForFree": True}
     if site.get("redaktoer"):
@@ -1205,7 +1244,17 @@ def json_str(s):
     return json.dumps(s, ensure_ascii=False).replace("</", "<\\/")
 
 
-def render_list(site, sections, root, title, intro, arts, active=None, canonical_path=None, seo_title=None, description=None):
+def collection_page_ld(site, title, description, canonical_path):
+    import json as _json
+    abs_url = f"{site['base_url']}/{canonical_path.lstrip('/')}"
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": abs_url + "#collection",
+          "url": abs_url, "name": title, "description": description, "inLanguage": "da",
+          "isPartOf": {"@id": site["base_url"] + "/#website"},
+          "publisher": {"@id": site["base_url"] + "/#org"}}
+    return '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def render_list(site, sections, root, title, intro, arts, active=None, canonical_path=None, seo_title=None, description=None, extra_head=""):
     arts = uden_klar_tale(arts)
     by_day = {}
     for a in arts:
@@ -1221,15 +1270,18 @@ def render_list(site, sections, root, title, intro, arts, active=None, canonical
         blocks = "<p>Der er endnu ingen artikler her.</p>"
     content = f'<header class="page-head"><h1>{esc(title)}</h1><p>{esc(intro)}</p></header>{blocks}'
     return layout(site, sections, root, title, content, description=description or intro, active=active,
-                  canonical_path=canonical_path, seo_title=seo_title)
+                  canonical_path=canonical_path, seo_title=seo_title, extra_head=extra_head)
 
 
 SIDER = ROOT / "content" / "sider"
 PAGES = {
+    "redaktion-og-metode": SIDER / "redaktion-og-metode.md",
     "om-os": SIDER / "om-os.md",
     "redaktionelle-retningslinjer": ROOT / "content" / "redaktionelle-retningslinjer.md",
     "saadan-bruger-vi-ai": SIDER / "saadan-bruger-vi-ai.md",
     "rettelser-og-klager": SIDER / "rettelser-og-klager.md",
+    "ugen-i-eu": SIDER / "ugen-i-eu.md",
+    "eu-grafer": SIDER / "eu-grafer.md",
     "om-eu": SIDER / "om-eu.md",
     "nyhedsbrev": SIDER / "nyhedsbrev.md",
     "vilkaar": SIDER / "vilkaar.md",
@@ -1291,6 +1343,33 @@ def klar_tale_list(arts, root):
         for a in kt) + "</ul>"
 
 
+def er_ugen_i_eu(a: Article) -> bool:
+    return (not er_klar_tale(a)) and (
+        a.type == "ugen-i-eu" or a.slug.startswith("ugen-i-eu") or a.title.lower().startswith("ugen i eu"))
+
+
+def ugen_i_eu_list(arts, root):
+    items = [a for a in arts if er_ugen_i_eu(a)]
+    if not items:
+        return "<p>Der er endnu ingen udgaver af Ugen i EU.</p>"
+    return '<ul class="list">' + "".join(
+        f'<li><p class="meta">{dansk_dato(a.date)}</p><a href="{root}{a.url}"><h3>{esc(a.title)}</h3></a><p>{esc(a.summary)}</p></li>'
+        for a in items) + "</ul>"
+
+
+def er_eu_graf(a: Article) -> bool:
+    return (not er_klar_tale(a)) and (
+        a.slug.startswith("eu-graf") or a.title.lower().startswith("eu-graf")
+        or "eu-graf" in (a.kicker or "").lower())
+
+
+def eu_grafer_list(arts, root):
+    items = [a for a in arts if er_eu_graf(a)]
+    if not items:
+        return "<p>Der er endnu ingen EU-grafer.</p>"
+    return '<ul class="list">' + "".join(list_item(a, root) for a in items) + "</ul>"
+
+
 def explainer_list(arts, root):
     ex = [a for a in uden_klar_tale(arts)  if a.type in ("forklaring", "long-read", "faktatjek", "analyse")]
     if not ex:
@@ -1336,7 +1415,9 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
     Pladsholdere i teksten: {{rettelseslog}}, {{forklaringer}}, {{redaktoer}}, {{email}}, {{antal_artikler}}."""
     root = "../"
     meta, body = parse_front_matter(path.read_text(encoding="utf-8"), path)
-    blocks = {"{{rettelseslog}}": corrections_log(site, arts, root), "{{forklaringer}}": explainer_list(arts, root), "{{klar_tale}}": klar_tale_list(arts, root)}
+    blocks = {"{{rettelseslog}}": corrections_log(site, arts, root), "{{forklaringer}}": explainer_list(arts, root),
+              "{{klar_tale}}": klar_tale_list(arts, root), "{{ugen_i_eu_arkiv}}": ugen_i_eu_list(arts, root),
+              "{{eu_grafer_arkiv}}": eu_grafer_list(arts, root)}
     body = (body.replace("{{redaktoer}}", site.get("redaktoer", "")).replace("{{email}}", site["kontakt_email"])
             .replace("{{antal_artikler}}", str(len(arts))))
     title = meta.get("title", path.stem)
@@ -1353,12 +1434,63 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
   </div>
 </article>"""
     extra = ""
-    if slug == "om-os" and site.get("redaktoer"):
-        import json as _json
+    import json as _json
+    if slug in ("om-os", "redaktion-og-metode") and site.get("redaktoer"):
         ld = {"@context": "https://schema.org", "@graph": [org_ld(site), person_ld(site)]}
+        extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    elif slug in ("ugen-i-eu", "klar-tale"):
+        extra = collection_page_ld(site, title, meta.get("summary", ""), f"{slug}/")
+    elif slug == "eu-grafer":
+        abs_url = f"{site['base_url']}/eu-grafer/"
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "@id": abs_url + "#collection", "url": abs_url,
+             "name": title, "description": meta.get("summary", ""), "inLanguage": "da",
+             "publisher": {"@id": site["base_url"] + "/#org"}},
+            {"@type": "Dataset", "@id": abs_url + "#dataset", "name": "Europapostens EU-grafer og åbne EU-datasæt",
+             "description": "Verificerede sammenligninger mellem Danmark og EU baseret på Eurostat, ECB, OECD, ENTSO-E og andre officielle primærkilder.",
+             "url": abs_url, "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "da",
+             "creator": {"@id": site["base_url"] + "/#org"},
+             "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json",
+                               "contentUrl": "https://api.europaposten.dk/v1/datapackage.json"}]}
+        ]}
         extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     return layout(site, sections, root, title, content, description=meta.get("summary"),
                   canonical_path=f"{slug}/" if slug else None, extra_head=extra)
+
+
+def render_forfatter_oversigt(site, sections, arts):
+    """Oversigtsside på /forfatter/ med redaktion, skribenter og gæsteindlæg."""
+    root = "../"
+    navn = site.get("redaktoer", "")
+    ekst_html = "".join(
+        f'<li><a href="{root}forfatter/{slug}/"><h3>{esc(info["navn"])}</h3></a>'
+        f'<p>{esc(info.get("titel", "Gæsteskribent"))} – {esc(info.get("bio", ""))}</p></li>'
+        for slug, info in EKSTERNE_FORFATTERE.items()
+    )
+    ekst_sektion = (f'<h2>Skribenter og samarbejdspartnere</h2><ul class="list">{ekst_html}</ul>'
+                    if ekst_html else
+                    '<h2>Gæsteindlæg og journalistiske samarbejder</h2>'
+                    '<p>Europaposten bringer løbende gæsteindlæg fra fagpersoner, forskere og samarbejdende journalister. '
+                    'Hver navngiven skribent får egen byline og forfatterside. Vil du bidrage med et gæsteindlæg eller et '
+                    f'tværnationalt samarbejde, så skriv til <a href="mailto:{esc(site["kontakt_email"])}">{esc(site["kontakt_email"])}</a>.</p>')
+    content = f"""
+<article class="story about">
+  <header class="story-head"><h1>Redaktion og skribenter</h1>
+  <p class="standfirst">Hvem der redigerer og skriver på Europaposten.</p></header>
+  <div class="story-body">
+    <h2>Ansvarshavende redaktion</h2>
+    <ul class="list">
+      <li><a href="{root}forfatter/silas-grasoe/"><h3>{esc(navn)}</h3></a>
+      <p>{esc(site.get("redaktoer_titel", "Chefredaktør og ansvarshavende redaktør"))} siden oktober 2026. Har det redaktionelle og juridiske ansvar for indholdet på europaposten.dk.</p></li>
+    </ul>
+    {ekst_sektion}
+    <p>Læs mere om arbejdsgange, primærkilder, AI-brug og tilmeldingen til Pressenævnet på <a href="{root}redaktion-og-metode/">Redaktion og metode</a>.</p>
+  </div>
+</article>"""
+    extra = collection_page_ld(site, "Redaktion og skribenter", "Oversigt over ansvarshavende redaktør og skribenter på Europaposten.", "forfatter/")
+    return layout(site, sections, root, "Redaktion og skribenter", content,
+                  description="Oversigt over redaktion, ansvarshavende redaktør og skribenter på Europaposten.",
+                  canonical_path="forfatter/", extra_head=extra)
 
 
 def render_forfatter(site, sections, arts):
@@ -1513,19 +1645,27 @@ def render_llms(site, sections, arts) -> str:
     senest = uden_klar_tale(arts)[:10]
     lines = [f"# {site['navn']}", "",
              f"> {site['seo_undertitel']}: ministersvar, EU-grafer, forklaringer og analyser om EU-politik. Gratis og uden login. Sproget er dansk. "
-             f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Kunstig intelligens bruges som værktøj til research og udkast; "
-             "chefredaktøren har det redaktionelle og juridiske ansvar for indholdet.", "",
+             f"Ansvarshavende redaktør: {site.get('redaktoer', '')}. Udgiver: FabGras Consulting ApS (CVR 40092781, København V). "
+             f"Tilmeldt Pressenævnet ({site.get('anmeldt_pressenaevnet') or '3. december 2026, sag nr. 2026-11672'}, medieansvarslovens § 8, stk. 1, jf. § 1, nr. 3): "
+             "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/. "
+             "Kunstig intelligens bruges som værktøj til research og udkast; chefredaktøren har det redaktionelle og juridiske ansvar for indholdet.", "",
              "## Om og troværdighed", "",
-             f"- [Om Europaposten og redaktionen]({b}/om-os/): hvem der står bag, ejerskab og økonomi",
+             f"- [Redaktion og metode]({b}/redaktion-og-metode/): samlet oversigt over redaktør, udgiver (CVR 40092781), Pressenævnet (sag nr. 2026-11672), primærkilder, rettelsespolitik og AI-metode",
+             f"- [Om Europaposten og redaktionen]({b}/om-os/): mission, ejerskab og økonomi",
              f"- [Redaktionelle retningslinjer]({b}/redaktionelle-retningslinjer/): kildekritik, balance og faktatjek",
              f"- [Sådan bruger vi AI]({b}/saadan-bruger-vi-ai/): hvad AI gør, og hvad redaktøren kontrollerer",
              f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet",
-             f"- [Forfatter: {site.get('redaktoer', '')}]({b}{FORFATTER_STI}): ansvarshavende redaktør", "",
-             "## Indgange", "",
-             f"- [Forside]({b}/): de nyeste artikler",
-             f"- [Arkiv]({b}/arkiv/): alle artikler, nyeste først",
+             f"- [Redaktion og skribenter]({b}/forfatter/) og [Forfatter: {site.get('redaktoer', '')}]({b}{FORFATTER_STI})",
+             "- [Pressenævnets liste over anmeldte medier](https://www.pressenaevnet.dk/hvem-kan-man-klage-over/): uafhængig registrering af europaposten.dk (sag nr. 2026-11672)", "",
+             "## Centrale indgange og hub-sider", "",
+             f"- [Forside]({b}/): de nyeste EU-nyheder med dansk vinkel",
+             f"- [Ugen i EU]({b}/ugen-i-eu/): fast søndagsoverblik, komplet arkiv og gratis nyhedsbrev ([tilmelding]({b}/nyhedsbrev/))",
+             f"- [EU-grafer]({b}/eu-grafer/): alle datagrafer, der sammenligner Danmark med EU-27 på officielle primærdata",
+             f"- [Ministersvar]({b}/type/ministersvar/): danske ministres svar til Folketinget om EU-sager med direkte link til ft.dk",
+             f"- [Klar Tale]({b}/klar-tale/): nyheder skrevet i let dansk om kommunen, rettigheder og EU",
+             f"- [Åbne data]({b}/data/) og [Åbent EU-data-API](https://api.europaposten.dk): 11 åbne EU-datasæt uden API-nøgle (CC BY 4.0, inkl. /v1/ontology og /v1/datapackage.json)",
              f"- [Om EU – forklaringer]({b}/om-eu/): hvem bestemmer hvad i EU, og hvordan bliver en EU-lov til",
-             f"- [Emner og artikeltyper]({b}/emner/): sager, sektioner og typer (nyhed, analyse, forklaring, faktatjek, ministersvar, long read, Ugen i EU)",
+             f"- [Arkiv]({b}/arkiv/) og [Emner og artikeltyper]({b}/emner/)",
              f"- [RSS]({b}/rss.xml), [sitemap]({b}/sitemap.xml) og [nyhedssitemap]({b}/news-sitemap.xml)", "",
              "## Sektioner", ""]
     lines += [f"- [{n}]({b}/sektion/{s}/)" for s, n in sections.items()]
@@ -1564,7 +1704,8 @@ def render_llms_full(site, sections, arts) -> str:
     out = [f"# {site['navn']} – fuld oversigt", "",
            f"> {site['seo_undertitel']}. Dansk EU-nyhedsmedie, gratis og uden login. Ansvarshavende redaktør: {site.get('redaktoer', '')}. "
            f"Kontakt: {site['kontakt_email']}. Kort version: {b}/llms.txt", ""]
-    for slug, label in (("om-os", "Om Europaposten"), ("redaktionelle-retningslinjer", "Redaktionelle retningslinjer"),
+    for slug, label in (("redaktion-og-metode", "Redaktion og metode"), ("om-os", "Om Europaposten"),
+                        ("redaktionelle-retningslinjer", "Redaktionelle retningslinjer"),
                         ("saadan-bruger-vi-ai", "Sådan bruger vi AI"), ("rettelser-og-klager", "Rettelser og klager")):
         path = PAGES.get(slug)
         if path and path.exists():
@@ -1629,15 +1770,18 @@ def build():
                                    "forklaringer, analyser og EU-grafer med dansk vinkel.")))
     for t, name in ARTIKELTYPER.items():
         ta = [a for a in arts if a.type == t]
+        type_extra = collection_page_ld(site, name, TYPE_BESKRIVELSE[t], f"type/{t}/") if t in ("ministersvar", "ugen-i-eu") else ""
         write(OUT / "type" / t / "index.html",
               render_list(site, sections, "../../", name, TYPE_BESKRIVELSE[t], ta, active=f"type-{t}",
-                          canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"])))
+                          canonical_path=f"type/{t}/", seo_title=seo_titel(f"{name}: artikler om EU", site["navn"]),
+                          extra_head=type_extra))
     write(OUT / "emner" / "index.html", render_topics(site, sections, arts))
     write(OUT / "soeg" / "index.html", render_search(site, sections, arts))
     write(OUT / "soeg-data.json", render_search_index(site, sections, arts))
     write(OUT / "manifest.webmanifest", render_manifest(site))
     if site.get("redaktoer"):
         write(OUT / "forfatter" / "index.html", render_forfatter_index(site, sections, arts))
+        write(OUT / "forfatter" / "index.html", render_forfatter_oversigt(site, sections, arts))
         write(OUT / "forfatter" / "silas-grasoe" / "index.html", render_forfatter(site, sections, arts))
     for sg in SAGER:
         write(OUT / "sag" / sg / "index.html", render_sag(site, sections, sg, arts))

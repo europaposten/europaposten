@@ -21,7 +21,7 @@ Vi fortæller, hvad Kommissionen foreslår, hvad Rådet og Europa-Parlamentet be
 
 Europaposten er en lille, AI-assisteret redaktion ledet af en menneskelig redaktør. {{redaktoer}} har det redaktionelle og juridiske ansvar for indholdet: Han fastlægger den redaktionelle linje, vælger historier og vinkler og følger op med rettelser og opdateringer efter udgivelse. Kunstig intelligens bruges som værktøj til research, kildeovervågning og første udkast. Vi har ingen andre journalister eller korrespondenter ansat og udgiver os ikke for at have det. Læs mere på [Sådan bruger vi AI](/saadan-bruger-vi-ai/).
 
-Europaposten er anmeldt til Pressenævnet (3. december 2026, sag nr. 2026-11672) og er dermed omfattet af medieansvarsloven og de vejledende regler for god presseskik. Se [Rettelser og klager](/rettelser-og-klager/).
+Europaposten er udgivet af FabGras Consulting ApS (CVR 40092781, København V) og er tilmeldt Pressenævnet (anmeldt 2. december 2026, registreret 3. december 2026, sag nr. 2026-11672 efter medieansvarslovens § 8, stk. 1, jf. § 1, nr. 3). Mediet står på [Pressenævnets liste over anmeldte medier](https://www.pressenaevnet.dk/hvem-kan-man-klage-over/). Se den samlede oversigt på [Redaktion og metode](/redaktion-og-metode/) og [Rettelser og klager](/rettelser-og-klager/).
 
 ## Udgivelse
 

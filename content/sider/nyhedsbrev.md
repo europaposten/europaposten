@@ -1,7 +1,7 @@
 ---
 title: Nyhedsbrev – Ugen i EU
 summary: Få Ugen i EU gratis i indbakken hver søndag – et kort overblik over de EU-beslutninger, der rammer danskerne, fra Europaposten.
-updated: 2026-12-06
+updated: 2026-12-29
 ---
 
 **Ugen i EU** er Europapostens gratis nyhedsbrev. Hver søndag får du et kort overblik over ugens vigtigste EU-sager med dansk vinkel og over det, der sker i EU i den kommende uge: ministermøder, topmøder, afstemninger i Europa-Parlamentet og danske EU-sager i Folketinget.
@@ -13,4 +13,4 @@ updated: 2026-12-06
 - Du kan afmelde dig med ét klik i bunden af hvert nyhedsbrev.
 - Tilmeldingen sker via vores nyhedsbrevsudbyder Brevo. Vi bruger kun din e-mailadresse til at sende nyhedsbrevet.
 
-Du kan også følge med via [RSS](/rss.xml) eller læse de seneste udgaver af [Ugen i EU](/type/ugen-i-eu/) på sitet.
+Du kan også følge med via [RSS](/rss.xml) eller læse alle tidligere udgaver i arkivet på [Ugen i EU](/ugen-i-eu/).
