@@ -8,7 +8,7 @@ updated: 2026-12-15
 
 Europaposten (europaposten.dk) udgives af FabGras Consulting ApS, CVR 40092781. {{redaktoer}} er chefredaktør og ansvarshavende redaktør. Kontakt: [{{email}}](mailto:{{email}}).
 
-Europaposten er anmeldt til Pressenævnet og omfattet af medieansvarsloven. Redaktionelle klager følger [Rettelser og klager](/rettelser-og-klager/).
+Europaposten er anmeldt til Pressenævnet (anmeldt 2. december 2026, registreret 3. december 2026, sag nr. 2026-11672) og omfattet af medieansvarsloven. Redaktionelle klager følger [Rettelser og klager](/rettelser-og-klager/).
 
 ## 2. Alt indhold er gratis
 

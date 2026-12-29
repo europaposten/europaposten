@@ -1,10 +1,10 @@
 ---
 title: Redaktion og metode
-summary: Hvem der står bag Europaposten, hvordan vi arbejder med primærkilder og AI, vores rettelsespolitik og tilmeldingen til Pressenævnet.
+summary: Hvem der står bag Europaposten, hvordan vi arbejder med primærkilder og AI, vores rettelsespolitik og tilmeldingen til Pressenævnet (registreret 3. december 2026, sag nr. 2026-11672).
 updated: 2026-12-29
 ---
 
-Europaposten (europaposten.dk) er et gratis, uafhængigt dansk netmedie om EU-politik med dansk vinkel. Mediet har udgivet artikler siden oktober 2026 og er tilmeldt Pressenævnet.
+Europaposten (europaposten.dk) er et gratis, uafhængigt dansk netmedie om EU-politik med dansk vinkel. Den første artikel udkom i oktober 2026. Europaposten blev anmeldt til Pressenævnet 2. december 2026 og registreret 3. december 2026 (sag nr. 2026-11672).
 
 ## Ansvarshavende redaktør og udgiver
 
@@ -41,7 +41,7 @@ Hvis vi bringer en forkert oplysning, et forkert tal eller en upræcis formuleri
 2. Alle rettelser vises i vores [offentlige rettelseslog](/rettelser-og-klager/).
 3. Skriv til [{{email}}](mailto:{{email}}), hvis du finder en fejl eller vil klage over en artikel.
 
-Klager over god presseskik eller genmæle kan indbringes for [Pressenævnet](https://www.pressenaevnet.dk/) (sag nr. 2026-11672). Se hele proceduren på [Rettelser og klager](/rettelser-og-klager/).
+Klager over god presseskik eller genmæle kan indbringes for [Pressenævnet](https://www.pressenaevnet.dk/) (Europaposten blev registreret der 3. december 2026, sag nr. 2026-11672). Se hele proceduren på [Rettelser og klager](/rettelser-og-klager/).
 
 ## Åbne data og gennemsigtighed
 

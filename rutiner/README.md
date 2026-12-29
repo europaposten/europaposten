@@ -22,7 +22,7 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | Satiretegning ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | hver dag ca. 07:31 | hver dag og hos Muse (Silas, 17.12.2026 kl. 20:27) |
 | [Søndag: Ugen i EU og ugeplan](soendag-ugen-i-eu.md) | Muse | Freebuff | søndag ca. 19:35 | hos Muse fra 20.12.2026 |
 | [Google Nyheder og Discover](google-nyheder.md) | Muse | Freebuff | mandage | overtaget af Muse 17.12.2026 (#392) |
-| [Klar Tale](klar-tale.md) | Muse | Freebuff | TODO: Muse | #371 mangler |
+| [Klar Tale](klar-tale.md) | – | – | stoppet | droppet 29.12.2026 (Silas) |
 | [WhatsApp- og Telegram-kanaler](whatsapp-telegram.md) | Muse | – | hverdage | overtaget af Muse 17.12.2026 (#392) |
 | [Freebuffs daglige artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Freebuff | Muse | dagligt, PR klar senest kl. 15.00 | overtaget af Freebuff 17.12.2026 |
 | [Fredag: long read](fredag-longread.md) | Freebuff | Muse | hver anden fredag | overtaget af Freebuff 17.12.2026 |

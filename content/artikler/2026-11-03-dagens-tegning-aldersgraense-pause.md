@@ -6,6 +6,7 @@ section: politik
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
+description: Dagens tegning: Danmark skruer skiltet med 15 år op på en smartphone, mens en EU-embedsmand holder et rødt pauseskilt med »12 MDR.« frem.
 summary: Europa-Kommissionen har sat Østrigs forbud mod sociale medier for børn på pause i 12 måneder, fordi EU's egen KIDS Act er på vej. Samme mekanisme kan ramme den danske 15-års-grænse, der skulle gælde fra 1. juli 2027. Digitaliseringsminister Christina Egelund (M) vil udfordre Kommissionen.
 draft: nej
 relateret: aldersgraense-sociale-medier-eu-pause-egelund

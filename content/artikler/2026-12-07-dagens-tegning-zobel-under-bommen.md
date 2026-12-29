@@ -6,6 +6,7 @@ section: politik
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
+description: Dagens tegning: En EU-embedsmand løfter bommen, så zobelpelsen kan passere, mens en dansk embedsmand siger, at det ærgrer ham dybt.
 summary: Russisk zobelpels blev taget ud af EU's importforbud, fordi enkelte medlemslande krævede det af hensyn til deres egen pelsindustri. Udenrigsminister Lars Løkke Rasmussen (M) ærgrer sig dybt, men sanktioner kræver enstemmighed. Hvilke lande der stod bag, skriver han ikke.
 draft: nej
 relateret: ministersvar-zobelpels-loekke-aergrer-sig-pelsindustri

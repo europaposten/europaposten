@@ -6,6 +6,7 @@ section: forsvar
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
+description: Dagens tegning: En embedsmand holder en rulle med 22 spørgsmål, mens en anden sidder på en kasse mærket »Fortroligt rum« om USA-aftalen.
 summary: Torsdag stemmer Folketinget om den nye forsvarsaftale mellem Danmark, Grønland og USA. Udvalget har stillet 22 spørgsmål, men om raketbaser, råstoffer og små atomreaktorer var på bordet, vil udenrigsminister Lars Løkke Rasmussen ikke fortælle. Aftalen »blev til i et fortroligt rum«.
 draft: nej
 relateret: ministersvar-loekke-usa-aftale-groenland-fortroligt-rum

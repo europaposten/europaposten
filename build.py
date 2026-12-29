@@ -17,6 +17,9 @@ import datetime as dt
 import html
 import re
 import shutil
+import subprocess
+import csv
+import json
 import sys
 import unicodedata
 from email.utils import format_datetime
@@ -71,8 +74,8 @@ ARTIKELTYPER = {
 # Klar Tale (løsning 1): kun /klar-tale/ og egne URL'er, ikke
 # forside/arkiv/kategori-lister/hoved-RSS.
 def er_klar_tale(a):
-    return (a.type == "klar-tale" or a.section == "klar-tale"
-            or a.slug.startswith("klar-tale-"))
+    return (getattr(a, "type", "") == "klar-tale" or getattr(a, "section", "") == "klar-tale"
+            or getattr(a, "slug", "").startswith("klar-tale-"))
 
 def uden_klar_tale(arts):
     return [a for a in arts if not er_klar_tale(a)]
@@ -481,6 +484,8 @@ class Article:
         self.path = path
         self.title = meta["title"]
         self.summary = meta["summary"]
+        # Valgfri egen meta description (fx når to artikler ellers ville dele beskrivelse)
+        self.description = (meta.get("description") or "").strip()
         self.section = meta["section"]
         if self.section not in sections:
             raise ValueError(f"{path.name}: ukendt sektion '{self.section}'. Gyldige: {', '.join(sections)}")
@@ -571,7 +576,6 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     nav = "".join(
         f'<li><a href="{root}sektion/{slug}/"{cur if slug == active else ""}>{esc(name)}</a></li>'
         for slug, name in sections.items() if slug != "klar-tale")
-    nav += f'<li><a href="{root}klar-tale/">Klar Tale</a></li>'
     nav += f'<li><a href="{root}type/ugen-i-eu/"{cur if active == "type-ugen-i-eu" else ""}>Ugen i EU</a></li>'
     nav += f'<li><a href="{root}type/ministersvar/"{cur if active == "type-ministersvar" else ""}>Ministersvar</a></li>'
     page_title = seo_title or (seo_titel(title, site['navn']) if title != site["navn"] else f"{site['navn']} – {site['undertitel']}")
@@ -644,7 +648,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}klar-tale/">Klar Tale – Nyheder skrevet i let dansk</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -1083,7 +1087,8 @@ def breadcrumb_ld(site, a: Article, abs_url: str):
     base = site["base_url"]
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": site["navn"], "item": base + "/"},
-        {"@type": "ListItem", "position": 2, "name": a.section_name, "item": f"{base}/sektion/{a.section}/"},
+        ({"@type": "ListItem", "position": 2, "name": "Arkiv", "item": f"{base}/arkiv/"} if er_klar_tale(a) else
+         {"@type": "ListItem", "position": 2, "name": a.section_name, "item": f"{base}/sektion/{a.section}/"}),
         {"@type": "ListItem", "position": 3, "name": a.title, "item": abs_url}]}
 
 
@@ -1126,7 +1131,7 @@ def render_article(site, sections, a: Article, arts):
     updated = (f' · Opdateret <time datetime="{a.updated.isoformat()}">{dansk_dato(a.updated, med_tid=True)}</time>'
                if a.updated else "")
     abs_url = f"{site['base_url']}/{a.url}"
-    meta_desc = seo_beskrivelse(a.summary)
+    meta_desc = seo_beskrivelse(a.description or a.summary)
     import json as _json
     info = IMG_INFO.get(a.illustration) if a.illustration else None
     if a.illustration and info and info.get("og"):
@@ -1205,7 +1210,7 @@ def render_article(site, sections, a: Article, arts):
     content = f"""
 <article class="story">
   <header class="story-head">
-    <p class="kicker kicker-{a.section}">{type_label(a, root)}<a href="{root}sektion/{a.section}/">{esc(a.section_name)}</a>{(" · " + esc(a.kicker)) if a.kicker and a.kicker not in (a.type_name, a.section_name, "Forklaret") else ""}</p>
+    <p class="kicker kicker-{a.section}">{type_label(a, None if er_klar_tale(a) else root)}<a href="{root}{'arkiv/' if er_klar_tale(a) else 'sektion/' + a.section + '/'}">{esc(a.section_name)}</a>{(" · " + esc(a.kicker)) if a.kicker and a.kicker not in (a.type_name, a.section_name, "Forklaret") else ""}</p>
     <h1>{esc(a.title)}</h1>
     {illustration_html(a, root)}
     <p class="standfirst">{esc(a.summary)}</p>
@@ -1416,10 +1421,20 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
     root = "../"
     meta, body = parse_front_matter(path.read_text(encoding="utf-8"), path)
     blocks = {"{{rettelseslog}}": corrections_log(site, arts, root), "{{forklaringer}}": explainer_list(arts, root),
+              "{{data_tabeller_inflation_ledighed}}": data_tabel_charts(), "{{data_tabel_el}}": data_tabel_el(),
+              "{{data_tabel_ted}}": data_tabel_ted(), "{{data_tabel_lobby}}": data_tabel_lobby(),
+              "{{data_tabel_sanktioner}}": data_tabel_sanktioner(),
+              "{{data_tabel_mff}}": data_tabel_csv("europaposten-mff-afstemning-dk-2026-04-28.csv",
+                                                   ["navn", "parti", "gruppe_europa_parlamentet", "stemme"],
+                                                   ["Medlem", "Parti", "Gruppe i Europa-Parlamentet", "Stemme"]),
+              "{{data_tabel_fisk}}": data_tabel_csv("europaposten-fiskekvoter-nordsoeen-2027.csv",
+                                                   ["art", "omraade", "totalkvote_2027_ton", "aendring_fra_2026_procent"],
+                                                   ["Art", "Område", "Totalkvote 2027 (ton)", "Ændring fra 2026 (pct.)"]),
               "{{klar_tale}}": klar_tale_list(arts, root), "{{ugen_i_eu_arkiv}}": ugen_i_eu_list(arts, root),
               "{{eu_grafer_arkiv}}": eu_grafer_list(arts, root)}
     body = (body.replace("{{redaktoer}}", site.get("redaktoer", "")).replace("{{email}}", site["kontakt_email"])
-            .replace("{{antal_artikler}}", str(len(arts))))
+            .replace("{{antal_artikler}}", str(len(arts)))
+            .replace("{{udgivelsestakt}}", udgivelsestakt(arts)))
     title = meta.get("title", path.stem)
     body_html = markdown(body)
     for k, v in blocks.items():
@@ -1438,8 +1453,37 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
     if slug in ("om-os", "redaktion-og-metode") and site.get("redaktoer"):
         ld = {"@context": "https://schema.org", "@graph": [org_ld(site), person_ld(site)]}
         extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-    elif slug in ("ugen-i-eu", "klar-tale"):
+    elif slug in ("ugen-i-eu", "om-eu"):
         extra = collection_page_ld(site, title, meta.get("summary", ""), f"{slug}/")
+    elif slug == "nyhedsbrev":
+        abs_url = f"{site['base_url']}/nyhedsbrev/"
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "@id": abs_url + "#webpage", "url": abs_url,
+              "name": title, "description": meta.get("summary", ""), "inLanguage": "da",
+              "isPartOf": {"@id": site["base_url"] + "/#website"},
+              "publisher": {"@id": site["base_url"] + "/#org"},
+              "about": {"@type": "CreativeWorkSeries", "@id": site["base_url"] + "/ugen-i-eu/#serie",
+                        "name": "Ugen i EU", "url": site["base_url"] + "/ugen-i-eu/",
+                        "description": "Europapostens gratis nyhedsbrev hver søndag med ugens vigtigste EU-sager med dansk vinkel."},
+              "potentialAction": {"@type": "SubscribeAction", "target": abs_url}}
+        extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    elif slug == "data":
+        abs_url = f"{site['base_url']}/data/"
+        filer = data_filer()
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "@id": abs_url + "#collection", "url": abs_url,
+             "name": title, "description": meta.get("summary", ""), "inLanguage": "da",
+             "isPartOf": {"@id": site["base_url"] + "/#website"},
+             "publisher": {"@id": site["base_url"] + "/#org"},
+             "mainEntity": {"@id": abs_url + "#dataset"}},
+            {"@type": "Dataset", "@id": abs_url + "#dataset", "name": "Europapostens åbne EU-data",
+             "description": meta.get("summary", ""), "url": abs_url, "inLanguage": "da",
+             "license": "https://creativecommons.org/licenses/by/4.0/",
+             "creator": {"@id": site["base_url"] + "/#org"},
+             "isAccessibleForFree": True,
+             "distribution": [{"@type": "DataDownload", "contentUrl": site["base_url"] + "/" + f,
+                               "encodingFormat": "text/csv" if f.endswith(".csv") else "application/json"} for f in filer]}
+        ]}
+        extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     elif slug == "eu-grafer":
         abs_url = f"{site['base_url']}/eu-grafer/"
         ld = {"@context": "https://schema.org", "@graph": [
@@ -1484,7 +1528,7 @@ def render_forfatter_oversigt(site, sections, arts):
       <p>{esc(site.get("redaktoer_titel", "Chefredaktør og ansvarshavende redaktør"))} siden oktober 2026. Har det redaktionelle og juridiske ansvar for indholdet på europaposten.dk.</p></li>
     </ul>
     {ekst_sektion}
-    <p>Læs mere om arbejdsgange, primærkilder, AI-brug og tilmeldingen til Pressenævnet på <a href="{root}redaktion-og-metode/">Redaktion og metode</a>.</p>
+    <p>Læs mere om arbejdsgange, primærkilder, AI-brug og tilmeldingen til Pressenævnet (registreret 3. december 2026, sag nr. 2026-11672) på <a href="{root}redaktion-og-metode/">Redaktion og metode</a>.</p>
   </div>
 </article>"""
     extra = collection_page_ld(site, "Redaktion og skribenter", "Oversigt over ansvarshavende redaktør og skribenter på Europaposten.", "forfatter/")
@@ -1543,7 +1587,7 @@ def render_search_index(site, sections, arts):
     """Søgeindeks som JSON: titel, manchet, emne, sektion, type og sag for hver artikel."""
     import json as _json
     items = []
-    for a in arts:
+    for a in uden_klar_tale(arts):
         items.append({
             "t": a.title, "u": a.url, "s": a.summary, "k": a.kicker or "",
             "n": a.section_name, "y": a.type_name, "d": dansk_dato(a.date),
@@ -1609,7 +1653,7 @@ def rss_image(site, a):
 def render_news_sitemap(site, arts, now=None):
     """Google News-sitemap: kun artikler fra de seneste 48 timer (Googles krav)."""
     now = now or dt.datetime.now(TZ)
-    recent = [a for a in arts if now - a.date <= dt.timedelta(hours=48) and a.date <= now]
+    recent = [a for a in uden_klar_tale(arts) if now - a.date <= dt.timedelta(hours=48) and a.date <= now]
     body = "".join(
         f"<url><loc>{esc(site['base_url'])}/{a.url}</loc><news:news><news:publication><news:name>{esc(site['navn'])}</news:name>"
         f"<news:language>da</news:language></news:publication><news:publication_date>{a.date.isoformat()}</news:publication_date>"
@@ -1618,15 +1662,281 @@ def render_news_sitemap(site, arts, now=None):
             f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{body}</urlset>\n')
 
 
+# ---------------------------------------------------------------- åbne data som tekst (GEO 29.12.2026)
+EU_PLATFORM = STATIC / "data" / "eu-platform"
+
+
+def data_filer() -> list[str]:
+    """Relative stier til de CSV/JSON-datafiler, der udgives (til sitemap og Dataset-schema)."""
+    ud = []
+    if EU_PLATFORM.exists():
+        for p in sorted(EU_PLATFORM.rglob("*")):
+            if p.is_file() and p.suffix in (".json", ".csv"):
+                ud.append("data/eu-platform/" + p.relative_to(EU_PLATFORM).as_posix())
+    for p in sorted((STATIC / "data").glob("*.csv")):
+        ud.append("static/data/" + p.name)
+    return ud
+
+
+def _json_fil(rel):
+    p = EU_PLATFORM / rel
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def dk_tal(v, dec=1):
+    """Tal med dansk tusindtals- og decimaltegn."""
+    if v is None or v == "":
+        return "–"
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return esc(str(v))
+    if dec == 0 or x == int(x) and dec == 0:
+        t = f"{x:,.0f}"
+    else:
+        t = f"{x:,.{dec}f}"
+    return t.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _heltal(v):
+    return dk_tal(v, 0)
+
+
+def _maaned(p):
+    try:
+        y, m = str(p).split("-")[:2]
+        return f"{MAANEDER[int(m) - 1][:3]}. {y}"
+    except (ValueError, IndexError):
+        return esc(str(p))
+
+
+def _tid_dk(iso):
+    try:
+        d = dt.datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(TZ)
+        return f"{d.day}. {MAANEDER[d.month - 1][:3]} {d.year} kl. {d:%H.%M}"
+    except ValueError:
+        return esc(str(iso))
+
+
+def _dato_dk(iso):
+    try:
+        d = dt.date.fromisoformat(str(iso)[:10])
+        return f"{d.day}. {MAANEDER[d.month - 1][:3]} {d.year}"
+    except ValueError:
+        return esc(str(iso or ""))
+
+
+def _tabel(head, rows, caption):
+    if not rows:
+        return ""
+    h = "".join(f'<th scope="col">{esc(c)}</th>' for c in head)
+    b = "".join("<tr>" + "".join((f'<th scope="row">{c}</th>' if i == 0 else f"<td>{c}</td>") for i, c in enumerate(r)) + "</tr>" for r in rows)
+    return (f'<div class="table-wrap data-tabel"><table><caption>{esc(caption)}</caption>'
+            f"<thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>")
+
+
+def data_tabel_charts(maaneder=12):
+    ud = []
+    for rel in ("charts/dk_hicp_vs_eu.json", "charts/dk_unemployment_vs_eu.json"):
+        d = _json_fil(rel)
+        if not d:
+            continue
+        dk = {r["period"]: r.get("value") for r in d.get("series", {}).get("DK", [])}
+        eu = {r["period"]: r.get("value") for r in d.get("series", {}).get("EU27_2020", [])}
+        perioder = sorted(set(dk) | set(eu))[-maaneder:]
+        rows = [[_maaned(p), dk_tal(dk.get(p)), dk_tal(eu.get(p))] for p in reversed(perioder)]
+        enhed = d.get("unit", "")
+        seneste = perioder[-1] if perioder else ""
+        tekst = ""
+        if seneste:
+            tekst = (f'<p>{esc(d.get("title", ""))}: I {_maaned(seneste)} var tallet {dk_tal(dk.get(seneste))} {esc(enhed)} '
+                     f'i Danmark og {dk_tal(eu.get(seneste))} {esc(enhed)} i EU.</p>')
+        ud.append(tekst + _tabel(["Måned", f"Danmark ({enhed})", f"EU ({enhed})"], rows,
+                                 f'{d.get("title", "")}, de seneste {len(perioder)} måneder. Kilde: {d.get("source_line", "")}'))
+    return "\n".join(x for x in ud if x)
+
+
+def data_tabel_el():
+    d = _json_fil("packs/energy.json")
+    if not d:
+        return ""
+    grupper = {}
+    for r in d.get("latest", []):
+        g = grupper.setdefault(r["direction_id"], {"label": r.get("label", r["direction_id"]), "period": r["period"], "mw": 0.0})
+        g["mw"] += float(r.get("obs_value") or 0)
+    # Retninger, der mangler i 'latest': brug den seneste måling i serien (sum ved samme tidspunkt).
+    for dirn in d.get("directions", []):
+        k = dirn["id"]
+        serie = d.get("series", {}).get(k) or []
+        if k in grupper or not serie:
+            continue
+        sidst = max(str(r.get("period", "")) for r in serie)
+        mw = sum(float(r.get("obs_value", r.get("value", 0)) or 0) for r in serie if str(r.get("period", "")) == sidst)
+        grupper[k] = {"label": dirn.get("label", k), "period": sidst, "mw": mw}
+    orden = [x["id"] for x in d.get("directions", [])] or list(grupper)
+    rows = [[esc(grupper[k]["label"]), dk_tal(grupper[k]["mw"], 0), _tid_dk(grupper[k]["period"])] for k in orden if k in grupper]
+    k = d.get("kpis", {})
+    tekst = ""
+    if k:
+        tekst = (f'<p>Udsnittet har {_heltal(k.get("observation_count"))} målinger fordelt på {_heltal(k.get("direction_count"))} retninger. '
+                 f'Den største enkelte måling var {dk_tal(k.get("peak_observation_mw"), 0)} MW ({esc(k.get("peak_observation_label", ""))}, '
+                 f'{_tid_dk(k.get("peak_observation_period", ""))}).</p>')
+    return tekst + _tabel(["Retning", "MW", "Seneste måling"], rows,
+                          "Seneste elstrøm over Danmarks grænser pr. retning (MW). Kilde: " + d.get("source_line", ""))
+
+
+def data_tabel_ted(antal=15):
+    d = _json_fil("packs/ted.json")
+    if not d:
+        return ""
+    k = d.get("kpis", {})
+    tekst = ""
+    if k:
+        tekst = (f'<p>Udsnittet har {_heltal(k.get("notice_count"))} bekendtgørelser, heraf {_heltal(k.get("danish_notice_count"))} '
+                 f'med dansk ordregiver. Den seneste er offentliggjort {_dato_dk(k.get("latest_publication_date"))}.</p>')
+    dk = [n for n in d.get("notices", []) if n.get("is_danish")]
+    dk.sort(key=lambda n: n.get("publication_date", ""), reverse=True)
+    rows = []
+    for n in dk[:antal]:
+        vaerdi = "–" if n.get("estimated_value") in (None, "") else f'{_heltal(n["estimated_value"])} {esc(n.get("currency") or "")}'.strip()
+        rows.append([_dato_dk(n.get("publication_date")), esc(n.get("buyer_name") or ""), esc(n.get("title") or ""),
+                     esc(n.get("cpv_label") or ""), vaerdi])
+    return tekst + _tabel(["Dato", "Ordregiver", "Titel", "Sektor", "Anslået værdi"], rows,
+                          f"De {len(rows)} seneste EU-udbud med dansk ordregiver. Kilde: " + d.get("source_line", ""))
+
+
+def data_tabel_lobby(antal=15):
+    d = _json_fil("packs/lobby.json")
+    if not d:
+        return ""
+    k = d.get("kpis", {})
+    tekst = ""
+    if k:
+        tekst = (f'<p>EU\'s lobbyregister har {_heltal(k.get("organisation_count"))} organisationer, heraf '
+                 f'{_heltal(k.get("danish_organisation_count"))} danske. De danske organisationer har tilsammen indberettet '
+                 f'lobbyudgifter for {_heltal(k.get("danish_spend_eur"))} euro og har {_heltal(k.get("danish_ep_accredited"))} '
+                 f'akkrediterede personer til Europa-Parlamentet.</p>')
+    dk = sorted(d.get("danish", []), key=lambda o: float(o.get("lobby_spend_eur") or 0), reverse=True)
+    rows = [[esc(o.get("name") or ""), esc(o.get("city") or ""), _heltal(o.get("lobby_spend_eur")),
+             dk_tal(o.get("members_fte")), _heltal(o.get("ep_accredited_persons"))] for o in dk[:antal]]
+    return tekst + _tabel(["Organisation", "By", "Lobbyudgifter (euro)", "Fuldtidsansatte", "EP-adgang (personer)"], rows,
+                          f"De {len(rows)} danske organisationer med de højeste indberettede lobbyudgifter. Kilde: " + d.get("source_line", ""))
+
+
+def data_tabel_sanktioner():
+    d = _json_fil("packs/sanctions.json")
+    if not d:
+        return ""
+    k = d.get("kpis", {})
+    tekst = ""
+    if k:
+        tekst = (f'<p>EU\'s sanktionsliste har {_heltal(k.get("listing_count"))} opførelser fordelt på {_heltal(k.get("regime_count"))} regimer. '
+                 f'{_heltal(k.get("recent_additions_90d"))} er kommet til de seneste 90 dage. Den seneste opførelse er fra '
+                 f'{_dato_dk(k.get("latest_listed_on"))}.</p>')
+    reg = sorted(d.get("regimes", []), key=lambda r: int(r.get("listing_count") or 0), reverse=True)
+    rows = [[esc(r.get("programme") or ""), _heltal(r.get("listing_count")), _heltal(r.get("recent_additions_90d")),
+             _dato_dk(r.get("latest_listed_on"))] for r in reg]
+    return tekst + _tabel(["Regime", "Opførelser", "Nye seneste 90 dage", "Seneste opførelse"], rows,
+                          "EU-sanktioner pr. regime. Kilde: " + d.get("source_line", ""))
+
+
+def data_tabel_csv(navn, felter, overskrifter):
+    p = STATIC / "data" / navn
+    if not p.exists():
+        return ""
+    with p.open(encoding="utf-8", newline="") as f:
+        raekker = list(csv.DictReader(f))
+    rows = []
+    for r in raekker:
+        ud = []
+        for felt in felter:
+            v = (r.get(felt) or "").strip()
+            if felt in ("totalkvote_2027_ton",):
+                ud.append(_heltal(v) if v else "–")
+            elif felt == "aendring_fra_2026_procent":
+                ud.append(dk_tal(v) if v else "–")
+            else:
+                ud.append(esc(v))
+        rows.append(ud)
+    return _tabel(overskrifter, rows, navn)
+
+
+def udgivelsestakt(arts) -> str:
+    """Gennemsnitligt antal udgivelser pr. dag siden den første artikel, inkl. tegninger og grafer."""
+    if not arts:
+        return ""
+    foerste = min(a.date.date() for a in arts)
+    dage = (dt.datetime.now(TZ).date() - foerste).days + 1
+    snit = len(arts) / max(dage, 1)
+    return (f"i gennemsnit {dk_tal(snit)} om dagen siden den første artikel {foerste.day}. {MAANEDER[foerste.month - 1]} {foerste.year}, "
+            f"når Dagens tegning, EU-grafer og øvrige artikeltyper tælles med")
+
+
+KLAR_TALE_NEDLAGT = ("klar-tale/", "klar-tale-saadan-arbejder-vi/", "type/klar-tale/", "sektion/klar-tale/")
+
+
+def git_dato(path) -> str | None:
+    """Seneste commit-tidspunkt for en fil (ISO), eller None hvis git ikke kan svare."""
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path)], cwd=ROOT,
+                             capture_output=True, text=True, timeout=20)
+        v = out.stdout.strip()
+        return v or None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def _side_dato(path: Path) -> str | None:
+    """En fast sides ændringsdato: 'updated' i front matter, ellers seneste commit."""
+    try:
+        meta, _ = parse_front_matter(path.read_text(encoding="utf-8"), path)
+        if meta.get("updated"):
+            return str(meta["updated"]).strip()
+    except Exception:
+        pass
+    return git_dato(path)
+
+
 def render_sitemap(site, sections, arts):
-    urls = ["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER] + [f"{k}/" for k, v in PAGES.items() if v.exists()] + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER] + (["forfatter/", "forfatter/silas-grasoe/"] if site.get("redaktoer") else []) + [a.url for a in arts]
+    urls = (["", "arkiv/", "emner/"] + [f"type/{t}/" for t in ARTIKELTYPER]
+            + [f"{k}/" for k, v in PAGES.items() if v.exists()]
+            + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER]
+            + (["forfatter/", "forfatter/silas-grasoe/"] if site.get("redaktoer") else [])
+            + [a.url for a in arts] + data_filer())
+    # Klar Tale er droppet 29.12.2026: hub- og kategoriadresserne omdirigeres og står ikke i sitemap'en.
+    # De eksisterende Klar Tale-artikler bliver på deres egne adresser.
+    urls = [u for u in urls if u not in KLAR_TALE_NEDLAGT]
+    seneste = max((a.modified for a in arts), default=None)
+    seneste_s = seneste.isoformat() if seneste else None
+
+    def nyeste(gruppe):
+        m = max((a.modified for a in gruppe), default=None)
+        return m.isoformat() if m else seneste_s
+
+    sidst_committet = git_dato(ROOT / "build.py")
     lastmod = {a.url: a.modified.isoformat() for a in arts}
-    if arts and site.get("redaktoer"):
-        lastmod["forfatter/silas-grasoe/"] = max(a.modified for a in arts).isoformat()
-        lastmod["forfatter/"] = lastmod["forfatter/silas-grasoe/"]
-    if arts:
-        lastmod[""] = max(a.modified for a in arts).isoformat()
-    body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "") + "</url>" for u in urls)
+    for u in urls:
+        if u in lastmod:
+            continue
+        if u in ("", "arkiv/", "emner/", "forfatter/", "forfatter/silas-grasoe/"):
+            lastmod[u] = seneste_s
+        elif u.startswith("type/"):
+            lastmod[u] = nyeste([a for a in arts if a.type == u.split("/")[1]])
+        elif u.startswith("sektion/"):
+            lastmod[u] = nyeste([a for a in arts if a.section == u.split("/")[1]])
+        elif u.startswith("sag/"):
+            lastmod[u] = nyeste([a for a in arts if u.split("/")[1] in a.sager])
+        elif u.startswith(("data/eu-platform/", "static/data/")):
+            fil = (STATIC / "data" / "eu-platform" / u[len("data/eu-platform/"):]) if u.startswith("data/") else ROOT / u
+            lastmod[u] = git_dato(fil) or sidst_committet or seneste_s
+        else:
+            slug = u.rstrip("/")
+            d = _side_dato(PAGES[slug]) if slug in PAGES else None
+            lastmod[u] = d or sidst_committet or seneste_s
+    body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{esc(str(lastmod[u]))}</lastmod>" if lastmod.get(u) else "") + "</url>" for u in urls)
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
 
@@ -1650,25 +1960,24 @@ def render_llms(site, sections, arts) -> str:
              "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/. "
              "Kunstig intelligens bruges som værktøj til research og udkast; chefredaktøren har det redaktionelle og juridiske ansvar for indholdet.", "",
              "## Om og troværdighed", "",
-             f"- [Redaktion og metode]({b}/redaktion-og-metode/): samlet oversigt over redaktør, udgiver (CVR 40092781), Pressenævnet (sag nr. 2026-11672), primærkilder, rettelsespolitik og AI-metode",
+             f"- [Redaktion og metode]({b}/redaktion-og-metode/): samlet oversigt over redaktør, udgiver (CVR 40092781), Pressenævnet (registreret 3. december 2026, sag nr. 2026-11672), primærkilder, rettelsespolitik og AI-metode",
              f"- [Om Europaposten og redaktionen]({b}/om-os/): mission, ejerskab og økonomi",
              f"- [Redaktionelle retningslinjer]({b}/redaktionelle-retningslinjer/): kildekritik, balance og faktatjek",
              f"- [Sådan bruger vi AI]({b}/saadan-bruger-vi-ai/): hvad AI gør, og hvad redaktøren kontrollerer",
-             f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet",
+             f"- [Rettelser og klager]({b}/rettelser-og-klager/): rettelsespolitik, offentlig rettelseslog og Pressenævnet (registreret 3. december 2026, sag nr. 2026-11672)",
              f"- [Redaktion og skribenter]({b}/forfatter/) og [Forfatter: {site.get('redaktoer', '')}]({b}{FORFATTER_STI})",
-             "- [Pressenævnets liste over anmeldte medier](https://www.pressenaevnet.dk/hvem-kan-man-klage-over/): uafhængig registrering af europaposten.dk (sag nr. 2026-11672)", "",
+             "- [Pressenævnets liste over anmeldte medier](https://www.pressenaevnet.dk/hvem-kan-man-klage-over/): uafhængig registrering af europaposten.dk 3. december 2026 (sag nr. 2026-11672)", "",
              "## Centrale indgange og hub-sider", "",
              f"- [Forside]({b}/): de nyeste EU-nyheder med dansk vinkel",
              f"- [Ugen i EU]({b}/ugen-i-eu/): fast søndagsoverblik, komplet arkiv og gratis nyhedsbrev ([tilmelding]({b}/nyhedsbrev/))",
              f"- [EU-grafer]({b}/eu-grafer/): alle datagrafer, der sammenligner Danmark med EU-27 på officielle primærdata",
              f"- [Ministersvar]({b}/type/ministersvar/): danske ministres svar til Folketinget om EU-sager med direkte link til ft.dk",
-             f"- [Klar Tale]({b}/klar-tale/): nyheder skrevet i let dansk om kommunen, rettigheder og EU",
              f"- [Åbne data]({b}/data/) og [Åbent EU-data-API](https://api.europaposten.dk): 11 åbne EU-datasæt uden API-nøgle (CC BY 4.0, inkl. /v1/ontology og /v1/datapackage.json)",
              f"- [Om EU – forklaringer]({b}/om-eu/): hvem bestemmer hvad i EU, og hvordan bliver en EU-lov til",
              f"- [Arkiv]({b}/arkiv/) og [Emner og artikeltyper]({b}/emner/)",
              f"- [RSS]({b}/rss.xml), [sitemap]({b}/sitemap.xml) og [nyhedssitemap]({b}/news-sitemap.xml)", "",
              "## Sektioner", ""]
-    lines += [f"- [{n}]({b}/sektion/{s}/)" for s, n in sections.items()]
+    lines += [f"- [{n}]({b}/sektion/{s}/)" for s, n in sections.items() if s != "klar-tale"]
     lines += ["", "## Sager vi følger", ""]
     lines += [f"- [{n}]({b}/sag/{k}/): {kort_tekst(d, 110)}" for k, (n, d) in SAGER.items()]
     if forkl:
@@ -1713,7 +2022,7 @@ def render_llms_full(site, sections, arts) -> str:
             body = re.sub(r"^(#{2,4}) ", lambda m: "#" + m.group(1) + " ", body, flags=re.M)  # ét niveau ned under h2
             out += [f"## {label}", f"Kilde: {b}/{slug}/", "", body, ""]
     out += ["## Alle artikler", "", "Nyeste først. Format: titel (type, sektion, dato) – URL – manchet.", ""]
-    for a in arts:
+    for a in uden_klar_tale(arts):
         out += [f"- [{a.title}]({b}/{a.url}) ({a.type_name}, {a.section_name}, {a.date.date().isoformat()}): {' '.join(a.summary.split())}"]
     out.append("")
     return "\n".join(out)
@@ -1797,8 +2106,19 @@ def build():
     for slug, path in PAGES.items():
         if path.exists():
             write(OUT / slug / "index.html", render_page(site, sections, path, arts, slug=slug))
+    # Omdirigeringer igen til sidst, så en side i PAGES ikke overskriver en omdirigering (fx /klar-tale/).
+    for gammel, ny in omdirigeringer():
+        dest = f"{site['base_url']}/{ny}"
+        rel = "/".join([".."] * len(gammel.strip("/").split("/"))) + "/" + ny
+        write(OUT / gammel / "index.html",
+              f'<!doctype html><html lang="da"><meta charset="utf-8"><title>Siden er flyttet</title>'
+              f'<meta http-equiv="refresh" content="0; url={esc(dest)}"><link rel="canonical" href="{esc(dest)}">'
+              f'<meta name="robots" content="noindex"><script>location.replace({json.dumps(rel)})</script>'
+              f'<p>Siden er flyttet: <a href="{esc(dest)}">{esc(dest)}</a></p></html>')
     write(OUT / "rss.xml", render_rss(site, arts))
     write(OUT / "sitemap.xml", render_sitemap(site, sections, arts))
+    if (STATIC / "_redirects").exists():  # Cloudflare Pages læser _redirects i roden; GitHub Pages ignorerer filen
+        shutil.copyfile(STATIC / "_redirects", OUT / "_redirects")
     write(OUT / "news-sitemap.xml", render_news_sitemap(site, arts))
     write(OUT / "robots.txt", render_robots(site))
     write(OUT / "llms.txt", render_llms(site, sections, arts))
