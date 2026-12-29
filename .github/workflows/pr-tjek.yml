@@ -34,3 +34,13 @@ jobs:
           else
             echo "Ingen ændrede Markdown-filer i content/."
           fi
+      - name: Primærkilde-tjek af ændrede artikler
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          filer=$(git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'content/artikler/*.md' || true)
+          if [ -n "$filer" ]; then
+            python3 scripts/primaerkilde_tjek.py $filer
+          else
+            echo "Ingen ændrede artikler i content/artikler/."
+          fi
