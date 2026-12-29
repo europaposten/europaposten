@@ -270,3 +270,18 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .soeg-liste .soeg-punkt{padding:16px 0}
 .soeg-liste .soeg-manchet{margin:4px 0 0;color:var(--muted);font-size:.95rem;max-width:46em}
 @media (max-width:640px){.soeg-raekke{flex-direction:column}.soeg-raekke button{width:100%}}
+
+/* Cookie-samtykke til Google Analytics 4 */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:var(--paper);color:var(--ink);border-top:3px solid var(--navy);box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+.cookie-banner[hidden]{display:none}
+.cookie-banner-indhold{max-width:var(--wrap);margin:0 auto;padding:16px 20px 18px}
+.cookie-banner h2{font-size:1.05rem;margin:0 0 6px}
+.cookie-banner h2:focus{outline:none}
+.cookie-banner p{margin:0 0 12px;max-width:70em;line-height:1.5;font-size:.95rem}
+.cookie-banner a{text-decoration:underline}
+.cookie-banner-knapper{display:flex;flex-wrap:wrap;gap:10px}
+.cookie-knap{font:inherit;font-weight:700;min-width:170px;padding:10px 18px;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:0;cursor:pointer}
+.cookie-knap:hover{background:var(--tint)}
+.cookie-knap:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.footer button.cookie-link, .footer [data-cookie-indstillinger]{cursor:pointer}
+@media (max-width:640px){.cookie-knap{flex:1 1 100%}}
