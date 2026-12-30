@@ -7,7 +7,12 @@ summary: "Česko zpřísnilo pravidla pro pyrotechniku včetně zákazových zó
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Satirická grafika: kategorie EU F1-F4, věkové hranice 12, 16 a 18 let; F4 jen pro profesionály."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "pyrotechnika-pravidla-eu-cesko"
+section: "politik"
+lang: "cs"
+country: "CZ"
+edition: "euro-post"
 sources:
   - title: "Směrnice 2013/29/EU o pyrotechnických výrobcích (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=celex%3A32013L0029"
