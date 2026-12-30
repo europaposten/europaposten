@@ -3,6 +3,8 @@ title: "Sverige slänger 132 kilo mat per person, och livsmedelsindustrins avfal
 seo_title: "Sverige: 132 kilo livsmedelsavfall per person"
 slug: sverige-matsvinn-132-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: SE
 lang: sv

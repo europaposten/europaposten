@@ -9,6 +9,7 @@ import build
 
 from .editions import EDITIONS, SITE
 from .i18n import t
+from .stories import DK_PRIMARY, dk_has_counterpart, dk_primary_url, sitemap_hreflang_xml, story_hreflang_html
 
 BASE = SITE["base_url"].rstrip("/")
 AI_CRAWLERS = [
@@ -17,36 +18,28 @@ AI_CRAWLERS = [
 ]
 
 
-DK_PRIMARY = "https://europaposten.dk"
-
-
 def abs_url(path: str) -> str:
     path = path.lstrip("/")
     return f"{BASE}/{path}" if path else f"{BASE}/"
 
 
-def dk_primary_url(page_path: str, *, article_type: str = "") -> str:
-    """Europaposten.dk's own address for a page in the mirrored DK edition.
-
-    The DK edition is generated from the same files as europaposten.dk, so the
-    Danish text exists twice. europaposten.dk is the primary address: every DK
-    page points its canonical there instead of competing with it in search.
-    """
-    path = page_path.strip("/")
-    if article_type == "kronik" and path.startswith("artikler/"):
-        path = "kronik/" + path[len("artikler/"):]
-    return f"{DK_PRIMARY}/{path}/" if path else f"{DK_PRIMARY}/"
-
-
-def hreflang_links(page_path: str, *, article_slug: str | None = None, articles_by_cc: dict | None = None) -> str:
+def hreflang_links(page_path: str, *, article_slug: str | None = None, articles_by_cc: dict | None = None,
+                   story: str | None = None) -> str:
     """page_path is relative to an edition root, e.g. '' or 'om-os/' or 'artikler/slug/'."""
     links = []
+    if story and articles_by_cc:
+        html = story_hreflang_html(articles_by_cc, story, build.esc)
+        if html:
+            return html
     if article_slug and articles_by_cc:
+        # Same slug in several editions is rare; story: is the link between versions.
         for ed in EDITIONS:
             match = next((a for a in articles_by_cc.get(ed["cc"], []) if a.slug == article_slug), None)
             if match:
-                href = abs_url(f"{ed['cc']}/{match.url}")
+                href = dk_primary_url(match.url, article_type=getattr(match, "type", "")) if ed["cc"] == "dk" else abs_url(f"{ed['cc']}/{match.url}")
                 links.append(f'<link rel="alternate" hreflang="{ed["hreflang"]}" href="{build.esc(href)}">')
+                if ed["cc"] == "dk":
+                    links.append(f'<link rel="alternate" hreflang="da" href="{build.esc(href)}">')
         links.append(f'<link rel="alternate" hreflang="x-default" href="{build.esc(BASE + "/")}">')
         return "\n".join(links)
     for ed in EDITIONS:
@@ -134,8 +127,8 @@ def render_sitemap_index(lastmod: str) -> str:
             + "".join(items) + "</sitemapindex>\n")
 
 
-def url_entry(loc: str, lastmod: str) -> str:
-    return f"<url><loc>{build.esc(loc)}</loc><lastmod>{build.esc(lastmod)}</lastmod></url>"
+def url_entry(loc: str, lastmod: str, extra: str = "") -> str:
+    return f"<url><loc>{build.esc(loc)}</loc><lastmod>{build.esc(lastmod)}</lastmod>{extra}</url>"
 
 
 def render_hub_sitemap(lastmod: str) -> str:
@@ -144,15 +137,22 @@ def render_hub_sitemap(lastmod: str) -> str:
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
 
-def render_edition_sitemap(edition: dict, arts, pages: list[str], lastmods: dict[str, str], fallback: str) -> str:
+def render_edition_sitemap(edition: dict, arts, pages: list[str], lastmods: dict[str, str], fallback: str,
+                          articles_by_cc: dict | None = None) -> str:
     urls = [""] + pages + [a.url for a in arts] + data_file_urls()
+    story_by_url = {a.url: a.story for a in arts if getattr(a, "story", "") and getattr(a, "scope", "") == "eu"}
     body = []
     for u in urls:
         loc = abs_url(f"{edition['cc']}/{u}")
         lm = lastmods.get(u) or fallback
-        body.append(url_entry(loc, lm))
+        extra = ""
+        story = story_by_url.get(u)
+        if story and articles_by_cc:
+            extra = sitemap_hreflang_xml(articles_by_cc, story, build.esc)
+        body.append(url_entry(loc, lm, extra))
     return ('<?xml version="1.0" encoding="utf-8"?>'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">'
             + "".join(body) + "</urlset>\n")
 
 

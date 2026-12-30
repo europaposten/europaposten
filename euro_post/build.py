@@ -151,7 +151,7 @@ def build():
                                         articles_by_cc, robots="noindex, follow"))
         write(dest / "rss.xml", seo.render_rss(ed, arts))
         edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/"] + [f"sektion/{s}/" for s in sections]
-        write(dest / "sitemap.xml", seo.render_edition_sitemap(ed, arts, edition_pages, lastmods, i18n_dato))
+        write(dest / "sitemap.xml", seo.render_edition_sitemap(ed, arts, edition_pages, lastmods, i18n_dato, articles_by_cc))
         write(dest / "news-sitemap.xml", seo.render_news_sitemap(ed, arts, now))
         write(dest / "llms.txt", seo.render_llms(ed, arts))
         write(dest / "llms-full.txt", seo.render_llms_full(ed, arts))

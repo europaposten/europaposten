@@ -3,6 +3,8 @@ title: "Slovenija zavrže 79 kilogramov hrane na prebivalca, četrta najmanj v E
 seo_title: "Slovenija: 79 kilogramov odpadne hrane na prebivalca"
 slug: slovenija-odpadna-hrana-79-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: SI
 lang: sl

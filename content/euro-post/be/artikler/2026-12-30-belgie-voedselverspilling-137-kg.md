@@ -3,6 +3,8 @@ title: "België verspilt 137 kilo voedsel per inwoner, industrie verspilt twee k
 seo_title: "België verspilt 137 kilo voedsel per inwoner"
 slug: belgie-voedselverspilling-137-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: BE
 lang: nl

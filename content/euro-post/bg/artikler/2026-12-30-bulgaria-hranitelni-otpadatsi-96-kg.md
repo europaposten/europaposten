@@ -3,6 +3,8 @@ title: "България изхвърля 96 кг храна на човек, п
 seo_title: "България: 96 кг хранителни отпадъци на човек"
 slug: bulgaria-hranitelni-otpadatsi-96-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: BG
 lang: bg

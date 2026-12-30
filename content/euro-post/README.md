@@ -20,6 +20,8 @@ edition: euro-post
 
 Påkrævet som hidtil: `title`, `date`, `summary`, `section`. Mindst én kilde. `draft: ja` bygges ikke.
 
+Nye artikler skal også have `scope: eu` eller `scope: national`. En EU-historie har samme `story:`-id i alle udgaver. Kladder til alle 27 lande laves med `python3 scripts/generate_story.py` (se `docs/story-generator.md`). Danmark skrives kun i `content/artikler/`.
+
 Sektioner: `politik`, `oekonomi`, `migration`, `klima-miljoe`, `forsvar`, `bag-facaden`.
 
 Valgfrie GEO-felter: `kort_fortalt`, `faq`, `description` (egen meta description).

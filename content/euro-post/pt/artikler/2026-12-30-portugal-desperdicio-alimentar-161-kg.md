@@ -3,6 +3,8 @@ title: "Portugal desperdiça 161 quilos de comida por habitante, o quinto valor 
 seo_title: "Portugal desperdiça 161 quilos de comida por habitante"
 slug: portugal-desperdicio-alimentar-161-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: PT
 lang: pt

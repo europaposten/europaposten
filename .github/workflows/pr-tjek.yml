@@ -25,6 +25,7 @@ jobs:
           python3 -m unittest discover -s tests
           python3 build.py
           python3 build_euro_post.py
+          python3 scripts/scope_tjek.py
       - name: Stil-tjek af ændrede artikler og sider
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

@@ -541,6 +541,9 @@ class Article:
                 raise ValueError(f"{path.name}: billedet mangler kreditering (illustration_credit eller illustration_photographer)")
             if self.illustration_photographer and not (self.illustration_license and self.illustration_source):
                 raise ValueError(f"{path.name}: arkivfoto skal have både illustration_license og illustration_source")
+        from euro_post.stories import parse_scope, parse_story
+        self.story = parse_story(meta, path)
+        self.scope = parse_scope(meta, path, self.date, self.story)
         self.body_md = body
         self.body_html = markdown(body)
         words = len(re.findall(r"\w+", body))
@@ -650,7 +653,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="https://theeuropost.eu/">Del af The Euro Post</a></li><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -705,7 +708,11 @@ def org_ld(site):
             "privacyPolicy": site["base_url"] + "/privatlivspolitik/",
             "masthead": site["base_url"] + "/redaktion-og-metode/",
             "memberOf": {"@type": "Organization", "name": "Pressenævnet",
-                         "url": "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/"}}
+                         "url": "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/"},
+            "parentOrganization": {"@type": "NewsMediaOrganization",
+                                   "@id": "https://theeuropost.eu/#org",
+                                   "name": "The Euro Post",
+                                   "url": "https://theeuropost.eu/"}}
 
 
 def person_ld(site):
@@ -1289,7 +1296,16 @@ def render_article(site, sections, a: Article, arts):
     news_article_json = ('{"@context":"https://schema.org","@type":"' + _ld_type + '","headline":' + json_str(a.title)
                          + ',"description":' + json_str(meta_desc) + ',"datePublished":"' + a.date.isoformat()
                          + '","inLanguage":"da",' + ld_extra + ld_image + '}')
+    story_head = ""
+    other_html = ""
+    if getattr(a, "story", "") and getattr(a, "scope", "") == "eu":
+        from euro_post.stories import other_countries_html, other_country_links, story_hreflang_html
+        by_cc = euro_post_articles_by_cc()
+        story_head = story_hreflang_html(by_cc, a.story, esc)
+        other_html = other_countries_html(
+            other_country_links(by_cc, a.story, "dk"), "Læs i andre lande", esc)
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
+{story_head}
 <meta property="og:type" content="article">
 <meta property="og:title" content="{esc(a.title)}">
 <meta property="og:description" content="{esc(meta_desc)}">\n<meta name="twitter:description" content="{esc(meta_desc)}">
@@ -1325,6 +1341,7 @@ def render_article(site, sections, a: Article, arts):
     {tegning_link(a, arts, root)}
     {ad_slot(site, "artikel-midt")}
   </div>
+  {other_html}
   <footer class="story-foot">
     {faq_html}
     {corr_html}
@@ -2014,6 +2031,18 @@ def _side_dato(path: Path) -> str | None:
     return git_dato(path)
 
 
+_EURO_POST_ARTICLES = None
+
+
+def euro_post_articles_by_cc():
+    """Published Euro Post articles, cached for story links during one build."""
+    global _EURO_POST_ARTICLES
+    if _EURO_POST_ARTICLES is None:
+        from euro_post.articles import load_all_articles
+        _EURO_POST_ARTICLES = load_all_articles()
+    return _EURO_POST_ARTICLES
+
+
 def render_sitemap(site, sections, arts):
     urls = (["", "arkiv/", "emner/", KRONIK_STI] + [f"type/{t}/" for t in ARTIKELTYPER if t != "kronik"]
             + [f"{k}/" for k, v in PAGES.items() if v.exists()]
@@ -2056,8 +2085,24 @@ def render_sitemap(site, sections, arts):
             slug = u.rstrip("/")
             d = _side_dato(PAGES[slug]) if slug in PAGES else None
             lastmod[u] = d or sidst_committet or seneste_s
-    body = "".join(f"<url><loc>{esc(site['base_url'])}/{u}</loc>" + (f"<lastmod>{esc(str(lastmod[u]))}</lastmod>" if lastmod.get(u) else "") + "</url>" for u in urls)
-    return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
+    from euro_post.stories import sitemap_hreflang_xml
+    by_cc = euro_post_articles_by_cc()
+    story_by_url = {a.url: a.story for a in arts if getattr(a, "story", "") and getattr(a, "scope", "") == "eu"}
+    parts = []
+    for u in urls:
+        item = f"<url><loc>{esc(site['base_url'])}/{u}</loc>"
+        if lastmod.get(u):
+            item += f"<lastmod>{esc(str(lastmod[u]))}</lastmod>"
+        story = story_by_url.get(u)
+        if story:
+            item += sitemap_hreflang_xml(by_cc, story, esc)
+        item += "</url>"
+        parts.append(item)
+    body = "".join(parts)
+    return ('<?xml version="1.0" encoding="utf-8"?>'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+            f"{body}</urlset>\n")
 
 
 def render_robots(site) -> str:
@@ -2167,7 +2212,8 @@ def write(path: Path, text: str):
 
 
 def build():
-    global REDAKTOER
+    global REDAKTOER, _EURO_POST_ARTICLES
+    _EURO_POST_ARTICLES = None
     site, sections = load_config()
     REDAKTOER = site.get("redaktoer", "")
     arts = load_articles(sections)
@@ -2284,6 +2330,7 @@ section: {section}
 type: Nyhed
 summary: Skriv en kort manchet på 1-2 sætninger her.
 author: Europaposten-redaktionen
+scope: national
 draft: ja
 sources:
   - Kildens navn | https://eksempel.dk/link

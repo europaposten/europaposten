@@ -3,6 +3,8 @@ title: "In Italia tre quarti dello spreco alimentare nascono in casa: 103 chili 
 seo_title: "Italia: 137 chili di spreco alimentare a testa"
 slug: italia-spreco-alimentare-137-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: IT
 lang: it

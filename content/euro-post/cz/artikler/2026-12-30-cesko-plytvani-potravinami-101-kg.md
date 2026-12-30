@@ -3,6 +3,8 @@ title: "Česko vyhodí 101 kilo potravin na obyvatele, méně než průměr EU"
 seo_title: "Česko: 101 kilo potravinového odpadu na obyvatele"
 slug: cesko-plytvani-potravinami-101-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: CZ
 lang: cs

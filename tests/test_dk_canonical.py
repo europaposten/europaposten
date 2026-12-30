@@ -37,6 +37,15 @@ class DkCanonicalTest(unittest.TestCase):
             self.assertEqual(canonical(html), f"{DK_PRIMARY}/artikler/{slug}/", slug)
             self.assertIn(f'hreflang="da" href="{DK_PRIMARY}/artikler/{slug}/"', html, slug)
 
+    def test_alle_dk_sider_peger_paa_europaposten(self):
+        pages = sorted((self.out / "dk").rglob("index.html"))
+        self.assertTrue(pages)
+        for path in pages:
+            html = path.read_text(encoding="utf-8")
+            canon = canonical(html)
+            self.assertIsNotNone(canon, str(path))
+            self.assertTrue(canon.startswith(DK_PRIMARY), f"{path}: {canon}")
+
     def test_dk_sektionssider_peger_paa_europaposten(self):
         sider = sorted((self.out / "dk" / "sektion").glob("*/index.html"))
         self.assertTrue(sider, "DK-udgaven skal have sektionssider")

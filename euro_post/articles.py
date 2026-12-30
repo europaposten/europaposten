@@ -9,6 +9,7 @@ import build
 
 from .editions import EDITION_BY_CC
 from .i18n import sections_for, t
+from .stories import parse_scope, parse_story, validate_story_clusters
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "euro-post"
@@ -115,6 +116,8 @@ class EuroArticle:
                 raise ValueError(f"{path.name}: canonical skal være en absolut https-URL")
         self.canonical = canonical
         self.seo_title = str(meta.get("seo_title") or "").strip()
+        self.story = parse_story(meta, path)
+        self.scope = parse_scope(meta, path, self.date, self.story)
         self.body_md = body
         self.body_html = build.markdown(body)
         words = len(re.findall(r"\w+", body))
@@ -154,4 +157,6 @@ def load_edition_articles(edition: dict, include_drafts: bool = False) -> list[E
 
 
 def load_all_articles() -> dict[str, list[EuroArticle]]:
-    return {cc: load_edition_articles(ed) for cc, ed in EDITION_BY_CC.items()}
+    articles = {cc: load_edition_articles(ed) for cc, ed in EDITION_BY_CC.items()}
+    validate_story_clusters(articles)
+    return articles

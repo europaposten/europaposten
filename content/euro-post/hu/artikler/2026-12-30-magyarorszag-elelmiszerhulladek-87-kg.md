@@ -3,6 +3,8 @@ title: "Magyarországon 87 kiló élelmiszerhulladék jut egy lakosra, jóval ke
 seo_title: "Magyarország: 87 kiló élelmiszerhulladék fejenként"
 slug: magyarorszag-elelmiszerhulladek-87-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: HU
 lang: hu

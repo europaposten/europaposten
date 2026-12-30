@@ -3,6 +3,8 @@ title: "Ireland wastes 131 kg of food per person, and restaurants waste more tha
 seo_title: "Ireland wastes 131 kg of food per person"
 slug: ireland-food-waste-131-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: IE
 lang: en

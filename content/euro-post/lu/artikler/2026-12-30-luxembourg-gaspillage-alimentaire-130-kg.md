@@ -3,6 +3,8 @@ title: "Au Luxembourg, 130 kilos de nourriture gaspillés par habitant, surtout 
 seo_title: "Luxembourg : 130 kilos de gaspillage par habitant"
 slug: luxembourg-gaspillage-alimentaire-130-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: LU
 lang: fr

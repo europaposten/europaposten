@@ -3,6 +3,8 @@ title: "Suomessa syntyi 104 kiloa ruokajätettä asukasta kohden, ja elintarvike
 seo_title: "Suomi: 104 kiloa ruokajätettä asukasta kohden"
 slug: suomi-ruokahaavikki-104-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: FI
 lang: fi

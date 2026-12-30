@@ -18,6 +18,8 @@ class TestTrovardighed(unittest.TestCase):
         self.assertIn("2026-11672", html)
         self.assertIn("https://www.pressenaevnet.dk/hvem-kan-man-klage-over/", html)
         self.assertIn("redaktion-og-metode/", html)
+        self.assertIn("Del af The Euro Post", html)
+        self.assertIn("https://theeuropost.eu/", html)
 
     def test_org_ld_har_udgiver_og_politikker(self):
         site, _ = _site_and_sections()
@@ -29,6 +31,8 @@ class TestTrovardighed(unittest.TestCase):
         self.assertIn("ethicsPolicy", ld)
         self.assertIn("correctionsPolicy", ld)
         self.assertEqual(ld["memberOf"]["name"], "Pressenævnet")
+        self.assertEqual(ld["parentOrganization"]["name"], "The Euro Post")
+        self.assertEqual(ld["parentOrganization"]["@id"], "https://theeuropost.eu/#org")
 
     def test_hub_sider_og_schema(self):
         site, sections = _site_and_sections()

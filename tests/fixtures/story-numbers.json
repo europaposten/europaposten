@@ -1,0 +1,17 @@
+{
+  "story": "test-eu-tal",
+  "scope": "eu",
+  "section": "oekonomi",
+  "dataset": "prc_hicp_minr",
+  "unit": "%",
+  "period": "2026-11",
+  "source_name": "Eurostat",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+  "numbers": {
+    "EU27_2020": 2.1,
+    "AT": 2.4, "BE": 2.3, "BG": 3.1, "HR": 2.8, "CY": 1.7, "CZ": 2.5, "DK": 1.9,
+    "EE": 3.0, "FI": 1.6, "FR": 1.8, "DE": 2.2, "EL": 2.6, "HU": 3.4, "IE": 2.0,
+    "IT": 1.5, "LV": 2.7, "LT": 2.9, "LU": 1.4, "MT": 2.1, "NL": 2.3, "PL": 3.2,
+    "PT": 2.0, "RO": 3.5, "SK": 2.8, "SI": 2.2, "ES": 2.4, "SE": 1.3
+  }
+}

@@ -3,6 +3,8 @@ title: "Malta tarmi 136 kilo ikel għal kull persuna, u r-ristoranti jarmu aktar
 seo_title: "Malta: 136 kilo skart tal-ikel għal kull persuna"
 slug: malta-skart-tal-ikel-136-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: MT
 lang: mt

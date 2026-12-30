@@ -3,6 +3,8 @@ title: "Polska marnuje 130 kg żywności na mieszkańca, prawie tyle co średnia
 seo_title: "Polska: 130 kg zmarnowanej żywności na mieszkańca"
 slug: polska-marnowanie-zywnosci-130-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: PL
 lang: pl

@@ -25,4 +25,6 @@ PR fra `muse/artikel-ÅÅÅÅ-MM-DD` med titlen `[Muse] ...`. SoMe-tekster til d
 ## Regler
 - Mindst én artikel om dagen.
 - Samme stilguide og redaktionelle regler som de andre.
+- Hver ny dataartikel angiver `scope: eu` eller `scope: national`.
+- En EU-dækkende datahistorie (`scope: eu`) får samme `story:`-id og laves til alle 27 udgaver med `python3 scripts/generate_story.py`. Se `docs/story-generator.md`. Danske nationale historier skrives kun i `content/artikler/`.
 - En anden agent gennemgår og merger. Fallback efter 4 timer.
