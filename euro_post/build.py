@@ -111,6 +111,10 @@ def build():
                 target = dest / article.illustration
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(article.illustration_source, target)
+            elif getattr(article, "generated_svg", None) is not None:
+                target = OUT / "billeder" / article.illustration
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(article.generated_svg, encoding="utf-8")
         write(dest / "index.html", render.render_index(ed, arts, articles_by_cc))
         for a in arts:
             write(dest / a.url / "index.html", render.render_article(ed, a, arts, articles_by_cc))

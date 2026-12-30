@@ -1,27 +1,9 @@
 ---
+story: fyrvaerkeri-eu-2026
 title: "Pirotecnia en España: de las Fallas al control de la Guardia Civil"
-date: 2026-12-30
 slug: pirotecnia-reglas-ue-espana-fallas
-edition: euro-post
-country: ES
-lang: es
-section: politik
-type: Nyhed
-draft: nej
 summary: "España vive la pólvora todo el año, pero la venta de F2 y F3 está limitada por edad y a establecimientos autorizados. La Comisión citó en 2025 una incautación de 80 kilos en las Fallas."
-illustration: fyrvaerkeri-stockfoto.jpg
-illustration_caption: Foto de archivo de fuegos artificiales contra el cielo nocturno. Las categorías F1-F4 y los límites de edad de 12, 16 y 18 años figuran en la tabla del texto.
-illustration_alt: Fuegos artificiales explotando contra un cielo nocturno oscuro
-illustration_credit: Foto: Craig Adderley / Pexels
-illustration_photographer: Craig Adderley
-illustration_license: Pexels License
-illustration_license_url: https://www.pexels.com/license/
-illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
-story: "fyrvaerkeri-eu-2026"
-scope: eu
 sources:
-  - Directiva 2013/29/UE sobre artículos pirotécnicos (EUR-Lex) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32013L0029
-  - Comisión Europea: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
   - Ministerio del Interior: Edades mínimas para la comercialización | https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/seguridad/articulos-pirotecnicos/edades-minimas-para-la-comercializacion
 ---
 

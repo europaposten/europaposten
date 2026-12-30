@@ -1,27 +1,9 @@
 ---
+story: fyrvaerkeri-eu-2026
 title: "Πυροτεχνήματα στην Ελλάδα: άδεια της αστυνομίας, όχι ελεύθερη πώληση"
-date: 2026-12-30
 slug: pyrotechnika-kanones-ee-ellada
-edition: euro-post
-country: GR
-lang: el
-section: politik
-type: Nyhed
-draft: nej
 summary: "Στην Ελλάδα η πώληση και χρήση πυροτεχνημάτων απαιτεί άδεια και περιορίζεται σε επαγγελματίες και αδειοδοτημένα καταστήματα. Οι κατηγορίες είναι ευρωπαϊκές, οι άδειες ελληνικές."
-illustration: fyrvaerkeri-stockfoto.jpg
-illustration_caption: Φωτογραφία αρχείου με πυροτεχνήματα στον νυχτερινό ουρανό. Οι κατηγορίες F1-F4 και τα όρια ηλικίας 12, 16 και 18 ετών αναφέρονται στον πίνακα του κειμένου.
-illustration_alt: Πυροτεχνήματα που εκρήγνυνται στον σκοτεινό νυχτερινό ουρανό
-illustration_credit: Φωτογραφία: Craig Adderley / Pexels
-illustration_photographer: Craig Adderley
-illustration_license: Pexels License
-illustration_license_url: https://www.pexels.com/license/
-illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
-story: "fyrvaerkeri-eu-2026"
-scope: eu
 sources:
-  - Οδηγία 2013/29/ΕΕ για τα είδη πυροτεχνίας (EUR-Lex) | https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=celex%3A32013L0029
-  - Ευρωπαϊκή Επιτροπή: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
   - Ελληνική Αστυνομία: Βεγγαλικά και πυροτεχνήματα – κανόνες | https://www.astynomia.gr/odigos-toy-politi/pyrotechnimata/
 ---
 
