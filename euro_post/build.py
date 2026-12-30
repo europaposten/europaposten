@@ -13,7 +13,7 @@ from mcp_discovery import write_discovery
 from .articles import load_all_articles
 from .data import data_page_tables, data_files
 from .editions import EDITIONS, SITE
-from .i18n import assert_all_languages, sections_for, t
+from .i18n import assert_all_languages, sections_for, t, format_date
 from . import render, seo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,11 +146,13 @@ def build():
         about_target = "https://europaposten.dk/om-os/" if ed["cc"] == "dk" else f"{ed['cc']}/om-os/"
         write(dest / "om" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
         write(dest / "about" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
-            # Search (like europaposten.dk/soeg/): index + JS form page
+        # Search (like europaposten.dk/soeg/): index + JS form page
         lang = ed["lang"]
-        idx = [{"t": a.title, "s": getattr(a, "summary", ""), "e": getattr(a, "topic", ""),
-                "k": getattr(a, "section", ""), "d": str(getattr(a, "date", "")),
-                "u": f"/{ed['cc']}/artikler/{a.slug}/"} for a in arts]
+        idx = [{"t": a.title, "s": getattr(a, "summary", ""), "e": getattr(a, "section_name", ""),
+                "k": getattr(a, "section", ""), "y": getattr(a, "type_name", ""),
+                "d": format_date(lang, a.date),
+                "i": getattr(a, "image_url", "") if getattr(a, "illustration", "") else "",
+                "u": f"/{ed['cc']}/{a.url}"} for a in arts]
         write(dest / "soeg-data.json", json.dumps(idx, ensure_ascii=False))
         esc = render.build.esc
         search_body = (
@@ -163,14 +165,14 @@ def build():
             f'<noscript><p>{esc(t(lang, "search_noscript"))}</p></noscript>'
             '<script src="/static/euro-soeg.js" defer></script>')
         write(dest / "soeg" / "index.html", render.render_static_page(
-            ed, "soeg", t(lang, "search_h"), t(lang, "search_help"), search_body, articles_by_cc, robots="noindex, follow"))
+            ed, "soeg", t(lang, "search_h"), t(lang, "search_help", n=str(len(arts))), search_body, articles_by_cc, robots="noindex, follow"))
         # Per-edition 404 in the edition language
         nf_body = (f'<p>{esc(t(lang, "not_found"))}</p>'
             f'<p><a href="/{ed["cc"]}/">{esc(t(lang, "go_home"))}</a> · '
             f'<a href="/{ed["cc"]}/soeg/">{esc(t(lang, "search"))}</a></p>')
         write(dest / "404.html", render.render_static_page(
             ed, "404", "404", t(lang, "not_found"), nf_body, articles_by_cc))
-    # data page with HTML tables and Dataset JSON-LD
+        # data page with HTML tables and Dataset JSON-LD
         lang = ed["lang"]
         data_title = t(lang, "data_title")
         data_sum = t(lang, "data_summary", country=ed["country_name"])
