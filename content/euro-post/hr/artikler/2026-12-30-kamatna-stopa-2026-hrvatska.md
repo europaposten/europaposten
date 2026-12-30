@@ -33,3 +33,9 @@ Hrvatska dijeli ovu stopu s 21 zemljom europodručja. Štednja bi mogla donositi
 | Rumunjska | 6,50 % |
 
 Podaci: ESB i nacionalne središnje banke, putem API-ja Europapostena (api.europaposten.dk); nacionalne stope unose se u API (issue #516).
+
+## Hrvatska 2026.: lokalni razvoj
+
+Kamatna stopa ESB-a rasla je u tri koraka: 2,00 % na početku godine, 2,25 % od 17. lipnja, 2,50 % od 16. rujna i 2,75 % od 23. prosinca.
+
+![Lokalni grafikon: kretanje stope 2026.](/billeder/indlaansrente-2026-hr.svg)
