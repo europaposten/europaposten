@@ -127,5 +127,6 @@
   "hub_data_summary": "Länkar till datasidorna i alla 27 utgåvor av The Euro Post och till de gemensamma EU-filerna.",
   "hub_data_intro": "<p>Varje utgåva publicerar HTML-tabeller för sitt land. Filerna nedan är de gemensamma källorna. De får återanvändas med kreditering under CC BY 4.0.</p>",
   "hub_about_title": "Om The Euro Post",
-  "hub_about_summary": "The Euro Post ger ut en full EU-nyhetsutgåva för vart och ett av de 27 medlemsländerna."
+  "hub_about_summary": "The Euro Post ger ut en full EU-nyhetsutgåva för vart och ett av de 27 medlemsländerna.",
+  "menu": "Meny"
 }

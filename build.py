@@ -627,13 +627,13 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <body>
 <a class="skip" href="#indhold">Gå til indhold</a>
 <header class="masthead">
-  <div class="topbar wrap">
-    <span class="today">{dansk_dato(now, med_ugedag=True)}</span>
-    <span class="topbar-links"><a href="{root}soeg/">Søg</a><a href="{root}arkiv/">Arkiv</a><a href="{root}om-eu/">Om EU</a><a href="{root}om-os/">Om os</a><a href="{root}rss.xml">RSS</a></span>
-  </div>
   <div class="brand wrap">
-    <a href="{root}" class="logo">{esc(site['navn'])}</a>
-    <p class="tagline">{esc(site['undertitel'])}</p>
+    <a class="header-icon header-search" href="{root}soeg/" aria-label="Søg"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></a>
+    <div class="brand-text">
+      <a href="{root}" class="logo">{esc(site['navn'])}</a>
+      <p class="tagline">{esc(site['undertitel'])}</p>
+    </div>
+    <details class="site-menu" data-site-menu><summary class="header-icon" aria-label="Menu"><svg class="icon-menu" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></summary><div class="site-menu-panel"><p class="site-menu-date">{dansk_dato(now, med_ugedag=True)}</p><nav aria-label="Menu"><ul><li><a href="{root}soeg/">Søg</a></li><li><a href="{root}arkiv/">Arkiv</a></li><li><a href="{root}om-eu/">Om EU</a></li><li><a href="{root}om-os/">Om os</a></li><li><a href="{root}rss.xml">RSS</a></li><li><a href="https://theeuropost.eu/">The Euro Post – alle udgaver</a></li></ul></nav></div></details>
   </div>
   <nav class="sections" aria-label="Sektioner">
     <ul class="wrap"><li><a href="{root}"{' aria-current="page"' if active == 'forside' else ''}>Forside</a></li>{nav}</ul>
@@ -665,6 +665,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 </footer>
 <script src="{root}static/js/eu-data-charts.js" defer></script>
 <script src="{root}static/js/eu-data-packs.js" defer></script>
+<script src="{root}static/site-menu.js" defer></script>
 {analytics_snippet(site)}
 {cookie_banner(site, root)}
 </body>
