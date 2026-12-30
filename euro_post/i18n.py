@@ -10,7 +10,7 @@ I18N_DIR = Path(__file__).resolve().parent.parent / "editions" / "i18n"
 
 REQUIRED_KEYS = (
     "skip", "home", "search", "archive", "about_eu", "about", "rss",
-    "switch_edition", "hub", "sections_label",
+    "switch_edition", "hub", "sections_label", "menu",
     "section_politik", "section_oekonomi", "section_migration",
     "section_klima", "section_forsvar", "section_bag",
     "footer_sections", "footer_about", "about_page", "editorial",

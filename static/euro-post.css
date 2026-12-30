@@ -1,5 +1,5 @@
 /* Extra layout for The Euro Post language switcher. Same CVI as europaposten.dk. */
-.edition-switcher{margin-left:16px;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);padding:2px 6px}
+.edition-switcher{margin-left:0;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);padding:2px 6px}
 .hub-editions{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:24px 0}
 .hub-editions a{display:block;padding:12px 14px;border:1px solid var(--line);text-decoration:none}
 .hub-editions a:hover{border-color:var(--accent)}

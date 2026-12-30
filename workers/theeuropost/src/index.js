@@ -143,6 +143,12 @@ export function aliasTarget(pathname) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Altid HTTPS: http-adresser sendes videre til https (ellers viser Safari "Ikke sikker").
+    if (url.protocol === "http:" && (url.hostname === "theeuropost.eu" || url.hostname === "www.theeuropost.eu")) {
+      url.protocol = "https:";
+      if (url.hostname === "www.theeuropost.eu") url.hostname = "theeuropost.eu";
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.hostname === "www.theeuropost.eu") {
       url.hostname = "theeuropost.eu";
       return Response.redirect(url.toString(), 302);
