@@ -1,5 +1,6 @@
 public/
 public-euro-post/
+workers/mcp/node_modules/
 __pycache__/
 .DS_Store
 # Interne filer – må ikke ligge i det offentlige repository

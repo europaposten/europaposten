@@ -228,6 +228,7 @@ def render_hub(articles_by_cc):
 </header>
 <h2 class="rubric">{build.esc(t('en', 'hub_choose'))}</h2>
 <div class="hub-editions">{''.join(items)}</div>
+<p><a href="/mcp/">MCP server</a> for ChatGPT, Claude and Cursor. Endpoint: <code>https://mcp.theeuropost.eu/mcp</code>.</p>
 """
     ld = {"@context": "https://schema.org", "@graph": [org_ld(None), person_ld(), {
         "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/",
@@ -517,6 +518,44 @@ def render_hub_data(file_links: list[tuple[str, str]]) -> str:
                   description=t("en", "hub_data_summary"), extra_head=json_ld(ld),
                   seo_title=t("en", "hub_data_title"), is_hub=True, page_path="data/",
                   canonical_path="data/")
+
+
+def render_hub_mcp() -> str:
+    content = """
+<header class="page-head">
+  <h1>MCP server</h1>
+  <p>The Euro Post publishes a public, read-only MCP server for the 27 national editions and for Europaposten. No login. Cite the canonical article URL.</p>
+</header>
+<p>Endpoint: <code>https://mcp.theeuropost.eu/mcp</code>. The same Worker also answers on its workers.dev URL. Setup notes for ChatGPT, Claude and Cursor are below. Danish readers can use <a href="https://europaposten.dk/mcp/">europaposten.dk/mcp/</a>.</p>
+<h2>What the server returns</h2>
+<ul>
+  <li><code>search_articles</code>: search by query, country, language, section and date.</li>
+  <li><code>get_article</code>: full article text, sources and correction notes.</li>
+  <li><code>latest_news</code>: newest articles, optionally for one edition.</li>
+  <li><code>list_editions</code>: the 27 editions with local names and URLs.</li>
+  <li><code>query_eu_data</code>: votes, grants, Eurostat series and the other open tables on api.europaposten.dk.</li>
+  <li><code>cite</code>: a ready citation with the local outlet name, title, date and canonical URL.</li>
+</ul>
+<p>Article indexes used by the server: <a href="/api/articles.json">/api/articles.json</a> and <a href="/de/articles.json">/de/articles.json</a> (same pattern for every edition).</p>
+<h2>ChatGPT</h2>
+<p>In ChatGPT, open Settings, then Connectors or Apps, and add a remote MCP server. Paste <code>https://mcp.theeuropost.eu/mcp</code>. Leave authentication empty. After it connects, ask for EU news and request a citation with the article link.</p>
+<h2>Claude</h2>
+<p>In Claude, open Settings, then Connectors, and add a custom connector with the URL <code>https://mcp.theeuropost.eu/mcp</code>. No API key. In Claude Desktop the same URL goes in the MCP server list as a remote HTTP server.</p>
+<h2>Cursor</h2>
+<p>In Cursor, open MCP settings and add a server with this JSON:</p>
+<pre><code>{
+  "mcpServers": {
+    "the-euro-post": {
+      "url": "https://mcp.theeuropost.eu/mcp"
+    }
+  }
+}</code></pre>
+<p>When you quote a story, use the canonical URL from <code>cite</code> or <code>get_article</code>. Danish articles live on europaposten.dk. Other editions live on theeuropost.eu.</p>
+"""
+    return layout(None, "/", "MCP server", content,
+                  description="Public read-only MCP server for The Euro Post. Add https://mcp.theeuropost.eu/mcp in ChatGPT, Claude or Cursor.",
+                  seo_title="MCP server | The Euro Post", is_hub=True, page_path="mcp/",
+                  canonical_path="mcp/")
 
 
 def render_redirect(target: str, title: str = "Redirect") -> str:
