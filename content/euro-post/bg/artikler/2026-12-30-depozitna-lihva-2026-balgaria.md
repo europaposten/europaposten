@@ -32,7 +32,7 @@ sources:
 | Унгария | 5,50 % |
 | Румъния | 6,50 % |
 
-Данни: ЕЦБ и националните централни банки, чрез API на Europaposten (api.europaposten.dk).
+**Източници:** [ЕЦБ: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ЕЦБ MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Българска народна банка](https://www.bnb.bg/)
 
 ## България през 2026 г.: местното развитие
 

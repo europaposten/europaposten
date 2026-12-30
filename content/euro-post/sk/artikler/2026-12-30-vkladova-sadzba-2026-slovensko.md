@@ -38,4 +38,4 @@ Ako sa zvýšenia ECB preniesli na banky na Slovensku, ukazujú štatistiky ECB 
 | Maďarsko | 5,50 % |
 | Rumunsko | 6,50 % |
 
-Údaje: ECB a národné centrálne banky cez API Europaposten (api.europaposten.dk), za celý rok 2026.
+**Zdroje:** [ECB: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ECB MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Národná banka Slovenska](https://www.nbs.sk/)

@@ -38,4 +38,4 @@ Is-sitt pajjiżi barra mill-euro: Rumanija 6,50 %, Ungerija 5,50 %, Ċekja 4,00 
 | Ungerija | 5,50 % |
 | Rumanija | 6,50 % |
 
-Data: BĊE u banek ċentrali nazzjonali, permezz tal-API ta' Europaposten (api.europaposten.dk), għall-2026 kollha.
+**Sorsi:** [BĊE: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BĊE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Central Bank of Malta](https://www.centralbankmalta.org/)

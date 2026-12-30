@@ -38,4 +38,4 @@ Sešām ES valstīm ārpus eiro ir savas likmes: Rumānija 6,50 %, Ungārija 5,5
 | Ungārija | 5,50 % |
 | Rumānija | 6,50 % |
 
-Dati: ECB un valstu centrālās bankas, izmantojot Europaposten API (api.europaposten.dk), par visu 2026. gadu.
+**Avoti:** [ECB: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ECB MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Latvijas Banka](https://www.bank.lv/)

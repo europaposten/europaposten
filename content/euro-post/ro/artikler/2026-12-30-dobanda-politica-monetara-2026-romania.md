@@ -38,4 +38,4 @@ Celelalte țări UE fără euro: Ungaria 5,50 %, Cehia 4,00 %, Polonia 3,75 %, D
 | Ungaria | 5,50 % |
 | România | 6,50 % |
 
-Date: BNR, BCE și celelalte bănci centrale, prin API-ul Europaposten (api.europaposten.dk), pentru tot anul 2026.
+**Surse:** [BCE: ratele dobânzii de referință](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BCE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Banca Națională a României](https://www.bnr.ro/)

@@ -38,4 +38,4 @@ Pozostałe kraje UE poza euro: Rumunia 6,50 %, Węgry 5,50 %, Czechy 4,00 %, Dan
 | Węgry | 5,50 % |
 | Rumunia | 6,50 % |
 
-Dane: NBP, EBC i inne banki centralne przez API Europaposten (api.europaposten.dk), za cały 2026.
+**Źródła:** [EBC: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EBC MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Narodowy Bank Polski](https://nbp.pl/)

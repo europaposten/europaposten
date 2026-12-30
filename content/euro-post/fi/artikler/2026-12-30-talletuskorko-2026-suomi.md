@@ -38,4 +38,4 @@ Kuudella euroalueen ulkopuolisella EU-maalla on omat korkonsa: Romania 6,50 %, U
 | Unkari | 5,50 % |
 | Romania | 6,50 % |
 
-Tiedot: EKP ja kansalliset keskuspankit Europapostenin API:n kautta (api.europaposten.dk), koko vuodelta 2026.
+**Lähteet:** [EKP: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EKP MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Suomen Pankki](https://www.suomenpankki.fi/)

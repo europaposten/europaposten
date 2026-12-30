@@ -32,7 +32,7 @@ Hrvatska dijeli ovu stopu s 21 zemljom europodručja. Štednja bi mogla donositi
 | Mađarska | 5,50 % |
 | Rumunjska | 6,50 % |
 
-Podaci: ESB i nacionalne središnje banke, putem API-ja Europapostena (api.europaposten.dk).
+**Izvori:** [ESB: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ESB MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Hrvatska narodna banka](https://www.hnb.hr/)
 
 ## Hrvatska 2026.: lokalni razvoj
 

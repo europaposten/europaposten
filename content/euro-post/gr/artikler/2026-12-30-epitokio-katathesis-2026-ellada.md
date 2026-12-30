@@ -38,4 +38,4 @@ sources:
 | Ουγγαρία | 5,50 % |
 | Ρουμανία | 6,50 % |
 
-Δεδομένα: ΕΚΤ και εθνικές κεντρικές τράπεζες.
+**Πηγές:** [ΕΚΤ: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ΕΚΤ MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Τράπεζα της Ελλάδος](https://www.bankofgreece.gr/)

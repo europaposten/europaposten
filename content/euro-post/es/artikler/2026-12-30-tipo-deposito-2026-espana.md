@@ -38,4 +38,4 @@ Los seis países fuera del euro: Rumanía 6,50 %, Hungría 5,50 %, Chequia 4,00 
 | Hungría | 5,50 % |
 | Rumanía | 6,50 % |
 
-Datos: BCE y bancos centrales nacionales, vía API de Europaposten (api.europaposten.dk), para todo 2026.
+**Fuentes:** [BCE: tipos de interés oficiales](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BCE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Banco de España](https://www.bde.es/)

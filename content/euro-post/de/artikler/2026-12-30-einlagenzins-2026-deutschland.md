@@ -5,8 +5,8 @@ summary: "Der Einlagenzins der Europäischen Zentralbank schließt das Jahr 2026
 story: indlaansrente-eu-2026
 scope: eu
 illustration: indlaansrente-2026-de.svg
-illustration_alt: "Balkendiagram: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
-illustration_caption: "Balkendiagram: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
+illustration_alt: "Liniendiagramm: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
+illustration_caption: "Liniendiagramm: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
 illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
 sources:
   - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
@@ -32,7 +32,7 @@ Für Deutschland, als größtes Euroland und Sitz der EZB in Frankfurt, ist das 
 | Ungarn | 5,50 % |
 | Rumänien | 6,50 % |
 
-Die Daten stammen von der EZB und den nationalen Notenbanken und werden über die API von Europaposten (api.europaposten.dk) bereitgestellt.
+**Quellen:** [EZB: Leitzinsen](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EZB Statistik der Bankzinsen](https://data.ecb.europa.eu/data/datasets/MIR) · [Deutsche Bundesbank](https://www.bundesbank.de/)
 
 ## Deutschland 2026: die lokale Entwicklung
 

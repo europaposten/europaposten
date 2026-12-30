@@ -38,4 +38,4 @@ De zes landen buiten de euro: Roemenië 6,50 %, Hongarije 5,50 %, Tsjechië 4,00
 | Hongarije | 5,50 % |
 | Roemenië | 6,50 % |
 
-Gegevens: ECB en nationale centrale banken via de API van Europaposten (api.europaposten.dk), voor heel 2026.
+**Bronnen:** [ECB: officiële rentetarieven](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ECB statistiek van de bankrente](https://data.ecb.europa.eu/data/datasets/MIR) · [De Nederlandsche Bank](https://www.dnb.nl/)

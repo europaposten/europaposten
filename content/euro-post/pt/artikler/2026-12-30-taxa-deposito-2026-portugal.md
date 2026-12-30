@@ -38,4 +38,4 @@ Os seis países fora do euro: Roménia 6,50 %, Hungria 5,50 %, Chéquia 4,00 %, 
 | Hungria | 5,50 % |
 | Roménia | 6,50 % |
 
-Dados: BCE e bancos centrais nacionais, via API do Europaposten (api.europaposten.dk), para todo o ano de 2026.
+**Fontes:** [BCE: taxas de juro diretoras](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BCE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Banco de Portugal](https://www.bportugal.pt/)

@@ -38,4 +38,4 @@ I sei paesi fuori dall'euro hanno tassi propri: Romania 6,50 %, Ungheria 5,50 %,
 | Ungheria | 5,50 % |
 | Romania | 6,50 % |
 
-Dati: BCE e banche centrali nazionali, tramite l'API di Europaposten (api.europaposten.dk), per tutto il 2026.
+**Fonti:** [BCE: tassi di interesse ufficiali](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BCE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Banca d'Italia](https://www.bancaditalia.it/)

@@ -38,4 +38,4 @@ Kaip ECB palūkanų didinimai pasiekė Lietuvos bankus, rodo ECB bankų palūkan
 | Vengrija | 5,50 % |
 | Rumunija | 6,50 % |
 
-Duomenys: ECB ir nacionaliniai centriniai bankai per Europaposten API (api.europaposten.dk), už visus 2026 m.
+**Šaltiniai:** [ECB: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ECB MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Lietuvos bankas](https://www.lb.lt/)
