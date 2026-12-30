@@ -133,5 +133,6 @@
   "read_aloud": "Ascultă",
   "stop_reading": "Oprește ascultarea",
   "search_no_results": "Niciun articol nu corespunde căutării.",
-  "search_results": "rezultate"
+  "search_results": "rezultate",
+  "menu": "Meniu"
 }

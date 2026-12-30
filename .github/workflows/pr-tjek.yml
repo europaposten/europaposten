@@ -20,12 +20,27 @@ jobs:
           python-version: '3.12'
       - name: Installér Pillow
         run: pip install Pillow
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - name: Kør tests og byg sitet
         run: |
           python3 -m unittest discover -s tests
           python3 build.py
           python3 build_euro_post.py
           python3 scripts/scope_tjek.py
+      - name: MCP-server tests
+        working-directory: workers/mcp
+        run: |
+          npm ci
+          npm test
+          npm run smoke
+      - name: Validér server.json
+        run: |
+          curl --fail --location --silent --show-error --output mcp-publisher.tar.gz \
+            "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.62/mcp-publisher_linux_amd64.tar.gz"
+          tar xzf mcp-publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json
       - name: Stil-tjek af ændrede artikler og sider
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

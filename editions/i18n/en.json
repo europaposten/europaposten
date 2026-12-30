@@ -133,5 +133,6 @@
   "read_aloud": "Listen",
   "stop_reading": "Stop listening",
   "search_no_results": "No articles match your search.",
-  "search_results": "results"
+  "search_results": "results",
+  "menu": "Menu"
 }

@@ -133,5 +133,6 @@
   "read_aloud": "Poslušaj",
   "stop_reading": "Ustavi poslušanje",
   "search_no_results": "Noben članek ne ustreza vašemu iskanju.",
-  "search_results": "rezultatov"
+  "search_results": "rezultatov",
+  "menu": "Meni"
 }

@@ -1,0 +1,30 @@
+# Public read-only MCP server for The Euro Post.
+# Deploy: npx wrangler deploy --config workers/mcp/wrangler.toml
+# Requires CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in the environment.
+name = "the-euro-post-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+compatibility_flags = ["nodejs_compat"]
+account_id = "eb7ea7896986c41d3abab3d6ecef364d"
+workers_dev = true
+
+[vars]
+SITE_BASE = "https://theeuropost.eu"
+DK_BASE = "https://europaposten.dk"
+DATA_API = "https://api.europaposten.dk"
+DATA_API_ALIAS = "https://api.theeuropost.eu"
+CACHE_TTL_SECONDS = "300"
+
+[[ratelimits]]
+name = "MCP_RATE_LIMITER"
+namespace_id = "2701"
+
+  [ratelimits.simple]
+  limit = 120
+  period = 60
+
+# Custom domain mcp.theeuropost.eu. If the zone token cannot attach it,
+# Muse adds the hostname on this Worker in the Cloudflare dashboard.
+[[routes]]
+pattern = "mcp.theeuropost.eu"
+custom_domain = true

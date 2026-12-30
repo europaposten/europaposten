@@ -627,13 +627,13 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <body>
 <a class="skip" href="#indhold">Gå til indhold</a>
 <header class="masthead">
-  <div class="topbar wrap">
-    <span class="today">{dansk_dato(now, med_ugedag=True)}</span>
-    <span class="topbar-links"><a href="{root}soeg/">Søg</a><a href="{root}arkiv/">Arkiv</a><a href="{root}om-eu/">Om EU</a><a href="{root}om-os/">Om os</a><a href="{root}rss.xml">RSS</a></span>
-  </div>
   <div class="brand wrap">
-    <a href="{root}" class="logo">{esc(site['navn'])}</a>
-    <p class="tagline">{esc(site['undertitel'])}</p>
+    <a class="header-icon header-search" href="{root}soeg/" aria-label="Søg"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></a>
+    <div class="brand-text">
+      <a href="{root}" class="logo">{esc(site['navn'])}</a>
+      <p class="tagline">{esc(site['undertitel'])}</p>
+    </div>
+    <details class="site-menu" data-site-menu><summary class="header-icon" aria-label="Menu"><svg class="icon-menu" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></summary><div class="site-menu-panel"><p class="site-menu-date">{dansk_dato(now, med_ugedag=True)}</p><nav aria-label="Menu"><ul><li><a href="{root}soeg/">Søg</a></li><li><a href="{root}arkiv/">Arkiv</a></li><li><a href="{root}om-eu/">Om EU</a></li><li><a href="{root}om-os/">Om os</a></li><li><a href="{root}rss.xml">RSS</a></li><li><a href="https://theeuropost.eu/">The Euro Post – alle udgaver</a></li></ul></nav></div></details>
   </div>
   <nav class="sections" aria-label="Sektioner">
     <ul class="wrap"><li><a href="{root}"{' aria-current="page"' if active == 'forside' else ''}>Forside</a></li>{nav}</ul>
@@ -654,7 +654,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="https://theeuropost.eu/">Del af The Euro Post</a></li><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li></ul>
+      <ul><li><a href="https://theeuropost.eu/">Del af The Euro Post</a></li><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li><li><a href="{root}mcp/">MCP</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -665,6 +665,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 </footer>
 <script src="{root}static/js/eu-data-charts.js" defer></script>
 <script src="{root}static/js/eu-data-packs.js" defer></script>
+<script src="{root}static/site-menu.js" defer></script>
 {analytics_snippet(site)}
 {cookie_banner(site, root)}
 </body>
@@ -1402,6 +1403,7 @@ PAGES = {
     "om-eu": SIDER / "om-eu.md",
     "vilkaar": SIDER / "vilkaar.md",
     "data": SIDER / "data.md",
+    "mcp": SIDER / "mcp.md",
     "klar-tale": SIDER / "klar-tale.md",
     "klar-tale-saadan-arbejder-vi": SIDER / "klar-tale-saadan-arbejder-vi.md",
     "privatlivspolitik": SIDER / "privatlivspolitik.md",
@@ -2124,6 +2126,7 @@ def render_llms(site, sections, arts) -> str:
              f"- [EU-grafer]({b}/eu-grafer/): alle datagrafer, der sammenligner Danmark med EU-27 på officielle primærdata",
              f"- [Ministersvar]({b}/type/ministersvar/): danske ministres svar til Folketinget om EU-sager med direkte link til ft.dk",
              f"- [Åbne data]({b}/data/) og [Åbent EU-data-API](https://api.europaposten.dk): 11 åbne EU-datasæt uden API-nøgle (CC BY 4.0, inkl. /v1/ontology og /v1/datapackage.json)",
+             f"- [MCP]({b}/mcp/): læseadgang for ChatGPT, Claude og Cursor via https://mcp.theeuropost.eu/mcp. Artikelindeks: {b}/api/articles.json",
              f"- [Om EU – forklaringer]({b}/om-eu/): hvem bestemmer hvad i EU, og hvordan bliver en EU-lov til",
              f"- [Arkiv]({b}/arkiv/) og [Emner og artikeltyper]({b}/emner/)",
              f"- [RSS]({b}/rss.xml), [sitemap]({b}/sitemap.xml) og [nyhedssitemap]({b}/news-sitemap.xml)", "",
@@ -2287,6 +2290,10 @@ def build():
     write(OUT / "robots.txt", render_robots(site))
     write(OUT / "llms.txt", render_llms(site, sections, arts))
     write(OUT / "llms-full.txt", render_llms_full(site, sections, arts))
+    from article_index import write_dk_indexes
+    from mcp_discovery import write_discovery
+    write_dk_indexes(OUT, site, uden_klar_tale(arts))
+    write_discovery(OUT, "europaposten.dk")
     nf = layout(site, sections, "/", "Siden findes ikke",
                 '<header class="page-head"><h1>Siden findes ikke</h1><p><a href="/">Gå til forsiden</a></p></header>')
     write(OUT / "404.html", nf)

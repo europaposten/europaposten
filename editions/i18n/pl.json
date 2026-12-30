@@ -133,5 +133,6 @@
   "read_aloud": "Odsłuchaj",
   "stop_reading": "Zatrzymaj odsłuch",
   "search_no_results": "Żaden artykuł nie pasuje do wyszukiwania.",
-  "search_results": "wyników"
+  "search_results": "wyników",
+  "menu": "Menu"
 }

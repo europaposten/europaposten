@@ -133,5 +133,6 @@
   "read_aloud": "Meghallgatás",
   "stop_reading": "Lejátszás leállítása",
   "search_no_results": "Egy cikk sem felel meg a keresésnek.",
-  "search_results": "találat"
+  "search_results": "találat",
+  "menu": "Menü"
 }

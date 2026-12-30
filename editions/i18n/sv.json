@@ -133,5 +133,6 @@
   "read_aloud": "Lyssna",
   "stop_reading": "Stoppa lyssningen",
   "search_no_results": "Inga artiklar matchar din sökning.",
-  "search_results": "resultat"
+  "search_results": "resultat",
+  "menu": "Meny"
 }

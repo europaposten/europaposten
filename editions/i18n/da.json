@@ -133,5 +133,6 @@
   "read_aloud": "Læs op",
   "stop_reading": "Stop oplæsning",
   "search_no_results": "Ingen artikler matcher din søgning.",
-  "search_results": "resultater"
+  "search_results": "resultater",
+  "menu": "Menu"
 }

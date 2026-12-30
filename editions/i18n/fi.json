@@ -133,5 +133,6 @@
   "read_aloud": "Kuuntele",
   "stop_reading": "Lopeta kuuntelu",
   "search_no_results": "Yksikään artikkeli ei vastaa hakuasi.",
-  "search_results": "tulosta"
+  "search_results": "tulosta",
+  "menu": "Valikko"
 }

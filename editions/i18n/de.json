@@ -133,5 +133,6 @@
   "read_aloud": "Vorlesen",
   "stop_reading": "Vorlesen stoppen",
   "search_no_results": "Keine Artikel entsprechen Ihrer Suche.",
-  "search_results": "Ergebnisse"
+  "search_results": "Ergebnisse",
+  "menu": "Menü"
 }

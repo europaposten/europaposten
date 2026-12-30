@@ -14,13 +14,32 @@ from .stories import dk_has_counterpart
 BASE = SITE["base_url"].rstrip("/")
 
 
-def _switcher(current_cc: str | None, lang: str) -> str:
+def _switcher(current_cc: str | None, lang: str, select_id: str = "edition-switcher") -> str:
     opts = [f'<option value="">{build.esc(t(lang, "hub"))}</option>']
     for ed in EDITIONS:
         sel = " selected" if ed["cc"] == current_cc else ""
         opts.append(f'<option value="{ed["cc"]}"{sel}>{build.esc(ed["country_name"])} ({build.esc(ed["language_name"])})</option>')
-    return (f'<label class="edition-switcher-label">{build.esc(t(lang, "switch_edition"))} '
-            f'<select class="edition-switcher" data-edition-switcher>{"".join(opts)}</select></label>')
+    return (f'<label class="edition-switcher-label" for="{select_id}">{build.esc(t(lang, "switch_edition"))} '
+            f'<select class="edition-switcher" id="{select_id}" data-edition-switcher>{"".join(opts)}</select></label>')
+
+
+SEARCH_ICON = ('<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" '
+               'stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/>'
+               '<path d="m20 20-3.8-3.8"/></svg>')
+MENU_ICON = ('<svg class="icon-menu" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" '
+             'stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+             '<svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" '
+             'stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>')
+
+
+def _menu(menu_label: str, date_s: str, links: list[tuple[str, str]], switcher: str) -> str:
+    """Hamburger menu (native <details>, works without JavaScript)."""
+    items = "".join(f'<li><a href="{href}">{build.esc(label)}</a></li>' for href, label in links)
+    date_html = f'<p class="site-menu-date">{build.esc(date_s)}</p>' if date_s else ""
+    switch_html = f'<div class="site-menu-edition">{switcher}</div>' if switcher else ""
+    return (f'<details class="site-menu" data-site-menu><summary class="header-icon" aria-label="{build.esc(menu_label)}">'
+            f'{MENU_ICON}</summary><div class="site-menu-panel">{date_html}<nav aria-label="{build.esc(menu_label)}">'
+            f'<ul>{items}</ul></nav>{switch_html}</div></details>')
 
 
 def layout(edition, root, title, content, description=None, active=None, extra_head="",
@@ -82,13 +101,19 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     home = "/" if is_hub else root
     date_s = format_date(lang, now, with_weekday=True)
     skip = t(lang, "skip")
-    top_links = (
-        f'<a href="{root}soeg/">{build.esc(t(lang, "search"))}</a>'
-        f'<a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a>'
-        f'<a href="{root}om-os/">{build.esc(t(lang, "about"))}</a>'
-        f'<a href="{root}rss.xml">{build.esc(t(lang, "rss"))}</a>'
-        if not is_hub else f'<a href="/">{build.esc(t("en", "hub"))}</a>'
-    )
+    if is_hub:
+        search_html = '<span class="header-icon header-search-placeholder" aria-hidden="true"></span>'
+        menu_links = [("/", t("en", "hub")), ("/about/", t("en", "about")), ("/data/", t("en", "data"))]
+    else:
+        search_html = (f'<a class="header-icon header-search" href="{root}soeg/" aria-label="{build.esc(t(lang, "search"))}">'
+                       f'{SEARCH_ICON}</a>')
+        menu_links = [
+            (f"{root}soeg/", t(lang, "search")),
+            (f"{root}arkiv/", t(lang, "archive")),
+            (f"{root}om-os/", t(lang, "about")),
+            (f"{root}rss.xml", t(lang, "rss")),
+        ]
+    menu_html = _menu(t(lang, "menu"), date_s, menu_links, _switcher(None if is_hub else edition["cc"], lang, "edition-switcher-menu"))
     footer_about = ""
     if not is_hub:
         footer_about = (
@@ -130,13 +155,13 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 <body>
 <a class="skip" href="#indhold">{build.esc(skip)}</a>
 <header class="masthead">
-  <div class="topbar wrap">
-    <span class="today">{build.esc(date_s)}</span>
-    <span class="topbar-links">{top_links}{_switcher(None if is_hub else edition["cc"], lang)}</span>
-  </div>
   <div class="brand wrap">
-    <a href="{home}" class="logo">{build.esc(navn)}</a>
-    <p class="tagline">{build.esc(tagline if is_hub else edition['country_name'] + " · " + SITE['name'])}</p>
+    {search_html}
+    <div class="brand-text">
+      <a href="{home}" class="logo">{build.esc(navn)}</a>
+      <p class="tagline">{build.esc(tagline if is_hub else edition['country_name'] + " · " + SITE['name'])}</p>
+    </div>
+    {menu_html}
   </div>
   <nav class="sections" aria-label="{build.esc(t(lang, 'sections_label'))}">
     <ul class="wrap"><li><a href="{home if is_hub else root}"{' aria-current="page"' if active == 'forside' else ''}>{build.esc(t(lang, 'home'))}</a></li>{nav}</ul>
@@ -160,6 +185,9 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
       <ul>{footer_about}<li><a href="/">{build.esc(t(lang, 'hub'))}</a></li></ul>
     </div>
   </div>
+  <div class="wrap footer-edition">
+    {_switcher(None if is_hub else edition["cc"], lang, "edition-switcher-footer")}
+  </div>
   <div class="wrap footer-legal">
     <p><strong>{build.esc(t(lang, 'editor_label'))}:</strong> {build.esc(SITE['editor'])} · <strong>{build.esc(t(lang, 'contact_label'))}:</strong> <a href="mailto:{build.esc(SITE['contact_email'])}">{build.esc(SITE['contact_email'])}</a></p>
     <p>{build.esc(t(lang, 'publisher_label'))}: {build.esc(SITE['publisher'])} (CVR {build.esc(SITE['publisher_cvr'])}).</p>
@@ -169,6 +197,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 <script src="/static/js/eu-data-charts.js" defer></script>
 <script src="/static/js/eu-data-packs.js" defer></script>
 <script src="/static/euro-post-switcher.js" defer></script>
+<script src="/static/site-menu.js" defer></script>
 </body>
 </html>
 """
@@ -201,6 +230,7 @@ def render_hub(articles_by_cc):
 </header>
 <h2 class="rubric">{build.esc(t('en', 'hub_choose'))}</h2>
 <div class="hub-editions">{''.join(items)}</div>
+<p><a href="/mcp/">MCP server</a> for ChatGPT, Claude and Cursor. Endpoint: <code>https://mcp.theeuropost.eu/mcp</code>.</p>
 """
     ld = {"@context": "https://schema.org", "@graph": [org_ld(None), person_ld(), {
         "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/",
@@ -491,6 +521,44 @@ def render_hub_data(file_links: list[tuple[str, str]]) -> str:
                   description=t("en", "hub_data_summary"), extra_head=json_ld(ld),
                   seo_title=t("en", "hub_data_title"), is_hub=True, page_path="data/",
                   canonical_path="data/")
+
+
+def render_hub_mcp() -> str:
+    content = """
+<header class="page-head">
+  <h1>MCP server</h1>
+  <p>The Euro Post publishes a public, read-only MCP server for the 27 national editions and for Europaposten. No login. Cite the canonical article URL.</p>
+</header>
+<p>Endpoint: <code>https://mcp.theeuropost.eu/mcp</code>. The same Worker also answers on its workers.dev URL. Setup notes for ChatGPT, Claude and Cursor are below. Danish readers can use <a href="https://europaposten.dk/mcp/">europaposten.dk/mcp/</a>.</p>
+<h2>What the server returns</h2>
+<ul>
+  <li><code>search_articles</code>: search by query, country, language, section and date.</li>
+  <li><code>get_article</code>: full article text, sources and correction notes.</li>
+  <li><code>latest_news</code>: newest articles, optionally for one edition.</li>
+  <li><code>list_editions</code>: the 27 editions with local names and URLs.</li>
+  <li><code>query_eu_data</code>: votes, grants, Eurostat series and the other open tables on api.europaposten.dk.</li>
+  <li><code>cite</code>: a ready citation with the local outlet name, title, date and canonical URL.</li>
+</ul>
+<p>Article indexes used by the server: <a href="/api/articles.json">/api/articles.json</a> and <a href="/de/articles.json">/de/articles.json</a> (same pattern for every edition).</p>
+<h2>ChatGPT</h2>
+<p>In ChatGPT, open Settings, then Connectors or Apps, and add a remote MCP server. Paste <code>https://mcp.theeuropost.eu/mcp</code>. Leave authentication empty. After it connects, ask for EU news and request a citation with the article link.</p>
+<h2>Claude</h2>
+<p>In Claude, open Settings, then Connectors, and add a custom connector with the URL <code>https://mcp.theeuropost.eu/mcp</code>. No API key. In Claude Desktop the same URL goes in the MCP server list as a remote HTTP server.</p>
+<h2>Cursor</h2>
+<p>In Cursor, open MCP settings and add a server with this JSON:</p>
+<pre><code>{
+  "mcpServers": {
+    "the-euro-post": {
+      "url": "https://mcp.theeuropost.eu/mcp"
+    }
+  }
+}</code></pre>
+<p>When you quote a story, use the canonical URL from <code>cite</code> or <code>get_article</code>. Danish articles live on europaposten.dk. Other editions live on theeuropost.eu.</p>
+"""
+    return layout(None, "/", "MCP server", content,
+                  description="Public read-only MCP server for The Euro Post. Add https://mcp.theeuropost.eu/mcp in ChatGPT, Claude or Cursor.",
+                  seo_title="MCP server | The Euro Post", is_hub=True, page_path="mcp/",
+                  canonical_path="mcp/")
 
 
 def render_redirect(target: str, title: str = "Redirect") -> str:
