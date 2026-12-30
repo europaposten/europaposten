@@ -1,0 +1,145 @@
+"""Build The Euro Post to public-euro-post/. Does not touch europaposten.dk output."""
+from __future__ import annotations
+
+import datetime as dt
+import shutil
+from pathlib import Path
+
+import build as dk
+
+from .articles import load_all_articles
+from .data import data_page_tables
+from .editions import EDITIONS, SITE
+from .i18n import assert_all_languages, sections_for, t
+from . import render, seo
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "public-euro-post"
+STATIC = ROOT / "static"
+IMAGES = ROOT / "content" / "billeder"
+
+PAGES = [
+    ("om-os", "about_title", "about_summary", "about_body"),
+    ("saadan-bruger-vi-ai", "ai_title", "ai_summary", "ai_body"),
+    ("redaktionelle-retningslinjer", "guidelines_title", "guidelines_summary", "guidelines_body"),
+    ("redaktion-og-metode", "editorial_title", "editorial_summary", "editorial_body"),
+    ("rettelser-og-klager", "corrections_title", "corrections_summary", "corrections_body"),
+    ("privatlivspolitik", "privacy_title", "privacy_summary", "privacy_body"),
+    ("vilkaar", "terms_title", "terms_summary", "terms_body"),
+]
+
+
+def write(path: Path, text: str):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def build():
+    assert_all_languages()
+    articles_by_cc = load_all_articles()
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(STATIC, OUT / "static")
+    eu_data = STATIC / "data" / "eu-platform"
+    if eu_data.exists():
+        shutil.copytree(eu_data, OUT / "data" / "eu-platform")
+    if (STATIC / "favicon.ico").exists():
+        shutil.copyfile(STATIC / "favicon.ico", OUT / "favicon.ico")
+    if IMAGES.exists():
+        shutil.copytree(IMAGES, OUT / "billeder")
+
+    now = dt.datetime.now(dk.TZ)
+    fallback = now.isoformat()
+    write(OUT / "index.html", render.render_hub(articles_by_cc))
+    write(OUT / "llms.txt", seo.render_hub_llms())
+    write(OUT / "llms-full.txt", seo.render_hub_llms_full(articles_by_cc))
+    write(OUT / "robots.txt", seo.render_robots())
+    write(OUT / "sitemap.xml", seo.render_sitemap_index(fallback))
+    write(OUT / "sitemap-hub.xml", seo.render_hub_sitemap(fallback))
+
+    page_slugs = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/", "soeg/"]
+    for ed in EDITIONS:
+        arts = articles_by_cc[ed["cc"]]
+        dest = OUT / ed["cc"]
+        write(dest / "index.html", render.render_index(ed, arts, articles_by_cc))
+        for a in arts:
+            write(dest / a.url / "index.html", render.render_article(ed, a, arts, articles_by_cc))
+        sections = sections_for(ed["lang"])
+        lastmods = {"": (arts[0].modified.isoformat() if arts else fallback)}
+        for slug, name in sections.items():
+            sa = [a for a in arts if a.section == slug]
+            write(dest / "sektion" / slug / "index.html",
+                  render.render_list(ed, name, name, sa, articles_by_cc, f"sektion/{slug}/", active=slug))
+            lastmods[f"sektion/{slug}/"] = sa[0].modified.isoformat() if sa else fallback
+            page_slugs_ed = None  # placemark
+        write(dest / "arkiv" / "index.html",
+              render.render_list(ed, t(ed["lang"], "archive_title"), t(ed["lang"], "archive_summary"),
+                                 arts, articles_by_cc, "arkiv/"))
+        lastmods["arkiv/"] = lastmods[""]
+        for slug, title_k, sum_k, body_k in PAGES:
+            lang = ed["lang"]
+            title = t(lang, title_k, country=ed["country_name"], language=ed["language_name"])
+            summary = t(lang, sum_k, country=ed["country_name"], language=ed["language_name"])
+            body = render.page_body(ed, body_k)
+            write(dest / slug / "index.html",
+                  render.render_static_page(ed, slug, title, summary, body, articles_by_cc))
+            lastmods[f"{slug}/"] = fallback
+        # data page with HTML tables and Dataset JSON-LD
+        lang = ed["lang"]
+        data_title = t(lang, "data_title")
+        data_sum = t(lang, "data_summary", country=ed["country_name"])
+        tables = data_page_tables(ed)
+        body = t(lang, "data_intro") + tables
+        files = dk.data_filer()
+        abs_data = seo.abs_url(f"{ed['cc']}/data/")
+        ds = {
+            "@context": "https://schema.org", "@graph": [
+                {"@type": "CollectionPage", "@id": abs_data + "#collection", "url": abs_data,
+                 "name": data_title, "description": data_sum, "inLanguage": lang,
+                 "publisher": {"@id": SITE["base_url"].rstrip("/") + "/#org"}},
+                {"@type": "Dataset", "@id": abs_data + "#dataset", "name": data_title,
+                 "description": data_sum if len(data_sum) >= 50 else data_sum + " " + t(lang, "data_intro").replace("<p>", "").replace("</p>", ""),
+                 "url": abs_data, "inLanguage": lang,
+                 "license": "https://creativecommons.org/licenses/by/4.0/",
+                 "creator": seo.dataset_creator_ld(), "publisher": seo.dataset_creator_ld(),
+                 "isAccessibleForFree": True,
+                 "spatialCoverage": {"@type": "Place", "name": ed["country_name"]},
+                 "distribution": [{"@type": "DataDownload",
+                                   "contentUrl": SITE["base_url"].rstrip("/") + "/" + f,
+                                   "encodingFormat": "text/csv" if f.endswith(".csv") else "application/json"}
+                                  for f in files]},
+            ]
+        }
+        # Dataset description must be 50-5000 chars for the existing DK test rules; keep Euro Post aligned.
+        desc = ds["@graph"][1]["description"]
+        if len(desc) < 50:
+            ds["@graph"][1]["description"] = (desc + " " + data_title + " " + ed["country_name"] + " Eurostat TED CC BY 4.0.").strip()
+        write(dest / "data" / "index.html",
+              render.render_static_page(ed, "data", data_title, data_sum, body, articles_by_cc, extra=seo.json_ld(ds)))
+        lastmods["data/"] = fallback
+        write(dest / "soeg" / "index.html",
+              render.render_static_page(ed, "soeg", t(lang, "search_h"),
+                                        t(lang, "search_help", n=str(len(arts))),
+                                        f"<p>{dk.esc(t(lang, 'search_noscript'))}</p>",
+                                        articles_by_cc))
+        lastmods["soeg/"] = fallback
+        write(dest / "rss.xml", seo.render_rss(ed, arts))
+        edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/"] + [f"sektion/{s}/" for s in sections]
+        write(dest / "sitemap.xml", seo.render_edition_sitemap(ed, arts, edition_pages, lastmods, fallback))
+        write(dest / "news-sitemap.xml", seo.render_news_sitemap(ed, arts, now))
+        write(dest / "llms.txt", seo.render_llms(ed, arts))
+        write(dest / "llms-full.txt", seo.render_llms_full(ed, arts))
+
+    nf = render.layout(EDITIONS[0], "/", t(EDITIONS[0]["lang"], "not_found"),
+                       f'<header class="page-head"><h1>{dk.esc(t("en", "not_found"))}</h1>'
+                       f'<p><a href="/">{dk.esc(t("en", "go_home"))}</a></p></header>',
+                       robots="noindex")
+    write(OUT / "404.html", nf)
+    (OUT / ".nojekyll").write_text("")
+    n_arts = sum(len(v) for v in articles_by_cc.values())
+    print(f"Bygget The Euro Post: {len(EDITIONS)} udgaver, {n_arts} artikler til {OUT}")
+
+
+if __name__ == "__main__":
+    build()

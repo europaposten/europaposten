@@ -1,0 +1,102 @@
+"""Load Euro Post articles from content/euro-post/<cc>/artikler/."""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+import build
+
+from .editions import EDITION_BY_CC
+from .i18n import sections_for, t
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content" / "euro-post"
+IMAGES = ROOT / "content" / "billeder"
+
+TYPE_KEYS = {
+    "nyhed": "type_nyhed",
+    "analyse": "type_analyse",
+    "forklaring": "type_forklaring",
+    "faktatjek": "type_faktatjek",
+    "long-read": "type_long_read",
+}
+
+
+class EuroArticle:
+    def __init__(self, path: Path, edition: dict):
+        meta, body = build.parse_front_matter(path.read_text(encoding="utf-8"), path)
+        for req in ("title", "date", "summary", "section", "lang", "country", "edition"):
+            if req not in meta:
+                raise ValueError(f"{path.name}: mangler feltet '{req}' i front matter")
+        if str(meta["edition"]).strip() != "euro-post":
+            raise ValueError(f"{path.name}: edition skal være euro-post")
+        if str(meta["lang"]).strip() != edition["lang"]:
+            raise ValueError(f"{path.name}: lang skal være {edition['lang']}")
+        if str(meta["country"]).strip().upper() != edition["country"]:
+            raise ValueError(f"{path.name}: country skal være {edition['country']}")
+        sections = sections_for(edition["lang"])
+        if meta["section"] not in sections:
+            raise ValueError(f"{path.name}: ukendt sektion '{meta['section']}'")
+        self.path = path
+        self.edition = edition
+        self.title = meta["title"]
+        self.summary = meta["summary"]
+        self.description = (meta.get("description") or "").strip()
+        self.section = meta["section"]
+        self.section_name = sections[self.section]
+        self.date = build.parse_dato(meta["date"])
+        upd = meta.get("updated")
+        self.updated = build.parse_dato(upd) if upd else None
+        if self.updated is not None and self.updated <= self.date:
+            self.updated = None
+        self.modified = self.updated or self.date
+        self.author = meta.get("author", "The Euro Post")
+        raw_type = build.slugify(meta.get("type", "nyhed"))
+        self.type = raw_type if raw_type in TYPE_KEYS else "nyhed"
+        self.type_name = t(edition["lang"], TYPE_KEYS[self.type])
+        self.kicker = meta.get("kicker", "")
+        self.draft = str(meta.get("draft", "nej")).lower() in ("ja", "yes", "true")
+        self.featured = str(meta.get("featured", "nej")).lower() in ("ja", "yes", "true")
+        self.sources = [build.parse_source(s) for s in meta.get("sources", []) or []]
+        if not self.draft and not self.sources:
+            raise ValueError(f"{path.name}: udgivet artikel skal have mindst én kilde")
+        self.kort_fortalt = [str(x).strip() for x in meta.get("kort_fortalt", []) or [] if str(x).strip()]
+        self.faq = [tuple(x.strip() for x in f.split("|", 1)) for f in meta.get("faq", []) or [] if "|" in str(f)]
+        self.corrections = [tuple(x.strip() for x in c.split("|", 1)) for c in meta.get("rettelser", []) or [] if "|" in c]
+        self.slug = meta.get("slug") or build.slugify(self.title)
+        ill = (meta.get("illustration") or "").strip()
+        self.illustration = ill.lstrip("/") if ill else ""
+        if self.illustration.startswith("billeder/"):
+            self.illustration = self.illustration[len("billeder/"):]
+        self.illustration_alt = (meta.get("illustration_alt") or "").strip()
+        self.illustration_credit = (meta.get("illustration_credit") or "").strip()
+        if self.illustration and not (IMAGES / self.illustration).exists():
+            raise ValueError(f"{path.name}: billedet '{self.illustration}' findes ikke i content/billeder/")
+        self.body_md = body
+        self.body_html = build.markdown(body)
+        words = len(re.findall(r"\w+", body))
+        self.minutes = max(1, round(words / 200))
+        self.url = f"artikler/{self.slug}/"
+        self.lang = edition["lang"]
+        self.country = edition["country"]
+
+
+def load_edition_articles(edition: dict, include_drafts: bool = False) -> list[EuroArticle]:
+    folder = CONTENT / edition["cc"] / "artikler"
+    arts = []
+    if folder.exists():
+        for p in sorted(folder.glob("*.md")):
+            a = EuroArticle(p, edition)
+            if a.draft and not include_drafts:
+                continue
+            arts.append(a)
+    slugs = [a.slug for a in arts]
+    dups = {s for s in slugs if slugs.count(s) > 1}
+    if dups:
+        raise ValueError(f"{edition['cc']}: samme slug bruges flere gange: {dups}")
+    arts.sort(key=lambda a: a.date, reverse=True)
+    return arts
+
+
+def load_all_articles() -> dict[str, list[EuroArticle]]:
+    return {cc: load_edition_articles(ed) for cc, ed in EDITION_BY_CC.items()}

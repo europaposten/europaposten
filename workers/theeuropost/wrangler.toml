@@ -1,0 +1,24 @@
+# The Euro Post – Cloudflare Worker with static assets.
+# Deploy: npx wrangler deploy --config workers/theeuropost/wrangler.toml
+# Requires CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in the environment.
+name = "theeuropost"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+workers_dev = true
+
+[assets]
+directory = "../../public-euro-post"
+binding = "ASSETS"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
+run_worker_first = ["/", "/index.html"]
+
+# Custom domains are attached after the theeuropost.eu zone is on the same Cloudflare account.
+# Uncomment after the zone is active:
+# [[routes]]
+# pattern = "theeuropost.eu"
+# custom_domain = true
+#
+# [[routes]]
+# pattern = "www.theeuropost.eu"
+# custom_domain = true
