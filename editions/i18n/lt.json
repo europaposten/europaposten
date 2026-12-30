@@ -50,7 +50,7 @@
   "go_home": "Į pradžią",
   "about_title": "Apie The Euro Post",
   "about_summary": "The Euro Post yra nemokama, nepriklausoma naujienų svetainė apie ES politiką su pilnu leidimu šaliai {country} kalba {language}.",
-  "about_body": "<p>The Euro Post ({domain}) skelbia ES naujienas skaitytojams šalyje {country}. Šis leidimas rašomas kalba {language}. Kiekviena iš 27 ES šalių turi savo leidimą su savomis naujienomis ir duomenų tekstais su tos šalies skaičiais.</p><p><strong>{editor}</strong> yra vyriausiasis redaktorius. Jis nustato liniją, renkasi temas ir atsako už pataisymus. DI yra įrankis tyrimui ir pirmiesiems juodraščiams.</p><p>Leidėjas: FabGras Consulting ApS (CVR 40092781, Kopenhaga). Kontaktai: <a href=\"mailto:{email}\">{email}</a>.</p><p>Danijos leidimas europaposten.dk registruotas Danijos spaudos taryboje. theeuropost.eu leidimų registracija dar aiškinama. Klaidas ir toliau taisome atvirai.</p><p>Skaitykite <a href=\"{root}saadan-bruger-vi-ai/\">kaip naudojame DI</a> ir <a href=\"{root}redaktionelle-retningslinjer/\">redakcines taisykles</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) skelbia ES naujienas skaitytojams šalyje {country}. Šis leidimas rašomas kalba {language}. Kiekviena iš 27 ES šalių turi savo leidimą su savomis naujienomis ir duomenų tekstais su tos šalies skaičiais.</p><p><strong>{editor}</strong> yra vyriausiasis redaktorius. Jis nustato liniją, renkasi temas ir atsako už pataisymus. DI yra įrankis tyrimui ir pirmiesiems juodraščiams.</p><p>Leidėjas: FabGras Consulting ApS (CVR 40092781, Kopenhaga). Kontaktai: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk 2026 m. gruodžio 3 d. registruotas Danijos spaudos taryboje (Pressenævnet), bylos Nr. 2026-11672. Leidinys yra <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet registruotų žiniasklaidos priemonių sąraše</a>. Registracija galioja europaposten.dk. Tai nėra theeuropost.eu registracija.</p><p>Skaitykite <a href=\"{root}saadan-bruger-vi-ai/\">kaip naudojame DI</a> ir <a href=\"{root}redaktionelle-retningslinjer/\">redakcines taisykles</a>.</p>",
   "ai_title": "Kaip naudojame DI",
   "ai_summary": "The Euro Post yra DI padedama redakcija su žmogumi redaktoriumi. DI yra įrankis. Vyriausiasis redaktorius atsako už tai, kas skelbiama.",
   "ai_body": "<p>Dirbtinis intelektas padeda sekti ES šaltinius. Vyriausiasis redaktorius sprendžia, kas skelbiama.</p><ul><li>DI gali parašyti juodraštį iš šaltinių, į kuriuos straipsnis nurodo.</li><li>DI neišgalvoja citatų, skaičių ar anoniminių šaltinių.</li><li>Redaktorius tikrina vardus, skaičius, datas ir citatas pirminiuose šaltiniuose.</li><li>DI sukurtos iliustracijos žymimos kaip iliustracijos.</li></ul><p>Klausimai: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "lapkričio",
     "gruodžio"
   ],
-  "read_other_countries": "Skaitykite kitose šalyse"
+  "read_other_countries": "Skaitykite kitose šalyse",
+  "about_relation": "<p>Šis leidimas priklauso The Euro Post, visų 27 ES šalių svetainei {domain}. Danijos leidimas yra Europaposten svetainėje europaposten.dk. Puslapiai /dk/ svetainėje {domain} atkartoja europaposten.dk.</p>",
+  "about_rate": "<p>Šis leidimas nuo {first_date} paskelbė {count} straipsnius. Tai vidutiniškai {rate} straipsnio per dieną, skaičiuojant visus straipsnius <a href=\"{root}arkiv/\">archyve</a>.</p>",
+  "about_rate_empty": "<p>Šis leidimas dar nepaskelbė straipsnių. Archyvas tuščias.</p>",
+  "press_note": "<p>europaposten.dk 2026 m. gruodžio 3 d. registruotas Danijos spaudos taryboje (Pressenævnet), bylos Nr. 2026-11672. Leidinys yra <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet registruotų žiniasklaidos priemonių sąraše</a>. Registracija galioja europaposten.dk. Tai nėra theeuropost.eu registracija.</p>",
+  "section_seo_desc": "{section} naujienos šaliai {country} kalba {language} iš {edition}.",
+  "archive_seo_desc": "Visų {edition} leidimo straipsnių archyvas šaliai {country}, naujausi pirmiausia.",
+  "hub_data_title": "Atviri duomenys visiems leidimams",
+  "hub_data_summary": "Nuorodos į visų 27 The Euro Post leidimų duomenų puslapius ir bendrus ES failus.",
+  "hub_data_intro": "<p>Kiekvienas leidimas skelbia HTML lenteles savo šaliai. Toliau pateikti failai yra bendri šaltiniai. Juos galima naudoti su nuoroda pagal CC BY 4.0.</p>",
+  "hub_about_title": "Apie The Euro Post",
+  "hub_about_summary": "The Euro Post skelbia visą ES naujienų leidimą kiekvienai iš 27 valstybių narių."
 }

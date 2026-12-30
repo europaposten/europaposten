@@ -50,7 +50,7 @@
   "go_home": "Go to the front page",
   "about_title": "About The Euro Post",
   "about_summary": "The Euro Post is a free, independent news site about EU politics, with a full edition for {country} in {language}.",
-  "about_body": "<p>The Euro Post ({domain}) publishes EU news for readers in {country}. This edition is written in {language}. Each of the 27 EU countries has its own edition, with its own news and data stories using that country's figures.</p><p><strong>{editor}</strong> is editor-in-chief. He sets the editorial line, chooses stories and is responsible for corrections. Artificial intelligence is used as a tool for research and first drafts. We do not claim to have a large newsroom.</p><p>Publisher: FabGras Consulting ApS (CVR 40092781, Copenhagen). Contact: <a href=\"mailto:{email}\">{email}</a>.</p><p>The Danish edition europaposten.dk is registered with the Danish Press Council. Registration of the theeuropost.eu editions is being clarified. We still correct errors openly.</p><p>Read <a href=\"{root}saadan-bruger-vi-ai/\">how we use AI</a> and <a href=\"{root}redaktionelle-retningslinjer/\">the editorial guidelines</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) publishes EU news for readers in {country}. This edition is written in {language}. Each of the 27 EU countries has its own edition, with its own news and data stories using that country's figures.</p><p><strong>{editor}</strong> is editor-in-chief. He sets the editorial line, chooses stories and is responsible for corrections. Artificial intelligence is used as a tool for research and first drafts. We do not claim to have a large newsroom.</p><p>Publisher: FabGras Consulting ApS (CVR 40092781, Copenhagen). Contact: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk was registered with the Danish Press Council (Pressenævnet) on 3 December 2026, case no. 2026-11672. The outlet is on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet's list of registered media</a>. That registration covers europaposten.dk. It is not a registration of theeuropost.eu.</p><p>Read <a href=\"{root}saadan-bruger-vi-ai/\">how we use AI</a> and <a href=\"{root}redaktionelle-retningslinjer/\">the editorial guidelines</a>.</p>",
   "ai_title": "How we use AI",
   "ai_summary": "The Euro Post is an AI-assisted newsroom with a human editor. AI is a tool for research and drafts. The editor-in-chief is responsible for what is published.",
   "ai_body": "<p>Artificial intelligence helps the newsroom follow EU sources. The editor-in-chief decides what is published.</p><ul><li>AI may draft text from sources that the article links to.</li><li>AI does not invent quotes, figures or unnamed sources.</li><li>The editor checks names, numbers, dates and quotes against primary sources.</li><li>Illustrations made with AI are credited as illustrations and do not depict real people as photographs.</li></ul><p>Questions: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "November",
     "December"
   ],
-  "read_other_countries": "Read in other countries"
+  "read_other_countries": "Read in other countries",
+  "about_relation": "<p>This edition is part of The Euro Post, the hub for all 27 EU countries on {domain}. The Danish edition is Europaposten on europaposten.dk. Pages under /dk/ on {domain} mirror europaposten.dk.</p>",
+  "about_rate": "<p>This edition has published {count} articles since {first_date}. That is {rate} articles per day on average, counting every article in the <a href=\"{root}arkiv/\">archive</a>.</p>",
+  "about_rate_empty": "<p>This edition has not published any articles yet. The archive is empty.</p>",
+  "press_note": "<p>europaposten.dk was registered with the Danish Press Council (Pressenævnet) on 3 December 2026, case no. 2026-11672. The outlet is on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet's list of registered media</a>. That registration covers europaposten.dk. It is not a registration of theeuropost.eu.</p>",
+  "section_seo_desc": "{section} news for {country} in {language}, from {edition}.",
+  "archive_seo_desc": "Archive of every article in the {country} edition of {edition}, newest first.",
+  "hub_data_title": "Open data for every edition",
+  "hub_data_summary": "Links to the open-data pages of all 27 Euro Post editions, plus the shared EU data files.",
+  "hub_data_intro": "<p>Each edition publishes HTML tables for its country. The files below are the shared sources. They may be reused with credit under CC BY 4.0.</p>",
+  "hub_about_title": "About The Euro Post",
+  "hub_about_summary": "The Euro Post publishes a full EU-news edition for each of the 27 member states."
 }

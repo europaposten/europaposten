@@ -50,7 +50,7 @@
   "go_home": "Avalehele",
   "about_title": "The Euro Postist",
   "about_summary": "The Euro Post on tasuta, sõltumatu uudisteleht EL-i poliitikast, täieliku väljaandega riigile {country} keeles {language}.",
-  "about_body": "<p>The Euro Post ({domain}) avaldab EL-i uudiseid lugejatele riigis {country}. See väljaanne on kirjutatud keeles {language}. Igal 27 EL-i riigil on oma väljaanne oma uudiste ja andmelugudega selle riigi arvudega.</p><p><strong>{editor}</strong> on peatoimetaja. Tema määrab joone, valib teemad ja vastutab paranduste eest. AI on tööriist uurimistööks ja esimesteks mustanditeks.</p><p>Väljaandja: FabGras Consulting ApS (CVR 40092781, Kopenhaagen). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Taani väljaanne europaposten.dk on registreeritud Taani pressinõukogus. theeuropost.eu väljaannete registreerimine on selgitamisel. Parandame vigu endiselt avalikult.</p><p>Lugege <a href=\"{root}saadan-bruger-vi-ai/\">kuidas me AI-d kasutame</a> ja <a href=\"{root}redaktionelle-retningslinjer/\">toimetuse põhimõtteid</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) avaldab EL-i uudiseid lugejatele riigis {country}. See väljaanne on kirjutatud keeles {language}. Igal 27 EL-i riigil on oma väljaanne oma uudiste ja andmelugudega selle riigi arvudega.</p><p><strong>{editor}</strong> on peatoimetaja. Tema määrab joone, valib teemad ja vastutab paranduste eest. AI on tööriist uurimistööks ja esimesteks mustanditeks.</p><p>Väljaandja: FabGras Consulting ApS (CVR 40092781, Kopenhaagen). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk registreeriti Taani pressinõukogus (Pressenævnet) 3. detsembril 2026, toimik nr 2026-11672. Väljaanne on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævneti registreeritud meediakanalite nimekirjas</a>. Registreering kehtib europaposten.dk kohta. See ei ole theeuropost.eu registreering.</p><p>Lugege <a href=\"{root}saadan-bruger-vi-ai/\">kuidas me AI-d kasutame</a> ja <a href=\"{root}redaktionelle-retningslinjer/\">toimetuse põhimõtteid</a>.</p>",
   "ai_title": "Kuidas me AI-d kasutame",
   "ai_summary": "The Euro Post on AI-toega toimetus inimtoimetajaga. AI on tööriist. Peatoimetaja vastutab avaldatu eest.",
   "ai_body": "<p>Tehisintellekt aitab jälgida EL-i allikaid. Peatoimetaja otsustab, mida avaldatakse.</p><ul><li>AI võib kirjutada mustandi allikatest, millele artikkel viitab.</li><li>AI ei leiuta tsitaate, arve ega anonüümseid allikaid.</li><li>Toimetaja kontrollib nimesid, arve, kuupäevi ja tsitaate esmaallikatest.</li><li>AI-ga tehtud illustratsioonid märgitakse illustratsioonidena.</li></ul><p>Küsimused: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "november",
     "detsember"
   ],
-  "read_other_countries": "Loe teistes riikides"
+  "read_other_countries": "Loe teistes riikides",
+  "about_relation": "<p>See väljaanne kuulub The Euro Posti, mis katab kõik 27 EL-i riiki aadressil {domain}. Taani väljaanne on Europaposten aadressil europaposten.dk. Lehed /dk/ aadressil {domain} kajastavad europaposten.dk sisu.</p>",
+  "about_rate": "<p>See väljaanne on alates {first_date} avaldanud {count} artiklit. See on keskmiselt {rate} artiklit päevas, kui kõik <a href=\"{root}arkiv/\">arhiivi</a> artiklid kokku lugeda.</p>",
+  "about_rate_empty": "<p>See väljaanne ei ole veel artikleid avaldanud. Arhiiv on tühi.</p>",
+  "press_note": "<p>europaposten.dk registreeriti Taani pressinõukogus (Pressenævnet) 3. detsembril 2026, toimik nr 2026-11672. Väljaanne on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævneti registreeritud meediakanalite nimekirjas</a>. Registreering kehtib europaposten.dk kohta. See ei ole theeuropost.eu registreering.</p>",
+  "section_seo_desc": "{section} uudised riigile {country} keeles {language}, väljaandja {edition}.",
+  "archive_seo_desc": "Kõigi {edition} väljaande artiklite arhiiv riigile {country}, uusimad eespool.",
+  "hub_data_title": "Avatud andmed kõigile väljaannetele",
+  "hub_data_summary": "Lingid kõigi 27 The Euro Posti väljaande andmelehtedele ja ühistele EL-i failidele.",
+  "hub_data_intro": "<p>Iga väljaanne avaldab oma riigi HTML-tabelid. Allolevad failid on ühised allikad. Neid võib taaskasutada viitega CC BY 4.0 alusel.</p>",
+  "hub_about_title": "The Euro Postist",
+  "hub_about_summary": "The Euro Post avaldab täieliku EL-i uudiste väljaande igale 27 liikmesriigile."
 }

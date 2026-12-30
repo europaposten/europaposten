@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 from email.utils import format_datetime
 
 import build
@@ -16,6 +17,11 @@ AI_CRAWLERS = [
     "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
     "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended",
 ]
+
+
+def _plain_html(html: str) -> str:
+    text = re.sub(r'<a href="([^"]+)">([^<]*)</a>', r"\2 (\1)", html)
+    return re.sub(r"<[^>]+>", "", text).strip()
 
 
 def abs_url(path: str) -> str:
@@ -118,10 +124,12 @@ def render_robots() -> str:
     return blocks + "\n".join(lines) + "\n"
 
 
-def render_sitemap_index(lastmod: str) -> str:
+def render_sitemap_index(lastmod: str, edition_lastmods: dict[str, str] | None = None) -> str:
     items = [f"<sitemap><loc>{BASE}/sitemap-hub.xml</loc><lastmod>{lastmod}</lastmod></sitemap>"]
+    edition_lastmods = edition_lastmods or {}
     for ed in EDITIONS:
-        items.append(f"<sitemap><loc>{BASE}/{ed['cc']}/sitemap.xml</loc><lastmod>{lastmod}</lastmod></sitemap>")
+        lm = edition_lastmods.get(ed["cc"]) or lastmod
+        items.append(f"<sitemap><loc>{BASE}/{ed['cc']}/sitemap.xml</loc><lastmod>{lm}</lastmod></sitemap>")
     return ('<?xml version="1.0" encoding="utf-8"?>'
             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             + "".join(items) + "</sitemapindex>\n")
@@ -131,15 +139,18 @@ def url_entry(loc: str, lastmod: str, extra: str = "") -> str:
     return f"<url><loc>{build.esc(loc)}</loc><lastmod>{build.esc(lastmod)}</lastmod>{extra}</url>"
 
 
-def render_hub_sitemap(lastmod: str) -> str:
-    urls = ["", "llms.txt", "llms-full.txt"]
-    body = "".join(url_entry(abs_url(u), lastmod) for u in urls)
+def render_hub_sitemap(lastmod: str, extra: list[tuple[str, str]] | None = None) -> str:
+    seen = {"": lastmod, "llms.txt": lastmod, "llms-full.txt": lastmod}
+    for path, lm in extra or []:
+        seen[path] = lm or lastmod
+    urls = list(seen.items())
+    body = "".join(url_entry(abs_url(u), lm) for u, lm in urls)
     return f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n'
 
 
 def render_edition_sitemap(edition: dict, arts, pages: list[str], lastmods: dict[str, str], fallback: str,
                           articles_by_cc: dict | None = None) -> str:
-    urls = [""] + pages + [a.url for a in arts] + data_file_urls()
+    urls = [""] + pages + [a.url for a in arts]
     story_by_url = {a.url: a.story for a in arts if getattr(a, "story", "") and getattr(a, "scope", "") == "eu"}
     body = []
     for u in urls:
@@ -158,7 +169,7 @@ def render_edition_sitemap(edition: dict, arts, pages: list[str], lastmods: dict
 
 def data_file_urls() -> list[str]:
     # Data files live at the site root so every edition can cite the same open files.
-    return []
+    return build.data_filer()
 
 
 def render_news_sitemap(edition: dict, arts, now=None) -> str:
@@ -206,6 +217,7 @@ def render_llms(edition: dict, arts) -> str:
               country=edition["country_name"], language=edition["language_name"])
     lines = [f"# {edition['name']}", "", f"> {intro}", "",
              f"- [{t(lang, 'about_page')}]({b}om-os/)",
+             f"- {_plain_html(t(lang, 'press_note'))}",
              f"- [{t(lang, 'ai_use')}]({b}saadan-bruger-vi-ai/)",
              f"- [{t(lang, 'guidelines')}]({b}redaktionelle-retningslinjer/)",
              f"- [{t(lang, 'editorial')}]({b}redaktion-og-metode/)",
@@ -234,6 +246,10 @@ def render_llms_full(edition: dict, arts) -> str:
         body = t(lang, key, editor=SITE["editor"], email=SITE["contact_email"],
                  country=edition["country_name"], language=edition["language_name"],
                  domain=SITE["domain"], root="")
+        if slug == "om-os":
+            body += t(lang, "about_relation", domain=SITE["domain"])
+        elif slug in ("rettelser-og-klager", "redaktion-og-metode"):
+            body += t(lang, "press_note")
         out += [f"## {slug}", body, ""]
     out += ["## Articles", ""]
     for a in arts:
@@ -246,7 +262,11 @@ def render_hub_llms() -> str:
     lines = [f"# {SITE['name']}", "",
              f"> EU news for all 27 member states. Editor-in-chief: {SITE['editor']}. "
              f"Publisher: {SITE['publisher']} (CVR {SITE['publisher_cvr']}). Hub: {BASE}/",
-             "", "## Editions", ""]
+             f"europaposten.dk was registered with Pressenævnet on 3 December 2026, case no. 2026-11672. "
+             f"See https://www.pressenaevnet.dk/hvem-kan-man-klage-over/. "
+             f"That registration covers europaposten.dk, not theeuropost.eu.",
+             "", "## Editions", "",
+             f"- [Open data]({BASE}/data/)", ""]
     for ed in EDITIONS:
         lines.append(f"- [{ed['name']}]({abs_url(ed['cc'] + '/')}) — [llms.txt]({abs_url(ed['cc'] + '/llms.txt')})")
     lines += ["", "## Optional", "", f"- [llms-full.txt]({BASE}/llms-full.txt)", ""]

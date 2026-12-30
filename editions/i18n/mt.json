@@ -50,7 +50,7 @@
   "go_home": "Mur fil-paġna ewlenija",
   "about_title": "Dwar The Euro Post",
   "about_summary": "The Euro Post huwa sit tal-aħbarijiet b'xejn u indipendenti dwar il-politika tal-UE, b'edizzjoni sħiħa għal {country} bil-{language}.",
-  "about_body": "<p>The Euro Post ({domain}) jippubblika aħbarijiet tal-UE għall-qarrejja f'{country}. Din l-edizzjoni hija miktuba bil-{language}. Kull wieħed mis-27 pajjiż tal-UE għandu l-edizzjoni tiegħu, bl-aħbarijiet tiegħu u stejjer tad-data biċ-ċifri ta' dak il-pajjiż.</p><p><strong>{editor}</strong> huwa l-editur kap. Huwa jistabbilixxi l-linja, jagħżel is-suġġetti u huwa responsabbli mill-korrezzjonijiet. L-IA hija għodda għar-riċerka u l-ewwel abbozzi.</p><p>Pubblikatur: FabGras Consulting ApS (CVR 40092781, Kopenħagen). Kuntatt: <a href=\"mailto:{email}\">{email}</a>.</p><p>L-edizzjoni Daniża europaposten.dk hija rreġistrata mal-Kunsill tal-Istampa Daniż. Ir-reġistrazzjoni tal-edizzjonijiet ta' theeuropost.eu qed tiġi ċċarata. Nibqgħu nikkoreġu l-iżbalji b'mod miftuħ.</p><p>Aqra <a href=\"{root}saadan-bruger-vi-ai/\">kif nużaw l-IA</a> u l-<a href=\"{root}redaktionelle-retningslinjer/\">linji editorjali</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) jippubblika aħbarijiet tal-UE għall-qarrejja f'{country}. Din l-edizzjoni hija miktuba bil-{language}. Kull wieħed mis-27 pajjiż tal-UE għandu l-edizzjoni tiegħu, bl-aħbarijiet tiegħu u stejjer tad-data biċ-ċifri ta' dak il-pajjiż.</p><p><strong>{editor}</strong> huwa l-editur kap. Huwa jistabbilixxi l-linja, jagħżel is-suġġetti u huwa responsabbli mill-korrezzjonijiet. L-IA hija għodda għar-riċerka u l-ewwel abbozzi.</p><p>Pubblikatur: FabGras Consulting ApS (CVR 40092781, Kopenħagen). Kuntatt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk ġie rreġistrat mal-Kunsill tal-Istampa Daniż (Pressenævnet) fit-3 ta' Diċembru 2026, każ nru 2026-11672. Il-mezz jinsab fuq il-<a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">lista tal-midja rreġistrata ta' Pressenævnet</a>. Ir-reġistrazzjoni tkopri europaposten.dk. Mhix reġistrazzjoni ta' theeuropost.eu.</p><p>Aqra <a href=\"{root}saadan-bruger-vi-ai/\">kif nużaw l-IA</a> u l-<a href=\"{root}redaktionelle-retningslinjer/\">linji editorjali</a>.</p>",
   "ai_title": "Kif nużaw l-IA",
   "ai_summary": "The Euro Post huwa newsroom megħjun mill-IA b'editur uman. L-IA hija għodda. L-editur kap huwa responsabbli minn dak li jiġi ppubblikat.",
   "ai_body": "<p>L-intelliġenza artifiċjali tgħin biex jiġu segwiti s-sorsi tal-UE. L-editur kap jiddeċiedi x'jiġi ppubblikat.</p><ul><li>L-IA tista' tikteb abbozz mis-sorsi li l-artiklu jillinkja.</li><li>L-IA ma tivvintax kwotazzjonijiet, ċifri jew sorsi anonimi.</li><li>L-editur jivverifika ismijiet, ċifri, dati u kwotazzjonijiet mas-sorsi primarji.</li><li>Illustrazzjonijiet magħmula bl-IA jiġu kkreditati bħala illustrazzjonijiet.</li></ul><p>Mistoqsijiet: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "Novembru",
     "Diċembru"
   ],
-  "read_other_countries": "Aqra f'pajjiżi oħra"
+  "read_other_countries": "Aqra f'pajjiżi oħra",
+  "about_relation": "<p>Din l-edizzjoni hija parti minn The Euro Post, is-sit għas-27 pajjiż tal-UE fuq {domain}. L-edizzjoni Daniża hija Europaposten fuq europaposten.dk. Il-paġni taħt /dk/ fuq {domain} jirriflettu europaposten.dk.</p>",
+  "about_rate": "<p>Din l-edizzjoni ppubblikat {count} artikli minn {first_date}. Dan huwa medja ta' {rate} artikli kuljum, jekk jingħaddu l-artikli kollha fl-<a href=\"{root}arkiv/\">arkivju</a>.</p>",
+  "about_rate_empty": "<p>Din l-edizzjoni għadha ma ppubblikatx artikli. L-arkivju huwa vojt.</p>",
+  "press_note": "<p>europaposten.dk ġie rreġistrat mal-Kunsill tal-Istampa Daniż (Pressenævnet) fit-3 ta' Diċembru 2026, każ nru 2026-11672. Il-mezz jinsab fuq il-<a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">lista tal-midja rreġistrata ta' Pressenævnet</a>. Ir-reġistrazzjoni tkopri europaposten.dk. Mhix reġistrazzjoni ta' theeuropost.eu.</p>",
+  "section_seo_desc": "Aħbarijiet ta' {section} għal {country} bil-{language} minn {edition}.",
+  "archive_seo_desc": "Arkivju tal-artikli kollha tal-edizzjoni {edition} għal {country}, l-aktar ġodda l-ewwel.",
+  "hub_data_title": "Data miftuħa għall-edizzjonijiet kollha",
+  "hub_data_summary": "Ħoloq għall-paġni tad-data tas-27 edizzjoni ta' The Euro Post u għall-fajls komuni tal-UE.",
+  "hub_data_intro": "<p>Kull edizzjoni tippubblika tabelli HTML għal pajjiżha. Il-fajls hawn taħt huma s-sorsi komuni. Jistgħu jerġgħu jintużaw b'kreditu taħt CC BY 4.0.</p>",
+  "hub_about_title": "Dwar The Euro Post",
+  "hub_about_summary": "The Euro Post jippubblika edizzjoni sħiħa ta' aħbarijiet tal-UE għal kull wieħed mis-27 Stat Membru."
 }

@@ -50,7 +50,7 @@
   "go_home": "Uz sākumu",
   "about_title": "Par The Euro Post",
   "about_summary": "The Euro Post ir bezmaksas, neatkarīga ziņu vietne par ES politiku ar pilnu izdevumu valstij {country} valodā {language}.",
-  "about_body": "<p>The Euro Post ({domain}) publicē ES ziņas lasītājiem valstī {country}. Šis izdevums ir rakstīts valodā {language}. Katrai no 27 ES valstīm ir savs izdevums ar savām ziņām un datu stāstiem ar šīs valsts skaitļiem.</p><p><strong>{editor}</strong> ir galvenais redaktors. Viņš nosaka līniju, izvēlas tēmas un atbild par labojumiem. MI ir rīks izpētei un pirmajiem uzmetumiem.</p><p>Izdevējs: FabGras Consulting ApS (CVR 40092781, Kopenhāgena). Kontakti: <a href=\"mailto:{email}\">{email}</a>.</p><p>Dānijas izdevums europaposten.dk ir reģistrēts Dānijas preses padomē. theeuropost.eu izdevumu reģistrācija vēl tiek skaidrota. Kļūdas joprojām labojam atklāti.</p><p>Lasiet <a href=\"{root}saadan-bruger-vi-ai/\">kā mēs izmantojam MI</a> un <a href=\"{root}redaktionelle-retningslinjer/\">redakcionālos principus</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) publicē ES ziņas lasītājiem valstī {country}. Šis izdevums ir rakstīts valodā {language}. Katrai no 27 ES valstīm ir savs izdevums ar savām ziņām un datu stāstiem ar šīs valsts skaitļiem.</p><p><strong>{editor}</strong> ir galvenais redaktors. Viņš nosaka līniju, izvēlas tēmas un atbild par labojumiem. MI ir rīks izpētei un pirmajiem uzmetumiem.</p><p>Izdevējs: FabGras Consulting ApS (CVR 40092781, Kopenhāgena). Kontakti: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk tika reģistrēts Dānijas preses padomē (Pressenævnet) 2026. gada 3. decembrī, lieta Nr. 2026-11672. Medijs ir <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet reģistrēto mediju sarakstā</a>. Reģistrācija attiecas uz europaposten.dk. Tā nav theeuropost.eu reģistrācija.</p><p>Lasiet <a href=\"{root}saadan-bruger-vi-ai/\">kā mēs izmantojam MI</a> un <a href=\"{root}redaktionelle-retningslinjer/\">redakcionālos principus</a>.</p>",
   "ai_title": "Kā mēs izmantojam MI",
   "ai_summary": "The Euro Post ir redakcija ar MI palīdzību un cilvēku redaktoru. MI ir rīks. Galvenais redaktors atbild par publicēto.",
   "ai_body": "<p>Mākslīgais intelekts palīdz sekot ES avotiem. Galvenais redaktors izlemj, kas tiek publicēts.</p><ul><li>MI var uzrakstīt uzmetumu no avotiem, uz kuriem raksts norāda.</li><li>MI neizdomā citātus, skaitļus vai anonīmus avotus.</li><li>Redaktors pārbauda vārdus, skaitļus, datumus un citātus primārajos avotos.</li><li>Ar MI veidotās ilustrācijas tiek norādītas kā ilustrācijas.</li></ul><p>Jautājumi: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "novembra",
     "decembra"
   ],
-  "read_other_countries": "Lasiet citās valstīs"
+  "read_other_countries": "Lasiet citās valstīs",
+  "about_relation": "<p>Šis izdevums ir daļa no The Euro Post, visu 27 ES valstu vietnes {domain}. Dānijas izdevums ir Europaposten vietnē europaposten.dk. Lapas /dk/ vietnē {domain} atspoguļo europaposten.dk.</p>",
+  "about_rate": "<p>Šis izdevums kopš {first_date} ir publicējis {count} rakstus. Tas ir vidēji {rate} raksti dienā, ja saskaita visus rakstus <a href=\"{root}arkiv/\">arhīvā</a>.</p>",
+  "about_rate_empty": "<p>Šis izdevums vēl nav publicējis rakstus. Arhīvs ir tukšs.</p>",
+  "press_note": "<p>europaposten.dk tika reģistrēts Dānijas preses padomē (Pressenævnet) 2026. gada 3. decembrī, lieta Nr. 2026-11672. Medijs ir <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet reģistrēto mediju sarakstā</a>. Reģistrācija attiecas uz europaposten.dk. Tā nav theeuropost.eu reģistrācija.</p>",
+  "section_seo_desc": "{section} ziņas valstij {country} valodā {language} no {edition}.",
+  "archive_seo_desc": "Visu {edition} izdevuma rakstu arhīvs valstij {country}, jaunākie vispirms.",
+  "hub_data_title": "Atvērtie dati visiem izdevumiem",
+  "hub_data_summary": "Saites uz visu 27 The Euro Post izdevumu datu lapām un kopīgajiem ES failiem.",
+  "hub_data_intro": "<p>Katrs izdevums publicē HTML tabulas savai valstij. Zemāk esošie faili ir kopīgie avoti. Tos drīkst izmantot ar norādi saskaņā ar CC BY 4.0.</p>",
+  "hub_about_title": "Par The Euro Post",
+  "hub_about_summary": "The Euro Post publicē pilnu ES ziņu izdevumu katrai no 27 dalībvalstīm."
 }

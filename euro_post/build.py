@@ -8,7 +8,7 @@ from pathlib import Path
 import build as dk
 
 from .articles import load_all_articles
-from .data import data_page_tables
+from .data import data_page_tables, data_files
 from .editions import EDITIONS, SITE
 from .i18n import assert_all_languages, sections_for, t
 from . import render, seo
@@ -73,10 +73,24 @@ def build():
     write(OUT / "llms.txt", seo.render_hub_llms())
     write(OUT / "llms-full.txt", seo.render_hub_llms_full(articles_by_cc))
     write(OUT / "robots.txt", seo.render_robots())
-    write(OUT / "sitemap.xml", seo.render_sitemap_index(hub_dato))
-    write(OUT / "sitemap-hub.xml", seo.render_hub_sitemap(hub_dato))
+    file_lastmods = []
+    for rel in data_files():
+        src = ROOT / rel if rel.startswith("static/") else STATIC / rel[len("data/"):] if rel.startswith("data/") else ROOT / rel
+        if rel.startswith("data/eu-platform/"):
+            src = STATIC / "data" / "eu-platform" / rel[len("data/eu-platform/"):]
+        elif rel.startswith("static/data/"):
+            src = ROOT / rel
+        file_lastmods.append((rel, dk.git_dato(src) or data_kilde_dato() or hub_dato))
+    data_dato_hub = data_kilde_dato() or hub_dato
+    write(OUT / "data" / "index.html", render.render_hub_data(file_lastmods))
+    write(OUT / "sitemap-hub.xml", seo.render_hub_sitemap(
+        max([hub_dato, data_dato_hub] + [lm for _p, lm in file_lastmods]),
+        [("data/", data_dato_hub)] + file_lastmods))
+    write(OUT / "om" / "index.html", render.render_redirect("/", "About"))
+    write(OUT / "about" / "index.html", render.render_redirect("/", "About"))
 
     page_slugs = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/", "soeg/"]
+    edition_lastmods = {}
     for ed in EDITIONS:
         arts = articles_by_cc[ed["cc"]]
         dest = OUT / ed["cc"]
@@ -97,20 +111,35 @@ def build():
             sa = [a for a in arts if a.section == slug]
             write(dest / "sektion" / slug / "index.html",
                   render.render_list(ed, name, name, sa, articles_by_cc, f"sektion/{slug}/", active=slug,
-                                     robots=render.edition_robots(arts)))
+                                     robots=render.edition_robots(arts),
+                                     description=t(ed["lang"], "section_seo_desc", section=name,
+                                                   country=ed["country_name"], language=ed["language_name"],
+                                                   edition=ed["name"])))
             lastmods[f"sektion/{slug}/"] = sa[0].modified.isoformat() if sa else i18n_dato
         write(dest / "arkiv" / "index.html",
               render.render_list(ed, t(ed["lang"], "archive_title"), t(ed["lang"], "archive_summary"),
-                                 arts, articles_by_cc, "arkiv/"))
+                                 arts, articles_by_cc, "arkiv/",
+                                 description=t(ed["lang"], "archive_seo_desc",
+                                               country=ed["country_name"], edition=ed["name"])))
         lastmods["arkiv/"] = seneste_artikel
         for slug, title_k, sum_k, body_k in PAGES:
             lang = ed["lang"]
             title = t(lang, title_k, country=ed["country_name"], language=ed["language_name"])
             summary = t(lang, sum_k, country=ed["country_name"], language=ed["language_name"])
-            body = render.page_body(ed, body_k)
+            if slug == "om-os":
+                body = render.about_body_html(ed, arts)
+            else:
+                body = render.page_body(ed, body_k)
+                if slug in ("rettelser-og-klager", "redaktion-og-metode", "vilkaar"):
+                    note = t(lang, "press_note")
+                    if note not in body:
+                        body += note
             write(dest / slug / "index.html",
                   render.render_static_page(ed, slug, title, summary, body, articles_by_cc))
             lastmods[f"{slug}/"] = i18n_dato
+        about_target = "https://europaposten.dk/om-os/" if ed["cc"] == "dk" else f"{ed['cc']}/om-os/"
+        write(dest / "om" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
+        write(dest / "about" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
         # data page with HTML tables and Dataset JSON-LD
         lang = ed["lang"]
         data_title = t(lang, "data_title")
@@ -155,7 +184,11 @@ def build():
         write(dest / "news-sitemap.xml", seo.render_news_sitemap(ed, arts, now))
         write(dest / "llms.txt", seo.render_llms(ed, arts))
         write(dest / "llms-full.txt", seo.render_llms_full(ed, arts))
+        edition_lastmods[ed["cc"]] = max(lastmods.values()) if lastmods else i18n_dato
 
+    write(OUT / "sitemap.xml", seo.render_sitemap_index(
+        max([hub_dato] + list(edition_lastmods.values()) + [lm for _p, lm in file_lastmods]),
+        edition_lastmods))
     nf = render.layout(EDITIONS[0], "/", t(EDITIONS[0]["lang"], "not_found"),
                        f'<header class="page-head"><h1>{dk.esc(t("en", "not_found"))}</h1>'
                        f'<p><a href="/">{dk.esc(t("en", "go_home"))}</a></p></header>',

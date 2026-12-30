@@ -50,7 +50,7 @@
   "go_home": "Na úvodní stránku",
   "about_title": "O The Euro Post",
   "about_summary": "The Euro Post je bezplatný nezávislý zpravodajský web o politice EU s plným vydáním pro {country} v jazyce {language}.",
-  "about_body": "<p>The Euro Post ({domain}) vydává zprávy z EU pro čtenáře v zemi {country}. Toto vydání je psáno v jazyce {language}. Každá z 27 zemí EU má vlastní vydání s vlastními zprávami a datovými texty s čísly dané země.</p><p><strong>{editor}</strong> je šéfredaktor. Určuje linii, vybírá témata a odpovídá za opravy. AI je nástroj pro rešerši a první koncepty.</p><p>Vydavatel: FabGras Consulting ApS (CVR 40092781, Kodaň). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Dánské vydání europaposten.dk je registrováno u dánské tiskové rady. Registrace vydání theeuropost.eu se vyjasňuje. Chyby dál opravujeme otevřeně.</p><p>Přečtěte si <a href=\"{root}saadan-bruger-vi-ai/\">jak používáme AI</a> a <a href=\"{root}redaktionelle-retningslinjer/\">redakční zásady</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) vydává zprávy z EU pro čtenáře v zemi {country}. Toto vydání je psáno v jazyce {language}. Každá z 27 zemí EU má vlastní vydání s vlastními zprávami a datovými texty s čísly dané země.</p><p><strong>{editor}</strong> je šéfredaktor. Určuje linii, vybírá témata a odpovídá za opravy. AI je nástroj pro rešerši a první koncepty.</p><p>Vydavatel: FabGras Consulting ApS (CVR 40092781, Kodaň). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk byl 3. prosince 2026 registrován u dánské tiskové rady (Pressenævnet), spis č. 2026-11672. Médium je na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">seznamu registrovaných médií Pressenævnet</a>. Registrace se vztahuje na europaposten.dk. Není to registrace theeuropost.eu.</p><p>Přečtěte si <a href=\"{root}saadan-bruger-vi-ai/\">jak používáme AI</a> a <a href=\"{root}redaktionelle-retningslinjer/\">redakční zásady</a>.</p>",
   "ai_title": "Jak používáme AI",
   "ai_summary": "The Euro Post je redakce s podporou AI a lidským šéfredaktorem. AI je nástroj. Šéfredaktor odpovídá za publikovaný obsah.",
   "ai_body": "<p>Umělá inteligence pomáhá sledovat zdroje EU. Šéfredaktor rozhoduje, co vyjde.</p><ul><li>AI může napsat koncept ze zdrojů, na které článek odkazuje.</li><li>AI nevymýšlí citace, čísla ani anonymní zdroje.</li><li>Redaktor ověřuje jména, čísla, data a citace u primárních zdrojů.</li><li>Ilustrace vytvořené AI jsou označeny jako ilustrace.</li></ul><p>Dotazy: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "listopadu",
     "prosince"
   ],
-  "read_other_countries": "Čtěte v jiných zemích"
+  "read_other_countries": "Čtěte v jiných zemích",
+  "about_relation": "<p>Toto vydání patří k The Euro Post, webu pro všech 27 zemí EU na {domain}. Dánské vydání je Europaposten na europaposten.dk. Stránky pod /dk/ na {domain} zrcadlí europaposten.dk.</p>",
+  "about_rate": "<p>Toto vydání od {first_date} publikovalo {count} článků. To je v průměru {rate} článku denně, pokud se započítají všechny články v <a href=\"{root}arkiv/\">archivu</a>.</p>",
+  "about_rate_empty": "<p>Toto vydání zatím nepublikovalo žádné články. Archiv je prázdný.</p>",
+  "press_note": "<p>europaposten.dk byl 3. prosince 2026 registrován u dánské tiskové rady (Pressenævnet), spis č. 2026-11672. Médium je na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">seznamu registrovaných médií Pressenævnet</a>. Registrace se vztahuje na europaposten.dk. Není to registrace theeuropost.eu.</p>",
+  "section_seo_desc": "Zprávy z rubriky {section} pro {country} v jazyce {language} od {edition}.",
+  "archive_seo_desc": "Archiv všech článků vydání {edition} pro {country}, nejnovější první.",
+  "hub_data_title": "Otevřená data všech vydání",
+  "hub_data_summary": "Odkazy na datové stránky všech 27 vydání The Euro Post a na společné soubory EU.",
+  "hub_data_intro": "<p>Každé vydání zveřejňuje HTML tabulky pro svou zemi. Soubory níže jsou společné zdroje. Lze je znovu použít s uvedením zdroje pod CC BY 4.0.</p>",
+  "hub_about_title": "O The Euro Post",
+  "hub_about_summary": "The Euro Post vydává plné zpravodajské vydání o EU pro každý z 27 členských států."
 }
