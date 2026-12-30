@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: (EU) 2025/1892 irányelv | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Európai Bizottság: Magyarország, tagállami oldal | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/HU"
   - "Eurostat: Nem engedheti meg magának, hogy kétnaponta húst vagy halat egyen (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Helyesbítve: 2026.12.30. | A cikkből hiányzott az a fenntartás, hogy Spanyolország a háztartások nem ehető élelmiszerhulladékát csak részben számolja, ezért az országok összehasonlítása nem teljesen egységes. A fenntartást pótoltuk. Köszönjük Selina Juulnak a Stop Spild Af Mad szervezettől, hogy felhívta erre a figyelmünket.
 ---
 
 Magyarországon 2024-ben egy lakosra 87 kiló élelmiszerhulladék jutott, derül ki az [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) 2026. szeptember 29-én közzétett legfrissebb adataiból. Az EU átlaga 129 kiló volt. Ezzel Magyarország a 23. helyen áll a 27 tagállam között (a The Euro Post számítása).

@@ -117,7 +117,6 @@
     "lapkričio",
     "gruodžio"
   ],
-  "read_other_countries": "Skaitykite kitose šalyse",
   "about_relation": "<p>Šis leidimas priklauso The Euro Post, visų 27 ES šalių svetainei {domain}. Danijos leidimas yra Europaposten svetainėje europaposten.dk. Puslapiai /dk/ svetainėje {domain} atkartoja europaposten.dk.</p>",
   "about_rate": "<p>Šis leidimas nuo {first_date} paskelbė {count} straipsnius. Tai vidutiniškai {rate} straipsnio per dieną, skaičiuojant visus straipsnius <a href=\"{root}arkiv/\">archyve</a>.</p>",
   "about_rate_empty": "<p>Šis leidimas dar nepaskelbė straipsnių. Archyvas tuščias.</p>",

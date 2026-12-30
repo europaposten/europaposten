@@ -15,6 +15,8 @@ scope: eu                # eu = alle 27, national = ét land
 - `scope: national`: historien findes kun i ét land. Danske nationale historier findes kun på dansk, i `content/artikler/`.
 - Nye artikler (dato 31.12.2026 eller senere) skal have `scope`. Ældre artikler uden feltet får `national`, eller `eu` hvis de har `story`.
 
+Sprogversionerne forbindes med hreflang-tags via story. Artiklerne viser ikke en synlig blok med links til andre lande, hverken på europaposten.dk eller i nogen udgave af The Euro Post (Silas, 30.12.2026).
+
 Danmark skrives kun i `content/artikler/`. `/dk/` på theeuropost.eu spejler de filer. Skriv ikke en separat DK-kopi under `content/euro-post/dk/`.
 
 ## Spec-fil

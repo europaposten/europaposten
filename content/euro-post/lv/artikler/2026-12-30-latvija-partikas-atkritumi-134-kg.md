@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direktīva (ES) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Klimata un enerģētikas ministrija: Pārtikas atkritumu apjoms Latvijā joprojām liels | https://www.kem.gov.lv/lv/jaunums/partikas-atkritumu-apjoms-latvija-joprojam-liels-visvairak-tie-rodas-majsaimniecibas"
   - "Eiropas Komisija: Latvija, dalībvalsts lapa | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LV"
-rettelser:
-  - Labots 30.12.2026 | Rakstā trūka atrunas, ka Spānija tikai daļēji uzskaita mājsaimniecību neēdamos pārtikas atkritumus, tāpēc valstu salīdzinājums nav pilnībā vienāds. Atruna ir pievienota. Paldies Selinai Jūlai no Stop Spild Af Mad, kura uz to norādīja.
 ---
 
 2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, liecina jaunākie [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) dati, kas publicēti 2026. gada 29. septembrī. ES vidējais rādītājs bija 129 kilogrami. Latvija ir 10. vietā starp 27 dalībvalstīm (The Euro Post aprēķins).

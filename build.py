@@ -1298,13 +1298,10 @@ def render_article(site, sections, a: Article, arts):
                          + ',"description":' + json_str(meta_desc) + ',"datePublished":"' + a.date.isoformat()
                          + '","inLanguage":"da",' + ld_extra + ld_image + '}')
     story_head = ""
-    other_html = ""
     if getattr(a, "story", "") and getattr(a, "scope", "") == "eu":
-        from euro_post.stories import other_countries_html, other_country_links, story_hreflang_html
+        from euro_post.stories import story_hreflang_html
         by_cc = euro_post_articles_by_cc()
         story_head = story_hreflang_html(by_cc, a.story, esc)
-        other_html = other_countries_html(
-            other_country_links(by_cc, a.story, "dk"), "Læs i andre lande", esc)
     head = f"""<link rel="canonical" href="{esc(abs_url)}">
 {story_head}
 <meta property="og:type" content="article">
@@ -1342,7 +1339,6 @@ def render_article(site, sections, a: Article, arts):
     {tegning_link(a, arts, root)}
     {ad_slot(site, "artikel-midt")}
   </div>
-  {other_html}
   <footer class="story-foot">
     {faq_html}
     {corr_html}

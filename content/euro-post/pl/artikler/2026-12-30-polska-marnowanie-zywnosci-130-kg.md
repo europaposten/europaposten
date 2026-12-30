@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Dyrektywa (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Dziennik Ustaw: Ustawa z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu żywności | https://dziennikustaw.gov.pl/du/2019/1680"
   - "Komisja Europejska: Polska, strona państwa członkowskiego | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/PL"
-rettelser:
-  - Sprostowanie z 30.12.2026 | W pierwszej wersji tytuł i tekst mówiły o zmarnowanej żywności. Dane Eurostatu dotyczą odpadów żywnościowych, które obejmują także części niejadalne, na przykład obierki i kości. Brakowało też zastrzeżenia, że Hiszpania tylko częściowo uwzględnia niejadalne odpady żywnościowe z gospodarstw domowych, więc porównanie między krajami nie jest całkiem jednolite. Tytuł i tekst zostały poprawione. Dziękujemy Selinie Juul ze Stop Spild Af Mad, która zwróciła nam na to uwagę.
 ---
 
 W 2024 roku na każdego mieszkańca Polski przypadało 130 kg odpadów żywnościowych. Tak wynika z najnowszych danych [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) opublikowanych 29 września 2026 roku. Średnia w UE wyniosła 129 kg. Polska zajmuje 15. miejsce wśród 27 państw członkowskich (obliczenia The Euro Post).

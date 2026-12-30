@@ -117,7 +117,6 @@
     "Novembru",
     "Diċembru"
   ],
-  "read_other_countries": "Aqra f'pajjiżi oħra",
   "about_relation": "<p>Din l-edizzjoni hija parti minn The Euro Post, is-sit għas-27 pajjiż tal-UE fuq {domain}. L-edizzjoni Daniża hija Europaposten fuq europaposten.dk. Il-paġni taħt /dk/ fuq {domain} jirriflettu europaposten.dk.</p>",
   "about_rate": "<p>Din l-edizzjoni ppubblikat {count} artikli minn {first_date}. Dan huwa medja ta' {rate} artikli kuljum, jekk jingħaddu l-artikli kollha fl-<a href=\"{root}arkiv/\">arkivju</a>.</p>",
   "about_rate_empty": "<p>Din l-edizzjoni għadha ma ppubblikatx artikli. L-arkivju huwa vojt.</p>",

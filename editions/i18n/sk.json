@@ -117,7 +117,6 @@
     "novembra",
     "decembra"
   ],
-  "read_other_countries": "Čítajte v iných krajinách",
   "about_relation": "<p>Toto vydanie patrí k The Euro Post, webu pre všetkých 27 krajín EÚ na {domain}. Dánske vydanie je Europaposten na europaposten.dk. Stránky pod /dk/ na {domain} zrkadlia europaposten.dk.</p>",
   "about_rate": "<p>Toto vydanie od {first_date} publikovalo {count} článkov. To je v priemere {rate} článku denne, ak sa započítajú všetky články v <a href=\"{root}arkiv/\">archíve</a>.</p>",
   "about_rate_empty": "<p>Toto vydanie zatiaľ nepublikovalo žiadne články. Archív je prázdny.</p>",

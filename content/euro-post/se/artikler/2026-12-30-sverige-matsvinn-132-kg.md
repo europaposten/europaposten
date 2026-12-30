@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direktiv (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Livsmedelsverket: Fler gör mer! Handlingsplan för minskat matsvinn 2030 | https://www.livsmedelsverket.se/om-oss/publikationer/handbocker-och-verktyg/fler-gor-mer-handlingsplan-for-minskat-matsvinn-2030"
   - "Europeiska kommissionen: Sverige, sida för medlemsstaten | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/SE"
-rettelser:
-  - Rättat 30.12.2026 | I den första versionen stod det i rubriken att Sverige slänger 132 kilo mat per person. Eurostats siffror gäller livsmedelsavfall, som också omfattar oätliga delar som skal och ben. Det saknades också en reservation om att Spanien bara delvis täcker oätligt livsmedelsavfall från hushållen, så jämförelsen mellan länder är inte helt likvärdig. Rubrik och text har rättats. Tack till Selina Juul på Stop Spild Af Mad som uppmärksammade oss på det.
 ---
 
 I Sverige uppstod 132 kilo livsmedelsavfall per person 2024, enligt de senaste siffrorna från [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) som publicerades den 29 september 2026. EU-snittet var 129 kilo. Sverige hamnar på elfte plats bland de 27 medlemsländerna (The Euro Posts beräkning).

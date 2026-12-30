@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Richtlinie (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Europäische Kommission: Österreich, Länderseite zu Lebensmittelabfällen | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/AT"
   - "Eurostat: Kann sich keine Mahlzeit mit Fleisch, Fisch oder vegetarischer Alternative leisten (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Korrigiert am 30.12.2026 | In der ersten Fassung wurde für Eurostats Zahlen zu Lebensmittelabfällen, die auch nicht essbare Teile wie Schalen und Knochen umfassen, teilweise von weggeworfenen Lebensmitteln gesprochen. Außerdem fehlte der Hinweis, dass Spanien nicht essbare Lebensmittelabfälle aus Haushalten nur teilweise erfasst und der Vergleich zwischen den Ländern deshalb nicht ganz einheitlich ist. Überschrift und Text sind korrigiert. Danke an Selina Juul von Stop Spild Af Mad, die darauf hingewiesen hat.
 ---
 
 In Österreich fielen 2024 pro Kopf 128 Kilo Lebensmittelabfälle an. Das zeigt die jüngste Erhebung von [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die am 29. September 2026 veröffentlicht wurde. Der EU-Durchschnitt lag bei 129 Kilo. Österreich liegt damit im Mittelfeld, an 17. Stelle der 27 Mitgliedstaaten (Berechnung von The Euro Post).

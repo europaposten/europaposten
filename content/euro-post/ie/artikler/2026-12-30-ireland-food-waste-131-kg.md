@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Directive (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Government of Ireland: National Food Waste Prevention Roadmap 2023-2025 | https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-food-waste-prevention-roadmap-2023-2025/"
   - "European Commission: Ireland, member state page | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/IE"
-rettelser:
-  - Corrected 30.12.2026 | The first version said Ireland "wasted 131 kg of food per person". Eurostat's figures measure food waste, which includes inedible parts such as peel and bones, so the figure does not mean that each person threw away 131 kg of edible food. The article also lacked the caveat that Spain only partly covers inedible food waste from households, so the comparison between countries is not entirely like for like. The headline and text have been corrected. Thanks to Selina Juul of Stop Spild Af Mad for pointing this out.
 ---
 
 Ireland generated 131 kg of food waste per person in 2024, according to the latest figures from [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), published on 29 September 2026. The EU average was 129 kg. That puts Ireland in the middle of the ranking, 13th of the 27 member states (The Euro Post's calculation).

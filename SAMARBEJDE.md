@@ -85,6 +85,7 @@ Eu Nyheder og Muse skriver artikler. Freebuff skriver ikke artikler (se "Rollest
 **Scope og fælles historier (Silas, 30.12.2026):**
 - Hver ny dataartikel angiver `scope: eu` (alle 27 udgaver) eller `scope: national` (ét land) i front matter.
 - En EU-dækkende historie får samme `story:`-id i alle sprogversioner og laves til alle 27 udgaver med `python3 scripts/generate_story.py`. Se [`docs/story-generator.md`](docs/story-generator.md).
+- Sprogversionerne af en fælles historie forbindes kun med hreflang-tags. Vis ikke en blok med links til andre lande under artiklerne (Silas, 30.12.2026).
 - Danske nationale historier findes kun på dansk i `content/artikler/`. `/dk/` på theeuropost.eu spejler de filer.
 - Nye artikler fra 31.12.2026 uden `scope` bliver afvist af build og CI.
 

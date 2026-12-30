@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direktiivi (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Luonnonvarakeskus: Ruokahävikki | https://www.luke.fi/fi/ajankohtaista/teemat-ja-kampanjat/ruokahavikki"
   - "Euroopan komissio: Suomi, jäsenvaltiosivu | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/FI"
-rettelser:
-  - Oikaistu 30.12.2026 | Artikkelista puuttui varaus siitä, että Espanja kattaa kotitalouksien syömäkelvottoman ruokajätteen vain osittain, joten maiden välinen vertailu ei ole täysin yhdenmukainen. Varaus on lisätty. Kiitos Selina Juulille Stop Spild Af Mad -järjestöstä, joka huomautti asiasta.
 ---
 
 Suomessa syntyi vuonna 2024 104 kiloa ruokajätettä asukasta kohden, kertovat [Eurostatin](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) uusimmat tiedot, jotka julkaistiin 29. syyskuuta 2026. EU:n keskiarvo oli 129 kiloa. Suomi on 19. sijalla 27 jäsenmaan joukossa (The Euro Postin laskelma).

@@ -117,7 +117,6 @@
     "studenoga",
     "prosinca"
   ],
-  "read_other_countries": "Čitajte u drugim zemljama",
   "about_relation": "<p>Ovo izdanje dio je The Euro Posta, stranice za svih 27 zemalja EU-a na {domain}. Dansko izdanje je Europaposten na europaposten.dk. Stranice pod /dk/ na {domain} zrcale europaposten.dk.</p>",
   "about_rate": "<p>Ovo izdanje objavilo je {count} članaka od {first_date}. To je prosječno {rate} članka dnevno ako se broje svi članci u <a href=\"{root}arkiv/\">arhivi</a>.</p>",
   "about_rate_empty": "<p>Ovo izdanje još nije objavilo članke. Arhiva je prazna.</p>",

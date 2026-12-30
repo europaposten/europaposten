@@ -179,7 +179,7 @@ Silas (30.12.2026): The Euro Post must follow all the same SEO, GEO and LLM rule
 
 **Site and indexation**
 - [ ] Canonical URL on every page. Other editions point to their own URL on theeuropost.eu. Every `/dk/` page points to the same page on europaposten.dk.
-- [ ] A shared EU story uses the same `story:` id in every edition, `scope: eu`, hreflang between the versions (Danish hreflang points to europaposten.dk) and a "read in other countries" block.
+- [ ] A shared EU story uses the same `story:` id in every edition, `scope: eu`, hreflang between the versions (Danish hreflang points to europaposten.dk). Versions are linked only through hreflang; articles do not show a "read in other countries" block.
 - [ ] `hreflang` between editions that cover the same story, plus `x-default`. Editions in the same language (de-AT/de-DE, el-CY/el-GR, nl-BE/nl-NL, fr-FR/fr-LU/fr-BE) use language-region codes.
 - [ ] The front page redirect by country and language does not apply to crawlers. Googlebot sees `x-default` and the hreflang links.
 - [ ] A sitemap per edition, all URLs with `lastmod`, plus a news sitemap with the last 48 hours.

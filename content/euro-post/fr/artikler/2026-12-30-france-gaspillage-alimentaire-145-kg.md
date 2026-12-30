@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex : Directive (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Ministère de l'Agriculture : Lutte contre le gaspillage alimentaire, les lois françaises | https://agriculture.gouv.fr/lutte-contre-le-gaspillage-alimentaire-les-lois-francaises"
   - "Eurostat : Incapacité à s'offrir un repas avec viande, poisson ou équivalent (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Corrigé le 30.12.2026 | Dans la première version, le titre parlait de nourriture gaspillée. Les chiffres d'Eurostat portent sur les déchets alimentaires, qui comprennent aussi les parties non comestibles comme les épluchures et les os. Il manquait aussi la réserve selon laquelle l'Espagne ne couvre que partiellement les déchets alimentaires non comestibles des ménages, si bien que la comparaison entre pays n'est pas tout à fait homogène. Le titre et le texte ont été corrigés. Merci à Selina Juul, de Stop Spild Af Mad, qui nous l'a signalé.
 ---
 
 En 2024, la France a produit 145 kilos de déchets alimentaires par habitant, selon les derniers chiffres d'[Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) publiés le 29 septembre 2026. La moyenne de l'UE était de 129 kilos. La France arrive ainsi au sixième rang des 27 États membres (calcul de The Euro Post).

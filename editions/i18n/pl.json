@@ -117,7 +117,6 @@
     "listopada",
     "grudnia"
   ],
-  "read_other_countries": "Czytaj w innych krajach",
   "about_relation": "<p>To wydanie należy do The Euro Post, serwisu dla wszystkich 27 krajów UE w {domain}. Duńskie wydanie to Europaposten na europaposten.dk. Strony pod /dk/ na {domain} odzwierciedlają europaposten.dk.</p>",
   "about_rate": "<p>To wydanie opublikowało {count} artykułów od {first_date}. To średnio {rate} artykułu dziennie, licząc każdy tekst w <a href=\"{root}arkiv/\">archiwum</a>.</p>",
   "about_rate_empty": "<p>To wydanie nie opublikowało jeszcze artykułów. Archiwum jest puste.</p>",

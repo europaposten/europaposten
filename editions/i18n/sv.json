@@ -117,7 +117,6 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Läs i andra länder",
   "about_relation": "<p>Den här utgåvan ingår i The Euro Post, navet för alla 27 EU-länder på {domain}. Den danska utgåvan är Europaposten på europaposten.dk. Sidorna under /dk/ på {domain} speglar europaposten.dk.</p>",
   "about_rate": "<p>Den här utgåvan har publicerat {count} artiklar sedan {first_date}. Det är i genomsnitt {rate} artiklar per dag när alla artiklar i <a href=\"{root}arkiv/\">arkivet</a> räknas.</p>",
   "about_rate_empty": "<p>Den här utgåvan har ännu inte publicerat några artiklar. Arkivet är tomt.</p>",

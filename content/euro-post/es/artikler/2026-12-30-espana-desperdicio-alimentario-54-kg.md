@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Directiva (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Ministerio de Agricultura, Pesca y Alimentación: España dispone ya de una ley para evitar el desperdicio de alimentos | https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/espana-dispone-ya-de-una-ley-para-evitar-el-desperdicio-de-alimentos/854fcdb5-d8a2-4f50-88a3-c3bca3c3cd55"
   - "BOE: Ley 1/2025, de 1 de abril | https://www.boe.es/buscar/act.php?id=BOE-A-2025-6597"
-rettelser:
-  - Corregido el 30.12.2026 | En la primera versión, el titular presentaba a España como el país de la UE que menos comida desperdicia. Las cifras de Eurostat miden los residuos alimentarios, que incluyen también las partes no comestibles, como cáscaras y huesos. Además, faltaba la salvedad de que España solo cubre parcialmente los residuos alimentarios no comestibles de los hogares, por lo que la comparación con los demás países no es totalmente homogénea. Se han corregido el titular y el texto. Gracias a Selina Juul, de Stop Spild Af Mad, que nos lo señaló.
 ---
 
 En España se generaron 54 kilos de residuos alimentarios por habitante en 2024, la cifra más baja de los 27 países de la UE. Lo muestran los últimos datos de [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), publicados el 29 de septiembre de 2026. La media europea fue de 129 kilos, y en el otro extremo Chipre llegó a 295 kilos.

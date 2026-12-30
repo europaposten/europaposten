@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direktyva (ES) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Žemės ūkio ministerija: Maisto švaistymo mažinimas | https://zum.lrv.lt/lt/veiklos-sritys/maisto-pramone-ir-kokybe/maisto-kokybe/maisto-svaistymo-mazinimas/"
   - "Europos Komisija: Lietuva, valstybės narės puslapis | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LT"
-rettelser:
-  - Pataisyta 2026-12-30 | Straipsnyje trūko išlygos, kad Ispanija tik iš dalies įskaičiuoja namų ūkių nevalgomas maisto atliekas, todėl šalių palyginimas nėra visiškai vienodas. Išlyga pridėta. Dėkojame Selinai Juul iš Stop Spild Af Mad, kuri į tai atkreipė dėmesį.
 ---
 
 2024 metais Lietuvoje vienam gyventojui susidarė 68 kg maisto atliekų, rodo naujausi [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) duomenys, paskelbti 2026 m. rugsėjo 29 d. ES vidurkis buvo 129 kg. Mažiau maisto atliekų vienam gyventojui turėjo tik Ispanija, 54 kg.

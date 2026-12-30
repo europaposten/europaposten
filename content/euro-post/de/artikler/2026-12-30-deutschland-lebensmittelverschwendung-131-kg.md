@@ -26,8 +26,6 @@ sources:
   - "BMLEH: Pakt gegen Lebensmittelverschwendung | https://www.bmleh.de/DE/themen/ernaehrung/lebensmittelverschwendung/pakt-gegen-lebensmittelverschwendung.html"
   - "Europäische Kommission: Deutschland, Länderseite zu Lebensmittelabfällen | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/DE"
   - "Eurostat: Kann sich keine Mahlzeit mit Fleisch, Fisch oder vegetarischer Alternative leisten (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Korrigiert am 30.12.2026 | In der ersten Fassung hieß es, in Deutschland seien 131 Kilo Lebensmittel pro Kopf weggeworfen worden. Eurostats Zahlen betreffen Lebensmittelabfälle, die auch nicht essbare Teile wie Schalen und Knochen umfassen. Außerdem fehlte der Hinweis, dass Spanien nicht essbare Lebensmittelabfälle aus Haushalten nur teilweise erfasst und der Vergleich zwischen den Ländern deshalb nicht ganz einheitlich ist. Danke an Selina Juul von Stop Spild Af Mad, die darauf hingewiesen hat.
 ---
 
 131 Kilo Lebensmittelabfälle pro Kopf: So viel fiel in Deutschland 2023 an, dem letzten Jahr, für das Deutschland Zahlen an [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) gemeldet hat. Für 2024 fehlt der deutsche Wert noch. In der EU waren es 2024 im Schnitt 129 Kilo.

@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Richtlijn (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Samen Tegen Voedselverspilling: Cijfers | https://samentegenvoedselverspilling.nl/cijfers"
   - "Europese Commissie: Nederland, landenpagina voedselverspilling | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/NL"
-rettelser:
-  - Gerectificeerd op 30.12.2026 | In de eerste versie werd Eurostats cijfer voor voedselafval, dat ook niet-eetbare delen zoals schillen en beenderen omvat, omschreven als verspild voedsel. Ook ontbrak het voorbehoud dat Spanje niet-eetbaar voedselafval van huishoudens maar gedeeltelijk meetelt, waardoor de vergelijking tussen landen niet helemaal gelijk is. Titel en tekst zijn aangepast. Met dank aan Selina Juul van Stop Spild Af Mad, die ons hierop wees.
 ---
 
 In Nederland ontstond in 2024 per inwoner 129 kilo voedselafval, precies evenveel als het gemiddelde in de EU. Dat blijkt uit de nieuwste cijfers van [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) van 29 september 2026.

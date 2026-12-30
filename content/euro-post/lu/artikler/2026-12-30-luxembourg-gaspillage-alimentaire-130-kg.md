@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex : Directive (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Commission européenne : Luxembourg, page pays sur le gaspillage alimentaire | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LU"
   - "Eurostat : Incapacité à s'offrir un repas avec viande, poisson ou équivalent (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Corrigé le 30.12.2026 | Dans la première version, le titre parlait de nourriture gaspillée. Les chiffres d'Eurostat portent sur les déchets alimentaires, qui comprennent aussi les parties non comestibles comme les épluchures et les os. Il manquait aussi la réserve selon laquelle l'Espagne ne couvre que partiellement les déchets alimentaires non comestibles des ménages, si bien que la comparaison entre pays n'est pas tout à fait homogène. Le titre et le texte ont été corrigés. Merci à Selina Juul, de Stop Spild Af Mad, qui nous l'a signalé.
 ---
 
 Le Luxembourg a produit 130 kilos de déchets alimentaires par habitant en 2024, selon [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table). La moyenne de l'UE était de 129 kilos. Le Grand-Duché se situe donc au milieu du classement européen, à la 14e place (calcul de The Euro Post).

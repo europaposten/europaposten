@@ -117,7 +117,6 @@
     "November",
     "December"
   ],
-  "read_other_countries": "Read in other countries",
   "about_relation": "<p>This edition is part of The Euro Post, the hub for all 27 EU countries on {domain}. The Danish edition is Europaposten on europaposten.dk. Pages under /dk/ on {domain} mirror europaposten.dk.</p>",
   "about_rate": "<p>This edition has published {count} articles since {first_date}. That is {rate} articles per day on average, counting every article in the <a href=\"{root}arkiv/\">archive</a>.</p>",
   "about_rate_empty": "<p>This edition has not published any articles yet. The archive is empty.</p>",
