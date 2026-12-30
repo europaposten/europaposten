@@ -7,7 +7,12 @@ summary: "Eestis saab pürotehnikat osta ka veebist, kuid isikutuvastus on kohus
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Satiiriline graafik: ELi kategooriad F1-F4, vanusepiirid 12, 16 ja 18 aastat; F4 ainult professionaalidele."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "purotehnika-el-reeglid-eesti"
+section: "politik"
+lang: "et"
+country: "EE"
+edition: "euro-post"
 sources:
   - title: "Direktiiv 2013/29/EL pürotehniliste toodete kohta (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/ET/TXT/?uri=celex%3A32013L0029"
