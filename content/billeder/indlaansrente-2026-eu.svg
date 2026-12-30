@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Centralbankrenter ved udgangen af 2026">
+<rect width="1200" height="675" fill="#f7f5ef"/>
+<text x="70" y="80" font-family="Georgia,serif" font-size="44" fill="#123">Indlånsrenten endte 2026 på 2,75 %</text>
+<text x="70" y="120" font-family="Arial,sans-serif" font-size="22" fill="#445">ECB og de seks EU-lande uden for euroen · 30. december 2026</text>
+<g font-family="Arial,sans-serif" font-size="24" fill="#123">
+<text x="70" y="185">Rumænien</text><rect x="300" y="160" width="390" height="34" fill="#8c2f39"/><text x="705" y="185">6,50 %</text>
+<text x="70" y="245">Ungarn</text><rect x="300" y="220" width="330" height="34" fill="#b3543f"/><text x="645" y="245">5,50 %</text>
+<text x="70" y="305">Tjekkiet</text><rect x="300" y="280" width="240" height="34" fill="#d08c3a"/><text x="555" y="305">4,00 %</text>
+<text x="70" y="365">Polen</text><rect x="300" y="340" width="225" height="34" fill="#d9b44a"/><text x="540" y="365">3,75 %</text>
+<text x="70" y="425">ECB (21 eurolande)</text><rect x="300" y="400" width="165" height="34" fill="#14477d"/><text x="480" y="425">2,75 %</text>
+<text x="70" y="485">Danmark</text><rect x="300" y="460" width="141" height="34" fill="#2e7d6b"/><text x="456" y="485">2,35 %</text>
+<text x="70" y="545">Sverige</text><rect x="300" y="520" width="120" height="34" fill="#5b8c5a"/><text x="435" y="545">2,00 %</text>
+</g>
+<text x="70" y="625" font-family="Arial,sans-serif" font-size="18" fill="#556">Kilder: ECB, Danmarks Nationalbank, Sveriges Riksbank, ČNB, NBP, MNB, BNR</text>
+</svg>
