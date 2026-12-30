@@ -7,7 +7,12 @@ summary: "Στην Κύπρο η κατοχή και χρήση πυροτεχν
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Σατιρικό γράφημα: κατηγορίες ΕΕ F1-F4, ηλικιακά όρια 12, 16 και 18 ετών· F4 μόνο για επαγγελματίες."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "pyrotechnika-kanones-ee-kypros"
+section: "politik"
+lang: "el"
+country: "CY"
+edition: "euro-post"
 sources:
   - title: "Οδηγία 2013/29/ΕΕ για τα είδη πυροτεχνίας (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=celex%3A32013L0029"
