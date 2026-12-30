@@ -1,18 +1,16 @@
 ---
-titel: "Deposit rate ends 2026 at 2.75%"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: ie
-sprog: en
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Deposit rate ends 2026 at 2.75%"
+slug: deposit-rate-2026-ireland
+summary: "The European Central Bank's deposit facility rate ends 2026 at 2.75%. The last rise took effect on 23 December, after 2.25% in June and 2.50% in September. The year began at 2.00%."
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-ie.svg
 illustration_alt: "Chart of central-bank rates at the end of 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Chart of central-bank rates at the end of 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Deposit rate ends 2026 at 2.75%
 
 The European Central Bank's deposit facility rate ends 2026 at **2.75%**. The last rise took effect on 23 December, after 2.25% in June and 2.50% in September. The year began at 2.00%.
 

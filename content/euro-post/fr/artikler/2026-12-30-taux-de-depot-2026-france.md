@@ -1,18 +1,16 @@
 ---
-titel: "Le taux de dépôt termine 2026 à 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: fr
-sprog: fr
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Le taux de dépôt termine 2026 à 2,75 %"
+slug: taux-de-depot-2026-france
+summary: "Le taux de la facilité de dépôt de la Banque centrale européenne termine 2026 à 2,75 %. La dernière hausse est entrée en vigueur le 23 décembre, après 2,25 % en juin et 2,50 % en…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-fr.svg
 illustration_alt: "Graphique des taux des banques centrales fin 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["BCE: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Graphique des taux des banques centrales fin 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Le taux de dépôt termine 2026 à 2,75 %
 
 Le taux de la facilité de dépôt de la Banque centrale européenne termine 2026 à **2,75 %**. La dernière hausse est entrée en vigueur le 23 décembre, après 2,25 % en juin et 2,50 % en septembre. L'année avait commencé à 2,00 %.
 

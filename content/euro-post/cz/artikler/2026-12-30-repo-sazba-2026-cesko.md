@@ -1,18 +1,16 @@
 ---
-titel: "Repo sazba ČNB končí rok 2026 na 4,00 %; vkladová sazba ECB na 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: cz
-sprog: cs
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Repo sazba ČNB končí rok 2026 na 4,00 %; vkladová sazba ECB na 2,75 %"
+slug: repo-sazba-2026-cesko
+summary: "Vkladová sazba Evropské centrální banky končí rok 2026 na 2,75 % po zvýšeních v červnu, září a 23. prosince. Česko ale euro nemá a řídí se sazbami České národní banky."
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-cz.svg
 illustration_alt: "Graf sazeb centrálních bank na konci roku 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ČNB: https://www.cnb.cz/en/faq/.galleries/development_of_the_cnb_2w_repo_rate.txt", "ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Graf sazeb centrálních bank na konci roku 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Repo sazba ČNB končí rok 2026 na 4,00 %; vkladová sazba ECB na 2,75 %
 
 Vkladová sazba Evropské centrální banky končí rok 2026 na **2,75 %** po zvýšeních v červnu, září a 23. prosince. Česko ale euro nemá a řídí se sazbami České národní banky.
 

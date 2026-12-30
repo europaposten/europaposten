@@ -1,18 +1,16 @@
 ---
-titel: "El tipo de depósito cierra 2026 en el 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: es
-sprog: es
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "El tipo de depósito cierra 2026 en el 2,75 %"
+slug: tipo-deposito-2026-espana
+summary: "El tipo de la facilidad de depósito del Banco Central Europeo cierra 2026 en el 2,75 %, tras subidas en junio, septiembre y el 23 de diciembre. El año comenzó en el 2,00 %."
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-es.svg
 illustration_alt: "Gráfico de tipos de bancos centrales a finales de 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["BCE: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Gráfico de tipos de bancos centrales a finales de 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# El tipo de depósito cierra 2026 en el 2,75 %
 
 El tipo de la facilidad de depósito del Banco Central Europeo cierra 2026 en el **2,75 %**, tras subidas en junio, septiembre y el 23 de diciembre. El año comenzó en el 2,00 %.
 

@@ -1,18 +1,16 @@
 ---
-titel: "Dobânda de politică monetară încheie 2026 la 6,50 %; dobânda BCE la 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: ro
-sprog: ro
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Dobânda de politică monetară încheie 2026 la 6,50 %; dobânda BCE la 2,75 %"
+slug: dobanda-politica-monetara-2026-romania
+summary: "Dobânda facilității de depozit a Băncii Centrale Europene încheie 2026 la 2,75 %, după majorări în iunie, septembrie și la 23 decembrie. România nu folosește însă euro, așa că dobânda…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-ro.svg
 illustration_alt: "Graficul dobânzilor băncilor centrale la sfârșitul lui 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["BNR: https://www.bnr.ro/en", "BCE: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Graficul dobânzilor băncilor centrale la sfârșitul lui 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Dobânda de politică monetară încheie 2026 la 6,50 %; dobânda BCE la 2,75 %
 
 Dobânda facilității de depozit a Băncii Centrale Europene încheie 2026 la **2,75 %**, după majorări în iunie, septembrie și la 23 decembrie. România nu folosește însă euro, așa că dobânda Băncii Naționale a României este cea relevantă.
 

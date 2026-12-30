@@ -1,18 +1,16 @@
 ---
-titel: "Hoiustamise intressimäär lõpetas 2026. aasta 2,75 % juures"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: ee
-sprog: et
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Hoiustamise intressimäär lõpetas 2026. aasta 2,75 % juures"
+slug: hoiustamise-intress-2026-eesti
+summary: "Euroopa Keskpanga hoiustamise püsivõimaluse intressimäär lõpetab 2026. aasta 2,75 % juures. Viimane tõus jõustus 23. detsembril, pärast 2,25 % juunis ja 2,50 % septembris. Aasta algas…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-ee.svg
 illustration_alt: "Keskpankade intressimäärade graafik 2026. aasta lõpus"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["EKP: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Keskpankade intressimäärade graafik 2026. aasta lõpus"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Hoiustamise intressimäär lõpetas 2026. aasta 2,75 % juures
 
 Euroopa Keskpanga hoiustamise püsivõimaluse intressimäär lõpetab 2026. aasta **2,75 %** juures. Viimane tõus jõustus 23. detsembril, pärast 2,25 % juunis ja 2,50 % septembris. Aasta algas 2,00 % juures.
 

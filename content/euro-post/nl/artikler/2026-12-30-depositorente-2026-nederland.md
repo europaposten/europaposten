@@ -1,18 +1,16 @@
 ---
-titel: "Depositorente eindigt 2026 op 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: nl
-sprog: nl
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Depositorente eindigt 2026 op 2,75 %"
+slug: depositorente-2026-nederland
+summary: "De depositorente van de Europese Centrale Bank eindigt 2026 op 2,75 %, na verhogingen in juni, september en op 23 december. Het jaar begon op 2,00 %."
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-nl.svg
 illustration_alt: "Grafiek van centralebankrentes eind 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Grafiek van centralebankrentes eind 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Depositorente eindigt 2026 op 2,75 %
 
 De depositorente van de Europese Centrale Bank eindigt 2026 op **2,75 %**, na verhogingen in juni, september en op 23 december. Het jaar begon op 2,00 %.
 

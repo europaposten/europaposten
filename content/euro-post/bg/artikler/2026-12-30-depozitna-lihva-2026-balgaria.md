@@ -1,18 +1,16 @@
 ---
-titel: "Депозитната лихва приключи 2026 г. на 2,75 % – първа година на България в еврото"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: bg
-sprog: bg
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Депозитната лихва приключи 2026 г. на 2,75 % – първа година на България в еврото"
+slug: depozitna-lihva-2026-balgaria
+summary: "Лихвата по депозитното улеснение на Европейската централна банка приключва 2026 г. на 2,75 %. Последното повишение влезе в сила на 23 декември, след 2,25 % през юни и 2,50 % през…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-bg.svg
 illustration_alt: "Диаграма на лихвите на централните банки в края на 2026 г."
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ЕЦБ: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Диаграма на лихвите на централните банки в края на 2026 г."
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Депозитната лихва приключи 2026 г. на 2,75 % – първа година на България в еврото
 
 Лихвата по депозитното улеснение на Европейската централна банка приключва 2026 г. на **2,75 %**. Последното повишение влезе в сила на 23 декември, след 2,25 % през юни и 2,50 % през септември. Годината започна при 2,00 %.
 

@@ -1,18 +1,16 @@
 ---
-titel: "Indėlių palūkanų norma 2026 m. baigė ties 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: lt
-sprog: lt
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Indėlių palūkanų norma 2026 m. baigė ties 2,75 %"
+slug: indeliu-palukanos-2026-lietuva
+summary: "Europos Centrinio Banko indėlių galimybės palūkanų norma 2026 m. baigia ties 2,75 %. Paskutinis padidinimas įsigaliojo gruodžio 23 d., po 2,25 % birželį ir 2,50 % rugsėjį. Metai…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-lt.svg
 illustration_alt: "Centrinio banko normų grafikas 2026 m. pabaigoje"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Centrinio banko normų grafikas 2026 m. pabaigoje"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Indėlių palūkanų norma 2026 m. baigė ties 2,75 %
 
 Europos Centrinio Banko indėlių galimybės palūkanų norma 2026 m. baigia ties **2,75 %**. Paskutinis padidinimas įsigaliojo gruodžio 23 d., po 2,25 % birželį ir 2,50 % rugsėjį. Metai prasidėjo ties 2,00 %.
 

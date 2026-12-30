@@ -1,18 +1,16 @@
 ---
-titel: "Noguldījumu likme 2026. gadu noslēdza pie 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: lv
-sprog: lv
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Noguldījumu likme 2026. gadu noslēdza pie 2,75 %"
+slug: noguldijumu-likme-2026-latvija
+summary: "Eiropas Centrālās bankas noguldījumu iespējas likme 2026. gadu noslēdz pie 2,75 %. Pēdējais paaugstinājums stājās spēkā 23. decembrī, pēc 2,25 % jūnijā un 2,50 % septembrī. Gads sākās…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-lv.svg
 illustration_alt: "Centrālo banku likmju grafiks 2026. gada beigās"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Centrālo banku likmju grafiks 2026. gada beigās"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Noguldījumu likme 2026. gadu noslēdza pie 2,75 %
 
 Eiropas Centrālās bankas noguldījumu iespējas likme 2026. gadu noslēdz pie **2,75 %**. Pēdējais paaugstinājums stājās spēkā 23. decembrī, pēc 2,25 % jūnijā un 2,50 % septembrī. Gads sākās pie 2,00 %.
 

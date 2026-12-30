@@ -1,18 +1,16 @@
 ---
-titel: "Το επιτόκιο καταθέσεων έκλεισε το 2026 στο 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: cy
-sprog: el
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Το επιτόκιο καταθέσεων έκλεισε το 2026 στο 2,75 %"
+slug: epitokio-katathesis-2026-kypros
+summary: "Το επιτόκιο της διευκόλυνσης αποδοχής καταθέσεων της Ευρωπαϊκής Κεντρικής Τράπεζας κλείνει το 2026 στο 2,75 %. Η τελευταία αύξηση τέθηκε σε ισχύ στις 23 Δεκεμβρίου, μετά από 2,25 % τον…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-cy.svg
 illustration_alt: "Γράφημα επιτοκίων κεντρικών τραπεζών στο τέλος του 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ΕΚΤ: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Γράφημα επιτοκίων κεντρικών τραπεζών στο τέλος του 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Το επιτόκιο καταθέσεων έκλεισε το 2026 στο 2,75 %
 
 Το επιτόκιο της διευκόλυνσης αποδοχής καταθέσεων της Ευρωπαϊκής Κεντρικής Τράπεζας κλείνει το 2026 στο **2,75 %**. Η τελευταία αύξηση τέθηκε σε ισχύ στις 23 Δεκεμβρίου, μετά από 2,25 % τον Ιούνιο και 2,50 % τον Σεπτέμβριο. Η χρονιά ξεκίνησε στο 2,00 %.
 

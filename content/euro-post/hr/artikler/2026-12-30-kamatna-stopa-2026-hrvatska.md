@@ -1,18 +1,16 @@
 ---
-titel: "Kamatna stopa na depozite završila je 2026. na 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: hr
-sprog: hr
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Kamatna stopa na depozite završila je 2026. na 2,75 %"
+slug: kamatna-stopa-2026-hrvatska
+summary: "Kamatna stopa na depozite Europske središnje banke završava 2026. na 2,75 %. Posljednje povećanje stupilo je na snagu 23. prosinca, nakon 2,25 % u lipnju i 2,50 % u rujnu. Godina je…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-hr.svg
 illustration_alt: "Grafikon kamatnih stopa središnjih banaka krajem 2026."
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["ESB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Grafikon kamatnih stopa središnjih banaka krajem 2026."
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Kamatna stopa na depozite završila je 2026. na 2,75 %
 
 Kamatna stopa na depozite Europske središnje banke završava 2026. na **2,75 %**. Posljednje povećanje stupilo je na snagu 23. prosinca, nakon 2,25 % u lipnju i 2,50 % u rujnu. Godina je počela na 2,00 %.
 

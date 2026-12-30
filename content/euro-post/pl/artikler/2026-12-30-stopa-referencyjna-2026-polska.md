@@ -1,18 +1,16 @@
 ---
-titel: "Stopa referencyjna kończy 2026 na 3,75 %; stopa depozytowa EBC na 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: pl
-sprog: pl
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Stopa referencyjna kończy 2026 na 3,75 %; stopa depozytowa EBC na 2,75 %"
+slug: stopa-referencyjna-2026-polska
+summary: "Stopa depozytowa Europejskiego Banku Centralnego kończy 2026 na 2,75 %, po podwyżkach w czerwcu, wrześniu i 23 grudnia. Polska nie ma jednak euro i kieruje się stopami Narodowego Banku…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-pl.svg
 illustration_alt: "Wykres stóp banków centralnych na koniec 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["NBP: https://static.nbp.pl/dane/stopy/stopy_procentowe.xml", "EBC: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Wykres stóp banków centralnych na koniec 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Stopa referencyjna kończy 2026 na 3,75 %; stopa depozytowa EBC na 2,75 %
 
 Stopa depozytowa Europejskiego Banku Centralnego kończy 2026 na **2,75 %**, po podwyżkach w czerwcu, wrześniu i 23 grudnia. Polska nie ma jednak euro i kieruje się stopami Narodowego Banku Polskiego.
 

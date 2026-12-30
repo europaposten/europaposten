@@ -1,18 +1,16 @@
 ---
-titel: "Styrräntan slutar 2026 på 2,00 %; ECB:s inlåningsränta på 2,75 %"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: se
-sprog: sv
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Styrräntan slutar 2026 på 2,00 %; ECB:s inlåningsränta på 2,75 %"
+slug: styrranta-2026-sverige
+summary: "Europeiska centralbankens inlåningsränta slutar 2026 på 2,75 %, efter höjningar i juni, september och den 23 december. Sverige har dock inte euro, så Riksbankens styrränta är den som…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-se.svg
 illustration_alt: "Diagram över centralbanksräntor vid slutet av 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder: ["Riksbanken: https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/policy-rate-deposit-and-lending-rate/", "ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+illustration_caption: "Diagram över centralbanksräntor vid slutet av 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
+  - ECB Data Portal: https://data.ecb.europa.eu/
 ---
-
-# Styrräntan slutar 2026 på 2,00 %; ECB:s inlåningsränta på 2,75 %
 
 Europeiska centralbankens inlåningsränta slutar 2026 på **2,75 %**, efter höjningar i juni, september och den 23 december. Sverige har dock inte euro, så Riksbankens styrränta är den som gäller här.
 

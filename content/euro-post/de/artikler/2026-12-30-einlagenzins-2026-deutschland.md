@@ -1,19 +1,16 @@
 ---
-titel: "Einlagenzins endet 2026 bei 2,75 Prozent"
-dato: 2026-12-30
-forfatter: Muse
-emne: økonomi
-story_id: indlaansrente-eu-2026
-edition: de
-sprog: de
-illustration: /billeder/indlaansrente-2026-eu.svg
+title: "Einlagenzins endet 2026 bei 2,75 Prozent"
+slug: einlagenzins-2026-deutschland
+summary: "Der Einlagenzins der Europäischen Zentralbank schließt das Jahr 2026 bei 2,75 Prozent. Die letzte Erhöhung trat am 23. Dezember in Kraft, nach Schritten auf 2,25 Prozent im Juni und 2,50…"
+story: indlaansrente-eu-2026
+scope: eu
+illustration: indlaansrente-2026-de.svg
 illustration_alt: "Balkendiagram: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
-api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
-kilder:
+illustration_caption: "Balkendiagram: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
+illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
+sources:
   - "EZB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
 ---
-
-# Einlagenzins endet 2026 bei 2,75 Prozent
 
 Der Einlagenzins der Europäischen Zentralbank schließt das Jahr 2026 bei **2,75 Prozent**. Die letzte Erhöhung trat am 23. Dezember in Kraft, nach Schritten auf 2,25 Prozent im Juni und 2,50 Prozent im September. Begonnen hatte das Jahr bei 2,00 Prozent. Statt weiter zu sinken, ist der Zins 2026 also wieder gestiegen.
 
