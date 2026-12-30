@@ -41,7 +41,12 @@ class EuroPostBuildTests(unittest.TestCase):
             html = (self.out / ed["cc"] / "index.html").read_text(encoding="utf-8")
             self.assertIn(f'<html lang="{ed["lang"]}">', html, ed["cc"])
             self.assertIn('rel="canonical"', html)
-            self.assertIn(f"https://theeuropost.eu/{ed['cc']}/", html)
+            if ed["cc"] == "dk":
+                # DK-udgaven spejler europaposten.dk og peger canonical der.
+                self.assertIn('<link rel="canonical" href="https://europaposten.dk/">', html)
+                self.assertIn('hreflang="da" href="https://europaposten.dk/"', html)
+            else:
+                self.assertIn(f"https://theeuropost.eu/{ed['cc']}/", html)
             self.assertIn('hreflang="x-default"', html)
             self.assertIn("og:title", html)
             self.assertIn("twitter:card", html)
