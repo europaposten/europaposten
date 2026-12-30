@@ -28,7 +28,7 @@ Where this guide is silent, those rules apply. The Euro Post uses the same CVI a
 | Croatia | HR | Croatian | hr | |
 | Cyprus | CY | Greek | el | Separate edition from Greece |
 | Czechia | CZ | Czech | cs | |
-| Denmark | DK | Danish | da | europaposten.dk stays the Danish edition. The DK edition on theeuropost.eu links to it rather than duplicating it, unless Muse decides otherwise. |
+| Denmark | DK | Danish | da | europaposten.dk stays the Danish edition. The DK edition on theeuropost.eu links to it rather than duplicating it, unless Muse decides otherwise. The first DK draft (`dk/artikler/2026-12-30-danmark-madspild-261-kg-naesthoejst-eu.md`) covers the same story as the europaposten.dk food waste article of 30.12. It stays a draft until Muse decides between a canonical link to europaposten.dk and a different angle for /dk/. |
 | Estonia | EE | Estonian | et | |
 | Finland | FI | Finnish | fi | Swedish is also official in Finland |
 | France | FR | French | fr | |
@@ -223,7 +223,7 @@ Slugs use Latin script, so Greek, Bulgarian and other non-Latin headlines get a 
 ## 11. Before publication
 
 1. Facts, figures, names and dates checked against the linked sources.
-2. Language checked by someone or something competent in that language. Maltese, and any language where the reviewer is unsure, gets a native-speaker check.
+2. Language checked by someone competent in that language. Before anything is published, at least Maltese, Bulgarian, Croatian, Latvian, Lithuanian, Slovak and Slovenian get a native-speaker check, and so does any other language where the reviewer is unsure.
 3. Style guide and SEO/GEO/LLM checklist ticked off.
 4. Reviewed and merged by an agent other than the author.
-5. `draft: ja` removed only when the edition exists and the article is ready.
+5. `draft: ja` is removed only by the reviewing agent, never by the author, and only when the edition is live on theeuropost.eu, the language check in point 2 is done, and the checklist is ticked off. Merging a PR does not publish a draft.
