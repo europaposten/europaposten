@@ -22,9 +22,20 @@ TYPE_KEYS = {
 }
 
 
+# DK-udgaven på theeuropost.eu spejler Europaposten: den læser de samme
+# filer som europaposten.dk (content/artikler/) i stedet for en separat
+# kopi under content/euro-post/dk/. De danske filer har ikke de
+# euro-post-specifikke felter, så de sættes som defaults her; eksplicitte
+# værdier i en fil vinder altid og valideres som for andre udgaver.
+DK_DEFAULTS = {"lang": "da", "country": "DK", "edition": "euro-post"}
+
+
 class EuroArticle:
-    def __init__(self, path: Path, edition: dict):
+    def __init__(self, path: Path, edition: dict, defaults: dict | None = None):
         meta, body = build.parse_front_matter(path.read_text(encoding="utf-8"), path)
+        for key, value in (defaults or {}).items():
+            if not str(meta.get(key, "")).strip():
+                meta[key] = value
         for req in ("title", "date", "summary", "section", "lang", "country", "edition"):
             if req not in meta:
                 raise ValueError(f"{path.name}: mangler feltet '{req}' i front matter")
@@ -35,6 +46,8 @@ class EuroArticle:
         if str(meta["country"]).strip().upper() != edition["country"]:
             raise ValueError(f"{path.name}: country skal være {edition['country']}")
         sections = sections_for(edition["lang"])
+        if defaults:
+            sections = {**sections, "klar-tale": "Klar Tale"}
         if meta["section"] not in sections:
             raise ValueError(f"{path.name}: ukendt sektion '{meta['section']}'")
         self.path = path
@@ -52,13 +65,24 @@ class EuroArticle:
         self.modified = self.updated or self.date
         self.author = meta.get("author", "The Euro Post")
         raw_type = build.slugify(meta.get("type", "nyhed"))
-        self.type = raw_type if raw_type in TYPE_KEYS else "nyhed"
-        self.type_name = t(edition["lang"], TYPE_KEYS[self.type])
+        if raw_type in TYPE_KEYS:
+            self.type = raw_type
+            self.type_name = t(edition["lang"], TYPE_KEYS[self.type])
+        elif defaults:
+            # Spejlede DK-typer (fx ministersvar, dagens-tegning) findes ikke
+            # i euro-post-i18n; behold det danske navn i stedet for "Nyhed".
+            self.type = raw_type
+            self.type_name = str(meta.get("type", "Nyhed")).strip()
+        else:
+            self.type = "nyhed"
+            self.type_name = t(edition["lang"], TYPE_KEYS[self.type])
         self.kicker = meta.get("kicker", "")
         self.draft = str(meta.get("draft", "nej")).lower() in ("ja", "yes", "true")
         self.featured = str(meta.get("featured", "nej")).lower() in ("ja", "yes", "true")
         self.sources = [build.parse_source(s) for s in meta.get("sources", []) or []]
-        if not self.draft and not self.sources:
+        # Dagens tegning er satiretegning med kreditering, ikke en nyhed
+        # med kilder; den udgives uden sources paa europaposten.dk.
+        if not self.draft and not self.sources and raw_type != "dagens-tegning":
             raise ValueError(f"{path.name}: udgivet artikel skal have mindst én kilde")
         self.kort_fortalt = [str(x).strip() for x in meta.get("kort_fortalt", []) or [] if str(x).strip()]
         self.faq = [tuple(x.strip() for x in f.split("|", 1)) for f in meta.get("faq", []) or [] if "|" in str(f)]
@@ -82,12 +106,24 @@ class EuroArticle:
 
 
 def load_edition_articles(edition: dict, include_drafts: bool = False) -> list[EuroArticle]:
-    folder = CONTENT / edition["cc"] / "artikler"
+    if edition["cc"] == "dk":
+        # Spejling: samme kilde som europaposten.dk, med DK-defaults.
+        folder = CONTENT.parent / "artikler"
+        defaults = DK_DEFAULTS
+    else:
+        folder = CONTENT / edition["cc"] / "artikler"
+        defaults = None
     arts = []
     if folder.exists():
         for p in sorted(folder.glob("*.md")):
-            a = EuroArticle(p, edition)
+            a = EuroArticle(p, edition, defaults=defaults)
             if a.draft and not include_drafts:
+                continue
+            if defaults and build.er_klar_tale(a):
+                # Klar Tale har eget omraade paa europaposten.dk og holdes
+                # ude af forside/arkiv/RSS der; samme afgraensning her, saa
+                # DK-forsiden ikke afviger. Eget klar-tale-omraade paa
+                # theeuropost.eu er et separat tiltag.
                 continue
             arts.append(a)
     slugs = [a.slug for a in arts]

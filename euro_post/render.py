@@ -8,7 +8,7 @@ import build
 
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
-from .seo import abs_url, hreflang_links, json_ld, org_ld, person_ld, dataset_creator_ld
+from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, person_ld, dataset_creator_ld
 
 BASE = SITE["base_url"].rstrip("/")
 
@@ -24,7 +24,7 @@ def _switcher(current_cc: str | None, lang: str) -> str:
 
 def layout(edition, root, title, content, description=None, active=None, extra_head="",
            canonical_path=None, seo_title=None, robots=None, page_path="", articles_by_cc=None,
-           article_slug=None, is_hub=False):
+           article_slug=None, is_hub=False, article_type=None):
     lang = "en" if is_hub else edition["lang"]
     navn = SITE["name"] if is_hub else edition["name"]
     sections = {} if is_hub else sections_for(lang)
@@ -40,10 +40,24 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     canon = abs_url("" if is_hub else f"{edition['cc']}/{canonical_path or ''}")
     if canonical_path == "" or is_hub:
         canon = BASE + "/" if is_hub else abs_url(edition["cc"] + "/")
+    # DK-udgaven spejler europaposten.dk, så den danske tekst findes på to
+    # domæner. Canonical peger på europaposten.dk (primær), og hreflang="da"
+    # peger samme sted, så de to kopier ikke konkurrerer i søgning.
+    # Kun sider der findes med samme sti på europaposten.dk (forside, sektion,
+    # arkiv, artikler). Faste sider som om-os og vilkaar beholder deres egen
+    # canonical, så vi aldrig peger på en adresse, der ikke findes der.
+    dk_mirror = ((not is_hub) and edition["cc"] == "dk"
+                 and (page_path == "" or page_path.startswith(("sektion/", "artikler/", "arkiv/"))))
+    if dk_mirror:
+        canon = dk_primary_url(page_path, article_type=article_type or "")
     extra = extra_head
     if 'rel="canonical"' not in extra:
         extra = f'<link rel="canonical" href="{build.esc(canon)}">\n<meta property="og:url" content="{build.esc(canon)}">\n' + extra
-    href = hreflang_links("" if is_hub else page_path, article_slug=article_slug, articles_by_cc=articles_by_cc)
+    if dk_mirror:
+        href = (f'<link rel="alternate" hreflang="da" href="{build.esc(canon)}">\n'
+                f'<link rel="alternate" hreflang="x-default" href="{build.esc(BASE + "/")}">')
+    else:
+        href = hreflang_links("" if is_hub else page_path, article_slug=article_slug, articles_by_cc=articles_by_cc)
     locale = "en_GB" if is_hub else edition["locale"]
     desc = description or (t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"]))
     img = BASE + "/static/og-default.png"
@@ -240,6 +254,7 @@ def render_article(edition, a, arts, articles_by_cc):
     rel_html = "".join(card(x, root) for x in related)
     meta_desc = build.seo_beskrivelse(a.description or a.summary)
     absu = abs_url(f"{edition['cc']}/{a.url}")
+    canon = dk_primary_url(a.url, article_type=a.type) if edition["cc"] == "dk" else absu
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": edition["name"], "item": abs_url(edition["cc"] + "/")},
         {"@type": "ListItem", "position": 2, "name": a.section_name, "item": abs_url(f"{edition['cc']}/sektion/{a.section}/")},
@@ -281,12 +296,12 @@ def render_article(edition, a, arts, articles_by_cc):
                     f'alt="{build.esc(a.illustration_alt or a.title)}"></figure>')
         og_image = (f'<meta property="og:image" content="{BASE}/billeder/{build.esc(a.illustration)}">\n'
                     f'<meta name="twitter:image" content="{BASE}/billeder/{build.esc(a.illustration)}">')
-    head = f"""<link rel="canonical" href="{build.esc(absu)}">
+    head = f"""<link rel="canonical" href="{build.esc(canon)}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{build.esc(a.title)}">
 <meta property="og:description" content="{build.esc(meta_desc)}">
 <meta name="twitter:description" content="{build.esc(meta_desc)}">
-<meta property="og:url" content="{build.esc(absu)}">
+<meta property="og:url" content="{build.esc(canon)}">
 <meta property="og:locale" content="{edition['locale']}">
 {og_image}
 <meta property="article:published_time" content="{a.date.isoformat()}">
@@ -319,7 +334,7 @@ def render_article(edition, a, arts, articles_by_cc):
     return layout(edition, root, a.title, content, description=meta_desc, active=a.section,
                   extra_head=head, canonical_path=a.url, page_path=a.url,
                   articles_by_cc=articles_by_cc, article_slug=a.slug,
-                  robots=edition_robots(arts))
+                  robots=edition_robots(arts), article_type=a.type)
 
 
 def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None):

@@ -17,9 +17,25 @@ AI_CRAWLERS = [
 ]
 
 
+DK_PRIMARY = "https://europaposten.dk"
+
+
 def abs_url(path: str) -> str:
     path = path.lstrip("/")
     return f"{BASE}/{path}" if path else f"{BASE}/"
+
+
+def dk_primary_url(page_path: str, *, article_type: str = "") -> str:
+    """Europaposten.dk's own address for a page in the mirrored DK edition.
+
+    The DK edition is generated from the same files as europaposten.dk, so the
+    Danish text exists twice. europaposten.dk is the primary address: every DK
+    page points its canonical there instead of competing with it in search.
+    """
+    path = page_path.strip("/")
+    if article_type == "kronik" and path.startswith("artikler/"):
+        path = "kronik/" + path[len("artikler/"):]
+    return f"{DK_PRIMARY}/{path}/" if path else f"{DK_PRIMARY}/"
 
 
 def hreflang_links(page_path: str, *, article_slug: str | None = None, articles_by_cc: dict | None = None) -> str:
