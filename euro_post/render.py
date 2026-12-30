@@ -341,6 +341,10 @@ def render_article(edition, a, arts, articles_by_cc):
 {json_ld(news)}
 {faq_ld}
 """
+    corr_html = ""
+    if a.corrections:
+        corr_html = ('<section class="corrections" id="rettelser"><h2>' + build.esc(t(lang, "corrections_h")) + "</h2><ul>" + "".join(
+            f"<li><strong>{build.esc(d)}:</strong> {build.inline_md(tx)}</li>" for d, tx in a.corrections) + "</ul></section>")
     updated = ""
     if a.updated:
         updated = f" · {build.esc(t(lang, 'updated'))} <time datetime=\"{a.updated.isoformat()}\">{build.esc(format_date(lang, a.updated))}</time>"
@@ -356,6 +360,7 @@ def render_article(edition, a, arts, articles_by_cc):
   {kort}
   <div class="story-body">{a.body_html}</div>
   {other_html}
+  {corr_html}
   <footer class="story-foot">
     {faq_html}{sources}
     <p class="ai-note">{build.esc(t(lang, 'ai_note', editor=SITE['editor'], email=SITE['contact_email']))} <a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, 'ai_use'))}</a></p>

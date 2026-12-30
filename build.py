@@ -485,6 +485,7 @@ class Article:
                 raise ValueError(f"{path.name}: mangler feltet '{req}' i front matter")
         self.path = path
         self.title = meta["title"]
+        self.seo_title = str(meta.get("seo_title") or "").strip()
         self.summary = meta["summary"]
         # Valgfri egen meta description (fx når to artikler ellers ville dele beskrivelse)
         self.description = (meta.get("description") or "").strip()
@@ -1355,7 +1356,8 @@ def render_article(site, sections, a: Article, arts):
 {f'<section class="front-more"><h2 class="rubric">Flere nyheder</h2><div class="cards">{more_html}</div></section>' if more_html else ''}
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 """
-    return layout(site, sections, root, a.title, content, description=meta_desc, active=a.section, extra_head=head)
+    return layout(site, sections, root, a.title, content, description=meta_desc, active=a.section, extra_head=head,
+                  seo_title=(getattr(a, 'seo_title', '') or None))
 
 
 def json_str(s):

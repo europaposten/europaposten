@@ -13,6 +13,7 @@ type: Nyhed
 author: The Euro Post
 summary: "2024. aastal tekkis Eestis 101 kilo toidujäätmeid inimese kohta, samal ajal kui EL-i keskmine oli 129 kilo. Aasta varem oli Eesti näitaja 131 kilo. Langus tuli peamiselt kodumajapidamistest ja põllumajandusest, kuid toiduainetööstuses tekkis jäätmeid rohkem."
 description: "Eestis tekkis 2024. aastal 101 kg toidujäätmeid inimese kohta, aasta varem 131 kg. EL-i keskmine oli 129 kg inimese kohta."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-ee-2024.png
 illustration_alt: "Tulpdiagramm toidujäätmetest kilogrammides inimese kohta Eestis ja EL-is 2024. aastal etappide kaupa. Kodumajapidamised: Eesti 48 kg, EL 69 kg."
@@ -23,11 +24,15 @@ sources:
   - "Eurostat: Food waste in the EU, 129 kg per person in 2024 (29. september 2026) | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260929-1"
   - "EUR-Lex: Direktiiv (EL) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Euroopa Komisjon: Eesti, liikmesriigi leht | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/EE"
+rettelser:
+  - Parandatud 30.12.2026 | Artiklist puudus mööndus, et Hispaania hõlmab kodumajapidamiste mittesöödavaid toidujäätmeid ainult osaliselt, mistõttu ei ole riikide võrdlus täielikult ühetaoline. Mööndus on lisatud. Täname Selina Juuli organisatsioonist Stop Spild Af Mad, kes sellele tähelepanu juhtis.
 ---
 
 2024. aastal tekkis Eestis 101 kilo toidujäätmeid inimese kohta, näitavad [Eurostati](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) uusimad andmed, mis avaldati 29. septembril 2026. EL-i keskmine oli 129 kilo. Eesti on 27 liikmesriigi seas 21. kohal (The Euro Posti arvutus).
 
 Kokku tekkis 139 000 tonni toidujäätmeid. Eurostat loeb nii söödavad kui ka mittesöödavad osad, näiteks koored ja kondid.
+
+Riikide võrdlemisel on üks mööndus: Euroopa Komisjoni 2026. aasta oktoobri [esitluse](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) järgi, mis esitati ELi toidukao ja toidujäätmete platvormile, hõlmab Hispaania kodumajapidamiste mittesöödavaid toidujäätmeid ainult osaliselt. Teatavaid jääke, näiteks koori ja konte, ei arvestata. Seetõttu ei ole Hispaania madal näitaja, 54 kilo inimese kohta, teiste riikide näitajatega täielikult võrreldav.
 
 ## Suur langus ühe aastaga
 

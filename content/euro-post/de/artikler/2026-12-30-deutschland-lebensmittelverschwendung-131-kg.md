@@ -13,6 +13,7 @@ type: Nyhed
 author: The Euro Post
 summary: "Deutschland hat für 2024 noch keine Zahlen an Eurostat gemeldet. Für 2023 weist die Statistik 131 Kilo pro Kopf aus, fast genau so viel wie der EU-Durchschnitt. Die Haushalte verursachen 58 Prozent davon, und in der Lebensmittelherstellung sind die Abfälle seit 2021-2023 um 14 Prozent gestiegen."
 description: "Deutschland meldete für 2023 131 kg Lebensmittelabfälle pro Kopf, fast so viel wie der EU-Schnitt. 58 Prozent entstehen in den Haushalten."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-de-2023.png
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Deutschland 2023 und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. Haushalte: Deutschland 76 kg, EU 69 kg."
@@ -25,11 +26,15 @@ sources:
   - "BMLEH: Pakt gegen Lebensmittelverschwendung | https://www.bmleh.de/DE/themen/ernaehrung/lebensmittelverschwendung/pakt-gegen-lebensmittelverschwendung.html"
   - "Europäische Kommission: Deutschland, Länderseite zu Lebensmittelabfällen | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/DE"
   - "Eurostat: Kann sich keine Mahlzeit mit Fleisch, Fisch oder vegetarischer Alternative leisten (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
+rettelser:
+  - Korrigiert am 30.12.2026 | In der ersten Fassung hieß es, in Deutschland seien 131 Kilo Lebensmittel pro Kopf weggeworfen worden. Eurostats Zahlen betreffen Lebensmittelabfälle, die auch nicht essbare Teile wie Schalen und Knochen umfassen. Außerdem fehlte der Hinweis, dass Spanien nicht essbare Lebensmittelabfälle aus Haushalten nur teilweise erfasst und der Vergleich zwischen den Ländern deshalb nicht ganz einheitlich ist. Danke an Selina Juul von Stop Spild Af Mad, die darauf hingewiesen hat.
 ---
 
-131 Kilo Lebensmittel pro Kopf: So viel wurde in Deutschland 2023 weggeworfen, dem letzten Jahr, für das Deutschland Zahlen an [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) gemeldet hat. Für 2024 fehlt der deutsche Wert noch. In der EU waren es 2024 im Schnitt 129 Kilo.
+131 Kilo Lebensmittelabfälle pro Kopf: So viel fiel in Deutschland 2023 an, dem letzten Jahr, für das Deutschland Zahlen an [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) gemeldet hat. Für 2024 fehlt der deutsche Wert noch. In der EU waren es 2024 im Schnitt 129 Kilo.
 
 In Tonnen ist Deutschland wegen seiner Größe das Land mit der größten Menge der EU. 2023 fielen 10,9 Millionen Tonnen Lebensmittelabfälle an, knapp ein Fünftel der 57,9 Millionen Tonnen, die 2024 in der gesamten EU anfielen (Berechnung von The Euro Post). Die Statistik zählt essbare und nicht essbare Teile mit, also auch Schalen und Knochen.
+
+Ein Vorbehalt gilt für den Vergleich zwischen den Ländern: Laut einer [Präsentation der Europäischen Kommission](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) für die EU-Plattform zu Lebensmittelverlusten und -verschwendung vom Oktober 2026 erfasst Spanien bei den Haushalten nicht essbare Lebensmittelabfälle nur teilweise. Bestimmte Reste wie Schalen und Knochen sind dort nicht mitgezählt. Spaniens niedriger Wert von 54 Kilo pro Kopf ist deshalb nicht voll mit den Werten der anderen Länder vergleichbar.
 
 ## Der größte Teil entsteht zu Hause
 
