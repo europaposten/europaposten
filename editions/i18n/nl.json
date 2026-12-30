@@ -50,7 +50,7 @@
   "go_home": "Naar de voorpagina",
   "about_title": "Over The Euro Post",
   "about_summary": "The Euro Post is een gratis, onafhankelijke nieuwssite over EU-politiek, met een volledige editie voor {country} in het {language}.",
-  "about_body": "<p>The Euro Post ({domain}) brengt EU-nieuws voor lezers in {country}. Deze editie is geschreven in het {language}. Elk van de 27 EU-landen heeft een eigen editie, met eigen nieuws en dataverhalen met de cijfers van dat land.</p><p><strong>{editor}</strong> is hoofdredacteur. Hij bepaalt de lijn, kiest onderwerpen en is verantwoordelijk voor correcties. Kunstmatige intelligentie is een hulpmiddel voor research en eerste versies.</p><p>Uitgever: FabGras Consulting ApS (CVR 40092781, Kopenhagen). Contact: <a href=\"mailto:{email}\">{email}</a>.</p><p>De Deense editie europaposten.dk is geregistreerd bij de Deense persraad. Registratie van de edities op theeuropost.eu wordt nog uitgezocht. Fouten corrigeren we openlijk.</p><p>Lees <a href=\"{root}saadan-bruger-vi-ai/\">hoe wij AI gebruiken</a> en de <a href=\"{root}redaktionelle-retningslinjer/\">redactionele richtlijnen</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) brengt EU-nieuws voor lezers in {country}. Deze editie is geschreven in het {language}. Elk van de 27 EU-landen heeft een eigen editie, met eigen nieuws en dataverhalen met de cijfers van dat land.</p><p><strong>{editor}</strong> is hoofdredacteur. Hij bepaalt de lijn, kiest onderwerpen en is verantwoordelijk voor correcties. Kunstmatige intelligentie is een hulpmiddel voor research en eerste versies.</p><p>Uitgever: FabGras Consulting ApS (CVR 40092781, Kopenhagen). Contact: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk is op 3 december 2026 geregistreerd bij de Deense persraad (Pressenævnet), zaaknummer 2026-11672. Het medium staat op de <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">lijst van aangemelde media van Pressenævnet</a>. Die registratie geldt voor europaposten.dk. Het is geen registratie van theeuropost.eu.</p><p>Lees <a href=\"{root}saadan-bruger-vi-ai/\">hoe wij AI gebruiken</a> en de <a href=\"{root}redaktionelle-retningslinjer/\">redactionele richtlijnen</a>.</p>",
   "ai_title": "Hoe wij AI gebruiken",
   "ai_summary": "The Euro Post is een AI-ondersteunde redactie met een menselijke hoofdredacteur. AI is een hulpmiddel. De hoofdredacteur is verantwoordelijk voor wat verschijnt.",
   "ai_body": "<p>Kunstmatige intelligentie helpt de redactie EU-bronnen te volgen. De hoofdredacteur beslist wat wordt gepubliceerd.</p><ul><li>AI mag een concept schrijven op basis van bronnen waar het artikel naar linkt.</li><li>AI verzint geen citaten, cijfers of anonieme bronnen.</li><li>De redacteur controleert namen, cijfers, data en citaten bij primaire bronnen.</li><li>Illustraties gemaakt met AI worden als illustratie vermeld.</li></ul><p>Vragen: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Lees in andere landen"
+  "read_other_countries": "Lees in andere landen",
+  "about_relation": "<p>Deze editie hoort bij The Euro Post, de site voor alle 27 EU-landen op {domain}. De Deense editie is Europaposten op europaposten.dk. Pagina's onder /dk/ op {domain} spiegelen europaposten.dk.</p>",
+  "about_rate": "<p>Deze editie heeft sinds {first_date} {count} artikelen gepubliceerd. Dat is gemiddeld {rate} artikelen per dag, als elk artikel in het <a href=\"{root}arkiv/\">archief</a> meetelt.</p>",
+  "about_rate_empty": "<p>Deze editie heeft nog geen artikelen gepubliceerd. Het archief is leeg.</p>",
+  "press_note": "<p>europaposten.dk is op 3 december 2026 geregistreerd bij de Deense persraad (Pressenævnet), zaaknummer 2026-11672. Het medium staat op de <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">lijst van aangemelde media van Pressenævnet</a>. Die registratie geldt voor europaposten.dk. Het is geen registratie van theeuropost.eu.</p>",
+  "section_seo_desc": "{section}-nieuws voor {country} in het {language}, van {edition}.",
+  "archive_seo_desc": "Archief van alle artikelen in de editie {edition} voor {country}, nieuwste eerst.",
+  "hub_data_title": "Open data van alle edities",
+  "hub_data_summary": "Links naar de datapagina's van alle 27 edities van The Euro Post en naar de gedeelde EU-bestanden.",
+  "hub_data_intro": "<p>Elke editie publiceert HTML-tabellen voor haar land. De bestanden hieronder zijn de gedeelde bronnen. Hergebruik met naamsvermelding onder CC BY 4.0.</p>",
+  "hub_about_title": "Over The Euro Post",
+  "hub_about_summary": "The Euro Post publiceert een volledige EU-nieuwseditie voor elk van de 27 lidstaten."
 }

@@ -50,7 +50,7 @@
   "go_home": "Zur Startseite",
   "about_title": "Über The Euro Post",
   "about_summary": "The Euro Post ist ein kostenloses, unabhängiges Nachrichtenangebot zur EU-Politik mit einer vollständigen Ausgabe für {country} auf {language}.",
-  "about_body": "<p>The Euro Post ({domain}) veröffentlicht EU-Nachrichten für Leserinnen und Leser in {country}. Diese Ausgabe erscheint auf {language}. Jedes der 27 EU-Länder hat eine eigene Ausgabe mit eigenen Nachrichten und Datenstücken mit den Zahlen des Landes.</p><p><strong>{editor}</strong> ist Chefredakteur. Er legt die Linie fest, wählt Themen und verantwortet Korrekturen. Künstliche Intelligenz dient als Werkzeug für Recherche und erste Entwürfe.</p><p>Herausgeber: FabGras Consulting ApS (CVR 40092781, Kopenhagen). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Die dänische Ausgabe europaposten.dk ist beim dänischen Presserat registriert. Die Registrierung der Ausgaben auf theeuropost.eu wird geklärt. Fehler korrigieren wir weiterhin offen.</p><p>Lesen Sie, <a href=\"{root}saadan-bruger-vi-ai/\">wie wir KI nutzen</a> und die <a href=\"{root}redaktionelle-retningslinjer/\">redaktionellen Grundsätze</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) veröffentlicht EU-Nachrichten für Leserinnen und Leser in {country}. Diese Ausgabe erscheint auf {language}. Jedes der 27 EU-Länder hat eine eigene Ausgabe mit eigenen Nachrichten und Datenstücken mit den Zahlen des Landes.</p><p><strong>{editor}</strong> ist Chefredakteur. Er legt die Linie fest, wählt Themen und verantwortet Korrekturen. Künstliche Intelligenz dient als Werkzeug für Recherche und erste Entwürfe.</p><p>Herausgeber: FabGras Consulting ApS (CVR 40092781, Kopenhagen). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk wurde am 3. Dezember 2026 beim dänischen Presserat (Pressenævnet) registriert, Aktenzeichen 2026-11672. Das Medium steht auf der <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Liste der angemeldeten Medien bei Pressenævnet</a>. Die Registrierung gilt für europaposten.dk. Sie ist keine Registrierung von theeuropost.eu.</p><p>Lesen Sie, <a href=\"{root}saadan-bruger-vi-ai/\">wie wir KI nutzen</a> und die <a href=\"{root}redaktionelle-retningslinjer/\">redaktionellen Grundsätze</a>.</p>",
   "ai_title": "So nutzen wir KI",
   "ai_summary": "The Euro Post ist eine KI-gestützte Redaktion mit einem menschlichen Redakteur. KI ist ein Werkzeug für Recherche und Entwürfe. Der Chefredakteur verantwortet, was erscheint.",
   "ai_body": "<p>Künstliche Intelligenz hilft der Redaktion, EU-Quellen zu verfolgen. Der Chefredakteur entscheidet, was veröffentlicht wird.</p><ul><li>KI darf Entwürfe aus Quellen schreiben, die der Artikel verlinkt.</li><li>KI erfindet keine Zitate, Zahlen oder ungenannten Quellen.</li><li>Der Redakteur prüft Namen, Zahlen, Daten und Zitate an Primärquellen.</li><li>Mit KI erstellte Illustrationen werden als Illustrationen gekennzeichnet und zeigen keine realen Personen als Fotos.</li></ul><p>Fragen: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "November",
     "Dezember"
   ],
-  "read_other_countries": "In anderen Ländern lesen"
+  "read_other_countries": "In anderen Ländern lesen",
+  "about_relation": "<p>Diese Ausgabe gehört zu The Euro Post, dem Angebot für alle 27 EU-Länder auf {domain}. Die dänische Ausgabe ist Europaposten auf europaposten.dk. Die Seiten unter /dk/ auf {domain} spiegeln europaposten.dk.</p>",
+  "about_rate": "<p>Diese Ausgabe hat seit {first_date} {count} Artikel veröffentlicht. Das sind im Schnitt {rate} Artikel pro Tag, wenn alle Artikel im <a href=\"{root}arkiv/\">Archiv</a> mitgezählt werden.</p>",
+  "about_rate_empty": "<p>Diese Ausgabe hat noch keine Artikel veröffentlicht. Das Archiv ist leer.</p>",
+  "press_note": "<p>europaposten.dk wurde am 3. Dezember 2026 beim dänischen Presserat (Pressenævnet) registriert, Aktenzeichen 2026-11672. Das Medium steht auf der <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Liste der angemeldeten Medien bei Pressenævnet</a>. Die Registrierung gilt für europaposten.dk. Sie ist keine Registrierung von theeuropost.eu.</p>",
+  "section_seo_desc": "{section}-Nachrichten für {country} auf {language} von {edition}.",
+  "archive_seo_desc": "Archiv aller Artikel der Ausgabe {edition} für {country}, neueste zuerst.",
+  "hub_data_title": "Offene Daten aller Ausgaben",
+  "hub_data_summary": "Links zu den Datenseiten aller 27 Ausgaben von The Euro Post und zu den gemeinsamen EU-Dateien.",
+  "hub_data_intro": "<p>Jede Ausgabe veröffentlicht HTML-Tabellen für ihr Land. Die Dateien unten sind die gemeinsamen Quellen. Weiterverwendung mit Namensnennung unter CC BY 4.0.</p>",
+  "hub_about_title": "Über The Euro Post",
+  "hub_about_summary": "The Euro Post veröffentlicht eine vollständige EU-Nachrichtenausgabe für jeden der 27 Mitgliedstaaten."
 }

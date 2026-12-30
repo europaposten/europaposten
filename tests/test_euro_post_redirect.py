@@ -1,7 +1,7 @@
 """Redirect logic for theeuropost.eu/: only the root URL, cookie over geo, crawlers stay."""
 import unittest
 
-from euro_post.redirect import choose_edition, is_crawler
+from euro_post.redirect import alias_target, choose_edition, is_crawler
 
 
 class RedirectTests(unittest.TestCase):
@@ -51,6 +51,12 @@ class RedirectTests(unittest.TestCase):
     def test_graekenland_og_cypern(self):
         self.assertEqual(choose_edition(path="/", country="GR")["location"], "/gr/")
         self.assertEqual(choose_edition(path="/", country="CY")["location"], "/cy/")
+
+    def test_om_alias_er_301_maal(self):
+        self.assertEqual(alias_target("/fr/om/"), "/fr/om-os/")
+        self.assertEqual(alias_target("/at/about/"), "/at/om-os/")
+        self.assertIsNone(alias_target("/de/"))
+        self.assertEqual(choose_edition(path="/de/om/", country="DE")["action"], "pass")
 
 
 if __name__ == "__main__":

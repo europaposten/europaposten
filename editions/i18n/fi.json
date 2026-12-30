@@ -50,7 +50,7 @@
   "go_home": "Etusivulle",
   "about_title": "Tietoa The Euro Postista",
   "about_summary": "The Euro Post on maksuton, riippumaton EU-politiikan uutissivusto, jolla on täysi painos maalle {country} kielellä {language}.",
-  "about_body": "<p>The Euro Post ({domain}) julkaisee EU-uutisia lukijoille maassa {country}. Tämä painos on kirjoitettu kielellä {language}. Jokaisella 27 EU-maalla on oma painos, omat uutiset ja datajutut maan luvuilla.</p><p><strong>{editor}</strong> on päätoimittaja. Hän linjaa, valitsee aiheet ja vastaa oikaisuista. Tekoäly on työkalu taustatyöhön ja luonnoksiin.</p><p>Julkaisija: FabGras Consulting ApS (CVR 40092781, Kööpenhamina). Yhteys: <a href=\"mailto:{email}\">{email}</a>.</p><p>Tanskan painos europaposten.dk on rekisteröity Tanskan lehdistöneuvostoon. theeuropost.eu-painosten rekisteröintiä selvitetään. Oikaisemme virheet edelleen avoimesti.</p><p>Lue <a href=\"{root}saadan-bruger-vi-ai/\">miten käytämme tekoälyä</a> ja <a href=\"{root}redaktionelle-retningslinjer/\">journalistiset periaatteet</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) julkaisee EU-uutisia lukijoille maassa {country}. Tämä painos on kirjoitettu kielellä {language}. Jokaisella 27 EU-maalla on oma painos, omat uutiset ja datajutut maan luvuilla.</p><p><strong>{editor}</strong> on päätoimittaja. Hän linjaa, valitsee aiheet ja vastaa oikaisuista. Tekoäly on työkalu taustatyöhön ja luonnoksiin.</p><p>Julkaisija: FabGras Consulting ApS (CVR 40092781, Kööpenhamina). Yhteys: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk rekisteröitiin Tanskan lehdistöneuvostoon (Pressenævnet) 3. joulukuuta 2026, asia nro 2026-11672. Julkaisu on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnetin rekisteröityjen medioiden listalla</a>. Rekisteröinti koskee europaposten.dk-sivustoa. Se ei ole theeuropost.eu-sivuston rekisteröinti.</p><p>Lue <a href=\"{root}saadan-bruger-vi-ai/\">miten käytämme tekoälyä</a> ja <a href=\"{root}redaktionelle-retningslinjer/\">journalistiset periaatteet</a>.</p>",
   "ai_title": "Näin käytämme tekoälyä",
   "ai_summary": "The Euro Post on tekoälyavusteinen toimitus, jolla on inhimillinen päätoimittaja. Tekoäly on työkalu. Päätoimittaja vastaa julkaistusta.",
   "ai_body": "<p>Tekoäly auttaa seuraamaan EU-lähteitä. Päätoimittaja päättää, mitä julkaistaan.</p><ul><li>Tekoäly voi kirjoittaa luonnoksen artikkelin linkittämistä lähteistä.</li><li>Tekoäly ei keksi sitaatteja, lukuja tai nimettömiä lähteitä.</li><li>Toimittaja tarkistaa nimet, luvut, päivämäärät ja sitaatit ensisijaisista lähteistä.</li><li>Tekoälyllä tehdyt kuvitukset merkitään kuvituksiksi.</li></ul><p>Kysymykset: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "marraskuuta",
     "joulukuuta"
   ],
-  "read_other_countries": "Lue muissa maissa"
+  "read_other_countries": "Lue muissa maissa",
+  "about_relation": "<p>Tämä painos kuuluu The Euro Postiin, kaikkien 27 EU-maan sivustoon osoitteessa {domain}. Tanskan painos on Europaposten osoitteessa europaposten.dk. Sivut /dk/ osoitteessa {domain} vastaavat europaposten.dk-sivustoa.</p>",
+  "about_rate": "<p>Tämä painos on julkaissut {count} artikkelia {first_date} alkaen. Se on keskimäärin {rate} artikkelia päivässä, kun kaikki <a href=\"{root}arkiv/\">arkiston</a> artikkelit lasketaan.</p>",
+  "about_rate_empty": "<p>Tämä painos ei ole vielä julkaissut artikkeleita. Arkisto on tyhjä.</p>",
+  "press_note": "<p>europaposten.dk rekisteröitiin Tanskan lehdistöneuvostoon (Pressenævnet) 3. joulukuuta 2026, asia nro 2026-11672. Julkaisu on <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnetin rekisteröityjen medioiden listalla</a>. Rekisteröinti koskee europaposten.dk-sivustoa. Se ei ole theeuropost.eu-sivuston rekisteröinti.</p>",
+  "section_seo_desc": "{section}-uutisia maalle {country} kielellä {language}, julkaisija {edition}.",
+  "archive_seo_desc": "Arkisto kaikista {edition}-painoksen artikkeleista maalle {country}, uusimmat ensin.",
+  "hub_data_title": "Avoin data kaikille painoksille",
+  "hub_data_summary": "Linkit kaikkien 27 The Euro Post -painoksen datasivuille ja yhteisiin EU-tiedostoihin.",
+  "hub_data_intro": "<p>Jokainen painos julkaisee HTML-taulukoita maastaan. Alla olevat tiedostot ovat yhteiset lähteet. Niitä saa käyttää uudelleen lähdemerkinnällä CC BY 4.0 -lisenssillä.</p>",
+  "hub_about_title": "Tietoa The Euro Postista",
+  "hub_about_summary": "The Euro Post julkaisee täyden EU-uutispainoksen jokaiselle 27 jäsenmaalle."
 }

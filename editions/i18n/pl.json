@@ -50,7 +50,7 @@
   "go_home": "Wróć na stronę główną",
   "about_title": "O The Euro Post",
   "about_summary": "The Euro Post to bezpłatny, niezależny serwis o polityce UE z pełnym wydaniem dla {country} w języku {language}.",
-  "about_body": "<p>The Euro Post ({domain}) publikuje wiadomości z UE dla czytelników w {country}. To wydanie jest pisane w języku {language}. Każdy z 27 krajów UE ma własne wydanie z własnymi newsami i tekstami danych z liczbami tego kraju.</p><p><strong>{editor}</strong> jest redaktorem naczelnym. Ustala linię, wybiera tematy i odpowiada za sprostowania. SI jest narzędziem do researchu i pierwszych szkiców.</p><p>Wydawca: FabGras Consulting ApS (CVR 40092781, Kopenhaga). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Duńskie wydanie europaposten.dk jest zarejestrowane w duńskiej Radzie Prasowej. Rejestracja wydań theeuropost.eu jest wyjaśniana. Błędy nadal prostujemy jawnie.</p><p>Przeczytaj <a href=\"{root}saadan-bruger-vi-ai/\">jak używamy SI</a> i <a href=\"{root}redaktionelle-retningslinjer/\">zasady redakcyjne</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) publikuje wiadomości z UE dla czytelników w {country}. To wydanie jest pisane w języku {language}. Każdy z 27 krajów UE ma własne wydanie z własnymi newsami i tekstami danych z liczbami tego kraju.</p><p><strong>{editor}</strong> jest redaktorem naczelnym. Ustala linię, wybiera tematy i odpowiada za sprostowania. SI jest narzędziem do researchu i pierwszych szkiców.</p><p>Wydawca: FabGras Consulting ApS (CVR 40092781, Kopenhaga). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk został zarejestrowany w duńskiej Radzie Prasowej (Pressenævnet) 3 grudnia 2026 r., sprawa nr 2026-11672. Medium jest na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">liście zgłoszonych mediów Pressenævnet</a>. Rejestracja obejmuje europaposten.dk. Nie jest to rejestracja theeuropost.eu.</p><p>Przeczytaj <a href=\"{root}saadan-bruger-vi-ai/\">jak używamy SI</a> i <a href=\"{root}redaktionelle-retningslinjer/\">zasady redakcyjne</a>.</p>",
   "ai_title": "Jak używamy SI",
   "ai_summary": "The Euro Post to redakcja wspierana przez SI z ludzkim redaktorem. SI jest narzędziem. Redaktor naczelny odpowiada za publikacje.",
   "ai_body": "<p>Sztuczna inteligencja pomaga śledzić źródła unijne. Redaktor naczelny decyduje, co publikujemy.</p><ul><li>SI może napisać szkic na podstawie źródeł, do których linkuje artykuł.</li><li>SI nie wymyśla cytatów, liczb ani anonimowych źródeł.</li><li>Redaktor sprawdza nazwiska, liczby, daty i cytaty w źródłach pierwotnych.</li><li>Ilustracje z SI są podpisane jako ilustracje.</li></ul><p>Pytania: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "listopada",
     "grudnia"
   ],
-  "read_other_countries": "Czytaj w innych krajach"
+  "read_other_countries": "Czytaj w innych krajach",
+  "about_relation": "<p>To wydanie należy do The Euro Post, serwisu dla wszystkich 27 krajów UE w {domain}. Duńskie wydanie to Europaposten na europaposten.dk. Strony pod /dk/ na {domain} odzwierciedlają europaposten.dk.</p>",
+  "about_rate": "<p>To wydanie opublikowało {count} artykułów od {first_date}. To średnio {rate} artykułu dziennie, licząc każdy tekst w <a href=\"{root}arkiv/\">archiwum</a>.</p>",
+  "about_rate_empty": "<p>To wydanie nie opublikowało jeszcze artykułów. Archiwum jest puste.</p>",
+  "press_note": "<p>europaposten.dk został zarejestrowany w duńskiej Radzie Prasowej (Pressenævnet) 3 grudnia 2026 r., sprawa nr 2026-11672. Medium jest na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">liście zgłoszonych mediów Pressenævnet</a>. Rejestracja obejmuje europaposten.dk. Nie jest to rejestracja theeuropost.eu.</p>",
+  "section_seo_desc": "Wiadomości z działu {section} dla {country} po {language}, z {edition}.",
+  "archive_seo_desc": "Archiwum wszystkich artykułów wydania {edition} dla {country}, od najnowszych.",
+  "hub_data_title": "Otwarte dane wszystkich wydań",
+  "hub_data_summary": "Linki do stron danych wszystkich 27 wydań The Euro Post i do wspólnych plików UE.",
+  "hub_data_intro": "<p>Każde wydanie publikuje tabele HTML dla swojego kraju. Pliki poniżej to wspólne źródła. Można ich używać z uznaniem autorstwa na CC BY 4.0.</p>",
+  "hub_about_title": "O The Euro Post",
+  "hub_about_summary": "The Euro Post publikuje pełne wydanie wiadomości unijnych dla każdego z 27 państw członkowskich."
 }

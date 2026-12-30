@@ -50,7 +50,7 @@
   "go_home": "Na naslovnico",
   "about_title": "O The Euro Post",
   "about_summary": "The Euro Post je brezplačen, neodvisen novičarski portal o politiki EU s polno izdajo za {country} v jeziku {language}.",
-  "about_body": "<p>The Euro Post ({domain}) objavlja novice iz EU za bralce v {country}. Ta izdaja je napisana v jeziku {language}. Vsaka od 27 držav EU ima svojo izdajo z lastnimi novicami in podatkovnimi zgodbami s številkami te države.</p><p><strong>{editor}</strong> je odgovorni urednik. Določa linijo, izbira teme in odgovarja za popravke. UI je orodje za raziskovanje in prve osnutke.</p><p>Izdajatelj: FabGras Consulting ApS (CVR 40092781, København). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Danska izdaja europaposten.dk je registrirana pri danskem tiskovnem svetu. Registracija izdaj na theeuropost.eu se še pojasnjuje. Napake še naprej popravljamo odprto.</p><p>Preberite <a href=\"{root}saadan-bruger-vi-ai/\">kako uporabljamo UI</a> in <a href=\"{root}redaktionelle-retningslinjer/\">uredniška načela</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) objavlja novice iz EU za bralce v {country}. Ta izdaja je napisana v jeziku {language}. Vsaka od 27 držav EU ima svojo izdajo z lastnimi novicami in podatkovnimi zgodbami s številkami te države.</p><p><strong>{editor}</strong> je odgovorni urednik. Določa linijo, izbira teme in odgovarja za popravke. UI je orodje za raziskovanje in prve osnutke.</p><p>Izdajatelj: FabGras Consulting ApS (CVR 40092781, København). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk je bil 3. decembra 2026 registriran pri danskem tiskovnem svetu (Pressenævnet), zadeva št. 2026-11672. Medij je na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">seznamu registriranih medijev Pressenævnet</a>. Registracija velja za europaposten.dk. Ni registracija theeuropost.eu.</p><p>Preberite <a href=\"{root}saadan-bruger-vi-ai/\">kako uporabljamo UI</a> in <a href=\"{root}redaktionelle-retningslinjer/\">uredniška načela</a>.</p>",
   "ai_title": "Kako uporabljamo UI",
   "ai_summary": "The Euro Post je uredništvo s pomočjo UI in človeškim urednikom. UI je orodje. Urednik odgovarja za objavljeno.",
   "ai_body": "<p>Umetna inteligenca pomaga spremljati vire EU. Urednik odloča, kaj se objavi.</p><ul><li>UI lahko napiše osnutek iz virov, na katere članek povezuje.</li><li>UI ne izmišljuje citatov, številk ali anonimnih virov.</li><li>Urednik preverja imena, številke, datume in citate pri primarnih virih.</li><li>Ilustracije, narejene z UI, so označene kot ilustracije.</li></ul><p>Vprašanja: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "novembra",
     "decembra"
   ],
-  "read_other_countries": "Berite v drugih državah"
+  "read_other_countries": "Berite v drugih državah",
+  "about_relation": "<p>Ta izdaja je del The Euro Post, strani za vseh 27 držav EU na {domain}. Danska izdaja je Europaposten na europaposten.dk. Strani pod /dk/ na {domain} zrcalijo europaposten.dk.</p>",
+  "about_rate": "<p>Ta izdaja je od {first_date} objavila {count} člankov. To je povprečno {rate} članka na dan, če štejemo vse članke v <a href=\"{root}arkiv/\">arhivu</a>.</p>",
+  "about_rate_empty": "<p>Ta izdaja še ni objavila člankov. Arhiv je prazen.</p>",
+  "press_note": "<p>europaposten.dk je bil 3. decembra 2026 registriran pri danskem tiskovnem svetu (Pressenævnet), zadeva št. 2026-11672. Medij je na <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">seznamu registriranih medijev Pressenævnet</a>. Registracija velja za europaposten.dk. Ni registracija theeuropost.eu.</p>",
+  "section_seo_desc": "Novice iz rubrike {section} za {country} v jeziku {language} od {edition}.",
+  "archive_seo_desc": "Arhiv vseh člankov izdaje {edition} za {country}, najnovejši najprej.",
+  "hub_data_title": "Odprti podatki vseh izdaj",
+  "hub_data_summary": "Povezave do podatkovnih strani vseh 27 izdaj The Euro Post in do skupnih datotek EU.",
+  "hub_data_intro": "<p>Vsaka izdaja objavlja HTML tabele za svojo državo. Spodnje datoteke so skupni viri. Ponovna uporaba z navedbo vira pod CC BY 4.0.</p>",
+  "hub_about_title": "O The Euro Post",
+  "hub_about_summary": "The Euro Post objavlja polno izdajo novic EU za vsako od 27 držav članic."
 }

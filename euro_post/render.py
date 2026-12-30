@@ -38,9 +38,10 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
             for slug, name in sections.items())
     page_title = seo_title or (build.seo_titel(title, navn) if title != navn else title)
     description = build.seo_beskrivelse(description) if description else None
-    canon = abs_url("" if is_hub else f"{edition['cc']}/{canonical_path or ''}")
-    if canonical_path == "" or is_hub:
-        canon = BASE + "/" if is_hub else abs_url(edition["cc"] + "/")
+    if is_hub:
+        canon = BASE + "/" if not canonical_path else abs_url(canonical_path)
+    else:
+        canon = abs_url(edition["cc"] + "/") if not canonical_path else abs_url(f"{edition['cc']}/{canonical_path}")
     # DK-udgaven spejler europaposten.dk. Canonical og hreflang peger på
     # europaposten.dk for hver /dk/-side, der har en modpart der.
     dk_mirror = (not is_hub) and edition["cc"] == "dk" and dk_has_counterpart(page_path)
@@ -202,6 +203,11 @@ def render_hub(articles_by_cc):
     ld = {"@context": "https://schema.org", "@graph": [org_ld(None), person_ld(), {
         "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/",
         "name": SITE["name"], "inLanguage": "en", "publisher": {"@id": BASE + "/#org"},
+    }, {
+        "@type": "CollectionPage", "@id": BASE + "/#collection", "url": BASE + "/",
+        "name": SITE["name"], "description": t("en", "hub_intro"), "inLanguage": "en",
+        "isPartOf": {"@id": BASE + "/#website"}, "publisher": {"@id": BASE + "/#org"},
+        "hasPart": [{"@type": "WebPage", "url": abs_url(ed["cc"] + "/"), "name": ed["name"]} for ed in EDITIONS],
     }]}
     head = json_ld(ld)
     return layout(None, "/", SITE["name"], content, description=t("en", "hub_intro"),
@@ -241,6 +247,14 @@ def render_index(edition, arts, articles_by_cc):
         "@type": "WebSite", "@id": abs_url(edition["cc"] + "/") + "#website",
         "url": abs_url(edition["cc"] + "/"), "name": edition["name"],
         "inLanguage": lang, "publisher": {"@id": org_id(edition)},
+    }, {
+        "@type": "CollectionPage", "@id": abs_url(edition["cc"] + "/") + "#collection",
+        "url": abs_url(edition["cc"] + "/"), "name": edition["name"],
+        "description": t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"]),
+        "inLanguage": lang, "isPartOf": {"@id": abs_url(edition["cc"] + "/") + "#website"},
+        "publisher": {"@id": org_id(edition)},
+        "hasPart": [{"@type": "NewsArticle", "url": abs_url(f"{edition['cc']}/{a.url}"),
+                     "headline": a.title} for a in arts[:20]],
     }]}
     translated = t(lang, "front_seo_title", country=edition["country_name"])
     suffix = translated.split(" – ", 1)[1] if " – " in translated else ""
@@ -355,7 +369,8 @@ def render_article(edition, a, arts, articles_by_cc):
                   robots=edition_robots(arts), article_type=a.type, story=story or None)
 
 
-def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None):
+def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None,
+               description=None):
     lang = edition["lang"]
     root = "../../" if canonical_path.count("/") >= 2 else "../"
     if canonical_path.startswith("sektion/") or canonical_path.startswith("artikler/"):
@@ -364,12 +379,15 @@ def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, act
         root = "../"
     blocks = "".join(card(a, root, "list") for a in arts) or f"<p>{build.esc(t(lang, 'empty_list'))}</p>"
     content = f'<header class="page-head"><h1>{build.esc(title)}</h1><p>{build.esc(intro)}</p></header><div class="cards">{blocks}</div>'
+    desc = description or intro
     extra = json_ld({
         "@context": "https://schema.org", "@type": "CollectionPage",
         "url": abs_url(f"{edition['cc']}/{canonical_path}"), "name": title,
-        "description": intro, "inLanguage": lang, "publisher": {"@id": org_id(edition)},
+        "description": desc, "inLanguage": lang, "publisher": {"@id": org_id(edition)},
+        "hasPart": [{"@type": "NewsArticle", "url": abs_url(f"{edition['cc']}/{a.url}"),
+                     "headline": a.title} for a in arts[:20]],
     })
-    return layout(edition, root, title, content, description=intro, active=active,
+    return layout(edition, root, title, content, description=desc, active=active,
                   extra_head=extra, canonical_path=canonical_path, page_path=canonical_path,
                   articles_by_cc=articles_by_cc,
                   robots=robots if robots is not None else edition_robots(arts))
@@ -384,7 +402,15 @@ def render_static_page(edition, slug, title, summary, body_html, articles_by_cc,
   <p class="standfirst">{build.esc(summary)}</p></header>
   <div class="story-body">{body_html}</div>
 </article>"""
-    if slug in ("om-os", "redaktion-og-metode") and not extra:
+    if slug == "om-os" and not extra:
+        extra = json_ld({"@context": "https://schema.org", "@graph": [
+            {"@type": "AboutPage", "@id": abs_url(f"{edition['cc']}/om-os/") + "#about",
+             "url": abs_url(f"{edition['cc']}/om-os/"), "name": title, "description": summary,
+             "inLanguage": lang, "publisher": {"@id": org_id(edition)},
+             "mainEntity": {"@id": org_id(edition)}},
+            org_ld(edition), person_ld(),
+        ]})
+    elif slug in ("redaktion-og-metode",) and not extra:
         extra = json_ld({"@context": "https://schema.org", "@graph": [org_ld(edition), person_ld()]})
     arts = articles_by_cc.get(edition["cc"], [])
     return layout(edition, root, title, content, description=summary, extra_head=extra,
@@ -397,3 +423,88 @@ def page_body(edition, key_body, key_title=None):
     return t(lang, key_body, editor=SITE["editor"], email=SITE["contact_email"],
              country=edition["country_name"], language=edition["language_name"],
              domain=SITE["domain"], root="../")
+
+
+def publishing_rate_html(edition, arts) -> str:
+    lang = edition["lang"]
+    if not arts:
+        return t(lang, "about_rate_empty")
+    first = min(a.date.date() for a in arts)
+    days = (dt.datetime.now(build.TZ).date() - first).days + 1
+    avg = len(arts) / max(days, 1)
+    rate = f"{avg:.1f}".replace(".", ",") if lang in ("da", "de", "nl", "sv", "fi", "et", "lv", "lt", "cs", "sk", "sl", "hr", "pl", "hu", "ro", "bg", "el", "fr", "es", "it", "pt", "mt") else f"{avg:.1f}"
+    return t(lang, "about_rate", count=str(len(arts)), rate=rate,
+             first_date=format_date(lang, first), root="../")
+
+
+def about_body_html(edition, arts) -> str:
+    lang = edition["lang"]
+    body = page_body(edition, "about_body")
+    relation = t(lang, "about_relation", domain=SITE["domain"])
+    press = t(lang, "press_note")
+    if press not in body:
+        body += press
+    return body + relation + publishing_rate_html(edition, arts)
+
+
+def render_hub_data(file_links: list[tuple[str, str]]) -> str:
+    items = []
+    for ed in EDITIONS:
+        items.append(
+            f'<li><a href="/{ed["cc"]}/data/">{build.esc(ed["name"])}</a>'
+            f' <span>{build.esc(ed["country_name"])}</span></li>'
+        )
+    files = "".join(
+        f'<li><a href="/{build.esc(path)}">{build.esc(path)}</a></li>' for path, _lm in file_links
+    )
+    content = f"""
+<header class="page-head">
+  <h1>{build.esc(t('en', 'hub_data_title'))}</h1>
+  <p>{build.esc(t('en', 'hub_data_summary'))}</p>
+</header>
+{t('en', 'hub_data_intro')}
+<h2>Editions</h2>
+<ul>{''.join(items)}</ul>
+<h2>Data files</h2>
+<ul>{files}</ul>
+"""
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": abs_url("data/") + "#collection",
+         "url": abs_url("data/"), "name": t("en", "hub_data_title"),
+         "description": t("en", "hub_data_summary"), "inLanguage": "en",
+         "publisher": {"@id": org_id(None)}},
+        {"@type": "Dataset", "@id": abs_url("data/") + "#dataset",
+         "name": t("en", "hub_data_title"), "description": t("en", "hub_data_summary"),
+         "url": abs_url("data/"), "inLanguage": "en",
+         "license": "https://creativecommons.org/licenses/by/4.0/",
+         "creator": dataset_creator_ld(), "publisher": dataset_creator_ld(),
+         "isAccessibleForFree": True,
+         "spatialCoverage": {"@type": "Place", "name": "European Union"},
+         "distribution": [{"@type": "DataDownload",
+                           "contentUrl": abs_url(path),
+                           "encodingFormat": "text/csv" if path.endswith(".csv") else "application/json"}
+                          for path, _lm in file_links]},
+    ]}
+    return layout(None, "/", t("en", "hub_data_title"), content,
+                  description=t("en", "hub_data_summary"), extra_head=json_ld(ld),
+                  seo_title=t("en", "hub_data_title"), is_hub=True, page_path="data/",
+                  canonical_path="data/")
+
+
+def render_redirect(target: str, title: str = "Redirect") -> str:
+    dest = target if target.startswith("http") else abs_url(target.lstrip("/"))
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{build.esc(title)}</title>
+<link rel="canonical" href="{build.esc(dest)}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url={build.esc(dest)}">
+<script>location.replace({json.dumps(dest)});</script>
+</head>
+<body>
+<p><a href="{build.esc(dest)}">{build.esc(dest)}</a></p>
+</body>
+</html>
+"""

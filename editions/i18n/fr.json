@@ -50,7 +50,7 @@
   "go_home": "Retour à la une",
   "about_title": "À propos de The Euro Post",
   "about_summary": "The Euro Post est un site d'information gratuit et indépendant sur la politique européenne, avec une édition complète pour {country} en {language}.",
-  "about_body": "<p>The Euro Post ({domain}) publie l'actualité de l'UE pour les lecteurs en {country}. Cette édition est rédigée en {language}. Chacun des 27 pays de l'UE a sa propre édition, avec ses propres articles et des sujets de données aux chiffres du pays.</p><p><strong>{editor}</strong> est rédacteur en chef. Il fixe la ligne, choisit les sujets et répond des corrections. L'intelligence artificielle sert d'outil pour la recherche et les premiers jets.</p><p>Éditeur : FabGras Consulting ApS (CVR 40092781, Copenhague). Contact : <a href=\"mailto:{email}\">{email}</a>.</p><p>L'édition danoise europaposten.dk est enregistrée auprès du Conseil de presse danois. L'enregistrement des éditions theeuropost.eu est en cours de clarification. Nous corrigeons toujours les erreurs ouvertement.</p><p>Lire <a href=\"{root}saadan-bruger-vi-ai/\">comment nous utilisons l'IA</a> et <a href=\"{root}redaktionelle-retningslinjer/\">la ligne éditoriale</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) publie l'actualité de l'UE pour les lecteurs en {country}. Cette édition est rédigée en {language}. Chacun des 27 pays de l'UE a sa propre édition, avec ses propres articles et des sujets de données aux chiffres du pays.</p><p><strong>{editor}</strong> est rédacteur en chef. Il fixe la ligne, choisit les sujets et répond des corrections. L'intelligence artificielle sert d'outil pour la recherche et les premiers jets.</p><p>Éditeur : FabGras Consulting ApS (CVR 40092781, Copenhague). Contact : <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk a été enregistré auprès du Conseil de presse danois (Pressenævnet) le 3 décembre 2026, dossier n° 2026-11672. Le média figure sur la <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">liste des médias déclarés de Pressenævnet</a>. Cet enregistrement couvre europaposten.dk. Ce n'est pas un enregistrement de theeuropost.eu.</p><p>Lire <a href=\"{root}saadan-bruger-vi-ai/\">comment nous utilisons l'IA</a> et <a href=\"{root}redaktionelle-retningslinjer/\">la ligne éditoriale</a>.</p>",
   "ai_title": "Comment nous utilisons l'IA",
   "ai_summary": "The Euro Post est une rédaction assistée par IA avec un rédacteur humain. L'IA est un outil de recherche et de brouillon. Le rédacteur en chef est responsable de ce qui est publié.",
   "ai_body": "<p>L'intelligence artificielle aide la rédaction à suivre les sources européennes. Le rédacteur en chef décide de ce qui est publié.</p><ul><li>L'IA peut rédiger un brouillon à partir des sources liées dans l'article.</li><li>L'IA n'invente ni citations, ni chiffres, ni sources anonymes.</li><li>Le rédacteur vérifie noms, chiffres, dates et citations auprès des sources primaires.</li><li>Les illustrations produites avec l'IA sont créditées comme illustrations et ne montrent pas de personnes réelles comme des photos.</li></ul><p>Questions : <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "novembre",
     "décembre"
   ],
-  "read_other_countries": "Lire dans d'autres pays"
+  "read_other_countries": "Lire dans d'autres pays",
+  "about_relation": "<p>Cette édition fait partie de The Euro Post, le site commun aux 27 pays de l'UE sur {domain}. L'édition danoise est Europaposten sur europaposten.dk. Les pages sous /dk/ sur {domain} reprennent europaposten.dk.</p>",
+  "about_rate": "<p>Cette édition a publié {count} articles depuis le {first_date}. Cela fait en moyenne {rate} articles par jour, en comptant chaque article des <a href=\"{root}arkiv/\">archives</a>.</p>",
+  "about_rate_empty": "<p>Cette édition n'a encore publié aucun article. Les archives sont vides.</p>",
+  "press_note": "<p>europaposten.dk a été enregistré auprès du Conseil de presse danois (Pressenævnet) le 3 décembre 2026, dossier n° 2026-11672. Le média figure sur la <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">liste des médias déclarés de Pressenævnet</a>. Cet enregistrement couvre europaposten.dk. Ce n'est pas un enregistrement de theeuropost.eu.</p>",
+  "section_seo_desc": "Actualités {section} pour {country} en {language}, par {edition}.",
+  "archive_seo_desc": "Archives de tous les articles de l'édition {edition} pour {country}, les plus récents d'abord.",
+  "hub_data_title": "Données ouvertes de toutes les éditions",
+  "hub_data_summary": "Liens vers les pages de données des 27 éditions de The Euro Post et vers les fichiers UE communs.",
+  "hub_data_intro": "<p>Chaque édition publie des tableaux HTML pour son pays. Les fichiers ci-dessous sont les sources communes. Réutilisation avec crédit sous CC BY 4.0.</p>",
+  "hub_about_title": "À propos de The Euro Post",
+  "hub_about_summary": "The Euro Post publie une édition complète d'actualités européennes pour chacun des 27 États membres."
 }

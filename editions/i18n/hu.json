@@ -50,7 +50,7 @@
   "go_home": "A címlapra",
   "about_title": "A The Euro Postról",
   "about_summary": "A The Euro Post ingyenes, független hírportál az EU politikájáról, teljes kiadással {country} számára {language} nyelven.",
-  "about_body": "<p>A The Euro Post ({domain}) uniós híreket közöl a {country} olvasóinak. Ez a kiadás {language} nyelven készül. Az EU 27 országa mindegyikének saját kiadása van, saját hírekkel és az ország számait használó adatcikkekkel.</p><p><strong>{editor}</strong> a főszerkesztő. Ő határozza meg az irányt, választ témát, és felel a helyesbítésekért. A MI a kutatás és az első vázlatok eszköze.</p><p>Kiadó: FabGras Consulting ApS (CVR 40092781, Koppenhága). Kapcsolat: <a href=\"mailto:{email}\">{email}</a>.</p><p>A dán kiadás, az europaposten.dk, a dán sajtótanácsnál van nyilvántartva. A theeuropost.eu kiadásainak nyilvántartása tisztázás alatt áll. A hibákat továbbra is nyíltan javítjuk.</p><p>Olvassa el, <a href=\"{root}saadan-bruger-vi-ai/\">hogyan használjuk a MI-t</a> és a <a href=\"{root}redaktionelle-retningslinjer/\">szerkesztőségi elveket</a>.</p>",
+  "about_body": "<p>A The Euro Post ({domain}) uniós híreket közöl a {country} olvasóinak. Ez a kiadás {language} nyelven készül. Az EU 27 országa mindegyikének saját kiadása van, saját hírekkel és az ország számait használó adatcikkekkel.</p><p><strong>{editor}</strong> a főszerkesztő. Ő határozza meg az irányt, választ témát, és felel a helyesbítésekért. A MI a kutatás és az első vázlatok eszköze.</p><p>Kiadó: FabGras Consulting ApS (CVR 40092781, Koppenhága). Kapcsolat: <a href=\"mailto:{email}\">{email}</a>.</p><p>Az europaposten.dk 2026. december 3-án került nyilvántartásba a dán sajtótanácsnál (Pressenævnet), ügyszám: 2026-11672. A médium szerepel a <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet bejelentett médiumainak listáján</a>. A nyilvántartás az europaposten.dk-ra vonatkozik. Nem a theeuropost.eu nyilvántartása.</p><p>Olvassa el, <a href=\"{root}saadan-bruger-vi-ai/\">hogyan használjuk a MI-t</a> és a <a href=\"{root}redaktionelle-retningslinjer/\">szerkesztőségi elveket</a>.</p>",
   "ai_title": "Hogyan használjuk a MI-t",
   "ai_summary": "A The Euro Post MI-vel támogatott szerkesztőség emberi főszerkesztővel. A MI eszköz. A megjelenő tartalomért a főszerkesztő felel.",
   "ai_body": "<p>A mesterséges intelligencia segít követni az uniós forrásokat. A főszerkesztő dönti el, mi jelenik meg.</p><ul><li>A MI vázlatot írhat a cikkben hivatkozott forrásokból.</li><li>A MI nem talál ki idézetet, számot vagy névtelen forrást.</li><li>A szerkesztő a neveket, számokat, dátumokat és idézeteket elsődleges forrásokon ellenőrzi.</li><li>A MI-vel készült illusztrációkat illusztrációként jelöljük.</li></ul><p>Kérdések: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Olvasás más országokban"
+  "read_other_countries": "Olvasás más országokban",
+  "about_relation": "<p>Ez a kiadás a The Euro Post része, amely mind a 27 uniós országot lefedi a {domain} címen. A dán kiadás az Europaposten az europaposten.dk oldalon. A {domain} /dk/ oldalai az europaposten.dk tartalmát tükrözik.</p>",
+  "about_rate": "<p>Ez a kiadás {first_date} óta {count} cikket közölt. Ez átlagosan napi {rate} cikk, ha az <a href=\"{root}arkiv/\">archívum</a> minden cikkét számoljuk.</p>",
+  "about_rate_empty": "<p>Ez a kiadás még nem közölt cikket. Az archívum üres.</p>",
+  "press_note": "<p>Az europaposten.dk 2026. december 3-án került nyilvántartásba a dán sajtótanácsnál (Pressenævnet), ügyszám: 2026-11672. A médium szerepel a <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnet bejelentett médiumainak listáján</a>. A nyilvántartás az europaposten.dk-ra vonatkozik. Nem a theeuropost.eu nyilvántartása.</p>",
+  "section_seo_desc": "{section} hírek {country} számára {language} nyelven, a {edition} kiadásában.",
+  "archive_seo_desc": "A {edition} {country} kiadásának összes cikke, a legújabbakkal elöl.",
+  "hub_data_title": "Nyílt adatok minden kiadáshoz",
+  "hub_data_summary": "Hivatkozások a The Euro Post mind a 27 kiadásának adatoldalára és a közös uniós fájlokra.",
+  "hub_data_intro": "<p>Minden kiadás HTML-táblázatokat közöl a saját országáról. Az alábbi fájlok a közös források. CC BY 4.0 alatt, forrásmegjelöléssel újrafelhasználhatók.</p>",
+  "hub_about_title": "A The Euro Postról",
+  "hub_about_summary": "A The Euro Post teljes uniós hírkiadást közöl mind a 27 tagállamnak."
 }

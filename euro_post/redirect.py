@@ -172,5 +172,20 @@ def choose_edition(
     return {"action": "hub", "cc": None, "location": None, "set_cookie": None, "reason": "fallback"}
 
 
+def alias_target(path: str) -> str | None:
+    """Permanent aliases for moved or guessed URLs. Returns a site path or None."""
+    path_only = (path or "/").split("?", 1)[0]
+    if not path_only.endswith("/") and "." not in path_only.rsplit("/", 1)[-1]:
+        path_only += "/"
+    if path_only in ("/om/", "/about/"):
+        return "/"
+    parts = [p for p in path_only.split("/") if p]
+    if len(parts) == 2 and parts[0] in EDITION_BY_CC and parts[1] in ("om", "about"):
+        if parts[0] == "dk":
+            return "https://europaposten.dk/om-os/"
+        return f"/{parts[0]}/om-os/"
+    return None
+
+
 def edition_prefixes() -> list[str]:
     return [e["prefix"] for e in EDITIONS]

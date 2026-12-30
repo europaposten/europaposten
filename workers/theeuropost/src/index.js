@@ -128,12 +128,28 @@ function redirectResponse(decision, requestUrl) {
   return new Response(null, { status: 302, headers });
 }
 
+export function aliasTarget(pathname) {
+  let path = pathname || "/";
+  if (!path.endsWith("/") && !path.split("/").pop().includes(".")) path += "/";
+  if (path === "/om/" || path === "/about/") return "/";
+  const parts = path.split("/").filter(Boolean);
+  if (parts.length === 2 && EDITIONS[parts[0]] && (parts[1] === "om" || parts[1] === "about")) {
+    if (parts[0] === "dk") return "https://europaposten.dk/om-os/";
+    return `/${parts[0]}/om-os/`;
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.hostname === "www.theeuropost.eu") {
       url.hostname = "theeuropost.eu";
       return Response.redirect(url.toString(), 302);
+    }
+    const alias = aliasTarget(url.pathname);
+    if (alias) {
+      return Response.redirect(new URL(alias, url).toString(), 301);
     }
     const decision = chooseEdition({
       path: url.pathname,

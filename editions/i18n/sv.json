@@ -50,7 +50,7 @@
   "go_home": "Till startsidan",
   "about_title": "Om The Euro Post",
   "about_summary": "The Euro Post är en gratis, oberoende nyhetssajt om EU-politik med en full utgåva för {country} på {language}.",
-  "about_body": "<p>The Euro Post ({domain}) publicerar EU-nyheter för läsare i {country}. Den här utgåvan är skriven på {language}. Vart och ett av de 27 EU-länderna har en egen utgåva med egna nyheter och datahistorier med landets siffror.</p><p><strong>{editor}</strong> är chefredaktör. Han sätter linjen, väljer ämnen och ansvarar för rättelser. AI används som verktyg för research och första utkast.</p><p>Utgivare: FabGras Consulting ApS (CVR 40092781, Köpenhamn). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>Den danska utgåvan europaposten.dk är registrerad hos danska pressnämnden. Registrering av utgåvorna på theeuropost.eu håller på att klarläggas. Vi rättar fortfarande fel öppet.</p><p>Läs <a href=\"{root}saadan-bruger-vi-ai/\">hur vi använder AI</a> och <a href=\"{root}redaktionelle-retningslinjer/\">de redaktionella riktlinjerna</a>.</p>",
+  "about_body": "<p>The Euro Post ({domain}) publicerar EU-nyheter för läsare i {country}. Den här utgåvan är skriven på {language}. Vart och ett av de 27 EU-länderna har en egen utgåva med egna nyheter och datahistorier med landets siffror.</p><p><strong>{editor}</strong> är chefredaktör. Han sätter linjen, väljer ämnen och ansvarar för rättelser. AI används som verktyg för research och första utkast.</p><p>Utgivare: FabGras Consulting ApS (CVR 40092781, Köpenhamn). Kontakt: <a href=\"mailto:{email}\">{email}</a>.</p><p>europaposten.dk registrerades hos danska Pressenævnet den 3 december 2026, ärende nr 2026-11672. Mediet finns på <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnets lista över anmälda medier</a>. Registreringen gäller europaposten.dk. Den är inte en registrering av theeuropost.eu.</p><p>Läs <a href=\"{root}saadan-bruger-vi-ai/\">hur vi använder AI</a> och <a href=\"{root}redaktionelle-retningslinjer/\">de redaktionella riktlinjerna</a>.</p>",
   "ai_title": "Så använder vi AI",
   "ai_summary": "The Euro Post är en AI-assisterad redaktion med en mänsklig redaktör. AI är ett verktyg. Chefredaktören ansvarar för det som publiceras.",
   "ai_body": "<p>Artificiell intelligens hjälper redaktionen att följa EU-källor. Chefredaktören avgör vad som publiceras.</p><ul><li>AI får skriva utkast utifrån källor som artikeln länkar till.</li><li>AI hittar inte på citat, siffror eller anonyma källor.</li><li>Redaktören kontrollerar namn, siffror, datum och citat mot primärkällor.</li><li>Illustrationer gjorda med AI krediteras som illustrationer.</li></ul><p>Frågor: <a href=\"mailto:{email}\">{email}</a>.</p>",
@@ -117,5 +117,16 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Läs i andra länder"
+  "read_other_countries": "Läs i andra länder",
+  "about_relation": "<p>Den här utgåvan ingår i The Euro Post, navet för alla 27 EU-länder på {domain}. Den danska utgåvan är Europaposten på europaposten.dk. Sidorna under /dk/ på {domain} speglar europaposten.dk.</p>",
+  "about_rate": "<p>Den här utgåvan har publicerat {count} artiklar sedan {first_date}. Det är i genomsnitt {rate} artiklar per dag när alla artiklar i <a href=\"{root}arkiv/\">arkivet</a> räknas.</p>",
+  "about_rate_empty": "<p>Den här utgåvan har ännu inte publicerat några artiklar. Arkivet är tomt.</p>",
+  "press_note": "<p>europaposten.dk registrerades hos danska Pressenævnet den 3 december 2026, ärende nr 2026-11672. Mediet finns på <a href=\"https://www.pressenaevnet.dk/hvem-kan-man-klage-over/\">Pressenævnets lista över anmälda medier</a>. Registreringen gäller europaposten.dk. Den är inte en registrering av theeuropost.eu.</p>",
+  "section_seo_desc": "{section}-nyheter för {country} på {language} från {edition}.",
+  "archive_seo_desc": "Arkiv över alla artiklar i utgåvan {edition} för {country}, nyast först.",
+  "hub_data_title": "Öppna data för alla utgåvor",
+  "hub_data_summary": "Länkar till datasidorna i alla 27 utgåvor av The Euro Post och till de gemensamma EU-filerna.",
+  "hub_data_intro": "<p>Varje utgåva publicerar HTML-tabeller för sitt land. Filerna nedan är de gemensamma källorna. De får återanvändas med kreditering under CC BY 4.0.</p>",
+  "hub_about_title": "Om The Euro Post",
+  "hub_about_summary": "The Euro Post ger ut en full EU-nyhetsutgåva för vart och ett av de 27 medlemsländerna."
 }
