@@ -2303,7 +2303,9 @@ def build():
     write(OUT / "llms.txt", render_llms(site, sections, arts))
     write(OUT / "llms-full.txt", render_llms_full(site, sections, arts))
     from article_index import write_dk_indexes
+    from mcp_discovery import write_discovery
     write_dk_indexes(OUT, site, uden_klar_tale(arts))
+    write_discovery(OUT, "europaposten.dk")
     nf = layout(site, sections, "/", "Siden findes ikke",
                 '<header class="page-head"><h1>Siden findes ikke</h1><p><a href="/">Gå til forsiden</a></p></header>')
     write(OUT / "404.html", nf)

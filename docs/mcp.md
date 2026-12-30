@@ -58,25 +58,34 @@ Rate limit: 120 requests per IP per minute in each Cloudflare location. Article 
 
 ## Official MCP Registry
 
-File: `server.json` in the repo root.
+File: `server.json` in the repo root. Name: `io.github.europaposten/euro-post`.
 
-GitHub namespace: `io.github.europaposten/euro-post`. Publishing needs a GitHub login for the `europaposten` organisation:
+Workflow `.github/workflows/publish-mcp-registry.yml` publishes on merge to `main` with GitHub OIDC. No extra secret. The job needs `id-token: write`.
 
 ```bash
-mcp-publisher login github
-mcp-publisher publish
+mcp-publisher validate server.json
 ```
 
-DNS namespace, if preferred: `eu.theeuropost/euro-post`. That needs a TXT record on `theeuropost.eu` as described by the registry. Do not put tokens in the repo.
+Entry after publish: `https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.europaposten/euro-post`
 
-The remote URL in `server.json` is `https://mcp.theeuropost.eu/mcp`. Publish after the custom domain answers.
+DNS namespace `eu.theeuropost/euro-post` is unused. It would need a TXT record and a private key, which does not belong in the repo.
+
+## Discovery files
+
+| URL | Use |
+|---|---|
+| `https://mcp.theeuropost.eu/mcp/server-card` | Official MCP Server Card |
+| `https://mcp.theeuropost.eu/.well-known/mcp/server-card.json` | Smithery static card with tools |
+| `https://theeuropost.eu/.well-known/ai-catalog.json` | PulseMCP / AI Catalog |
+| `https://europaposten.dk/.well-known/ai-catalog.json` | Same catalog on the Danish site |
+| `smithery.yaml` | Remote Smithery config in the repo |
 
 ## Smithery, mcp.so and PulseMCP
 
-These directories list public remote servers. After the endpoint is live:
+These directories still need a human or an account login. Do not pay for a listing unless Silas decides that.
 
-1. **Smithery** ([smithery.ai](https://smithery.ai)): submit a remote server with URL `https://mcp.theeuropost.eu/mcp`, name The Euro Post, no auth, homepage `https://theeuropost.eu/mcp/`.
-2. **mcp.so**: submit the same URL, GitHub repo `https://github.com/europaposten/europaposten`, short description covering search, full articles, citations and EU data.
-3. **PulseMCP** ([pulsemcp.com](https://www.pulsemcp.com)): submit the remote Streamable HTTP URL and the GitHub repo. Point docs to `docs/mcp.md`.
+1. **Smithery**: open [smithery.ai/new](https://smithery.ai/new), enter `https://mcp.theeuropost.eu/mcp`. The scan can fall back to the static card above. CLI: `smithery mcp publish "https://mcp.theeuropost.eu/mcp" -n @europaposten/the-euro-post` after Smithery login.
+2. **mcp.so**: submit at [mcp.so/submit](https://mcp.so/submit) with repository `https://github.com/europaposten/europaposten`. Free listing is reviewed. Paid listing is optional and costs money.
+3. **PulseMCP**: submit catalog URL `https://theeuropost.eu/.well-known/ai-catalog.json` at [pulsemcp.com/submit](https://www.pulsemcp.com/submit). No account. PulseMCP also reads the official registry.
 
 Use the same one-line description everywhere: public read-only news and EU data for The Euro Post and Europaposten.

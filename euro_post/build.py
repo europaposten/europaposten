@@ -8,6 +8,7 @@ from pathlib import Path
 import build as dk
 
 from article_index import write_euro_post_indexes
+from mcp_discovery import write_discovery
 from .articles import load_all_articles
 from .data import data_page_tables, data_files
 from .editions import EDITIONS, SITE
@@ -75,6 +76,7 @@ def build():
     write(OUT / "llms-full.txt", seo.render_hub_llms_full(articles_by_cc))
     write(OUT / "mcp" / "index.html", render.render_hub_mcp())
     write_euro_post_indexes(OUT, articles_by_cc)
+    write_discovery(OUT, "theeuropost.eu")
     write(OUT / "robots.txt", seo.render_robots())
     file_lastmods = []
     for rel in data_files():
