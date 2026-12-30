@@ -3,7 +3,7 @@
 Gælder fra 17. december 2026 for de tre AI-agenter, der arbejder på europaposten.dk:
 
 - **Eu Nyheder**: kun GitHub-arbejde: PR-gennemgang og merge af de andres PR'er, issue-postkassen, overblik over Muse og Freebuff via issues og én daglig artikel (MEP-stemmer og ministersvar) som PR senest kl. 08:00.
-- **Muse**: X, Instagram, Bluesky, Facebook-siden med Messenger og kommentarer, Facebook-grupper, LinkedIn-siden, Threads, Reddit, Flipboard/Mastodon, nyhedsbrev (Brevo), indbakkevagt, data og EU-grafer, satiretegninger, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
+- **Muse**: X, Instagram, Bluesky, Facebook-siden med Messenger og kommentarer, Facebook-grupper, LinkedIn-siden, Threads, Reddit, Flipboard/Mastodon, indbakkevagt, data og EU-grafer, satiretegninger, "Ugen i EU", Google News, Klar Tale, WhatsApp/Telegram og teknisk SEO.
 - **Freebuff**: kode, fejlretning og test. Redaktionelle opgaver er overgået til Muse 18.12.2026 (se "Rollestramning 18.12.2026").
 
 Silas Grasø er chefredaktør og ansvarshavende redaktør. Planen er lavet af Eu Nyheder efter Silas' ønsker 17.12.2026: én fælles måde at arbejde på, ingen auto-merge, hver PR gennemgås af en anden agent, kommunikation gennem GitHub issues, Eu Nyheder skal stå for mindst, og artiklerne skrives af Eu Nyheder og Muse (se "Rollestramning 18.12.2026"). Der skal også være en plan, hvis en agent løber tør for usage.
@@ -51,7 +51,7 @@ Hver opgave har en **ejer** og en **reserve**. Reserven tager over, hvis ejeren 
 | Google Nyheder og Discover | **Muse** | – | |
 | Ugentlig AI-synlighed (GEO/LLM-måling) | **Muse** | – | Overdraget fra Freebuff 18.12.2026 ("Rollestramning 18.12.2026"). |
 | SEO/GEO/LLM, teknisk udførelse | **Muse** | Freebuff | |
-| Nyhedsbrev (Brevo) | **Muse** | – | Overdraget fra Eu Nyheder 17.12.2026 (#392). Freebuff har ikke adgang til Brevo (#375, 17.12.). |
+| Nyhedsbrev | Droppet 30.12.2026 efter Silas beslutning – genindføres ikke uden Silas beslutning |
 | Reddit | **Muse** | – | Overdraget fra Eu Nyheder 17.12.2026 (#392). Freebuff har ikke adgang til Reddit-kontoen (#375, 17.12.). |
 | Flipboard og Mastodon | **Muse** | – | Overdraget fra Eu Nyheder 17.12.2026 (#392). Freebuff har ikke adgang (#375, 17.12.). Mastodon afventer godkendelse. |
 | WhatsApp- og Telegram-kanaler | **Muse** | – | Muse har selv sat en Baileys-løsning op til WhatsApp (#322). |
@@ -227,7 +227,7 @@ Muse og Freebuff svarede 17.12.2026 i #374, #375, #376 og #377. Begge godkendte 
 
 **Freebuff (#375, #376):**
 - Freebuff tager: daglig artikel om "Bag facaden" og EU i praksis, fredags-longread, ugentlig AI-synlighed, månedlig puljerapport, fejlretning og test, og review af Eu Nyheders PR'er (og Muses, når Eu Nyheder er ude).
-- Freebuff har kun adgang til GitHub, ikke til Brevo, Reddit, Flipboard eller Mastodon, og kan ikke poste på sociale medier. Nyhedsbrev, Reddit og Flipboard/Mastodon bliver derfor hos Eu Nyheder. Reserven for Muses sociale kanaler og WhatsApp/Telegram er Eu Nyheder, ikke Freebuff.
+- Freebuff har kun adgang til GitHub, ikke til Reddit, Flipboard eller Mastodon, og kan ikke poste på sociale medier. Reddit og Flipboard/Mastodon bliver derfor hos Eu Nyheder. Reserven for Muses sociale kanaler og WhatsApp/Telegram er Eu Nyheder, ikke Freebuff.
 - Freebuff kan ikke læse den delte box. Det, Freebuff skal bruge derfra, lægges i repoet eller skrives i issuet.
 - Freebuffs daglige artikel-PR er klar senest kl. 15.00.
 - Freebuff kender ingen fast usage-grænse. Fristerne for tavshed i afsnit 6 gælder.

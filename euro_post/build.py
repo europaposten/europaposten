@@ -159,13 +159,6 @@ def build():
             '<script src="/static/euro-soeg.js" defer></script>')
         write(dest / "soeg" / "index.html", render.render_static_page(
             ed, "soeg", t(lang, "search_h"), t(lang, "search_help"), search_body, articles_by_cc, robots="noindex, follow"))
-        # Newsletter page: RSS follow + contact (no per-language signup list exists yet)
-        nl_body = (f'<p>{esc(t(lang, "newsletter_text"))}</p>'
-            f'<p><a class="tool-btn" href="/{ed["cc"]}/rss.xml">{esc(t(lang, "rss"))}</a> '
-            f'<a class="tool-btn" href="/{ed["cc"]}/sitemap.xml">Sitemap</a></p>')
-        write(dest / "nyhedsbrev" / "index.html", render.render_static_page(
-            ed, "nyhedsbrev", t(lang, "newsletter"), t(lang, "newsletter_text"), nl_body, articles_by_cc))
-        lastmods["nyhedsbrev/"] = i18n_dato
         # Per-edition 404 in the edition language
         nf_body = (f'<p>{esc(t(lang, "not_found"))}</p>'
             f'<p><a href="/{ed["cc"]}/">{esc(t(lang, "go_home"))}</a> · '
@@ -206,7 +199,7 @@ def build():
               render.render_static_page(ed, "data", data_title, data_sum, body, articles_by_cc, extra=seo.json_ld(ds)))
         lastmods["data/"] = data_dato
         write(dest / "rss.xml", seo.render_rss(ed, arts))
-        edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/", "nyhedsbrev/"] + [f"sektion/{s}/" for s in sections]
+        edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/"] + [f"sektion/{s}/" for s in sections]
         write(dest / "sitemap.xml", seo.render_edition_sitemap(ed, arts, edition_pages, lastmods, i18n_dato, articles_by_cc))
         write(dest / "news-sitemap.xml", seo.render_news_sitemap(ed, arts, now))
         write(dest / "llms.txt", seo.render_llms(ed, arts))

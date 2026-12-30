@@ -100,7 +100,6 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
             f'<li><a href="{root}privatlivspolitik/">{build.esc(t(lang, "privacy"))}</a></li>'
             f'<li><a href="{root}vilkaar/">{build.esc(t(lang, "terms"))}</a></li>'
             f'<li><a href="{root}data/">{build.esc(t(lang, "data"))}</a></li>'
-        f'<li><a href="{root}nyhedsbrev/">{build.esc(t(lang, "newsletter"))}</a></li>'
         f'<li><a href="{root}soeg/">{build.esc(t(lang, "search"))}</a></li>'
         f'<li><a href="{root}sitemap.xml">Sitemap</a></li>'
             f'<li><a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a> · <a href="{root}rss.xml">RSS</a></li>'
