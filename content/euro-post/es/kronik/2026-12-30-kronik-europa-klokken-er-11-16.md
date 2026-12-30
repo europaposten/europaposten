@@ -8,6 +8,9 @@ kicker: Nytårskronik
 author: Milton Madriz
 summary: "Nytårskronik af Milton Madriz, politolog og universitetsunderviser fra Costa Rica. Med udgangspunkt i uret på kongeslottet i Warszawa, der stod stille fra 1939 til 1974, spørger han, hvad Europa bruger minuttet efter stilheden til, og hvad uddannelse, energipriser og adgang til kapital betyder for den næste europæiske fabrik."
 draft: ja
+edition: euro-post
+country: es
+lang: es
 illustration: milton-madriz.jpg
 illustration_alt: "Portræt af Milton Madriz, politolog og universitetsunderviser fra Costa Rica"
 illustration_credit: "Portræt: Milton Madriz (privatfoto)"
