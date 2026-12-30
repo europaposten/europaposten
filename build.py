@@ -2033,7 +2033,7 @@ def euro_post_articles_by_cc():
 
 def render_sitemap(site, sections, arts):
     urls = (["", "arkiv/", "emner/", KRONIK_STI] + [f"type/{t}/" for t in ARTIKELTYPER if t != "kronik"]
-            + [f"{k}/" for k, v in PAGES.items() if v.exists()]
+            + [f"{k}/" for k, v in PAGES.items() if v.exists()] + ["for-ai/"]
             + [f"sektion/{s}/" for s in sections] + [f"sag/{k}/" for k in SAGER]
             + (["forfatter/", "forfatter/silas-grasoe/"] if site.get("redaktoer") else [])
             + [f"forfatter/{sl}/" for sl in EKSTERNE_FORFATTERE
@@ -2102,7 +2102,13 @@ def render_robots(site) -> str:
 
 
 def render_llms(site, sections, arts) -> str:
-    """llms.txt: kort, maskinlæsbar guide til sitet (llmstxt.org-format)."""
+    """llms.txt: kort guide til sitet i samme opbygning som en kort llms.txt (nøglefakta, centrale sider, noter)."""
+    import for_ai
+    return for_ai.dk_llms(for_ai.dk_record(site, sections, arts))
+
+
+def render_llms_tidligere(site, sections, arts) -> str:
+    """Den tidligere, lange llms.txt. Indholdet ligger nu i llms-full.txt."""
     b = site["base_url"]
     forkl = [a for a in arts if a.type == "forklaring"][:10]
     senest = uden_klar_tale(arts)[:10]
@@ -2164,9 +2170,14 @@ def _md_uden_frontmatter(path: Path, site, arts) -> tuple[str, str]:
 def render_llms_full(site, sections, arts) -> str:
     """llms-full.txt: redaktionens principper i fuld tekst + indeks over alle artikler (titel, dato, type, manchet)."""
     b = site["base_url"]
+    tidligere = render_llms_tidligere(site, sections, arts).strip().splitlines()
+    tidligere = tidligere[1:]
     out = [f"# {site['navn']} – fuld oversigt", "",
            f"> {site['seo_undertitel']}. Dansk EU-nyhedsmedie, gratis og uden login. Ansvarshavende redaktør: {site.get('redaktoer', '')}. "
-           f"Kontakt: {site['kontakt_email']}. Kort version: {b}/llms.txt", ""]
+           f"Kontakt: {site['kontakt_email']}. Kort version: {b}/llms.txt", "",
+           "## Guide til sitet", ""]
+    out += tidligere
+    out += [""]
     for slug, label in (("redaktion-og-metode", "Redaktion og metode"), ("om-os", "Om Europaposten"),
                         ("redaktionelle-retningslinjer", "Redaktionelle retningslinjer"),
                         ("saadan-bruger-vi-ai", "Sådan bruger vi AI"), ("rettelser-og-klager", "Rettelser og klager")):
@@ -2290,6 +2301,12 @@ def build():
     write(OUT / "robots.txt", render_robots(site))
     write(OUT / "llms.txt", render_llms(site, sections, arts))
     write(OUT / "llms-full.txt", render_llms_full(site, sections, arts))
+    import for_ai
+    _rec = for_ai.dk_record(site, sections, uden_klar_tale(arts))
+    write(OUT / "for-ai" / "index.html", for_ai.dk_html(_rec, site, sections))
+    write(OUT / "for-ai.html", for_ai.dk_html(_rec, site, sections, root="/"))
+    write(OUT / "for-ai.json", for_ai.dumps(_rec))
+    write(OUT / "for-ai.txt", for_ai.dk_txt(_rec))
     from article_index import write_dk_indexes
     from mcp_discovery import write_discovery
     write_dk_indexes(OUT, site, uden_klar_tale(arts))

@@ -146,7 +146,21 @@ def ai_catalog(publisher: str) -> dict:
                 "url": CARD_URL,
                 "displayName": "The Euro Post",
                 "description": DESCRIPTION,
-            }
+            },
+            {
+                "identifier": f"urn:air:{publisher}:llms:llms-txt",
+                "type": "text/plain",
+                "url": f"https://{publisher}/llms.txt",
+                "displayName": "llms.txt",
+                "description": "Short guide to the site: key facts, key pages and notes for AI assistants.",
+            },
+            {
+                "identifier": f"urn:air:{publisher}:llms:for-ai",
+                "type": "application/json",
+                "url": f"https://{publisher}/for-ai.json",
+                "displayName": "for-ai.json",
+                "description": "Structured record: editor, publisher, article count, sections or editions and latest articles.",
+            },
         ],
     }
 

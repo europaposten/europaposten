@@ -42,8 +42,10 @@ class SeoTests(unittest.TestCase):
 
     def test_llms_full_og_sameas(self):
         t = build.render_llms(SITE, {"politik": "Politik"}, [])
-        self.assertIn("https://bsky.app/profile/europaposten.dk", t)
         self.assertIn("llms-full.txt", t)
+        # Profilerne står nu i den fulde guide (llms-full.txt), ikke i den korte llms.txt.
+        full = build.render_llms_full(SITE, {"politik": "Politik"}, [])
+        self.assertIn("https://bsky.app/profile/europaposten.dk", full)
 
     def test_mailto_bliver_link(self):
         self.assertIn('<a href="mailto:a@b.dk">a@b.dk</a>', build.inline_md("[a@b.dk](mailto:a@b.dk)"))
@@ -57,7 +59,8 @@ class SeoTests(unittest.TestCase):
     def test_llms_txt(self):
         t = build.render_llms(SITE, {"politik": "Politik"}, [])
         self.assertTrue(t.startswith("# Europaposten"))
-        self.assertIn("(https://europaposten.dk/om-os/)", t)
+        self.assertIn("(https://europaposten.dk/redaktion-og-metode/)", t)
+        self.assertIn("(https://europaposten.dk/om-os/)", build.render_llms_full(SITE, {"politik": "Politik"}, []))
 
     def test_website_schema_kun_en_gang_pr_side(self):
         site = dict(SITE, sprog="da", undertitel="x", annonce_blokke="nej", kontakt_email="redaktion@europaposten.dk")

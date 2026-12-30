@@ -140,7 +140,7 @@ def url_entry(loc: str, lastmod: str, extra: str = "") -> str:
 
 
 def render_hub_sitemap(lastmod: str, extra: list[tuple[str, str]] | None = None) -> str:
-    seen = {"": lastmod, "llms.txt": lastmod, "llms-full.txt": lastmod}
+    seen = {"": lastmod, "llms.txt": lastmod, "llms-full.txt": lastmod, "for-ai/": lastmod}
     for path, lm in extra or []:
         seen[path] = lm or lastmod
     urls = list(seen.items())
@@ -210,7 +210,7 @@ def render_rss(edition: dict, arts) -> str:
 """
 
 
-def render_llms(edition: dict, arts) -> str:
+def render_llms_tidligere(edition: dict, arts) -> str:
     lang = edition["lang"]
     b = abs_url(edition["cc"] + "/")
     intro = t(lang, "llms_intro", domain=SITE["domain"], editor=SITE["editor"],
@@ -234,9 +234,23 @@ def render_llms(edition: dict, arts) -> str:
     return "\n".join(lines)
 
 
+def render_llms(edition: dict, arts) -> str:
+    """Kort llms.txt for én udgave på udgavens sprog."""
+    import for_ai
+    return for_ai.euro_edition_llms(edition, arts, "")
+
+
+def render_hub_llms() -> str:
+    """Kort llms.txt for hubben (engelsk)."""
+    import for_ai
+    from .articles import load_all_articles
+    return for_ai.euro_hub_llms(for_ai.euro_hub_record(load_all_articles()))
+
+
 def render_llms_full(edition: dict, arts) -> str:
     lang = edition["lang"]
-    out = [f"# {edition['name']}", "",
+    out = [render_llms_tidligere(edition, arts).rstrip(), "", "## Full guide", "",
+           f"# {edition['name']}", "",
            t(lang, "llms_intro", domain=SITE["domain"], editor=SITE["editor"],
              country=edition["country_name"], language=edition["language_name"]),
            "", f"Short version: {abs_url(edition['cc'] + '/llms.txt')}", ""]
@@ -259,7 +273,7 @@ def render_llms_full(edition: dict, arts) -> str:
     return "\n".join(out)
 
 
-def render_hub_llms() -> str:
+def render_hub_llms_tidligere() -> str:
     lines = [f"# {SITE['name']}", "",
              f"> EU news for all 27 member states. Editor-in-chief: {SITE['editor']}. "
              f"Publisher: {SITE['publisher']} (CVR {SITE['publisher_cvr']}). Hub: {BASE}/",
@@ -279,7 +293,7 @@ def render_hub_llms() -> str:
 
 
 def render_hub_llms_full(articles_by_cc: dict) -> str:
-    lines = [render_hub_llms(), "", "## All editions, full guides", ""]
+    lines = [render_hub_llms_tidligere(), "", "## All editions, full guides", ""]
     for ed in EDITIONS:
         lines.append(f"### {ed['name']}")
         lines.append(render_llms_full(ed, articles_by_cc.get(ed["cc"], [])))
