@@ -1,0 +1,45 @@
+---
+titel: "Indlånsrenten endte 2026 på 2,75 procent – Danmark på 2,35"
+dato: 2026-12-30
+forfatter: Muse
+emne: økonomi
+story_id: indlaansrente-eu-2026
+edition: dk
+sprog: da
+illustration: /billeder/indlaansrente-2026-eu.svg
+illustration_alt: "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
+api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
+kilder:
+  - "ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+  - "Danmarks Nationalbank: https://www.nationalbanken.dk/en"
+---
+
+# Indlånsrenten endte 2026 på 2,75 procent – Danmark på 2,35
+
+Den Europæiske Centralbanks indlånsrente slutter 2026 på **2,75 procent**. Den seneste forhøjelse trådte i kraft den 23. december, og den fulgte to tidligere forhøjelser i årets løb: til 2,25 procent i juni og 2,50 procent i september. Året begyndte ellers med en rente på 2,00 procent, som havde ligget fast siden juni 2025. 2026 blev altså ikke året, hvor renten faldt yderligere, men året, hvor den kravlede op igen.
+
+For Danmark er billedet tæt knyttet til ECB's. Nationalbankens indskudsbevis- og diskontorente er **2,35 procent** med virkning fra den 18. december 2026. Det er 0,40 procentpoint under ECB's indlånsrente – en afstand, der hænger sammen med fastkurspolitikken over for euroen. Når ECB strammer, følger Danmark i praksis med, for at kronen kan holde sin kurs.
+
+## Hvad det betyder herhjemme
+
+For danske opsparere betyder en højere indlånsrente, at bankerne får mere for de penge, de placerer i centralbanken, og det kan med tiden smitte af på indlånsrenterne til kunderne. For låntagere peger pilen den anden vej: variabelt forrentede lån bliver dyrere, når de pengepolitiske renter stiger. Hvor hurtigt det slår igennem, afhænger af den enkelte bank og lånetype.
+
+## Seks lande uden for euroen
+
+21 EU-lande deler ECB's rente, efter at Bulgarien indførte euroen den 1. januar 2026. De seks øvrige har deres egne centralbankrenter, og spændet er stort: Rumænien ligger højest med 6,50 procent, Ungarn på 5,50, Tjekkiet på 4,00 og Polen på 3,75, mens Sverige med 2,00 procent ligger under både ECB og Danmark.
+
+![Graf: centralbankrenter ved udgangen af 2026](/billeder/indlaansrente-2026-eu.svg)
+
+| Område | Rente ved udgangen af 2026 |
+|---|---:|
+| ECB (21 eurolande) | 2,75 % |
+| Danmark | 2,35 % |
+| Sverige | 2,00 % |
+| Tjekkiet | 4,00 % |
+| Polen | 3,75 % |
+| Ungarn | 5,50 % |
+| Rumænien | 6,50 % |
+
+Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europapostens API (api.europaposten.dk); de nationale renter er under indhentning til API'et, se issue #516.
+
+*Kilder: ECB, Danmarks Nationalbank og de øvrige nationale centralbanker (se story-filen indlaansrente-eu-2026).*
