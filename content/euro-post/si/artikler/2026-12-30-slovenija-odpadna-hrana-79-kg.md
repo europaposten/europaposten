@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Leta 2024 je v Sloveniji nastalo 79 kilogramov odpadne hrane na prebivalca, povprečje EU pa je bilo 129 kilogramov. Gostinstvo je prispevalo 25 kilogramov na prebivalca, več kot 15 kilogramov v EU. V proizvodnji hrane se je količina odpadkov od obdobja 2021-2023 povečala za 70 odstotkov."
 description: "V Sloveniji je leta 2024 nastalo 79 kg odpadne hrane na prebivalca, četrta najmanj v EU, kjer je povprečje 129 kg. Gostinstvo prispeva 25 kg."
 draft: ja
-illustration: grafik/food-waste-si-2024.png
+# illustration: grafik/food-waste-si-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stolpični grafikon odpadne hrane v kilogramih na prebivalca v Sloveniji in EU leta 2024 po fazah. Gostinstvo: Slovenija 25 kg, EU 15 kg. Gospodinjstva: Slovenija 35 kg, EU 69 kg."
 illustration_caption: "Odpadna hrana na prebivalca po fazah, Slovenija in EU, 2024."
 illustration_credit: "Grafika: The Euro Post. Podatki: Eurostat (env_wasfw), 2024."

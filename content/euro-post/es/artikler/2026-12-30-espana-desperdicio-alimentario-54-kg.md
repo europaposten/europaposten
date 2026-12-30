@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Con 54 kilos por habitante en 2024, España registra el desperdicio alimentario más bajo de la UE, menos de la mitad de la media de 129 kilos. La cifra ha bajado desde los 69 kilos de 2020. Aun así, España tiene que recortar cerca de un 30 por ciento el desperdicio en comercios, restaurantes y hogares para cumplir el objetivo europeo de 2030."
 description: "España desperdició 54 kg de comida por habitante en 2024, la cifra más baja de la UE, cuya media es 129 kg. Aun así debe recortar un 30 por ciento."
 draft: ja
-illustration: grafik/food-waste-es-2024.png
+# illustration: grafik/food-waste-es-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Gráfico de barras del desperdicio alimentario en kilos por habitante en España y en la UE en 2024, por fase. Hogares: España 24 kg, UE 69 kg."
 illustration_caption: "Desperdicio alimentario por habitante y fase, España y UE, 2024."
 illustration_credit: "Gráfico: The Euro Post. Datos: Eurostat (env_wasfw), 2024."

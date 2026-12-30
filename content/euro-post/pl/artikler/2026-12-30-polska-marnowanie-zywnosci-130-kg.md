@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "W 2024 roku w Polsce zmarnowano 130 kg żywności na mieszkańca, przy średniej unijnej 129 kg. Rolnictwo odpowiada za 22 kg na mieszkańca, ponad dwa razy więcej niż w UE. Od 2020 roku wskaźnik powoli rośnie, a sklepy powyżej 250 mkw. mają obowiązek przekazywać niesprzedaną żywność organizacjom."
 description: "Polska zmarnowała 130 kg żywności na mieszkańca w 2024 roku, przy średniej UE 129 kg. W rolnictwie to 22 kg na mieszkańca, ponad dwa razy więcej niż w UE."
 draft: ja
-illustration: grafik/food-waste-pl-2024.png
+# illustration: grafik/food-waste-pl-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Wykres słupkowy marnowania żywności w kilogramach na mieszkańca w Polsce i UE w 2024 roku, według etapów. Rolnictwo: Polska 22 kg, UE 10 kg."
 illustration_caption: "Marnowanie żywności na mieszkańca według etapów, Polska i UE, 2024."
 illustration_credit: "Grafika: The Euro Post. Dane: Eurostat (env_wasfw), 2024."

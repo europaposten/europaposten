@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "2024 metais Lietuvoje susidarė 68 kg maisto atliekų vienam gyventojui, antras mažiausias kiekis ES, kur vidurkis buvo 129 kg. 2023 metais rodiklis buvo 144 kg. Labiausiai sumažėjo namų ūkių ir žemės ūkio atliekos, o Eurostat duomenys nepaaiškina, kodėl."
 description: "Lietuvoje 2024 m. susidarė 68 kg maisto atliekų vienam gyventojui, o 2023 m. rodiklis buvo 144 kg. ES vidurkis yra 129 kg."
 draft: ja
-illustration: grafik/food-waste-lt-2024.png
+# illustration: grafik/food-waste-lt-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stulpelinė diagrama: maisto atliekos kilogramais vienam gyventojui Lietuvoje ir ES 2024 m. pagal etapus. Namų ūkiai: Lietuva 37 kg, ES 69 kg."
 illustration_caption: "Maisto atliekos vienam gyventojui pagal etapus, Lietuva ir ES, 2024 m."
 illustration_credit: "Grafikas: The Euro Post. Duomenys: Eurostat (env_wasfw), 2024."

@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Avec 145 kilos par habitant en 2024, la France se classe sixième de l'UE, au-dessus de la moyenne de 129 kilos. Le gaspillage progresse depuis 2021, alors que la loi fixe un objectif de réduction de moitié d'ici 2030. Dans l'industrie agroalimentaire, il dépasse de 13 pour cent le niveau de 2021-2023."
 description: "La France a gaspillé 145 kg de nourriture par habitant en 2024, contre 129 kg dans l'UE. Le chiffre monte depuis 2021 malgré l'objectif national."
 draft: ja
-illustration: grafik/food-waste-fr-2024.png
+# illustration: grafik/food-waste-fr-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Diagramme en barres du gaspillage alimentaire en kilos par habitant en France et dans l'UE en 2024, par étape : agriculture, industrie, commerce, restauration et ménages. Industrie : France 35 kg, UE 25 kg."
 illustration_caption: "Gaspillage alimentaire par habitant et par étape, France et UE, 2024."
 illustration_credit: "Graphique : The Euro Post. Données : Eurostat (env_wasfw), 2024."

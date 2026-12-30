@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "2024. aastal tekkis Eestis 101 kilo toidujäätmeid inimese kohta, samal ajal kui EL-i keskmine oli 129 kilo. Aasta varem oli Eesti näitaja 131 kilo. Langus tuli peamiselt kodumajapidamistest ja põllumajandusest, kuid toiduainetööstuses tekkis jäätmeid rohkem."
 description: "Eestis tekkis 2024. aastal 101 kg toidujäätmeid inimese kohta, aasta varem 131 kg. EL-i keskmine oli 129 kg inimese kohta."
 draft: ja
-illustration: grafik/food-waste-ee-2024.png
+# illustration: grafik/food-waste-ee-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Tulpdiagramm toidujäätmetest kilogrammides inimese kohta Eestis ja EL-is 2024. aastal etappide kaupa. Kodumajapidamised: Eesti 48 kg, EL 69 kg."
 illustration_caption: "Toidujäätmed inimese kohta etappide kaupa, Eesti ja EL, 2024."
 illustration_credit: "Graafik: The Euro Post. Andmed: Eurostat (env_wasfw), 2024."

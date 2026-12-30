@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Em 2024, Portugal desperdiçou 161 quilos de alimentos por habitante, contra 129 quilos na média da UE. As famílias são responsáveis por 105 quilos, o valor mais alto da UE, e o comércio pelo dobro da média europeia. A indústria alimentar portuguesa, pelo contrário, desperdiça pouco."
 description: "Portugal desperdiçou 161 kg de alimentos por habitante em 2024, contra 129 kg na UE. As famílias geram 105 kg, o valor mais alto da União Europeia."
 draft: ja
-illustration: grafik/food-waste-pt-2024.png
+# illustration: grafik/food-waste-pt-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Gráfico de barras do desperdício alimentar em quilos por habitante em Portugal e na UE em 2024, por fase. Famílias: Portugal 105 kg, UE 69 kg. Comércio: Portugal 21 kg, UE 10 kg."
 illustration_caption: "Desperdício alimentar por habitante e por fase, Portugal e UE, 2024."
 illustration_credit: "Gráfico: The Euro Post. Dados: Eurostat (env_wasfw), 2024."

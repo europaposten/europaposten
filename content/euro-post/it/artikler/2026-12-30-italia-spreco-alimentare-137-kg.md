@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "L'Italia ha sprecato 137 chili di cibo per abitante nel 2024, poco sopra la media UE di 129 chili. Le famiglie ne producono 103 chili, contro 69 nell'UE, pari al 75 per cento del totale. Dal 2016 la legge Gadda facilita le donazioni di eccedenze alimentari."
 description: "L'Italia ha sprecato 137 kg di cibo per abitante nel 2024. Le famiglie ne producono 103 kg, contro 69 kg nell'UE: il 75 per cento del totale."
 draft: ja
-illustration: grafik/food-waste-it-2024.png
+# illustration: grafik/food-waste-it-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Grafico a barre dello spreco alimentare in chili per abitante in Italia e nell'UE nel 2024, per fase. Famiglie: Italia 103 kg, UE 69 kg."
 illustration_caption: "Spreco alimentare per abitante e per fase, Italia e UE, 2024."
 illustration_credit: "Grafico: The Euro Post. Dati: Eurostat (env_wasfw), 2024."

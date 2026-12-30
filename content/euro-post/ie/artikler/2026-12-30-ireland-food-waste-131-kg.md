@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Ireland threw away 131 kg of food per person in 2024, just above the EU average of 129 kg. Restaurants and food services accounted for 34 kg per person, against 15 kg in the EU, while households wasted far less than the EU average. Ireland aims to halve food waste by 2030."
 description: "Ireland wasted 131 kg of food per person in 2024, close to the EU average of 129 kg. Restaurants produced 34 kg per person, against 15 kg in the EU."
 draft: ja
-illustration: grafik/food-waste-ie-2024.png
+# illustration: grafik/food-waste-ie-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Bar chart of food waste in kilograms per person in Ireland and the EU in 2024, by stage. Restaurants and food services: Ireland 34 kg, EU 15 kg. Households: Ireland 41 kg, EU 69 kg."
 illustration_caption: "Food waste per person by stage, Ireland and the EU, 2024."
 illustration_credit: "Chart: The Euro Post. Data: Eurostat (env_wasfw), 2024."

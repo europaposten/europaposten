@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "În 2023, ultimul an cu date pentru România, fiecărui locuitor i-au revenit 188 de kilograme de deșeuri alimentare, față de 129 de kilograme în media UE din 2024. Risipa a crescut în fiecare an din 2020. Gospodăriile aruncă 103 kilograme pe locuitor, iar 18,1% dintre români nu își permit o masă cu carne sau pește o dată la două zile."
 description: "România a risipit 188 kg de alimente pe locuitor în 2023, al patrulea nivel din UE. Gospodăriile aruncă 103 kg pe locuitor."
 draft: ja
-illustration: grafik/food-waste-ro-2023.png
+# illustration: grafik/food-waste-ro-2023.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Grafic cu bare privind risipa alimentară în kilograme pe locuitor în România în 2023 și în UE în 2024, pe etape. Gospodării: România 103 kg, UE 69 kg."
 illustration_caption: "Risipa alimentară pe locuitor și pe etape, România 2023 și UE 2024."
 illustration_credit: "Grafic: The Euro Post. Date: Eurostat (env_wasfw)."

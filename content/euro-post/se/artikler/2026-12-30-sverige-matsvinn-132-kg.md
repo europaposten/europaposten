@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "År 2024 uppstod 132 kilo livsmedelsavfall per person i Sverige, något över EU-snittet på 129 kilo. Det är en ökning från 122 kilo året innan. Livsmedelsindustrin stod för 48 kilo per person, mot 29 kilo per person åren innan, medan hushållen ligger kvar på samma nivå."
 description: "Sverige hade 132 kg livsmedelsavfall per person 2024, mot 129 kg i EU. Livsmedelsindustrin stod för 48 kg per person, mot 29 kg tidigare år."
 draft: ja
-illustration: grafik/food-waste-se-2024.png
+# illustration: grafik/food-waste-se-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stapeldiagram över livsmedelsavfall i kilo per person i Sverige och EU 2024, per led. Livsmedelsindustrin: Sverige 48 kg, EU 25 kg."
 illustration_caption: "Livsmedelsavfall per person per led, Sverige och EU, 2024."
 illustration_credit: "Grafik: The Euro Post. Data: Eurostat (env_wasfw), 2024."

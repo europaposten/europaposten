@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Le Luxembourg a gaspillé 130 kilos de nourriture par habitant en 2024, quasiment comme la moyenne de l'UE. Les ménages en produisent 81 kilos, contre 69 dans l'UE, soit 62 pour cent du total. Le pays reconnaît aux clients le droit d'emporter les restes de leur repas au restaurant."
 description: "Le Luxembourg a gaspillé 130 kg de nourriture par habitant en 2024. Les ménages en produisent 81 kg, contre 69 kg dans l'UE, soit 62 pour cent du total."
 draft: ja
-illustration: grafik/food-waste-lu-2024.png
+# illustration: grafik/food-waste-lu-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Diagramme en barres du gaspillage alimentaire en kilos par habitant au Luxembourg et dans l'UE en 2024, par étape. Ménages : Luxembourg 81 kg, UE 69 kg."
 illustration_caption: "Gaspillage alimentaire par habitant et par étape, Luxembourg et UE, 2024."
 illustration_credit: "Graphique : The Euro Post. Données : Eurostat (env_wasfw), 2024."

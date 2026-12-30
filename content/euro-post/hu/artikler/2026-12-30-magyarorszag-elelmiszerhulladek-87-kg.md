@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "2024-ben Magyarországon fejenként 87 kiló élelmiszerhulladék keletkezett, miközben az uniós átlag 129 kiló volt. Ennek 69 százaléka a háztartásokban keletkezik. Az élelmiszergyártásban viszont 22 százalékkal több hulladék keletkezett, mint 2021-2023 átlagában."
 description: "Magyarországon 2024-ben fejenként 87 kg élelmiszerhulladék keletkezett, az EU-átlag 129 kg. A hulladék 69 százaléka a háztartásokból származik."
 draft: ja
-illustration: grafik/food-waste-hu-2024.png
+# illustration: grafik/food-waste-hu-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Oszlopdiagram az egy főre jutó élelmiszerhulladékról Magyarországon és az EU-ban 2024-ben, szakaszonként. Háztartások: Magyarország 60 kg, EU 69 kg."
 illustration_caption: "Egy főre jutó élelmiszerhulladék szakaszonként, Magyarország és az EU, 2024."
 illustration_credit: "Grafika: The Euro Post. Adatok: Eurostat (env_wasfw), 2024."

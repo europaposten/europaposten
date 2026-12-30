@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Fl-2024 Malta rreġistrat 136 kilo ta' skart tal-ikel għal kull persuna, ftit aktar mill-medja tal-UE ta' 129 kilo. Ir-ristoranti u s-servizzi tal-ikel ipproduċew 36 kilo għal kull persuna, l-ogħla fl-UE. L-Awtorità għall-Ambjent u r-Riżorsi bdiet taħdem fuq programm nazzjonali kontra l-ħela tal-ikel."
 description: "Malta rreġistrat 136 kg skart tal-ikel għal kull persuna fl-2024. Ir-ristoranti pproduċew 36 kg, l-ogħla fl-UE, fejn il-medja hi 15 kg."
 draft: ja
-illustration: grafik/food-waste-mt-2024.png
+# illustration: grafik/food-waste-mt-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Graff b'kolonni tal-iskart tal-ikel f'kilogrammi għal kull persuna f'Malta u fl-UE fl-2024, skont il-fażi. Ristoranti: Malta 36 kg, UE 15 kg."
 illustration_caption: "Skart tal-ikel għal kull persuna skont il-fażi, Malta u l-UE, 2024."
 illustration_credit: "Grafika: The Euro Post. Data: Eurostat (env_wasfw), 2024."

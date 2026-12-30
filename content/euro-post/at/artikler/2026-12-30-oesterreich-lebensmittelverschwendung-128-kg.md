@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Mit 128 Kilo pro Kopf lag Österreich 2024 knapp unter dem EU-Durchschnitt von 129 Kilo. In der Gastronomie fällt aber deutlich mehr weg als im EU-Schnitt, und die Abfälle der Lebensmittelherstellung sind seit der Vergleichsperiode 2021-2023 um 18 Prozent gestiegen."
 description: "Österreich: 128 kg Lebensmittelabfälle pro Kopf 2024, knapp unter dem EU-Schnitt von 129 kg. In der Gastronomie sind es 25 kg, in der EU 15 kg."
 draft: ja
-illustration: grafik/food-waste-at-2024.png
+# illustration: grafik/food-waste-at-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Österreich und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. In der Gastronomie liegt Österreich bei 25 kg, die EU bei 15 kg."
 illustration_caption: "Lebensmittelabfälle pro Kopf nach Bereich, Österreich und EU, 2024."
 illustration_credit: "Grafik: The Euro Post. Daten: Eurostat (env_wasfw), 2024."

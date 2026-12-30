@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Vuonna 2024 Suomessa syntyi 104 kiloa ruokajätettä asukasta kohden, kun EU:n keskiarvo oli 129 kiloa. Elintarviketeollisuuden ruokajäte oli 37 prosenttia pienempi kuin vuosien 2021-2023 keskiarvo, joten Suomi on jo saavuttanut EU:n tavoitteen tälle vaiheelle."
 description: "Suomessa syntyi 2024 104 kg ruokajätettä asukasta kohden, EU:ssa keskimäärin 129 kg. Elintarviketeollisuuden jäte väheni 37 prosenttia."
 draft: ja
-illustration: grafik/food-waste-fi-2024.png
+# illustration: grafik/food-waste-fi-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Pylväskaavio ruokajätteestä kiloina asukasta kohden Suomessa ja EU:ssa vuonna 2024 vaiheittain. Kotitaloudet: Suomi 60 kg, EU 69 kg."
 illustration_caption: "Ruokajäte asukasta kohden vaiheittain, Suomi ja EU, 2024."
 illustration_credit: "Grafiikka: The Euro Post. Tiedot: Eurostat (env_wasfw), 2024."

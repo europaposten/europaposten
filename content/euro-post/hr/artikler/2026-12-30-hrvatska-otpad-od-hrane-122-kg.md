@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "U 2024. u Hrvatskoj je nastalo 122 kilograma otpada od hrane po stanovniku, dok je prosjek EU-a bio 129 kilograma. Poljoprivreda i ribarstvo dali su 24 kilograma po stanovniku, više nego dvostruko od prosjeka EU-a. Hrvatski plan za 2023.-2028. predviđa smanjenje otpada od hrane za 30 posto do 2028."
 description: "U Hrvatskoj je 2024. nastalo 122 kg otpada od hrane po stanovniku, uz prosjek EU-a od 129 kg. Poljoprivreda daje 24 kg, više nego dvostruko od EU-a."
 draft: ja
-illustration: grafik/food-waste-hr-2024.png
+# illustration: grafik/food-waste-hr-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stupčasti grafikon otpada od hrane u kilogramima po stanovniku u Hrvatskoj i EU-u 2024. po fazama. Poljoprivreda: Hrvatska 24 kg, EU 10 kg."
 illustration_caption: "Otpad od hrane po stanovniku po fazama, Hrvatska i EU, 2024."
 illustration_credit: "Grafika: The Euro Post. Podaci: Eurostat (env_wasfw), 2024."

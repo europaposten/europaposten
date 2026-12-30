@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Danmark havde i 2024 det næsthøjeste madspild i EU med 261 kilo pr. indbygger, dobbelt så meget som EU-gennemsnittet på 129 kilo. Næsten halvdelen kommer fra fødevareindustrien. Madspildet er steget siden 2020, og Danmark er længere fra EU's 2030-mål end for tre år siden."
 description: "Danmark smed 261 kg mad ud pr. indbygger i 2024, næstmest i EU efter Cypern. Næsten halvdelen kommer fra fødevareindustrien."
 draft: ja
-illustration: grafik/food-waste-dk-2024.png
+# illustration: grafik/food-waste-dk-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Søjlediagram over madspild i kilo pr. indbygger i Danmark og EU i 2024, fordelt på led. Fødevareindustri: Danmark 122 kg, EU 25 kg."
 illustration_caption: "Madspild pr. indbygger fordelt på led, Danmark og EU, 2024."
 illustration_credit: "Grafik: The Euro Post. Data: Eurostat (env_wasfw), 2024."

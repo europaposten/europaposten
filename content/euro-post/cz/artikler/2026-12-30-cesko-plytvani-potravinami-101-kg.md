@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "V roce 2024 připadlo v Česku 101 kilo potravinového odpadu na obyvatele, zatímco průměr EU byl 129 kilo. Domácnosti tvoří 59 procent odpadu. Od roku 2018 musí obchody nad 400 metrů čtverečních nabízet neprodané potraviny charitám."
 description: "Česko vyprodukovalo 101 kg potravinového odpadu na obyvatele v roce 2024, průměr EU byl 129 kg. Domácnosti tvoří 59 procent."
 draft: ja
-illustration: grafik/food-waste-cz-2024.png
+# illustration: grafik/food-waste-cz-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Sloupcový graf potravinového odpadu v kilogramech na obyvatele v Česku a EU v roce 2024 podle fází. Domácnosti: Česko 60 kg, EU 69 kg."
 illustration_caption: "Potravinový odpad na obyvatele podle fází, Česko a EU, 2024."
 illustration_credit: "Grafika: The Euro Post. Data: Eurostat (env_wasfw), 2024."

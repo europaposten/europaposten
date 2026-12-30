@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, nedaudz vairāk par ES vidējo rādītāju 129 kilogrami. Mājsaimniecības radīja 86 kilogramus uz iedzīvotāju, un kopš 2022. gada šis daudzums pieaug. Pārtikas ražošanā atkritumu kļuvis mazāk."
 description: "Latvijā 2024. gadā radās 134 kg pārtikas atkritumu uz iedzīvotāju, ES vidēji 129 kg. Mājsaimniecības radīja 86 kg uz iedzīvotāju."
 draft: ja
-illustration: grafik/food-waste-lv-2024.png
+# illustration: grafik/food-waste-lv-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stabiņu diagramma par pārtikas atkritumiem kilogramos uz iedzīvotāju Latvijā un ES 2024. gadā pa posmiem. Mājsaimniecības: Latvija 86 kg, ES 69 kg."
 illustration_caption: "Pārtikas atkritumi uz iedzīvotāju pa posmiem, Latvija un ES, 2024."
 illustration_credit: "Grafiks: The Euro Post. Dati: Eurostat (env_wasfw), 2024."

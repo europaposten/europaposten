@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "Deutschland hat für 2024 noch keine Zahlen an Eurostat gemeldet. Für 2023 weist die Statistik 131 Kilo pro Kopf aus, fast genau so viel wie der EU-Durchschnitt. Die Haushalte verursachen 58 Prozent davon, und in der Lebensmittelherstellung sind die Abfälle seit 2021-2023 um 14 Prozent gestiegen."
 description: "Deutschland meldete für 2023 131 kg Lebensmittelabfälle pro Kopf, so viel wie der EU-Schnitt. 58 Prozent entstehen in den Haushalten."
 draft: ja
-illustration: grafik/food-waste-de-2023.png
+# illustration: grafik/food-waste-de-2023.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Deutschland 2023 und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. Haushalte: Deutschland 76 kg, EU 69 kg."
 illustration_caption: "Lebensmittelabfälle pro Kopf nach Bereich, Deutschland 2023 und EU 2024."
 illustration_credit: "Grafik: The Euro Post. Daten: Eurostat (env_wasfw)."

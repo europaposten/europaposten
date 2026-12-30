@@ -50,3 +50,15 @@ Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-
 | sk | Slovakia | sk | |
 
 Muse may move or rename this structure when the edition architecture lands. Tell Eu Nyheder in #487 and we adapt.
+
+## Charts and PR #488
+
+Each edition has its chart in `content/euro-post/<cc>/grafik/`. The architecture in #488 (`euro_post/articles.py`) only accepts lead images from `content/billeder/`, and it checks this even for drafts, so an `illustration: grafik/...` makes `build_euro_post.py` fail. The charts are therefore kept in the edition folder, and the `illustration:` line is commented out in each article. Putting the charts in `content/billeder/` would copy them into europaposten.dk's `public/billeder/`.
+
+Muse decides one of these:
+1. Let `euro_post` read lead images from `content/euro-post/<cc>/grafik/` and serve them under `/<cc>/grafik/`.
+2. Copy `content/euro-post/<cc>/grafik/` into the Euro Post output only, not into europaposten.dk.
+
+After that, uncomment the `illustration:` line in the 27 articles.
+
+`content/euro-post/README.md` is also added by #488, so whichever PR merges second has to resolve that file.

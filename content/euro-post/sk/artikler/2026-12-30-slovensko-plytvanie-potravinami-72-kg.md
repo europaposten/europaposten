@@ -12,7 +12,7 @@ author: The Euro Post
 summary: "V roku 2024 pripadlo na Slovensku 72 kíl potravinového odpadu na obyvateľa, kým priemer EÚ bol 129 kíl. Oproti roku 2023 je to pokles o štvrtinu. V potravinárskej výrobe klesol odpad na polovicu oproti priemeru rokov 2021-2023."
 description: "Slovensko vyprodukovalo 72 kg potravinového odpadu na obyvateľa v roku 2024, tretie najmenej v EÚ. V roku 2023 to bolo 97 kg."
 draft: ja
-illustration: grafik/food-waste-sk-2024.png
+# illustration: grafik/food-waste-sk-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
 illustration_alt: "Stĺpcový graf potravinového odpadu v kilogramoch na obyvateľa na Slovensku a v EÚ v roku 2024 podľa fáz. Domácnosti: Slovensko 49 kg, EÚ 69 kg."
 illustration_caption: "Potravinový odpad na obyvateľa podľa fáz, Slovensko a EÚ, 2024."
 illustration_credit: "Grafika: The Euro Post. Dáta: Eurostat (env_wasfw), 2024."
