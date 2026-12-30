@@ -9,7 +9,7 @@ This guide covers every edition of **The Euro Post** on theeuropost.eu. It build
 - [`content/sider/saadan-bruger-vi-ai.md`](../../content/sider/saadan-bruger-vi-ai.md), how we use AI
 - [`content/sider/rettelser-og-klager.md`](../../content/sider/rettelser-og-klager.md), corrections and complaints
 
-Where this guide is silent, those rules apply. The Euro Post uses the same CVI as Europaposten (Silas, 30.12.2026). Only the name and the language change.
+Where this guide is silent, those rules apply. The Euro Post uses the same CVI as Europaposten (Silas, 30.12.2026). Only the name and the language change. **All the same rules as europaposten.dk apply to The Euro Post articles** (Silas, 30.12.2026). That includes the visual rule: **every article must have a chart, an image or a satirical drawing** (graf, billede eller satiretegning). No article is published without one. Set `illustration:` in the front matter (a chart, image or satirical drawing) or put an image in the article text; a commented-out `# illustration: TODO` does not count. Drafts (`draft: ja`) may wait for their visual, but `tests/test_euro_post_illustration.py` fails in PR checks if a published article (`draft: nej`) has no chart, image or satirical drawing.
 
 ## 1. What The Euro Post is
 
@@ -166,7 +166,7 @@ Silas (30.12.2026): The Euro Post must follow all the same SEO, GEO and LLM rule
 - [ ] Headings (H2) describe the content and can stand as answers to questions.
 
 **Images**
-- [ ] Every article has an image: a chart, an illustration or a photo with a valid licence.
+- [ ] Every article has a chart, an image or a satirical drawing (graf, billede eller satiretegning) with a valid licence, credit and alt text in the edition's language. No article is published without one; `tests/test_euro_post_illustration.py` fails if a published article has none.
 - [ ] Descriptive alt text in the edition's language, and a descriptive file name.
 - [ ] Lead images at least 1200 px wide, `max-image-preview:large`.
 - [ ] Credit line with source and data.
