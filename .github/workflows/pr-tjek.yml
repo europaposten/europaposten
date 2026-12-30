@@ -20,6 +20,11 @@ jobs:
           python-version: '3.12'
       - name: Installér Pillow
         run: pip install Pillow
+      - uses: actions/cache@v4
+        with:
+          path: .cache/euro-post-images
+          key: euro-post-images-${{ hashFiles('content/billeder/**', 'content/euro-post/**/grafik/**') }}
+          restore-keys: euro-post-images-
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -30,6 +35,7 @@ jobs:
           python3 build_euro_post.py
           python3 scripts/scope_tjek.py
           python3 scripts/tjek_fyrvaerkeri.py
+          node --test workers/theeuropost/test/*.test.js
       - name: MCP-server tests
         working-directory: workers/mcp
         run: |

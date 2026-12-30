@@ -6,7 +6,7 @@ import json
 
 import build
 
-from . import analytics
+from . import analytics, images
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
 from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, org_id, person_ld, dataset_creator_ld
@@ -206,8 +206,11 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 """
 
 
-def card(a, root, size="normal"):
-    tag = "h2" if size == "lead" else "h3"; kicker = a.section_name if (a.kicker or a.section_name).casefold() == a.type_name.casefold() else (a.kicker or a.section_name); img = f'<img class="teaser-img" src="{build.esc(a.image_url)}" alt="{build.esc(a.illustration_alt or a.title)}" loading="lazy">' if a.illustration else ""
+def card(a, root, size="normal", priority=False):
+    tag = "h2" if size == "lead" else "h3"; kicker = a.section_name if (a.kicker or a.section_name).casefold() == a.type_name.casefold() else (a.kicker or a.section_name)
+    sizes = {"lead": images.SIZES_LEAD, "side": images.SIZES_SIDE, "list": images.SIZES_LIST}.get(size, images.SIZES_CARD)
+    img = images.picture_html(a.image_url, a.illustration_alt or a.title, sizes=sizes, css_class="teaser-img",
+                              lazy=not priority, priority=priority, esc=build.esc) if a.illustration else ""
     return f"""<article class="teaser teaser-{size}">
   <a class="teaser-link" href="{root}{a.url}">{img}
     <p class="kicker kicker-{a.section}">{build.esc(a.type_name)} · {build.esc(kicker)}</p>
@@ -249,11 +252,22 @@ def render_hub(articles_by_cc):
                   extra_head=head, seo_title=t("en", "hub_title"), is_hub=True, page_path="")
 
 
+def thin_min_articles() -> int:
+    try:
+        return max(0, int(SITE.get("thin_edition_min_articles", 5)))
+    except (TypeError, ValueError):
+        return 5
+
+
+def edition_is_thin(arts) -> bool:
+    return len(arts or []) < thin_min_articles()
+
+
 def edition_robots(arts, extra=None):
-    """Tom udgave indekseres ikke, før den har mindst én artikel."""
+    """Front and section pages stay out of the index while the edition is thin."""
     if extra:
         return extra
-    if not arts:
+    if edition_is_thin(arts):
         return "noindex, follow"
     return None
 
@@ -261,6 +275,7 @@ def edition_robots(arts, extra=None):
 def render_index(edition, arts, articles_by_cc):
     lang = edition["lang"]
     root = ""
+    lead_html = ""
     if not arts:
         content = f"<p>{build.esc(t(lang, 'empty_front'))}</p>"
     else:
@@ -268,11 +283,12 @@ def render_index(edition, arts, articles_by_cc):
         rest = arts[1:]
         side = "".join(card(a, root, "side") for a in rest[:2])
         grid = "".join(card(a, root) for a in rest[2:14])
+        lead_html = card(lead, root, "lead", priority=True)
         more = f'<section class="front-more"><h2 class="rubric">{build.esc(t(lang, "more_news"))}</h2><div class="cards">{grid}</div></section>' if grid else ""
         content = f"""
 <h1 class="visually-hidden">{build.esc(edition['name'])}</h1>
 <div class="front-top">
-  {card(lead, root, "lead")}
+  {lead_html}
   <div class="front-side-cards">{side}</div>
 </div>
 {more}
@@ -351,11 +367,14 @@ def render_article(edition, a, arts, articles_by_cc):
     if a.illustration:
         caption = " ".join(x for x in (a.illustration_caption, a.illustration_credit) if x)
         caption_html = f"<figcaption>{build.esc(caption)}</figcaption>" if caption else ""
-        img_html = (f'<figure class="story-illustration"><img src="{build.esc(a.image_url)}" '
-                    f'alt="{build.esc(a.illustration_alt or a.title)}">{caption_html}</figure>')
-        og_image = (f'<meta property="og:image" content="{build.esc(BASE + a.image_url)}">\n'
-                    f'<meta name="twitter:image" content="{build.esc(BASE + a.image_url)}">')
-        news["image"] = BASE + a.image_url
+        pic = images.picture_html(a.image_url, a.illustration_alt or a.title, sizes=images.SIZES_ARTICLE,
+                                  lazy=False, priority=True, esc=build.esc)
+        img_html = f'<figure class="story-illustration">{pic}{caption_html}</figure>'
+        og_src = images.og_image_url(a.image_url, "/static/og-default.png")
+        og_abs = og_src if og_src.startswith("http") else BASE + og_src
+        og_image = (f'<meta property="og:image" content="{build.esc(og_abs)}">\n'
+                    f'<meta name="twitter:image" content="{build.esc(og_abs)}">')
+        news["image"] = og_abs
     canonical = a.canonical or canon
     head = f"""<link rel="canonical" href="{build.esc(canonical)}">
 <meta property="og:type" content="article">
@@ -389,7 +408,7 @@ def render_article(edition, a, arts, articles_by_cc):
   </header>
   {kort}
   <div class="article-tools" data-copied-label="{build.esc(t(lang, "link_copied"))}" data-read-label="{build.esc(t(lang, "read_aloud"))}" data-stop-label="{build.esc(t(lang, "stop_reading"))}" data-lang="{build.esc(edition["locale"])}"><button type="button" class="tool-btn" data-share>{build.esc(t(lang, "share"))}</button><button type="button" class="tool-btn" data-read-aloud>{build.esc(t(lang, "read_aloud"))}</button><span class="tool-status" role="status" aria-live="polite"></span></div>
-<div class="story-body">{a.body_html}</div><script src="/static/euro-artikel.js" defer></script>
+  <div class="story-body">{images.rewrite_inline_pictures(a.body_html, build.esc)}</div><script src="/static/euro-artikel.js" defer></script>
   {corr_html}
   <footer class="story-foot">
     {faq_html}{sources}
@@ -401,7 +420,7 @@ def render_article(edition, a, arts, articles_by_cc):
     return layout(edition, root, a.seo_title or a.title, content, description=meta_desc, active=a.section,
                   extra_head=head, canonical_path=a.url, page_path=a.url,
                   articles_by_cc=articles_by_cc, article_slug=a.slug,
-                  robots=edition_robots(arts), article_type=a.type, story=story or None)
+                  robots=None, article_type=a.type, story=story or None)
 
 
 def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None,
@@ -450,7 +469,7 @@ def render_static_page(edition, slug, title, summary, body_html, articles_by_cc,
     arts = articles_by_cc.get(edition["cc"], [])
     return layout(edition, root, title, content, description=summary, extra_head=extra,
                   canonical_path=f"{slug}/", page_path=f"{slug}/", articles_by_cc=articles_by_cc,
-                  robots=robots or edition_robots(arts, extra="noindex, follow" if slug == "soeg" else None))
+                  robots=robots or ("noindex, follow" if slug == "soeg" else None))
 
 
 def page_body(edition, key_body, key_title=None):

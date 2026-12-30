@@ -1,14 +1,18 @@
 (function () {
   var COOKIE = "euro_post_edition";
   function setEdition(cc) {
-    document.cookie = COOKIE + "=" + cc + "; Path=/; Max-Age=31536000; SameSite=Lax";
+    document.cookie = COOKIE + "=" + cc + "; Path=/; Max-Age=31536000; SameSite=Lax; Secure";
+  }
+  function clearEdition() {
+    document.cookie = COOKIE + "=; Path=/; Max-Age=0; SameSite=Lax; Secure";
   }
   document.addEventListener("change", function (ev) {
     var sel = ev.target;
     if (!sel || !sel.matches("[data-edition-switcher]")) return;
     var cc = sel.value;
     if (!cc) {
-      window.location.href = "/";
+      clearEdition();
+      window.location.href = "/?edition=hub";
       return;
     }
     setEdition(cc);

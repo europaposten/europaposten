@@ -22,5 +22,5 @@ class ParitetTest(unittest.TestCase):
    self.assertTrue(json.loads((out/cc/'soeg-data.json').read_text()))
    self.assertTrue((out/cc/'404.html').exists())
    art=next((out/cc/'artikler').glob('*/index.html')).read_text()
-   self.assertIn('article-tools',art); self.assertIn('euro-artikel.js',art)
+   self.assertIn('article-tools',art); self.assertRegex(art, r'euro-artikel(?:\.[0-9a-f]{8})?\.js')
 if __name__=='__main__': unittest.main()

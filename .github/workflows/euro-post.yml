@@ -22,6 +22,11 @@ jobs:
           python-version: "3.12"
       - name: Installér Pillow
         run: pip install pillow
+      - uses: actions/cache@v4
+        with:
+          path: .cache/euro-post-images
+          key: euro-post-images-${{ hashFiles('content/billeder/**', 'content/euro-post/**/grafik/**') }}
+          restore-keys: euro-post-images-
       - name: Byg The Euro Post
         run: python3 build_euro_post.py
       - name: Udgiv til Cloudflare

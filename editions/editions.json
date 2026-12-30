@@ -5,6 +5,7 @@
     "base_url": "https://theeuropost.eu",
     "fallback": "hub",
     "cookie": "euro_post_edition",
+    "thin_edition_min_articles": 5,
     "publisher": "FabGras Consulting ApS",
     "publisher_cvr": "40092781",
     "editor": "Silas Grasø",

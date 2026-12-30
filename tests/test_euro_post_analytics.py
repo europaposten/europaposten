@@ -140,11 +140,11 @@ class EuroPostAnalyticsTests(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             if '<meta http-equiv="refresh"' in text:
                 # Omdirigeringer måles på målsiden.
-                self.assertNotIn("euro-post-analytics.js", text, str(rel))
+                self.assertNotIn("euro-post-analytics", text, str(rel))
                 continue
             count += 1
             with self.subTest(page=str(rel)):
-                tags = re.findall(r'<script src="/static/euro-post-analytics\.js"[^>]*><\/script>', text)
+                tags = re.findall(r'<script src="/static/euro-post-analytics(?:\.[0-9a-f]{8})?\.js"[^>]*><\/script>', text)
                 self.assertEqual(len(tags), 1)
                 tag = tags[0]
                 self.assertIn('data-maale-id="G-ZVME6JPMLM"', tag)
