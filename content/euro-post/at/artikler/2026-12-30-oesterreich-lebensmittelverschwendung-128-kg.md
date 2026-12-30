@@ -1,5 +1,5 @@
 ---
-title: "Österreich wirft 128 Kilo Lebensmittel pro Kopf weg, so viel wie der EU-Schnitt"
+title: "Österreich wirft 128 Kilo Lebensmittel pro Kopf weg, knapp unter dem EU-Schnitt"
 seo_title: "Österreich: 128 kg Lebensmittelabfälle pro Kopf"
 slug: oesterreich-lebensmittelverschwendung-128-kg
 date: 2026-12-30
@@ -9,10 +9,10 @@ lang: de
 section: klima-miljoe
 type: Nyhed
 author: The Euro Post
-summary: "Mit 128 Kilo pro Kopf lag Österreich 2024 knapp unter dem EU-Durchschnitt von 129 Kilo. In der Gastronomie fällt aber deutlich mehr weg als im EU-Schnitt, und die Abfälle der Lebensmittelherstellung sind seit der Vergleichsperiode 2021-2023 um 18 Prozent gestiegen."
+summary: "Mit 128 Kilo pro Kopf lag Österreich 2024 knapp unter dem EU-Durchschnitt von 129 Kilo. In der Gastronomie fallen aber deutlich mehr Abfälle an als im EU-Schnitt, und die Abfälle der Lebensmittelherstellung sind seit der Vergleichsperiode 2021-2023 um 18 Prozent gestiegen."
 description: "Österreich: 128 kg Lebensmittelabfälle pro Kopf 2024, knapp unter dem EU-Schnitt von 129 kg. In der Gastronomie sind es 25 kg, in der EU 15 kg."
-draft: ja
-# illustration: grafik/food-waste-at-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-at-2024.png
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Österreich und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. In der Gastronomie liegt Österreich bei 25 kg, die EU bei 15 kg."
 illustration_caption: "Lebensmittelabfälle pro Kopf nach Bereich, Österreich und EU, 2024."
 illustration_credit: "Grafik: The Euro Post. Daten: Eurostat (env_wasfw), 2024."
@@ -28,11 +28,11 @@ In Österreich wurden 2024 pro Kopf 128 Kilo Lebensmittel weggeworfen. Das zeigt
 
 Insgesamt waren es 1,18 Millionen Tonnen. Gezählt werden essbare und nicht essbare Teile, also auch Schalen, Knochen und Kaffeesud. Die Zahl sagt deshalb nicht, wie viel davon noch hätte gegessen werden können. Weil alle Länder nach derselben EU-Methode messen, lassen sich die Werte aber vergleichen.
 
-## In der Gastronomie fällt mehr weg als anderswo
+## In der Gastronomie fallen mehr Abfälle an
 
 Der Blick auf die einzelnen Bereiche zeigt, wo Österreich vom EU-Schnitt abweicht. Restaurants und Gastronomiebetriebe kamen 2024 auf 25 Kilo pro Kopf, in der EU waren es 15 Kilo. Die Herstellung von Nahrungsmitteln lag mit 26 Kilo nahe am EU-Wert von 25 Kilo.
 
-In den Haushalten fielen 69 Kilo pro Kopf an, genau so viel wie im EU-Durchschnitt. Der Handel kam auf 8 Kilo, die Landwirtschaft auf 1 Kilo. Mehr als die Hälfte der österreichischen Lebensmittelabfälle, 54 Prozent, entsteht damit zu Hause (Berechnung von The Euro Post).
+In den Haushalten fielen 69 Kilo pro Kopf an, genauso viel wie im EU-Durchschnitt. Der Handel kam auf 8 Kilo, die Landwirtschaft auf 1 Kilo. Mehr als die Hälfte der österreichischen Lebensmittelabfälle, 54 Prozent, entsteht damit zu Hause (Berechnung von The Euro Post).
 
 ## Langsam nach unten
 

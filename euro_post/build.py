@@ -80,6 +80,11 @@ def build():
     for ed in EDITIONS:
         arts = articles_by_cc[ed["cc"]]
         dest = OUT / ed["cc"]
+        for article in arts:
+            if article.illustration.startswith("grafik/"):
+                target = dest / article.illustration
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(article.illustration_source, target)
         write(dest / "index.html", render.render_index(ed, arts, articles_by_cc))
         for a in arts:
             write(dest / a.url / "index.html", render.render_article(ed, a, arts, articles_by_cc))
@@ -118,7 +123,7 @@ def build():
             "@context": "https://schema.org", "@graph": [
                 {"@type": "CollectionPage", "@id": abs_data + "#collection", "url": abs_data,
                  "name": data_title, "description": data_sum, "inLanguage": lang,
-                 "publisher": {"@id": SITE["base_url"].rstrip("/") + "/#org"}},
+                 "publisher": {"@id": seo.org_id(ed)}},
                 {"@type": "Dataset", "@id": abs_data + "#dataset", "name": data_title,
                  "description": data_sum if len(data_sum) >= 50 else data_sum + " " + t(lang, "data_intro").replace("<p>", "").replace("</p>", ""),
                  "url": abs_data, "inLanguage": lang,

@@ -1,5 +1,5 @@
 ---
-title: "In Italia tre quarti dello spreco alimentare nasce in casa: 103 chili a testa"
+title: "In Italia tre quarti dello spreco alimentare nascono in casa: 103 chili a testa"
 seo_title: "Italia: 137 chili di spreco alimentare a testa"
 slug: italia-spreco-alimentare-137-kg
 date: 2026-12-30
@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "L'Italia ha sprecato 137 chili di cibo per abitante nel 2024, poco sopra la media UE di 129 chili. Le famiglie ne producono 103 chili, contro 69 nell'UE, pari al 75 per cento del totale. Dal 2016 la legge Gadda facilita le donazioni di eccedenze alimentari."
 description: "L'Italia ha sprecato 137 kg di cibo per abitante nel 2024. Le famiglie ne producono 103 kg, contro 69 kg nell'UE: il 75 per cento del totale."
-draft: ja
-# illustration: grafik/food-waste-it-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-it-2024.png
 illustration_alt: "Grafico a barre dello spreco alimentare in chili per abitante in Italia e nell'UE nel 2024, per fase. Famiglie: Italia 103 kg, UE 69 kg."
 illustration_caption: "Spreco alimentare per abitante e per fase, Italia e UE, 2024."
 illustration_credit: "Grafico: The Euro Post. Dati: Eurostat (env_wasfw), 2024."
@@ -31,7 +31,7 @@ In totale si tratta di 8,09 milioni di tonnellate. Eurostat conta sia le parti c
 
 ## Lo spreco è soprattutto domestico
 
-Il tratto più italiano è dove finisce il cibo. Le famiglie hanno prodotto 103 chili di rifiuti alimentari per abitante, contro 69 nell'UE. È il secondo valore più alto dell'UE per le famiglie, dopo i 105 chili del Portogallo. In Italia il 75 per cento dello spreco nasce in casa, mentre nella media europea la quota è del 53 per cento (calcolo di The Euro Post).
+Ciò che distingue l'Italia è il punto della filiera in cui si spreca il cibo. Le famiglie hanno prodotto 103 chili di rifiuti alimentari per abitante, contro 69 nell'UE. È il secondo valore più alto dell'UE per le famiglie, dopo i 105 chili del Portogallo. In Italia il 75 per cento dello spreco nasce in casa, mentre nella media europea la quota è del 53 per cento (calcolo di The Euro Post).
 
 Le altre fasi pesano meno che altrove. L'industria alimentare è a 11 chili per abitante contro 25 nell'UE, il commercio a 9 contro 10 e la ristorazione a 13 contro 15.
 

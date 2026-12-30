@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "2024-ben Magyarországon fejenként 87 kiló élelmiszerhulladék keletkezett, miközben az uniós átlag 129 kiló volt. Ennek 69 százaléka a háztartásokban keletkezik. Az élelmiszergyártásban viszont 22 százalékkal több hulladék keletkezett, mint 2021-2023 átlagában."
 description: "Magyarországon 2024-ben fejenként 87 kg élelmiszerhulladék keletkezett, az EU-átlag 129 kg. A hulladék 69 százaléka a háztartásokból származik."
-draft: ja
-# illustration: grafik/food-waste-hu-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-hu-2024.png
 illustration_alt: "Oszlopdiagram az egy főre jutó élelmiszerhulladékról Magyarországon és az EU-ban 2024-ben, szakaszonként. Háztartások: Magyarország 60 kg, EU 69 kg."
 illustration_caption: "Egy főre jutó élelmiszerhulladék szakaszonként, Magyarország és az EU, 2024."
 illustration_credit: "Grafika: The Euro Post. Adatok: Eurostat (env_wasfw), 2024."
@@ -34,7 +34,7 @@ A magyar adat 2020-ban 94 kiló volt fejenként, 2022-ben 84 kiló, azóta pedig
 
 A háztartások fejenként 60 kiló élelmiszerhulladékot termeltek, valamivel kevesebbet, mint az uniós 69 kiló. Ez azonban a teljes magyar mennyiség 69 százaléka (a The Euro Post számítása).
 
-A többi szakasz jóval az uniós átlag alatt van. A kereskedelem fejenként 4 kilót, a vendéglátás 2 kilót termelt, szemben az uniós 10, illetve 15 kilóval. Az élelmiszergyártás 20 kilón állt, szemben a 25 kilóval.
+A többi szakasz jóval az uniós átlag alatt van. A kereskedelem fejenként 4 kilót, a vendéglátás 2 kilót termelt, szemben az uniós 10, illetve 15 kilóval. Az élelmiszergyártás 20 kilón állt, szemben az uniós 25 kilóval.
 
 A Nébih 2022-es felmérése szerint a magyar háztartások fejenként mintegy 60 kiló élelmiszerhulladékot termeltek, és ennek 40 százaléka elkerülhető lett volna, írja az [Európai Bizottság](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/HU). A Nébih 2016 óta működteti a Wasteless programot, amely elsősorban az iskolások és a fogyasztók szemléletét igyekszik formálni.
 
@@ -50,8 +50,8 @@ A kereskedelemben, a vendéglátásban és a háztartásokban a 2021-2023-as át
 
 2025-ben a magyarok 15,1 százaléka nem engedhette meg magának, hogy kétnaponta húst, halat vagy vegetáriánus megfelelőt egyen, miközben az EU-ban ez az arány 8,5 százalék volt ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). Az uniós irányelv arra kéri az országokat, hogy ösztönözzék az élelmiszeradományozást, hogy a felesleg először emberekhez jusson.
 
-## Étel, amelyre nem jut pénz
+## Élelmiszeradományozás
 
-Az élelmiszerpazarlás mellett érdemes megnézni, hány embernek nincs elég ennivalója. Az uniós irányelv arra kéri a tagállamokat, hogy ösztönözzék az adományozást, és gondoskodjanak arról, hogy az emberi fogyasztásra szánt élelmiszer elsőbbséget élvezzen a takarmánnyal szemben.
+Az irányelv szerint arra is törekedni kell, hogy a felesleges élelmiszert először embereknek adományozzák, és csak ezután használják takarmánynak.
 
 Magyarországon 2014 óta működik az Élelmiszer az érték fórum, amelyet az agrártárca és a Magyar Élelmiszerbank Egyesület indított. A tagok önkéntes megállapodásban vállalják, hogy csökkentik az élelmiszerveszteséget és a pazarlást a saját területükön, írja az [Európai Bizottság](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/HU).

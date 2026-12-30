@@ -10,9 +10,9 @@ section: klima-miljoe
 type: Nyhed
 author: The Euro Post
 summary: "Con 54 kilos por habitante en 2024, España registra el desperdicio alimentario más bajo de la UE, menos de la mitad de la media de 129 kilos. La cifra ha bajado desde los 69 kilos de 2020. Aun así, España tiene que recortar cerca de un 30 por ciento el desperdicio en comercios, restaurantes y hogares para cumplir el objetivo europeo de 2030."
-description: "España desperdició 54 kg de comida por habitante en 2024, la cifra más baja de la UE, cuya media es 129 kg. Aun así debe recortar un 30 por ciento."
-draft: ja
-# illustration: grafik/food-waste-es-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+description: "España desperdició 54 kg de comida por habitante en 2024, la cifra más baja de la UE, cuya media es 129 kg. Aun así debe reducirlo casi un 30 por ciento."
+draft: nej
+illustration: grafik/food-waste-es-2024.png
 illustration_alt: "Gráfico de barras del desperdicio alimentario en kilos por habitante en España y en la UE en 2024, por fase. Hogares: España 24 kg, UE 69 kg."
 illustration_caption: "Desperdicio alimentario por habitante y fase, España y UE, 2024."
 illustration_credit: "Gráfico: The Euro Post. Datos: Eurostat (env_wasfw), 2024."
@@ -44,7 +44,7 @@ El 2 de abril de 2025 se publicó en el BOE la [Ley 1/2025 de prevención de las
 
 ## Lo que pide la UE para 2030
 
-La [Directiva (UE) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) obliga a cada país a reducir un 10 por ciento los residuos alimentarios de la transformación y la fabricación antes de que acabe 2030. En el comercio, la restauración y los hogares en conjunto, la reducción debe ser del 30 por ciento por habitante. La referencia es la media anual de 2021-2023, y los países deben incorporar la directiva a su legislación antes del 17 de junio de 2027.
+La [Directiva (UE) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) obliga a cada país a reducir un 10 por ciento los residuos alimentarios de la transformación y la fabricación antes de que acabe 2030. En el comercio, la restauración y los hogares en conjunto, la reducción debe ser del 30 por ciento por habitante. La referencia es la media anual de 2021-2023, y los países deben incorporar la directiva a su legislación a más tardar el 17 de junio de 2027.
 
 Aunque parte de un nivel bajo, España también tiene que cumplir esos objetivos. En la industria alimentaria, la media de 2021-2023 fue de unas 523.000 toneladas al año. En 2024 fueron 571.000 toneladas, un 9,2 por ciento más (cálculo de The Euro Post).
 

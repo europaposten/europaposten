@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "Le Luxembourg a gaspillé 130 kilos de nourriture par habitant en 2024, quasiment comme la moyenne de l'UE. Les ménages en produisent 81 kilos, contre 69 dans l'UE, soit 62 pour cent du total. Le pays reconnaît aux clients le droit d'emporter les restes de leur repas au restaurant."
 description: "Le Luxembourg a gaspillé 130 kg de nourriture par habitant en 2024. Les ménages en produisent 81 kg, contre 69 kg dans l'UE, soit 62 pour cent du total."
-draft: ja
-# illustration: grafik/food-waste-lu-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-lu-2024.png
 illustration_alt: "Diagramme en barres du gaspillage alimentaire en kilos par habitant au Luxembourg et dans l'UE en 2024, par étape. Ménages : Luxembourg 81 kg, UE 69 kg."
 illustration_caption: "Gaspillage alimentaire par habitant et par étape, Luxembourg et UE, 2024."
 illustration_credit: "Graphique : The Euro Post. Données : Eurostat (env_wasfw), 2024."
@@ -34,19 +34,19 @@ Au Luxembourg, 81 kilos par habitant viennent des ménages, contre 69 kilos dans
 
 Les autres étapes sont proches de la moyenne européenne ou en dessous. L'industrie agroalimentaire est à 19 kilos par habitant contre 25 dans l'UE, le commerce à 10 kilos comme dans l'UE, et la restauration à 9 kilos contre 15.
 
-Depuis 2021, chaque commune dispose d'une poubelle séparée pour les biodéchets, ce qui a changé la façon de mesurer, note la [Commission européenne](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LU) sur sa page consacrée au Luxembourg. L'Administration de l'environnement analyse régulièrement la composition des déchets ménagers.
+Depuis 2021, chaque commune propose une collecte séparée des biodéchets, ce qui a changé la façon de mesurer, note la [Commission européenne](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LU) sur sa page consacrée au Luxembourg. L'Administration de l'environnement analyse régulièrement la composition des déchets ménagers.
 
 ## Le droit d'emporter ses restes
 
 La nouvelle législation luxembourgeoise sur les déchets contient un paragraphe consacré au gaspillage alimentaire. Elle donne la priorité au don alimentaire sur les autres usages des surplus, prévoit des plans de prévention pour les supermarchés et reconnaît aux clients le droit d'emporter les restes de leur repas au restaurant, le « doggy bag ». La plupart des communes et plusieurs cantines ont signé un pacte national de solidarité contre le gaspillage alimentaire.
 
-Le total par habitant a baissé de 138 kilos en 2020 à 124 kilos en 2023, avant de remonter à 130 kilos en 2024.
+Le total par habitant est passé de 138 kilos en 2020 à 124 kilos en 2023, avant de remonter à 130 kilos en 2024.
 
 ## Les objectifs européens pour 2030
 
 La [directive (UE) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) fixe deux objectifs pour fin 2030 : moins 10 pour cent de déchets alimentaires dans la transformation et la fabrication, et moins 30 pour cent par habitant dans le commerce, la restauration et les ménages réunis. La référence est la moyenne 2021-2023. Les pays ont jusqu'au 17 juin 2027 pour transposer la directive.
 
-Dans l'industrie luxembourgeoise, la moyenne 2021-2023 était d'environ 11.800 tonnes par an. En 2024, elle était de 13.100 tonnes, soit 11 pour cent de plus (calcul de The Euro Post).
+Dans l'industrie luxembourgeoise, la moyenne 2021-2023 était d'environ 11.800 tonnes par an. En 2024, le volume était de 13.100 tonnes, soit 11 pour cent de plus (calcul de The Euro Post).
 
 Pour le commerce, la restauration et les ménages, la moyenne était de 98 kilos par habitant en 2021-2023, et l'objectif est d'environ 69 kilos. En 2024, on en était à 100 kilos. Il faudrait donc réduire ce chiffre d'environ 31 pour cent.
 

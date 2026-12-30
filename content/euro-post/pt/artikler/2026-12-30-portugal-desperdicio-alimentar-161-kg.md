@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "Em 2024, Portugal desperdiçou 161 quilos de alimentos por habitante, contra 129 quilos na média da UE. As famílias são responsáveis por 105 quilos, o valor mais alto da UE, e o comércio pelo dobro da média europeia. A indústria alimentar portuguesa, pelo contrário, desperdiça pouco."
 description: "Portugal desperdiçou 161 kg de alimentos por habitante em 2024, contra 129 kg na UE. As famílias geram 105 kg, o valor mais alto da União Europeia."
-draft: ja
-# illustration: grafik/food-waste-pt-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-pt-2024.png
 illustration_alt: "Gráfico de barras do desperdício alimentar em quilos por habitante em Portugal e na UE em 2024, por fase. Famílias: Portugal 105 kg, UE 69 kg. Comércio: Portugal 21 kg, UE 10 kg."
 illustration_caption: "Desperdício alimentar por habitante e por fase, Portugal e UE, 2024."
 illustration_credit: "Gráfico: The Euro Post. Dados: Eurostat (env_wasfw), 2024."
@@ -36,7 +36,7 @@ As famílias portuguesas geraram 105 quilos de resíduos alimentares por habitan
 
 O comércio também se destaca: 21 quilos por habitante, mais do dobro dos 10 quilos da UE. A restauração ficou nos 18 quilos, contra 15 na UE.
 
-A indústria alimentar portuguesa, em sentido contrário, desperdiça pouco: 6 quilos por habitante, contra 25 quilos na UE.
+A indústria alimentar portuguesa, pelo contrário, desperdiça pouco: 6 quilos por habitante, contra 25 quilos na UE.
 
 ## A estratégia nacional
 
@@ -48,6 +48,6 @@ A [Diretiva (UE) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) obri
 
 Na indústria, Portugal está perto do ponto de partida: a média de 2021-2023 foi de cerca de 65.200 toneladas por ano, e em 2024 foi praticamente igual. A meta é de cerca de 58.700 toneladas.
 
-No comércio, restauração e famílias, a média foi de 141 quilos por habitante em 2021-2023, e a meta é de cerca de 99 quilos. Em 2024 foram 144 quilos. Portugal teria de cortar este desperdício em cerca de 31 por cento, e a maior parte está nas casas das famílias.
+No comércio, restauração e famílias, a média foi de 141 quilos por habitante em 2021-2023, e a meta é de cerca de 99 quilos. Em 2024 foram 144 quilos. Portugal teria de cortar este desperdício em cerca de 31 por cento, e a maior parte deste desperdício acontece em casa.
 
 Em 2025, 1,9 por cento dos residentes em Portugal não podiam pagar uma refeição com carne, peixe ou equivalente vegetariano de dois em dois dias, contra 8,5 por cento na UE ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)).

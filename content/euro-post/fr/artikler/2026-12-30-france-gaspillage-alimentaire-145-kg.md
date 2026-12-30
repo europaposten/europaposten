@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "Avec 145 kilos par habitant en 2024, la France se classe sixième de l'UE, au-dessus de la moyenne de 129 kilos. Le gaspillage progresse depuis 2021, alors que la loi fixe un objectif de réduction de moitié d'ici 2030. Dans l'industrie agroalimentaire, il dépasse de 13 pour cent le niveau de 2021-2023."
 description: "La France a gaspillé 145 kg de nourriture par habitant en 2024, contre 129 kg dans l'UE. Le chiffre monte depuis 2021 malgré l'objectif national."
-draft: ja
-# illustration: grafik/food-waste-fr-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-fr-2024.png
 illustration_alt: "Diagramme en barres du gaspillage alimentaire en kilos par habitant en France et dans l'UE en 2024, par étape : agriculture, industrie, commerce, restauration et ménages. Industrie : France 35 kg, UE 25 kg."
 illustration_caption: "Gaspillage alimentaire par habitant et par étape, France et UE, 2024."
 illustration_credit: "Graphique : The Euro Post. Données : Eurostat (env_wasfw), 2024."
@@ -24,7 +24,7 @@ sources:
   - "Eurostat : Incapacité à s'offrir un repas avec viande, poisson ou équivalent (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
 ---
 
-En 2024, chaque habitant de France a été à l'origine de 145 kilos de déchets alimentaires, selon les derniers chiffres d'[Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) publiés le 29 septembre 2026. La moyenne de l'UE était de 129 kilos. La France arrive ainsi au sixième rang des 27 États membres (calcul de The Euro Post).
+En 2024, la France a produit 145 kilos de déchets alimentaires par habitant, selon les derniers chiffres d'[Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) publiés le 29 septembre 2026. La moyenne de l'UE était de 129 kilos. La France arrive ainsi au sixième rang des 27 États membres (calcul de The Euro Post).
 
 Au total, cela représente près de 10 millions de tonnes. Eurostat compte les parties comestibles et non comestibles, comme les épluchures et les os. Le chiffre ne dit donc pas quelle quantité aurait pu être mangée. Il permet en revanche de comparer les pays, qui mesurent tous selon la même méthode européenne.
 
@@ -50,6 +50,6 @@ Pour l'industrie, la moyenne française 2021-2023 était d'environ 2,13 millions
 
 Pour le commerce, la restauration et les ménages, la moyenne était de 87 kilos par habitant en 2021-2023, et l'objectif est d'environ 61 kilos. En 2024, on en était à 90 kilos. La France devrait donc réduire ce chiffre d'environ un tiers.
 
-## Quand des repas manquent
+## Quand certains n'ont pas les moyens de se nourrir
 
 En 2025, 11,2 pour cent des habitants de France ne pouvaient pas s'offrir un repas avec de la viande, du poisson ou un équivalent végétarien un jour sur deux, contre 8,5 pour cent dans l'UE ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). La directive européenne demande aux États de favoriser les dons alimentaires, pour que les surplus aillent d'abord à la consommation humaine.

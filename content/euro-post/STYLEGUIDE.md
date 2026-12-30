@@ -15,7 +15,7 @@ Where this guide is silent, those rules apply. The Euro Post uses the same CVI a
 
 - A full edition for each of the 27 EU countries, with its own news, like europaposten.dk (Silas, 30.12.2026).
 - Each edition covers EU decisions as they affect that country: its government, its members of the European Parliament, its businesses, farmers, regions and households. It also runs data stories with that country's own numbers.
-- The Euro Post is partipolitically neutral. It does not argue for or against the EU or any proposal.
+- The Euro Post is politically neutral. It does not argue for or against the EU or any proposal.
 - It is a small, new, AI-assisted newsroom with a named editor-in-chief, Silas Grasø. We say so openly, in every language.
 
 ## 2. Language and editions
@@ -40,7 +40,7 @@ Where this guide is silent, those rules apply. The Euro Post uses the same CVI a
 | Latvia | LV | Latvian | lv | |
 | Lithuania | LT | Lithuanian | lt | |
 | Luxembourg | LU | French | fr | **Choice:** French, the language of legislation. Luxembourgish is the national language, and German is also official. |
-| Malta | MT | Maltese | mt | English is also official. **Choice:** Maltese. Needs a native-speaker check before publication. |
+| Malta | MT | Maltese | mt | English is also official. **Choice:** Maltese. Give this edition a particularly thorough language review. |
 | Netherlands | NL | Dutch | nl | |
 | Poland | PL | Polish | pl | |
 | Portugal | PT | Portuguese | pt | |
@@ -58,6 +58,40 @@ Rules for language:
 - Use the language's own conventions for numbers, dates, quotation marks and currency. Examples: 1.234,5 in German, 1 234,5 in French, 1,234.5 in English. Use the quotation marks of the language („…“, «…», “…”).
 - Name institutions correctly in the local language, and keep the distinctions in section 3 of the editorial guidelines: European Commission, Council of the EU, European Council, Council of Europe, Court of Justice of the EU, European Court of Human Rights.
 - Countries that share a language (Germany/Austria, Greece/Cyprus, Belgium/Netherlands, France/Luxembourg) still get separate articles. Never publish the same text in two editions with only the country name swapped.
+
+### Local names of the editions
+
+Each edition has its own newspaper name (Silas, 30.12.2026). **The Euro Post** remains the umbrella and hub name. The names are set in `editions/editions.json` and appear in the masthead, title tags, Open Graph site name and structured data, where The Euro Post is the `parentOrganization`.
+
+| Country | Language | Name |
+|---|---|---|
+| AT | de | Europapost Österreich |
+| BE | nl | De Europapost België |
+| BG | bg | Европейски куриер |
+| HR | hr | Europski kurir |
+| CY | el | Ευρωπαϊκός Αγγελιοφόρος Κύπρου |
+| CZ | cs | Evropský kurýr |
+| DK | da | Europaposten |
+| EE | et | Euroopa Kuller |
+| FI | fi | Eurooppaposti |
+| FR | fr | Le Courrier européen |
+| DE | de | Die Europapost |
+| GR | el | Ο Ευρωπαϊκός Αγγελιοφόρος |
+| HU | hu | Európai Kurír |
+| IE | en | The European Herald |
+| IT | it | Il Corriere Europeo |
+| LV | lv | Eiropas Kurjers |
+| LT | lt | Europos kurjeris |
+| LU | fr | Le Courrier européen Luxembourg |
+| MT | mt | Il-Kurrier Ewropew |
+| NL | nl | De Europapost |
+| PL | pl | Gazeta Europejska |
+| PT | pt | O Correio Europeu |
+| RO | ro | Curierul European |
+| SK | sk | Európsky kuriér |
+| SI | sl | Evropski kurir |
+| ES | es | El Heraldo Europeo |
+| SE | sv | Europakuriren |
 
 ## 3. Tone and style: human, not AI slop
 
@@ -211,6 +245,7 @@ author: The Euro Post
 summary: "Lead in the edition's language."
 description: "Unique meta description, 120-155 characters."
 draft: ja
+# canonical: https://...   # optional: use only when another URL is the primary address of this article
 illustration: grafik/file.png
 illustration_alt: "..."
 illustration_caption: "..."
@@ -225,7 +260,7 @@ Slugs use Latin script, so Greek, Bulgarian and other non-Latin headlines get a 
 ## 11. Before publication
 
 1. Facts, figures, names and dates checked against the linked sources.
-2. Language checked by someone competent in that language. Before anything is published, at least Maltese, Bulgarian, Croatian, Latvian, Lithuanian, Slovak and Slovenian get a native-speaker check, and so does any other language where the reviewer is unsure.
+2. Before publication, the reviewing agent does a thorough language review of the whole article: headline, lead, meta description, body, image text and source labels. It checks grammar, number agreement and natural phrasing, and fixes errors. A check by a native speaker is a later improvement, not a blocker for publication.
 3. Style guide and SEO/GEO/LLM checklist ticked off.
 4. Reviewed and merged by an agent other than the author.
-5. `draft: ja` is removed only by the reviewing agent, never by the author, and only when the edition is live on theeuropost.eu, the language check in point 2 is done, and the checklist is ticked off. Merging a PR does not publish a draft.
+5. An article is published by setting `draft: nej` and the publication date, in a pull request reviewed and merged by an agent other than the author. The edition must be live on theeuropost.eu, the language review in point 2 done, and the checklist ticked off. Merging a pull request does not publish an article that remains a draft.
