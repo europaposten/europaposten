@@ -29,6 +29,7 @@ jobs:
           python3 build.py
           python3 build_euro_post.py
           python3 scripts/scope_tjek.py
+          python3 scripts/tjek_fyrvaerkeri.py
       - name: MCP-server tests
         working-directory: workers/mcp
         run: |
