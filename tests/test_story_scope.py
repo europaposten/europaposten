@@ -1,4 +1,4 @@
-"""Story-id, scope, generator, cross-links, hreflang og brand."""
+"""Story-id, scope, generator, hreflang og brand."""
 import json
 import re
 import tempfile
@@ -79,21 +79,20 @@ class StoryBuildTests(unittest.TestCase):
         self.assertEqual(len(versions), 27)
         self.assertEqual({ed["cc"] for ed, _ in versions}, {e["cc"] for e in EDITIONS})
 
-    def test_tysk_artikel_har_krydslinks_og_hreflang(self):
+    def test_tysk_artikel_har_hreflang_uden_synlige_krydslinks(self):
         html = (OUT / "de" / "artikler" / "deutschland-lebensmittelverschwendung-131-kg" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("In anderen Ländern lesen", html)
-        self.assertIn("Die Europapost", html)
-        self.assertIn("Europaposten", html)
+        self.assertNotIn("In anderen Ländern lesen", html)
+        self.assertNotIn('class="other-countries"', html)
         self.assertIn('hreflang="de-DE"', html)
         self.assertIn('hreflang="da-DK"', html)
         self.assertIn("https://europaposten.dk/artikler/danmark-madspild-261-kilo-naestmest-eu/", html)
         self.assertIn('hreflang="fr-FR"', html)
         self.assertNotIn("https://theeuropost.eu/dk/artikler/danmark-madspild-261-kilo-naestmest-eu/", html)
 
-    def test_dansk_artikel_paa_europaposten_linker_til_andre_lande(self):
+    def test_dansk_artikel_paa_europaposten_har_hreflang_uden_synlige_krydslinks(self):
         html = (ROOT / "public" / "artikler" / "danmark-madspild-261-kilo-naestmest-eu" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Læs i andre lande", html)
-        self.assertIn("Die Europapost", html)
+        self.assertNotIn("Læs i andre lande", html)
+        self.assertNotIn('class="other-countries"', html)
         self.assertIn("https://theeuropost.eu/de/artikler/deutschland-lebensmittelverschwendung-131-kg/", html)
         self.assertIn('hreflang="de-DE"', html)
         self.assertIn('rel="canonical" href="https://europaposten.dk/artikler/danmark-madspild-261-kilo-naestmest-eu/"', html)
@@ -108,6 +107,16 @@ class StoryBuildTests(unittest.TestCase):
         html = (ROOT / "public" / sample.url / "index.html").read_text(encoding="utf-8")
         self.assertTrue(html)
         self.assertNotIn("Læs i andre lande", html)
+
+    def test_ingen_udgave_viser_synlige_krydslinks(self):
+        for edition, article in story_versions(self.by_cc, FOOD):
+            cc = edition["cc"]
+            path = OUT / cc / article.url / "index.html"
+            html = path.read_text(encoding="utf-8")
+            self.assertNotIn('class="other-countries"', html, cc)
+            links = re.findall(r'<link [^>]*hreflang="[^"]+"[^>]*>', html)
+            self.assertTrue(links, cc)
+            self.assertIn('rel="canonical"', html, cc)
 
     def test_sitemap_har_hreflang_for_story(self):
         sm = (OUT / "de" / "sitemap.xml").read_text(encoding="utf-8")

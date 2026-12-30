@@ -1,4 +1,4 @@
-"""Shared story id, scope, cross-edition links and hreflang for one story in 27 editions."""
+"""Shared story id, scope and hreflang for one story in 27 editions."""
 from __future__ import annotations
 
 import datetime as dt
@@ -88,31 +88,6 @@ def story_versions(articles_by_cc: dict, story: str) -> list[tuple[dict, object]
                 break
     found.sort(key=lambda item: item[0]["cc"])
     return found
-
-
-def other_country_links(articles_by_cc: dict, story: str, current_cc: str) -> list[tuple[dict, object, str]]:
-    links = []
-    for edition, article in story_versions(articles_by_cc, story):
-        if edition["cc"] == current_cc:
-            continue
-        links.append((edition, article, public_article_url(edition, article)))
-    return links
-
-
-def other_countries_html(links: list[tuple[dict, object, str]], heading: str, esc) -> str:
-    if not links:
-        return ""
-    items = []
-    for edition, article, href in links:
-        items.append(
-            f'<li><a href="{esc(href)}" hreflang="{esc(edition["hreflang"])}">'
-            f'{esc(edition["name"])}</a>'
-            f'<span class="other-country-title">{esc(article.title)}</span></li>'
-        )
-    return (
-        f'<nav class="other-countries" aria-label="{heading}">'
-        f"<h2>{heading}</h2><ul>{''.join(items)}</ul></nav>"
-    )
 
 
 def story_hreflang_pairs(articles_by_cc: dict, story: str) -> list[tuple[str, str]]:

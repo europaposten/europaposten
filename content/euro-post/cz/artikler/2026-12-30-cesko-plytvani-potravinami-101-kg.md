@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Směrnice (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Ministerstvo zemědělství: Plýtvání potravinami | https://mze.gov.cz/public/portal/mze/potraviny/plytvani-potravinami"
   - "Evropská komise: Česko, stránka členského státu | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/CZ"
-rettelser:
-  - Opraveno 30.12.2026 | V první verzi nadpis uváděl, že Česko vyhodí 101 kilo potravin na obyvatele. Údaje Eurostatu měří potravinový odpad, který zahrnuje i nejedlé části, například slupky a kosti. Chyběla také výhrada, že Španělsko pokrývá nejedlý potravinový odpad z domácností jen částečně, takže srovnání mezi zeměmi není zcela jednotné. Nadpis a text byly opraveny. Děkujeme Selině Juulové ze Stop Spild Af Mad, která nás na to upozornila.
 ---
 
 Na každého obyvatele Česka připadlo v roce 2024 101 kilo potravinového odpadu. Ukazují to nejnovější údaje [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) zveřejněné 29. září 2026. V celé EU to bylo v průměru 129 kilo. Česko je tak mezi zeměmi s nižším množstvím potravinového odpadu, na 20. místě z 27 (výpočet The Euro Post).

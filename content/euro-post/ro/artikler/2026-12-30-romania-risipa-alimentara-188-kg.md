@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Directiva (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Portal Legislativ: Legea nr. 217/2016 privind diminuarea risipei alimentare | https://legislatie.just.ro/Public/DetaliiDocumentAfis/210637"
   - "Eurostat: Nu își permit o masă cu carne sau pește o dată la două zile (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Corectat la 30.12.2026 | În prima versiune, titlul spunea că România risipește 188 de kilograme de alimente pe locuitor. Datele Eurostat măsoară deșeurile alimentare, care includ și părțile necomestibile, cum ar fi cojile și oasele. Lipsea și rezerva că Spania acoperă doar parțial deșeurile alimentare necomestibile din gospodării, astfel încât comparația dintre țări nu este pe deplin omogenă. Titlul și textul au fost corectate. Mulțumim lui Selina Juul de la Stop Spild Af Mad, care ne-a atras atenția.
 ---
 
 În 2023, fiecărui locuitor al României i-au revenit 188 de kilograme de deșeuri alimentare, potrivit [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table). Este ultimul an pentru care România a raportat date. Media UE în 2024 a fost de 129 de kilograme. Doar Cipru, Danemarca și Grecia au avut valori mai mari (calcul The Euro Post).

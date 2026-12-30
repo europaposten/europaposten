@@ -12,8 +12,6 @@ author: Europaposten-redaktionen
 summary: I 2024 blev der registreret 261 kilo madaffald pr. indbygger i Danmark, dobbelt så meget som EU-gennemsnittet på 129 kilo. Madaffald omfatter også uspiselige dele som skræller og ben, så tallet er ikke det samme som madspild. Kun Cypern ligger højere. Frem mod 2030 skal Danmark skære 10 procent af madaffaldet i fødevareindustrien og 30 procent i butikker, restauranter og hjem.
 draft: nej
 updated: 2026-12-30 12:30
-rettelser:
-  - Rettet 30.12.2026 | I den første version kaldte vi Eurostats tal for madaffald, som også omfatter uspiselige dele som skræller, ben og kerner, for »madspild« og skrev, at Danmark »smider 261 kilo mad ud« pr. indbygger. Det kunne give indtryk af, at hver dansker smider 261 kilo spiselig mad ud. Vi skrev også, at tallene kan sammenlignes på tværs af lande, uden forbeholdet om, at Spanien kun delvist medregner uspiseligt madaffald fra husholdningerne. Rubrik, manchet, afsnit og graf er rettet, så de siger madaffald. Tak til Selina Juul, Stop Spild Af Mad, der gjorde os opmærksom på det.
 illustration: madspild-eu-graf-2024.png
 illustration_alt: "Liggende søjlediagram over madaffald i kilo pr. indbygger i EU-landene i 2024. Cypern ligger højest med 295 kg, derefter Danmark med 261 kg, Grækenland med 208 kg og Rumænien med 188 kg. EU-gennemsnittet er 129 kg. Lavest ligger Spanien med 54 kg, Litauen med 68 kg og Slovakiet med 72 kg. For Bulgarien, Tyskland og Rumænien er tallet fra 2023. Kilde: Eurostat (env_wasfw)."
 illustration_caption: "261 kilo madaffald pr. indbygger i Danmark i 2024 mod 129 kilo i EU som helhed. Madaffald omfatter også uspiselige dele som skræller og ben. Kun Cypern ligger højere. Spaniens tal for husholdningerne dækker kun delvist uspiseligt madaffald."

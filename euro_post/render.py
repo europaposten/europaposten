@@ -9,7 +9,7 @@ import build
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
 from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, org_id, person_ld, dataset_creator_ld
-from .stories import dk_has_counterpart, other_countries_html, other_country_links
+from .stories import dk_has_counterpart
 
 BASE = SITE["base_url"].rstrip("/")
 
@@ -277,11 +277,6 @@ def render_article(edition, a, arts, articles_by_cc):
     absu = abs_url(f"{edition['cc']}/{a.url}")
     canon = dk_primary_url(a.url, article_type=a.type) if edition["cc"] == "dk" else absu
     story = getattr(a, "story", "") if getattr(a, "scope", "") == "eu" else ""
-    other_html = ""
-    if story:
-        other_html = other_countries_html(
-            other_country_links(articles_by_cc, story, edition["cc"]),
-            t(lang, "read_other_countries"), build.esc)
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": edition["name"], "item": abs_url(edition["cc"] + "/")},
         {"@type": "ListItem", "position": 2, "name": a.section_name, "item": abs_url(f"{edition['cc']}/sektion/{a.section}/")},
@@ -359,7 +354,6 @@ def render_article(edition, a, arts, articles_by_cc):
   </header>
   {kort}
   <div class="story-body">{a.body_html}</div>
-  {other_html}
   {corr_html}
   <footer class="story-foot">
     {faq_html}{sources}

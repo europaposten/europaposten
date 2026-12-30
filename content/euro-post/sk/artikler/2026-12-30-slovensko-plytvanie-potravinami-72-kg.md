@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Smernica (EÚ) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Európska komisia: Slovensko, stránka členského štátu | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/SK"
   - "Eurostat: Nemôžu si dovoliť jedlo s mäsom alebo rybou (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Opravené 30.12.2026 | V prvej verzii nadpis uvádzal, že Slovensko vyhodilo 72 kíl potravín na obyvateľa. Údaje Eurostatu merajú potravinový odpad, ktorý zahŕňa aj nejedlé časti, napríklad šupky a kosti. Chýbala aj výhrada, že Španielsko pokrýva nejedlý potravinový odpad z domácností len čiastočne, takže porovnanie medzi krajinami nie je úplne jednotné. Nadpis a text boli opravené. Ďakujeme Seline Juulovej zo Stop Spild Af Mad, ktorá nás na to upozornila.
 ---
 
 Na každého obyvateľa Slovenska pripadlo v roku 2024 72 kíl potravinového odpadu, vyplýva z najnovších údajov [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) z 29. septembra 2026. Priemer EÚ bol 129 kíl. Menej potravinového odpadu vzniklo len v Španielsku (54 kíl) a v Litve (68 kíl).

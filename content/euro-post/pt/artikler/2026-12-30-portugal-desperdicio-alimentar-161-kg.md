@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Diretiva (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Comissão Europeia: Portugal, página do Estado-Membro | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/PT"
   - "Eurostat: Não poder pagar uma refeição com carne ou peixe (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Corrigido a 30.12.2026 | Na primeira versão, o título e o texto falavam em comida desperdiçada. Os dados do Eurostat medem os resíduos alimentares, que incluem também partes não comestíveis, como cascas e ossos. Faltava também a ressalva de que Espanha só cobre parcialmente os resíduos alimentares não comestíveis dos agregados familiares, pelo que a comparação entre países não é totalmente homogénea. O título e o texto foram corrigidos. Obrigado a Selina Juul, da Stop Spild Af Mad, que nos alertou para isto.
 ---
 
 Em Portugal foram gerados 161 quilos de resíduos alimentares por habitante em 2024, segundo os dados mais recentes do [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), publicados a 29 de setembro de 2026. Na UE, a média foi de 129 quilos. Só Chipre, a Dinamarca, a Grécia e a Roménia registaram valores mais altos (cálculo de The Euro Post).

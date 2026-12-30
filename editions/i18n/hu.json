@@ -117,7 +117,6 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Olvasás más országokban",
   "about_relation": "<p>Ez a kiadás a The Euro Post része, amely mind a 27 uniós országot lefedi a {domain} címen. A dán kiadás az Europaposten az europaposten.dk oldalon. A {domain} /dk/ oldalai az europaposten.dk tartalmát tükrözik.</p>",
   "about_rate": "<p>Ez a kiadás {first_date} óta {count} cikket közölt. Ez átlagosan napi {rate} cikk, ha az <a href=\"{root}arkiv/\">archívum</a> minden cikkét számoljuk.</p>",
   "about_rate_empty": "<p>Ez a kiadás még nem közölt cikket. Az archívum üres.</p>",

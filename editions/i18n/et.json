@@ -117,7 +117,6 @@
     "november",
     "detsember"
   ],
-  "read_other_countries": "Loe teistes riikides",
   "about_relation": "<p>See väljaanne kuulub The Euro Posti, mis katab kõik 27 EL-i riiki aadressil {domain}. Taani väljaanne on Europaposten aadressil europaposten.dk. Lehed /dk/ aadressil {domain} kajastavad europaposten.dk sisu.</p>",
   "about_rate": "<p>See väljaanne on alates {first_date} avaldanud {count} artiklit. See on keskmiselt {rate} artiklit päevas, kui kõik <a href=\"{root}arkiv/\">arhiivi</a> artiklid kokku lugeda.</p>",
   "about_rate_empty": "<p>See väljaanne ei ole veel artikleid avaldanud. Arhiiv on tühi.</p>",

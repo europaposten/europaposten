@@ -26,8 +26,6 @@ sources:
   - "Europese Commissie: België, landenpagina voedselverspilling | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/BE"
   - "OVAM: Actieplan voedselverlies en biomassareststromen 2021-2025 | https://ovam-english.vlaanderen.be/action-plan-for-circular-food-loss-and-biomass-residual-flows-2021-2025"
   - "Eurostat: Kan zich geen maaltijd met vlees, vis of vegetarisch alternatief veroorloven (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Gerectificeerd op 30.12.2026 | In de eerste versie werd Eurostats cijfer voor voedselafval, dat ook niet-eetbare delen zoals schillen en beenderen omvat, omschreven als verspild voedsel. Ook ontbrak het voorbehoud dat Spanje niet-eetbaar voedselafval van huishoudens maar gedeeltelijk meetelt, waardoor de vergelijking tussen landen niet helemaal gelijk is. Titel en tekst zijn aangepast. Met dank aan Selina Juul van Stop Spild Af Mad, die ons hierop wees.
 ---
 
 In België ontstond in 2024 per inwoner 137 kilo voedselafval. Dat blijkt uit de nieuwste cijfers van [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die op 29 september 2026 werden gepubliceerd. In de hele EU was dat gemiddeld 129 kilo. België staat daarmee op de zevende plaats van de 27 lidstaten (berekening van The Euro Post).

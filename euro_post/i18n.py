@@ -18,7 +18,7 @@ REQUIRED_KEYS = (
     "editor_label", "contact_label", "publisher_label",
     "ai_note", "ai_footer", "empty_front", "empty_list",
     "more_news", "all_articles", "min_read", "edited_by", "updated",
-    "sources", "corrections_h", "read_also", "read_other_countries", "faq_h", "kort_fortalt",
+    "sources", "corrections_h", "read_also", "faq_h", "kort_fortalt",
     "search_h", "search_help", "search_placeholder", "search_noscript",
     "not_found", "go_home",
     "about_title", "about_summary", "about_body",

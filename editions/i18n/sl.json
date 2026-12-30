@@ -117,7 +117,6 @@
     "novembra",
     "decembra"
   ],
-  "read_other_countries": "Berite v drugih državah",
   "about_relation": "<p>Ta izdaja je del The Euro Post, strani za vseh 27 držav EU na {domain}. Danska izdaja je Europaposten na europaposten.dk. Strani pod /dk/ na {domain} zrcalijo europaposten.dk.</p>",
   "about_rate": "<p>Ta izdaja je od {first_date} objavila {count} člankov. To je povprečno {rate} članka na dan, če štejemo vse članke v <a href=\"{root}arkiv/\">arhivu</a>.</p>",
   "about_rate_empty": "<p>Ta izdaja še ni objavila člankov. Arhiv je prazen.</p>",

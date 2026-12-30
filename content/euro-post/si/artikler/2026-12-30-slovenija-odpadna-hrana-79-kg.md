@@ -24,8 +24,6 @@ sources:
   - "Eurostat: Food waste in the EU, 129 kg per person in 2024 (29. september 2026) | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260929-1"
   - "EUR-Lex: Direktiva (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Evropska komisija: Slovenija, stran države članice | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/SI"
-rettelser:
-  - Popravljeno 30.12.2026 | V prvi različici je naslov navajal, da Slovenija zavrže 79 kilogramov hrane na prebivalca. Podatki Eurostata merijo odpadno hrano, ki vključuje tudi neužitne dele, kot so olupki in kosti. Manjkal je tudi pridržek, da Španija le delno zajema neužitno odpadno hrano iz gospodinjstev, zato primerjava med državami ni povsem enotna. Naslov in besedilo sta popravljena. Hvala Selini Juul iz Stop Spild Af Mad, ki nas je na to opozorila.
 ---
 
 V Sloveniji je leta 2024 nastalo 79 kilogramov odpadne hrane na prebivalca, kažejo najnovejši podatki [Eurostata](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), objavljeni 29. septembra 2026. Povprečje EU je bilo 129 kilogramov. Manj odpadne hrane na prebivalca so imele le Španija, Litva in Slovaška.

@@ -117,7 +117,6 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Læs i andre lande",
   "about_relation": "<p>Denne udgave er en del af The Euro Post, samlepunktet for alle 27 EU-lande på {domain}. Den danske udgave er Europaposten på europaposten.dk. Siderne under /dk/ på {domain} spejler europaposten.dk.</p>",
   "about_rate": "<p>Denne udgave har udgivet {count} artikler siden {first_date}. Det er i gennemsnit {rate} artikler om dagen, når alle artikler i <a href=\"{root}arkiv/\">arkivet</a> tælles med.</p>",
   "about_rate_empty": "<p>Denne udgave har endnu ikke udgivet artikler. Arkivet er tomt.</p>",

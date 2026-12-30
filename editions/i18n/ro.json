@@ -117,7 +117,6 @@
     "noiembrie",
     "decembrie"
   ],
-  "read_other_countries": "Citiți în alte țări",
   "about_relation": "<p>Această ediție face parte din The Euro Post, site-ul comun celor 27 de țări UE pe {domain}. Ediția daneză este Europaposten pe europaposten.dk. Paginile de sub /dk/ pe {domain} oglindesc europaposten.dk.</p>",
   "about_rate": "<p>Această ediție a publicat {count} articole din {first_date}. Asta înseamnă în medie {rate} articole pe zi, numărând toate articolele din <a href=\"{root}arkiv/\">arhivă</a>.</p>",
   "about_rate_empty": "<p>Această ediție nu a publicat încă articole. Arhiva este goală.</p>",

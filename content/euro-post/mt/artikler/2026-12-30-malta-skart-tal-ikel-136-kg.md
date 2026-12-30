@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direttiva (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "ERA: Intent and Objectives, Malta Food Waste Prevention Programme | https://era.org.mt/intent-and-objectives-malta-food-waste-prevention-programme/"
   - "Eurostat: Nies li ma jifilħux għal ikla bil-laħam jew bil-ħut (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Ikkoreġut fit-30.12.2026 | Fl-ewwel verżjoni, it-titlu qal li Malta tarmi 136 kilo ikel għal kull persuna. Iċ-ċifri tal-Eurostat ikejlu l-iskart tal-ikel, li jinkludi wkoll partijiet li ma jittieklux, bħall-qxur u l-għadam. Kienet nieqsa wkoll ir-riżerva li Spanja tkopri biss parzjalment l-iskart tal-ikel li ma jittikilx mid-djar, għalhekk it-tqabbil bejn il-pajjiżi mhuwiex kompletament uniformi. It-titlu u t-test ġew ikkoreġuti. Grazzi lil Selina Juul ta' Stop Spild Af Mad, li ġibditilna l-attenzjoni.
 ---
 
 Fl-2024, Malta rreġistrat 136-il kilo skart tal-ikel għal kull persuna, skont l-aħħar ċifri [tal-Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) ippubblikati fid-29 ta' Settembru 2026. Il-medja tal-UE kienet 129 kilo. Malta tinsab fid-disa' post fost is-27 Stat Membru (kalkolu ta' The Euro Post).

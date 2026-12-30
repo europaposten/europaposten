@@ -25,8 +25,6 @@ sources:
   - "EUR-Lex: Direktiva (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Europska komisija: Hrvatska, stranica države članice | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/HR"
   - "Zakon.hr: Pravilnik o doniranju hrane i hrane za životinje (NN 91/2019) | https://www.zakon.hr/c/podzakonski-propis/40405/nn-91-2019-%2827.9.2019.%29%2C-pravilnik-o-doniranju-hrane-i-hrane-za-zivotinje"
-rettelser:
-  - Ispravljeno 30.12.2026 | U prvoj je verziji naslov navodio da Hrvatska baca 122 kilograma hrane po stanovniku. Podaci Eurostata mjere otpad od hrane, koji uključuje i nejestive dijelove, primjerice kore i kosti. Nedostajala je i ograda da Španjolska samo djelomično obuhvaća nejestivi otpad od hrane iz kućanstava, pa usporedba među državama nije posve ujednačena. Naslov i tekst su ispravljeni. Zahvaljujemo Selini Juul iz Stop Spild Af Mad, koja nas je na to upozorila.
 ---
 
 U Hrvatskoj je 2024. nastalo 122 kilograma otpada od hrane po stanovniku, pokazuju najnoviji podaci [Eurostata](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) objavljeni 29. rujna 2026. Prosjek EU-a bio je 129 kilograma. Hrvatska je na 18. mjestu među 27 država članica (izračun The Euro Posta).

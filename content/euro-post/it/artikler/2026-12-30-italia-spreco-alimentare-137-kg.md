@@ -26,8 +26,6 @@ sources:
   - "Normattiva: Legge 19 agosto 2016, n. 166 | https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016;166"
   - "Commissione europea: Italia, pagina paese sullo spreco alimentare | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/IT"
   - "Eurostat: Non potersi permettere un pasto con carne o pesce (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
-rettelser:
-  - Corretto il 30.12.2026 | Nella prima versione il testo parlava di cibo sprecato. I dati Eurostat misurano i rifiuti alimentari, che comprendono anche le parti non commestibili, come bucce e ossa. Mancava inoltre la riserva secondo cui la Spagna copre solo in parte i rifiuti alimentari non commestibili delle famiglie, per cui il confronto tra paesi non è del tutto omogeneo. Titolo e testo sono stati corretti. Grazie a Selina Juul di Stop Spild Af Mad, che ce lo ha segnalato.
 ---
 
 Nel 2024 in Italia sono stati prodotti 137 chili di rifiuti alimentari per abitante, secondo gli ultimi dati [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) pubblicati il 29 settembre 2026. La media dell'UE era di 129 chili. L'Italia è ottava fra i 27 paesi membri (calcolo di The Euro Post).

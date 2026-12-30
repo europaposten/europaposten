@@ -117,7 +117,6 @@
     "marraskuuta",
     "joulukuuta"
   ],
-  "read_other_countries": "Lue muissa maissa",
   "about_relation": "<p>Tämä painos kuuluu The Euro Postiin, kaikkien 27 EU-maan sivustoon osoitteessa {domain}. Tanskan painos on Europaposten osoitteessa europaposten.dk. Sivut /dk/ osoitteessa {domain} vastaavat europaposten.dk-sivustoa.</p>",
   "about_rate": "<p>Tämä painos on julkaissut {count} artikkelia {first_date} alkaen. Se on keskimäärin {rate} artikkelia päivässä, kun kaikki <a href=\"{root}arkiv/\">arkiston</a> artikkelit lasketaan.</p>",
   "about_rate_empty": "<p>Tämä painos ei ole vielä julkaissut artikkeleita. Arkisto on tyhjä.</p>",

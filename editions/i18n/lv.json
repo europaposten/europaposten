@@ -117,7 +117,6 @@
     "novembra",
     "decembra"
   ],
-  "read_other_countries": "Lasiet citās valstīs",
   "about_relation": "<p>Šis izdevums ir daļa no The Euro Post, visu 27 ES valstu vietnes {domain}. Dānijas izdevums ir Europaposten vietnē europaposten.dk. Lapas /dk/ vietnē {domain} atspoguļo europaposten.dk.</p>",
   "about_rate": "<p>Šis izdevums kopš {first_date} ir publicējis {count} rakstus. Tas ir vidēji {rate} raksti dienā, ja saskaita visus rakstus <a href=\"{root}arkiv/\">arhīvā</a>.</p>",
   "about_rate_empty": "<p>Šis izdevums vēl nav publicējis rakstus. Arhīvs ir tukšs.</p>",

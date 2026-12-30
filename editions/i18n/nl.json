@@ -117,7 +117,6 @@
     "november",
     "december"
   ],
-  "read_other_countries": "Lees in andere landen",
   "about_relation": "<p>Deze editie hoort bij The Euro Post, de site voor alle 27 EU-landen op {domain}. De Deense editie is Europaposten op europaposten.dk. Pagina's onder /dk/ op {domain} spiegelen europaposten.dk.</p>",
   "about_rate": "<p>Deze editie heeft sinds {first_date} {count} artikelen gepubliceerd. Dat is gemiddeld {rate} artikelen per dag, als elk artikel in het <a href=\"{root}arkiv/\">archief</a> meetelt.</p>",
   "about_rate_empty": "<p>Deze editie heeft nog geen artikelen gepubliceerd. Het archief is leeg.</p>",

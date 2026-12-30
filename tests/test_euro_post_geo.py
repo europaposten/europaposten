@@ -157,7 +157,7 @@ class EuroPostGeoTests(unittest.TestCase):
 
     def test_food_waste_hreflang_covers_all_editions(self):
         html = FOOD_DE.read_text(encoding="utf-8")
-        self.assertIn("In anderen Ländern lesen", html)
+        self.assertNotIn("In anderen Ländern lesen", html)
         for ed in EDITIONS:
             self.assertIn(f'hreflang="{ed["hreflang"]}"', html, ed["cc"])
         self.assertIn('hreflang="x-default"', html)
