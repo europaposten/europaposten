@@ -6,6 +6,7 @@ import json
 
 import build
 
+from . import analytics
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
 from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, org_id, person_ld, dataset_creator_ld
@@ -129,6 +130,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
         f'<li><a href="{root}sitemap.xml">Sitemap</a></li>'
             f'<li><a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a> · <a href="{root}rss.xml">RSS</a></li>'
         )
+    hub_privacy = (f'<li><a href="/privacy/">{build.esc(t(lang, "privacy"))}</a></li>') if is_hub else ""
     tagline = t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
     ai_footer = t(lang, "ai_footer")
     return f"""<!doctype html>
@@ -182,7 +184,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     </div>
     <div>
       <p><strong>{build.esc(t(lang, 'footer_about'))}</strong></p>
-      <ul>{footer_about}<li><a href="/">{build.esc(t(lang, 'hub'))}</a></li></ul>
+      <ul>{footer_about}{hub_privacy}<li><a href="/">{build.esc(t(lang, 'hub'))}</a></li>{analytics.settings_link(edition, lang, is_hub)}</ul>
     </div>
   </div>
   <div class="wrap footer-edition">
@@ -194,6 +196,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
   </div>
   <p class="wrap fineprint">{build.esc(ai_footer)} © {now.year} {build.esc(SITE['name'])}</p>
 </footer>
+{analytics.consent_banner(edition, lang, is_hub, t(lang, 'privacy'))}
 <script src="/static/js/eu-data-charts.js" defer></script>
 <script src="/static/js/eu-data-packs.js" defer></script>
 <script src="/static/euro-post-switcher.js" defer></script>
