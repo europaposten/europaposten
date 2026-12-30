@@ -1,0 +1,51 @@
+---
+title: "Ireland wastes 131 kg of food per person, and restaurants waste more than twice the EU average"
+seo_title: "Ireland wastes 131 kg of food per person"
+slug: ireland-food-waste-131-kg
+date: 2026-12-30
+edition: euro-post
+country: IE
+lang: en
+section: klima-miljoe
+type: Nyhed
+author: The Euro Post
+summary: "Ireland threw away 131 kg of food per person in 2024, just above the EU average of 129 kg. Restaurants and food services accounted for 34 kg per person, against 15 kg in the EU, while households wasted far less than the EU average. Ireland aims to halve food waste by 2030."
+description: "Ireland wasted 131 kg of food per person in 2024, close to the EU average of 129 kg. Restaurants produced 34 kg per person, against 15 kg in the EU."
+draft: ja
+# illustration: grafik/food-waste-ie-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+illustration_alt: "Bar chart of food waste in kilograms per person in Ireland and the EU in 2024, by stage. Restaurants and food services: Ireland 34 kg, EU 15 kg. Households: Ireland 41 kg, EU 69 kg."
+illustration_caption: "Food waste per person by stage, Ireland and the EU, 2024."
+illustration_credit: "Chart: The Euro Post. Data: Eurostat (env_wasfw), 2024."
+sources:
+  - "Eurostat: Food waste and food waste prevention by NACE Rev. 2 activity (env_wasfw) | https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table"
+  - "Eurostat: Food waste in the EU, 129 kg per person in 2024 (29 September 2026) | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260929-1"
+  - "EUR-Lex: Directive (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
+  - "Government of Ireland: National Food Waste Prevention Roadmap 2023-2025 | https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-food-waste-prevention-roadmap-2023-2025/"
+  - "European Commission: Ireland, member state page | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/IE"
+---
+
+Ireland wasted 131 kg of food per person in 2024, according to the latest figures from [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), published on 29 September 2026. The EU average was 129 kg. That puts Ireland in the middle of the ranking, 13th of the 27 member states (The Euro Post's calculation).
+
+In total, 708,000 tonnes of food were wasted in Ireland in 2024. Eurostat counts both edible and inedible parts, such as peel and bones, so the figure does not say how much could have been eaten. Because every country uses the same EU method, the figures can still be compared.
+
+The Irish figure has fallen since 2020, when it was 149 kg per person. It was 136 kg in 2022 and 2023, and 131 kg in 2024.
+
+## Eating out weighs heavily
+
+The Irish pattern is unusual. Restaurants and food services produced 34 kg of food waste per person, more than twice the EU average of 15 kg. Only Malta, with 36 kg, was higher.
+
+Households, on the other hand, wasted 41 kg per person, well below the EU average of 69 kg. Households account for 31 per cent of Ireland's food waste, compared with 53 per cent across the EU (The Euro Post's calculation). Retail was at 16 kg per person, against 10 kg in the EU.
+
+## A roadmap and a charter
+
+Ireland is committed to reducing food waste by 50 per cent by 2030, in line with the UN Sustainable Development Goals. The [National Food Waste Prevention Roadmap 2023-2025](https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/national-food-waste-prevention-roadmap-2023-2025/) set out priority actions across the food supply chain, including measurement, segregation, food donation and awareness.
+
+The Environmental Protection Agency runs the national food waste prevention programmes. In June 2023 it launched a revised Food Waste Charter, asking businesses across the food chain to measure and reduce their food waste, according to the [European Commission's page on Ireland](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/IE).
+
+## The EU targets for 2030
+
+Under [Directive (EU) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj), every member state must cut food waste in processing and manufacturing by 10 per cent by the end of 2030. In retail, restaurants and households combined, food waste per person must fall by 30 per cent. The benchmark is the annual average for 2021-2023, and countries must transpose the directive by 17 June 2027.
+
+In Irish food manufacturing, waste averaged about 170,000 tonnes a year in 2021-2023. In 2024 it was 169,000 tonnes, almost unchanged (The Euro Post's calculation). The target is about 153,000 tonnes.
+
+For retail, restaurants and households, the average was 92 kg per person in 2021-2023, and the target is about 64 kg. In 2024 it was 91 kg. Ireland would need to cut this waste by about 30 per cent, and restaurants are a large part of it.
