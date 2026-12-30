@@ -28,7 +28,7 @@ Where this guide is silent, those rules apply. The Euro Post uses the same CVI a
 | Croatia | HR | Croatian | hr | |
 | Cyprus | CY | Greek | el | Separate edition from Greece |
 | Czechia | CZ | Czech | cs | |
-| Denmark | DK | Danish | da | europaposten.dk stays the Danish edition. The DK edition on theeuropost.eu links to it rather than duplicating it, unless Muse decides otherwise. The first DK draft (`dk/artikler/2026-12-30-danmark-madspild-261-kg-naesthoejst-eu.md`) covers the same story as the europaposten.dk food waste article of 30.12. It stays a draft until Muse decides between a canonical link to europaposten.dk and a different angle for /dk/. |
+| Denmark | DK | Danish | da | **Same content as europaposten.dk, always** (Silas, 30.12.2026): theeuropost.eu/dk/ and europaposten.dk must always show the same articles and content, generated automatically from one source. Never publish or maintain a separate DK copy by hand. No manual double publishing. |
 | Estonia | EE | Estonian | et | |
 | Finland | FI | Finnish | fi | Swedish is also official in Finland |
 | France | FR | French | fr | |
@@ -51,6 +51,8 @@ Where this guide is silent, those rules apply. The Euro Post uses the same CVI a
 | Sweden | SE | Swedish | sv | |
 
 Rules for language:
+
+- **Denmark: one source, two addresses.** theeuropost.eu/dk/ and europaposten.dk must always be identical in articles and content (Silas, 30.12.2026). The build must generate both from the same source automatically. Do not write, copy or maintain DK articles separately, and do not double-publish by hand. If the two differ, that is a bug in the build, not an editorial choice. Because the Danish text then exists on two domains, every /dk/ page must set its canonical to the same article on europaposten.dk, and both sites must carry hreflang="da" links to each other. europaposten.dk is the primary address for Danish.
 
 - Write in the edition's language from the start. Do not translate a Danish article sentence by sentence. A shared data story may start from the same dataset, but each edition gets its own lead, its own local angle and its own national sources.
 - Use the language's own conventions for numbers, dates, quotation marks and currency. Examples: 1.234,5 in German, 1 234,5 in French, 1,234.5 in English. Use the quotation marks of the language („…“, «…», “…”).
