@@ -1,0 +1,39 @@
+---
+titel: "Vkladová sadzba končí rok 2026 na 2,75 %"
+dato: 2026-12-30
+forfatter: Muse
+emne: økonomi
+story_id: indlaansrente-eu-2026
+edition: sk
+sprog: sk
+illustration: /billeder/indlaansrente-2026-eu.svg
+illustration_alt: "Graf sadzieb centrálnych bánk na konci roka 2026"
+api_data: "https://api.europaposten.dk/v1/marts/eu_macro_panel?preview=true"
+kilder: ["ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"]
+---
+
+# Vkladová sadzba končí rok 2026 na 2,75 %
+
+Vkladová sadzba Európskej centrálnej banky končí rok 2026 na **2,75 %**, po zvýšeniach v júni, septembri a 23. decembra. Rok sa začal na 2,00 %.
+
+## Slovensko v roku 2026
+
+Slovensko túto sadzbu zdieľa s 21 krajinami eurozóny. Sporitelia môžu dúfať v o niečo lepšie výnosy, kým úvery s pohyblivou sadzbou zdražujú podľa toho, ako rýchlo banky zvýšenie prenesú.
+
+![Miestny graf: vývoj sadzby v roku 2026](/billeder/indlaansrente-2026-sk.svg)
+
+Šesť krajín mimo eura: Rumunsko 6,50 %, Maďarsko 5,50 %, Česko 4,00 %, Poľsko 3,75 %, Dánsko 2,35 %, Švédsko 2,00 %.
+
+![Hlavný graf: sadzby na konci roka 2026](/billeder/indlaansrente-2026-eu.svg)
+
+| Oblasť | Sadzba koniec 2026 |
+|---|---:|
+| ECB (21 krajín) | 2,75 % |
+| Dánsko | 2,35 % |
+| Švédsko | 2,00 % |
+| Česko | 4,00 % |
+| Poľsko | 3,75 % |
+| Maďarsko | 5,50 % |
+| Rumunsko | 6,50 % |
+
+Údaje: ECB a národné centrálne banky cez API Europaposten (api.europaposten.dk), za celý rok 2026; národné sadzby sa zavádzajú do API (issue #516).
