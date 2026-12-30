@@ -14,7 +14,7 @@ from .articles import load_all_articles
 from .data import data_page_tables, data_files
 from .editions import EDITIONS, SITE
 from .i18n import assert_all_languages, sections_for, t, format_date
-from . import render, seo
+from . import analytics, render, seo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public-euro-post"
@@ -82,6 +82,14 @@ def build():
     write(OUT / "for-ai.json", for_ai.dumps(_rec))
     write(OUT / "for-ai.txt", for_ai.euro_hub_txt(_rec))
     write(OUT / "mcp" / "index.html", render.render_hub_mcp())
+    write(OUT / "privacy" / "index.html", render.layout(
+        None, "/", t("en", "privacy_title"),
+        f'<header class="page-head"><h1>{dk.esc(t("en", "privacy_title"))}</h1></header>'
+        + t("en", "privacy_body", editor=SITE["editor"], email=dk.esc(SITE["contact_email"]),
+            country="", language="", domain=SITE["domain"], root="../")
+        + analytics.privacy_section("en"),
+        description=t("en", "privacy_summary"), is_hub=True, page_path="privacy/",
+        canonical_path="privacy/"))
     write_euro_post_indexes(OUT, articles_by_cc)
     write_discovery(OUT, "theeuropost.eu")
     write(OUT / "robots.txt", seo.render_robots())
@@ -97,7 +105,7 @@ def build():
     write(OUT / "data" / "index.html", render.render_hub_data(file_lastmods))
     write(OUT / "sitemap-hub.xml", seo.render_hub_sitemap(
         max([hub_dato, data_dato_hub] + [lm for _p, lm in file_lastmods]),
-        [("data/", data_dato_hub), ("mcp/", hub_dato)] + file_lastmods))
+        [("data/", data_dato_hub), ("mcp/", hub_dato), ("privacy/", hub_dato)] + file_lastmods))
     write(OUT / "om" / "index.html", render.render_redirect("/", "About"))
     write(OUT / "about" / "index.html", render.render_redirect("/", "About"))
 
@@ -146,6 +154,8 @@ def build():
                 body = render.about_body_html(ed, arts)
             else:
                 body = render.page_body(ed, body_k)
+                if slug == "privatlivspolitik":
+                    body += analytics.privacy_section(lang)
                 if slug in ("rettelser-og-klager", "redaktion-og-metode", "vilkaar"):
                     note = t(lang, "press_note")
                     if note not in body:
