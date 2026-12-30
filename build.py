@@ -1512,6 +1512,14 @@ def render_topics(site, sections, arts):
                                "nyheder, ministersvar, forklaringer, faktatjek, analyser og EU-grafer."))
 
 
+def dataset_creator_ld(site):
+    """Skaber/udgiver af et datasæt som fuldt Organization-objekt.
+    Google Search Console kan ikke slå en ren @id-reference op og melder
+    "Ugyldig objekttype for feltet creator", så typen og navnet står direkte her."""
+    return {"@type": "Organization", "@id": site["base_url"] + "/#org", "name": site["navn"],
+            "url": site["base_url"] + "/", "sameAs": SAME_AS}
+
+
 def render_page(site, sections, path: Path, arts=(), slug=None):
     """Simpel side (fx redaktionelle retningslinjer) fra Markdown med front matter.
     Pladsholdere i teksten: {{rettelseslog}}, {{forklaringer}}, {{redaktoer}}, {{email}}, {{antal_artikler}}."""
@@ -1575,11 +1583,15 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
             {"@type": "Dataset", "@id": abs_url + "#dataset", "name": "Europapostens åbne EU-data",
              "description": meta.get("summary", ""), "url": abs_url, "inLanguage": "da",
              "license": "https://creativecommons.org/licenses/by/4.0/",
-             "creator": {"@id": site["base_url"] + "/#org"},
+             "creator": dataset_creator_ld(site),
+             "publisher": dataset_creator_ld(site),
              "isAccessibleForFree": True,
+             "spatialCoverage": {"@type": "Place", "name": "Den Europæiske Union"},
              "distribution": [{"@type": "DataDownload", "contentUrl": site["base_url"] + "/" + f,
                                "encodingFormat": "text/csv" if f.endswith(".csv") else "application/json"} for f in filer]}
         ]}
+        if meta.get("updated"):
+            ld["@graph"][1]["dateModified"] = str(meta["updated"])
         extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     elif slug == "eu-grafer":
         abs_url = f"{site['base_url']}/eu-grafer/"
@@ -1590,10 +1602,15 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
             {"@type": "Dataset", "@id": abs_url + "#dataset", "name": "Europapostens EU-grafer og åbne EU-datasæt",
              "description": "Verificerede sammenligninger mellem Danmark og EU baseret på Eurostat, ECB, OECD, ENTSO-E og andre officielle primærkilder.",
              "url": abs_url, "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "da",
-             "creator": {"@id": site["base_url"] + "/#org"},
+             "creator": dataset_creator_ld(site),
+             "publisher": dataset_creator_ld(site),
+             "isAccessibleForFree": True,
+             "spatialCoverage": {"@type": "Place", "name": "Den Europæiske Union"},
              "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json",
                                "contentUrl": "https://api.europaposten.dk/v1/datapackage.json"}]}
         ]}
+        if meta.get("updated"):
+            ld["@graph"][1]["dateModified"] = str(meta["updated"])
         extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     return layout(site, sections, root, title, content, description=meta.get("summary"),
                   canonical_path=f"{slug}/" if slug else None, extra_head=extra)
