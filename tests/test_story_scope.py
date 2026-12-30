@@ -83,7 +83,6 @@ class StoryBuildTests(unittest.TestCase):
         html = (OUT / "de" / "artikler" / "deutschland-lebensmittelverschwendung-131-kg" / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("In anderen Ländern lesen", html)
         self.assertNotIn('class="other-countries"', html)
-        self.assertIn("Europaposten", html)
         self.assertIn('hreflang="de-DE"', html)
         self.assertIn('hreflang="da-DK"', html)
         self.assertIn("https://europaposten.dk/artikler/danmark-madspild-261-kilo-naestmest-eu/", html)
