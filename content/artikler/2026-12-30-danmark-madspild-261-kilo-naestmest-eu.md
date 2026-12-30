@@ -7,7 +7,7 @@ type: Nyhed
 kicker: EU i tal
 author: Europaposten-redaktionen
 summary: Hver dansker står for 261 kilo madspild om året, dobbelt så meget som EU-gennemsnittet på 129 kilo. Kun Cypern ligger højere. Samtidig skal Danmark frem mod 2030 skære 10 procent af madspildet i fødevareindustrien og 30 procent i butikker, restauranter og hjem, og Stop Spild Af Mad vil have mere af overskudsmaden ud til mennesker, der mangler mad.
-draft: ja
+draft: nej
 illustration: madspild-eu-graf-2024.png
 illustration_alt: "Liggende søjlediagram over madspild i kilo pr. indbygger i EU-landene i 2024. Cypern ligger højest med 295 kg, derefter Danmark med 261 kg, Grækenland med 208 kg og Rumænien med 188 kg. EU-gennemsnittet er 129 kg. Lavest ligger Spanien med 54 kg, Litauen med 68 kg og Slovakiet med 72 kg. For Bulgarien, Tyskland og Rumænien er tallet fra 2023. Kilde: Eurostat (env_wasfw)."
 illustration_caption: "261 kilo madspild pr. dansker i 2024 mod 129 kilo i EU som helhed. Kun Cypern ligger højere."
