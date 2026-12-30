@@ -33,3 +33,9 @@ Les six pays de l'UE hors zone euro ont leurs propres taux : Roumanie 6,50 %, Ho
 | Roumanie | 6,50 % |
 
 Données : BCE et banques centrales nationales, via l'API d'Europaposten (api.europaposten.dk) ; les taux nationaux sont en cours d'intégration à l'API (issue #516).
+
+## La Belgique en 2026 : l'évolution locale
+
+Le taux de dépôt de la BCE a augmenté en trois étapes : 2,00 % en début d'année, 2,25 % le 17 juin, 2,50 % le 16 septembre et 2,75 % le 23 décembre.
+
+![Graphique local : évolution du taux en 2026](/billeder/indlaansrente-2026-be.svg)
