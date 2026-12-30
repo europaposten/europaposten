@@ -16,10 +16,6 @@ ROOT = Path(__file__).resolve().parent.parent
 AI = ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended")
 
 
-def dt_now_prefix():
-    return dt.datetime.now(dk.TZ).strftime("%Y-%m-%dT%H:%M")
-
-
 class EuroPostBuildTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -90,7 +86,15 @@ class EuroPostBuildTests(unittest.TestCase):
         second = (self.out / "de" / "sitemap.xml").read_text(encoding="utf-8")
         self.assertEqual(re.findall(r"<lastmod>[^<]+</lastmod>", first),
                          re.findall(r"<lastmod>[^<]+</lastmod>", second))
-        self.assertNotIn(dt_now_prefix(), first)
+        # Sammenlign med kildefilernes git-dato frem for det aktuelle minut:
+        # en commit, der netop er lavet, har samme minut som bygget.
+        self.assertNotIn("<lastmod></lastmod>", first)
+        for ed in [e for e in EDITIONS if e["cc"] == "de"]:
+            sources = [ROOT / "editions" / "i18n" / f"{ed['lang']}.json", ROOT / "editions" / "editions.json"]
+            dates = [d for d in (dk.git_dato(p) for p in sources) if d]
+            if dates:
+                page = "https://theeuropost.eu/de/om-os/"
+                self.assertIn(f"<url><loc>{page}</loc><lastmod>{max(dates)}</lastmod>", first)
 
     def test_tom_udgave_er_noindex(self):
         from euro_post import render
