@@ -46,5 +46,23 @@ class DkSpejlingTest(unittest.TestCase):
             self.assertIn("euro-post", a.path.parts)
 
 
+    def test_billeder_i_brodteksten_peger_pa_eksisterende_filer(self):
+        import re
+        from euro_post.articles import IMAGES, euro_inline_images
+
+        for a in self.dk:
+            for tag in re.findall(r'<figure class="story-illustration inline-illustration"><img [^>]*>', a.body_html):
+                src = re.search(r' src="([^"]+)"', tag).group(1)
+                self.assertTrue(src.startswith("/billeder/"), src)
+                self.assertTrue((IMAGES / src[len("/billeder/"):]).is_file(), src)
+                self.assertNotIn("srcset=", tag)
+
+        html = ('<figure class="story-illustration inline-illustration"><img src="../../billeder/x.jpg" '
+                'srcset="../../billeder/w400/x.jpg 400w" sizes="100vw" alt="x"></figure>')
+        self.assertEqual(
+            euro_inline_images(html),
+            '<figure class="story-illustration inline-illustration"><img src="/billeder/x.jpg" alt="x"></figure>',
+        )
+
 if __name__ == "__main__":
     unittest.main()
