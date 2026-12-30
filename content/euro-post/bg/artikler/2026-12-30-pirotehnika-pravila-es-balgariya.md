@@ -7,7 +7,12 @@ summary: "В България изделията F2 и F3 се продават 
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Сатирична графика: категориите на ЕС F1-F4, възрастови граници 12, 16 и 18 години; F4 само за професионалисти."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "pirotehnika-pravila-es-balgariya"
+section: "politik"
+lang: "bg"
+country: "BG"
+edition: "euro-post"
 sources:
   - title: "Директива 2013/29/ЕС за пиротехническите изделия (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/BG/TXT/?uri=celex%3A32013L0029"
