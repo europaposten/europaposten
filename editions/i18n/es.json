@@ -127,5 +127,13 @@
   "hub_data_summary": "Enlaces a las páginas de datos de las 27 ediciones de The Euro Post y a los archivos comunes de la UE.",
   "hub_data_intro": "<p>Cada edición publica tablas HTML de su país. Los archivos siguientes son las fuentes comunes. Pueden reutilizarse con crédito bajo CC BY 4.0.</p>",
   "hub_about_title": "Sobre The Euro Post",
-  "hub_about_summary": "The Euro Post publica una edición completa de noticias de la UE para cada uno de los 27 Estados miembros."
+  "hub_about_summary": "The Euro Post publica una edición completa de noticias de la UE para cada uno de los 27 Estados miembros.",
+  "share": "Compartir artículo",
+  "link_copied": "Enlace copiado",
+  "read_aloud": "Escuchar",
+  "stop_reading": "Detener la escucha",
+  "newsletter": "Boletín",
+  "newsletter_text": "Sigue las principales noticias europeas de tu edición por RSS, o escribe a la redacción.",
+  "search_no_results": "Ningún artículo coincide con tu búsqueda.",
+  "search_results": "resultados"
 }

@@ -5,3 +5,7 @@
 .hub-editions a:hover{border-color:var(--accent)}
 .hub-editions strong{display:block;font-family:var(--serif);font-size:1.15rem}
 .hub-editions span{color:var(--muted);font-size:.9rem}
+.article-tools{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin:1rem 0}
+.tool-btn{display:inline-block;padding:.45rem .9rem;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;cursor:pointer;font:inherit;text-decoration:none}
+.soeg-form{display:flex;gap:.6rem;margin:1rem 0}.soeg-form input{flex:1;padding:.6rem;font:inherit}.soeg-form button{padding:.6rem 1.1rem;font:inherit;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

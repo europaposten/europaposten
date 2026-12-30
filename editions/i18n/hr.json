@@ -127,5 +127,13 @@
   "hub_data_summary": "Poveznice na podatkovne stranice svih 27 izdanja The Euro Posta i na zajedničke datoteke EU-a.",
   "hub_data_intro": "<p>Svako izdanje objavljuje HTML tablice za svoju zemlju. Datoteke u nastavku zajednički su izvori. Smiju se ponovno koristiti uz navođenje izvora pod CC BY 4.0.</p>",
   "hub_about_title": "O The Euro Postu",
-  "hub_about_summary": "The Euro Post objavljuje cjelovito izdanje vijesti iz EU-a za svaku od 27 država članica."
+  "hub_about_summary": "The Euro Post objavljuje cjelovito izdanje vijesti iz EU-a za svaku od 27 država članica.",
+  "share": "Podijeli članak",
+  "link_copied": "Poveznica kopirana",
+  "read_aloud": "Poslušaj",
+  "stop_reading": "Zaustavi slušanje",
+  "newsletter": "Newsletter",
+  "newsletter_text": "Pratite najvažnije vijesti iz EU-a u svom izdanju putem RSS-a ili pišite uredništvu.",
+  "search_no_results": "Nijedan članak ne odgovara vašem pretraživanju.",
+  "search_results": "rezultata"
 }

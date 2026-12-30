@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import shutil
 from pathlib import Path
 
@@ -140,7 +141,38 @@ def build():
         about_target = "https://europaposten.dk/om-os/" if ed["cc"] == "dk" else f"{ed['cc']}/om-os/"
         write(dest / "om" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
         write(dest / "about" / "index.html", render.render_redirect(about_target, t(ed["lang"], "about_title")))
-        # data page with HTML tables and Dataset JSON-LD
+            # Search (like europaposten.dk/soeg/): index + JS form page
+        lang = ed["lang"]
+        idx = [{"t": a.title, "s": getattr(a, "summary", ""), "e": getattr(a, "topic", ""),
+                "k": getattr(a, "section", ""), "d": str(getattr(a, "date", "")),
+                "u": f"/{ed['cc']}/artikler/{a.slug}/"} for a in arts]
+        write(dest / "soeg-data.json", json.dumps(idx, ensure_ascii=False))
+        esc = render.build.esc
+        search_body = (
+            f'<form class="soeg-form" id="soeg-form" role="search" data-index="/{ed["cc"]}/soeg-data.json" '
+            f'data-no-results="{esc(t(lang, "search_no_results"))}" data-results="{esc(t(lang, "search_results"))}">'
+            f'<label class="sr-only" for="soeg-q">{esc(t(lang, "search"))}</label>'
+            f'<input id="soeg-q" name="q" type="search" placeholder="{esc(t(lang, "search_placeholder"))}" autocomplete="off">'
+            f'<button type="submit">{esc(t(lang, "search"))}</button></form>'
+            f'<p id="soeg-status" role="status" aria-live="polite"></p><div id="soeg-resultater"></div>'
+            f'<noscript><p>{esc(t(lang, "search_noscript"))}</p></noscript>'
+            '<script src="/static/euro-soeg.js" defer></script>')
+        write(dest / "soeg" / "index.html", render.render_static_page(
+            ed, "soeg", t(lang, "search_h"), t(lang, "search_help"), search_body, articles_by_cc, robots="noindex, follow"))
+        # Newsletter page: RSS follow + contact (no per-language signup list exists yet)
+        nl_body = (f'<p>{esc(t(lang, "newsletter_text"))}</p>'
+            f'<p><a class="tool-btn" href="/{ed["cc"]}/rss.xml">{esc(t(lang, "rss"))}</a> '
+            f'<a class="tool-btn" href="/{ed["cc"]}/sitemap.xml">Sitemap</a></p>')
+        write(dest / "nyhedsbrev" / "index.html", render.render_static_page(
+            ed, "nyhedsbrev", t(lang, "newsletter"), t(lang, "newsletter_text"), nl_body, articles_by_cc))
+        lastmods["nyhedsbrev/"] = i18n_dato
+        # Per-edition 404 in the edition language
+        nf_body = (f'<p>{esc(t(lang, "not_found"))}</p>'
+            f'<p><a href="/{ed["cc"]}/">{esc(t(lang, "go_home"))}</a> · '
+            f'<a href="/{ed["cc"]}/soeg/">{esc(t(lang, "search"))}</a></p>')
+        write(dest / "404.html", render.render_static_page(
+            ed, "404", "404", t(lang, "not_found"), nf_body, articles_by_cc))
+    # data page with HTML tables and Dataset JSON-LD
         lang = ed["lang"]
         data_title = t(lang, "data_title")
         data_sum = t(lang, "data_summary", country=ed["country_name"])
@@ -173,13 +205,8 @@ def build():
         write(dest / "data" / "index.html",
               render.render_static_page(ed, "data", data_title, data_sum, body, articles_by_cc, extra=seo.json_ld(ds)))
         lastmods["data/"] = data_dato
-        write(dest / "soeg" / "index.html",
-              render.render_static_page(ed, "soeg", t(lang, "search_h"),
-                                        t(lang, "search_help", n=str(len(arts))),
-                                        f"<p>{dk.esc(t(lang, 'search_noscript'))}</p>",
-                                        articles_by_cc, robots="noindex, follow"))
         write(dest / "rss.xml", seo.render_rss(ed, arts))
-        edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/"] + [f"sektion/{s}/" for s in sections]
+        edition_pages = [p[0] + "/" for p in PAGES] + ["data/", "arkiv/", "nyhedsbrev/"] + [f"sektion/{s}/" for s in sections]
         write(dest / "sitemap.xml", seo.render_edition_sitemap(ed, arts, edition_pages, lastmods, i18n_dato, articles_by_cc))
         write(dest / "news-sitemap.xml", seo.render_news_sitemap(ed, arts, now))
         write(dest / "llms.txt", seo.render_llms(ed, arts))

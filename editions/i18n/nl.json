@@ -127,5 +127,13 @@
   "hub_data_summary": "Links naar de datapagina's van alle 27 edities van The Euro Post en naar de gedeelde EU-bestanden.",
   "hub_data_intro": "<p>Elke editie publiceert HTML-tabellen voor haar land. De bestanden hieronder zijn de gedeelde bronnen. Hergebruik met naamsvermelding onder CC BY 4.0.</p>",
   "hub_about_title": "Over The Euro Post",
-  "hub_about_summary": "The Euro Post publiceert een volledige EU-nieuwseditie voor elk van de 27 lidstaten."
+  "hub_about_summary": "The Euro Post publiceert een volledige EU-nieuwseditie voor elk van de 27 lidstaten.",
+  "share": "Artikel delen",
+  "link_copied": "Link gekopieerd",
+  "read_aloud": "Voorlezen",
+  "stop_reading": "Stop voorlezen",
+  "newsletter": "Nieuwsbrief",
+  "newsletter_text": "Volg het belangrijkste EU-nieuws van uw editie via RSS, of schrijf naar de redactie.",
+  "search_no_results": "Geen artikelen komen overeen met uw zoekopdracht.",
+  "search_results": "resultaten"
 }

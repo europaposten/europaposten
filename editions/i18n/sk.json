@@ -127,5 +127,13 @@
   "hub_data_summary": "Odkazy na dátové stránky všetkých 27 vydaní The Euro Post a na spoločné súbory EÚ.",
   "hub_data_intro": "<p>Každé vydanie zverejňuje HTML tabuľky pre svoju krajinu. Súbory nižšie sú spoločné zdroje. Možno ich znova použiť s uvedením zdroja pod CC BY 4.0.</p>",
   "hub_about_title": "O The Euro Post",
-  "hub_about_summary": "The Euro Post vydáva plné spravodajské vydanie o EÚ pre každý z 27 členských štátov."
+  "hub_about_summary": "The Euro Post vydáva plné spravodajské vydanie o EÚ pre každý z 27 členských štátov.",
+  "share": "Zdieľať článok",
+  "link_copied": "Odkaz skopírovaný",
+  "read_aloud": "Vypočuť",
+  "stop_reading": "Zastaviť počúvanie",
+  "newsletter": "Newsletter",
+  "newsletter_text": "Sledujte najdôležitejšie správy z EÚ vo vašom vydaní cez RSS, alebo napíšte redakcii.",
+  "search_no_results": "Žiadny článok nezodpovedá vášmu hľadaniu.",
+  "search_results": "výsledkov"
 }

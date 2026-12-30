@@ -127,5 +127,13 @@
   "hub_data_summary": "Links to the open-data pages of all 27 Euro Post editions, plus the shared EU data files.",
   "hub_data_intro": "<p>Each edition publishes HTML tables for its country. The files below are the shared sources. They may be reused with credit under CC BY 4.0.</p>",
   "hub_about_title": "About The Euro Post",
-  "hub_about_summary": "The Euro Post publishes a full EU-news edition for each of the 27 member states."
+  "hub_about_summary": "The Euro Post publishes a full EU-news edition for each of the 27 member states.",
+  "share": "Share article",
+  "link_copied": "Link copied",
+  "read_aloud": "Listen",
+  "stop_reading": "Stop listening",
+  "newsletter": "Newsletter",
+  "newsletter_text": "Follow the most important EU news from your edition via RSS, or write to the editors.",
+  "search_no_results": "No articles match your search.",
+  "search_results": "results"
 }

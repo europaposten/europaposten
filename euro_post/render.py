@@ -100,6 +100,9 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
             f'<li><a href="{root}privatlivspolitik/">{build.esc(t(lang, "privacy"))}</a></li>'
             f'<li><a href="{root}vilkaar/">{build.esc(t(lang, "terms"))}</a></li>'
             f'<li><a href="{root}data/">{build.esc(t(lang, "data"))}</a></li>'
+        f'<li><a href="{root}nyhedsbrev/">{build.esc(t(lang, "newsletter"))}</a></li>'
+        f'<li><a href="{root}soeg/">{build.esc(t(lang, "search"))}</a></li>'
+        f'<li><a href="{root}sitemap.xml">Sitemap</a></li>'
             f'<li><a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a> · <a href="{root}rss.xml">RSS</a></li>'
         )
     tagline = t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
@@ -353,7 +356,8 @@ def render_article(edition, a, arts, articles_by_cc):
     <p class="meta">{build.esc(t(lang, 'edited_by'))} {build.esc(SITE['editor'])} · <time datetime="{a.date.isoformat()}">{build.esc(format_date(lang, a.date))}</time>{updated} · {a.minutes} {build.esc(t(lang, 'min_read'))}</p>
   </header>
   {kort}
-  <div class="story-body">{a.body_html}</div>
+  <div class="article-tools" data-copied-label="{build.esc(t(lang, "link_copied"))}" data-read-label="{build.esc(t(lang, "read_aloud"))}" data-stop-label="{build.esc(t(lang, "stop_reading"))}" data-lang="{build.esc(edition["locale"])}"><button type="button" class="tool-btn" data-share>{build.esc(t(lang, "share"))}</button><button type="button" class="tool-btn" data-read-aloud>{build.esc(t(lang, "read_aloud"))}</button><span class="tool-status" role="status" aria-live="polite"></span></div>
+<div class="story-body">{a.body_html}</div><script src="/static/euro-artikel.js" defer></script>
   {corr_html}
   <footer class="story-foot">
     {faq_html}{sources}
