@@ -34,3 +34,9 @@ Die sechs EU-Länder ohne Euro haben eigene Zinsen: Rumänien 6,50 Prozent, Unga
 | Rumänien | 6,50 % |
 
 Daten: EZB und nationale Notenbanken, über die API von Europaposten (api.europaposten.dk); nationale Zinsen werden in die API aufgenommen (Issue #516).
+
+## Österreich 2026: die lokale Entwicklung
+
+Der EZB-Einlagenzins stieg in drei Schritten: 2,00 % zu Jahresbeginn, 2,25 % ab 17. Juni, 2,50 % ab 16. September und 2,75 % ab 23. Dezember.
+
+![Lokale Grafik: Zinsentwicklung 2026](/billeder/indlaansrente-2026-at.svg)
