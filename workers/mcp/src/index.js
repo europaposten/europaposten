@@ -1,4 +1,5 @@
 import { createMcpHandler } from "agents/mcp/server";
+import { discoveryResponse } from "./discovery.js";
 import { createServer } from "./server.js";
 
 const CORS = {
@@ -77,6 +78,8 @@ export default {
     if (url.pathname === "/" || url.pathname === "") {
       return landing();
     }
+    const discovery = discoveryResponse(url.pathname);
+    if (discovery) return discovery;
     if (url.pathname === "/health") {
       return withCors(
         new Response(JSON.stringify({ status: "ok", server: "the-euro-post-mcp" }), {

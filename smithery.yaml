@@ -1,0 +1,10 @@
+name: the-euro-post
+displayName: The Euro Post
+description: Read-only news and EU data from The Euro Post and Europaposten.
+homepage: https://theeuropost.eu/mcp/
+runtime: remote
+remote:
+  transport: streamable-http
+  url: https://mcp.theeuropost.eu/mcp
+auth:
+  type: none

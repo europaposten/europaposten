@@ -18,6 +18,7 @@ Planlagte artikler (`draft: ja` med en dato, der er nået) publiceres dagligt kl
 - Hvert push eller merge til `main` bygger og udgiver europaposten.dk via `.github/workflows/pages.yml`.
 - The Euro Post (theeuropost.eu) bygges med `python3 build_euro_post.py` og udgives via `.github/workflows/euro-post.yml` til Cloudflare, når secrets `CLOUDFLARE_API_TOKEN` og `CLOUDFLARE_ACCOUNT_ID` er sat. Se `docs/theeuropost-dns.md`. Et merge lavet med GITHUB_TOKEN udløser ikke push-workflowen, så den planlagte publicering starter `pages.yml` eksplicit.
 - Den offentlige MCP-server udgives via `.github/workflows/mcp.yml` til Cloudflare Worker `the-euro-post-mcp`. Endpoint: `https://mcp.theeuropost.eu/mcp`. Se `docs/mcp.md`.
+- `server.json` udgives til MCP Registry via `.github/workflows/publish-mcp-registry.yml` med GitHub OIDC.
 - Før `python3 build.py` kører `scripts/sync_eu_data.py`. Hvis repo-hemmelighederne `R2_ENDPOINT`, `R2_BUCKET`, `R2_ACCESS_KEY_ID` og `R2_SECRET_ACCESS_KEY` er sat, hentes grafpakker fra Cloudflare R2 (`exports/europaposten/`), `news_signals.md` og gold-marts for elstrømme, TED, lobbyregister og sanktioner. Manglende valgfri filer springes over. Uden nøgler hentes de offentlige preview-rækker fra `https://api.europaposten.dk`. Hvis preview også fejler, bruges de committede fallback-filer i `static/data/eu-platform/`. En ekstra daglig kørsel kl. 05:30 UTC henter morgenens tal efter dataplatformens egen kørsel.
 
 _Opdateret 17. december 2026: auto-merge fjernet og erstattet af "Tjek PR"._
