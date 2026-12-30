@@ -73,7 +73,8 @@ Wrangler læser tokenet fra miljøvariablen `CLOUDFLARE_API_TOKEN`. Skriv det ik
 3. Merge PR'en (Muse reviewer; ingen auto-merge).
 4. Når zonen er Active: tilføj custom domains på Workeren, eller fjern kommentaren i `wrangler.toml` og kør workflowet igen.
 5. Tjek:
-   - `https://theeuropost.eu/` med en browser fra Tyskland → 302 til `/de/`
+   - `https://theeuropost.eu/` med cookie `euro_post_edition=es` → 302 til `/es/`
+   - `https://theeuropost.eu/` med `Accept-Language: de-DE` fra en dansk IP → 302 til `/de/`
    - Googlebot på `/` → 200 og hubben, ingen redirect
    - `https://theeuropost.eu/de/` → 200, ingen redirect
    - `https://europaposten.dk/` uændret

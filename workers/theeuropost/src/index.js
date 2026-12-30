@@ -1,7 +1,8 @@
 /**
  * The Euro Post edge worker.
  * Only `/` may 302 to an edition. Subpages never redirect.
- * Cookie overrides geo. Crawlers see the English hub.
+ * Order: cookie, Accept-Language, IP country, hub.
+ * Crawlers see the English hub.
  */
 const COOKIE = "euro_post_edition";
 
@@ -30,10 +31,22 @@ const LANG_DEFAULT_CC = {
   de: "de", fr: "fr", nl: "nl", el: "gr", da: "dk", sv: "se", fi: "fi",
   es: "es", it: "it", pt: "pt", pl: "pl", ro: "ro", cs: "cz", sk: "sk",
   sl: "si", hu: "hu", bg: "bg", hr: "hr", et: "ee", lv: "lv", lt: "lt",
-  mt: "mt", ga: "ie", lb: "lu",
+  mt: "mt", ga: "ie", lb: "lu", en: "ie",
+};
+
+const SHARED_LANG_IP = {
+  de: { AT: "at", LU: "lu" },
+  el: { CY: "cy" },
+  fr: { BE: "be", LU: "lu" },
+  nl: { BE: "be" },
 };
 
 const CRAWLER_RE = /(googlebot|google-inspectiontool|storebot-google|bingbot|bingpreview|slurp|duckduckbot|baiduspider|yandex|facebookexternalhit|twitterbot|linkedinbot|applebot|gptbot|chatgpt-user|oai-searchbot|claudebot|claude-searchbot|claude-user|perplexitybot|perplexity-user|google-extended|applebot-extended|bytespider|ccbot|anthropic|semrush|ahrefs|mj12bot|dotbot|petalbot|ia_archiver|archive.org_bot|rogerbot|screaming frog)/i;
+
+const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'";
+
+const HASHED_STATIC_RE = /^\/static\/.+\.[0-9a-f]{8,}\.(?:css|js)$/;
+const HASHED_IMAGE_RE = /^\/billeder\/r\/[0-9a-f]{8,}\//;
 
 function isCrawler(ua) {
   return Boolean(ua && CRAWLER_RE.test(ua));
@@ -65,24 +78,32 @@ function parseAcceptLanguage(header) {
       }
     }
     return { q, lang: (lang || "").trim().toLowerCase() };
-  }).filter((x) => x.lang).sort((a, b) => b.q - a.q).map((x) => x.lang);
+  }).filter((x) => x.lang && x.lang !== "*").sort((a, b) => b.q - a.q).map((x) => x.lang);
 }
 
 function editionFromLanguage(tag, country) {
   const norm = tag.toLowerCase().replace("_", "-");
   const [primary, regionRaw] = norm.split("-");
   const region = (regionRaw || "").toUpperCase();
+  const countryCode = (country || "").toUpperCase();
+  if (primary === "sv" && region === "FI") return countryCode === "FI" ? "fi" : "se";
   if (region && COUNTRY_TO_CC[region]) {
     const cc = COUNTRY_TO_CC[region];
     const ed = EDITIONS[cc];
     if (ed.lang === primary || ((primary === "en" || primary === "ga") && cc === "ie")) return cc;
+    const shared = SHARED_LANG_IP[primary] || {};
+    if (shared[region]) return shared[region];
+    if (primary === "de" && region === "LU") return "lu";
   }
-  if (country && COUNTRY_TO_CC[country]) {
-    const cc = COUNTRY_TO_CC[country];
-    if (EDITIONS[cc].lang === primary) return cc;
-  }
-  if (primary === "en") return null;
+  const shared = SHARED_LANG_IP[primary];
+  if (shared && shared[countryCode]) return shared[countryCode];
+  if (primary === "en") return "ie";
   return LANG_DEFAULT_CC[primary] || null;
+}
+
+function editionFromPath(pathname) {
+  const parts = (pathname || "/").split("/").filter(Boolean);
+  return parts[0] && EDITIONS[parts[0]] ? parts[0] : null;
 }
 
 export function chooseEdition({ path, cookie, country, acceptLanguage, userAgent, query }) {
@@ -94,6 +115,7 @@ export function chooseEdition({ path, cookie, country, acceptLanguage, userAgent
   if (query) {
     const params = new URLSearchParams(query.startsWith("?") ? query.slice(1) : query);
     const chosen = (params.get("edition") || "").toLowerCase();
+    if (chosen === "hub") return { action: "hub", reason: "switcher-hub", clearCookie: true };
     if (EDITIONS[chosen]) {
       return { action: "redirect", cc: chosen, location: `/${chosen}/`, setCookie: chosen, reason: "switcher" };
     }
@@ -101,15 +123,53 @@ export function chooseEdition({ path, cookie, country, acceptLanguage, userAgent
   const cookieCc = parseCookie(cookie);
   if (cookieCc) return { action: "redirect", cc: cookieCc, location: `/${cookieCc}/`, reason: "cookie" };
   const countryCode = (country || "").toUpperCase();
-  if (COUNTRY_TO_CC[countryCode]) {
-    const cc = COUNTRY_TO_CC[countryCode];
-    return { action: "redirect", cc, location: `/${cc}/`, reason: "geo" };
-  }
   for (const lang of parseAcceptLanguage(acceptLanguage)) {
     const cc = editionFromLanguage(lang, countryCode || null);
     if (cc) return { action: "redirect", cc, location: `/${cc}/`, reason: "language" };
   }
+  if (COUNTRY_TO_CC[countryCode]) {
+    const cc = COUNTRY_TO_CC[countryCode];
+    return { action: "redirect", cc, location: `/${cc}/`, reason: "geo" };
+  }
   return { action: "hub", reason: "fallback" };
+}
+
+function cookieHeader(value, clear) {
+  if (clear) return `${COOKIE}=; Path=/; Max-Age=0; SameSite=Lax; Secure`;
+  return `${COOKIE}=${value}; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
+}
+
+function cacheControlFor(pathname, contentType) {
+  if (HASHED_STATIC_RE.test(pathname) || HASHED_IMAGE_RE.test(pathname)) {
+    return "public, max-age=31536000, immutable";
+  }
+  const ctype = (contentType || "").toLowerCase();
+  if (ctype.includes("text/html") || pathname.endsWith("/") || pathname.endsWith(".html") || pathname === "/" || pathname === "") {
+    return "public, max-age=60, must-revalidate";
+  }
+  return "public, max-age=0, must-revalidate";
+}
+
+export function applySiteHeaders(response, request, extra = {}) {
+  const url = new URL(request.url);
+  const headers = new Headers(response.headers);
+  headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  headers.set("Content-Security-Policy", CSP);
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=(), usb=()");
+  headers.set("X-Frame-Options", "SAMEORIGIN");
+  if (!headers.has("Cache-Control") || extra.forceCache) {
+    headers.set("Cache-Control", extra.cacheControl || cacheControlFor(url.pathname, headers.get("Content-Type")));
+  } else if (extra.cacheControl) {
+    headers.set("Cache-Control", extra.cacheControl);
+  } else {
+    headers.set("Cache-Control", cacheControlFor(url.pathname, headers.get("Content-Type")));
+  }
+  if (extra.vary) headers.set("Vary", extra.vary);
+  if (extra.setCookie) headers.append("Set-Cookie", cookieHeader(extra.setCookie, false));
+  if (extra.clearCookie) headers.append("Set-Cookie", cookieHeader("", true));
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
 function redirectResponse(decision, requestUrl) {
@@ -117,15 +177,14 @@ function redirectResponse(decision, requestUrl) {
   const headers = new Headers({
     Location: dest.toString(),
     "Cache-Control": "private, no-store",
-    Vary: "Cookie, Accept-Language, CF-IPCountry",
+    Vary: "Accept-Language, Cookie",
   });
-  if (decision.setCookie) {
-    headers.append(
-      "Set-Cookie",
-      `${COOKIE}=${decision.setCookie}; Path=/; Max-Age=31536000; SameSite=Lax`
-    );
-  }
-  return new Response(null, { status: 302, headers });
+  if (decision.setCookie) headers.append("Set-Cookie", cookieHeader(decision.setCookie, false));
+  const bare = new Response(null, { status: 302, headers });
+  return applySiteHeaders(bare, new Request(requestUrl), {
+    cacheControl: "private, no-store",
+    vary: "Accept-Language, Cookie",
+  });
 }
 
 export function aliasTarget(pathname) {
@@ -143,29 +202,37 @@ export function aliasTarget(pathname) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    // Altid HTTPS: http-adresser sendes videre til https (ellers viser Safari "Ikke sikker").
     if (url.protocol === "http:" && (url.hostname === "theeuropost.eu" || url.hostname === "www.theeuropost.eu")) {
       url.protocol = "https:";
       if (url.hostname === "www.theeuropost.eu") url.hostname = "theeuropost.eu";
-      return Response.redirect(url.toString(), 301);
+      return applySiteHeaders(Response.redirect(url.toString(), 301), request);
     }
     if (url.hostname === "www.theeuropost.eu") {
       url.hostname = "theeuropost.eu";
-      return Response.redirect(url.toString(), 302);
+      return applySiteHeaders(Response.redirect(url.toString(), 302), request);
     }
     const alias = aliasTarget(url.pathname);
     if (alias) {
-      return Response.redirect(new URL(alias, url).toString(), 301);
+      return applySiteHeaders(Response.redirect(new URL(alias, url).toString(), 301), request);
     }
+    const ua = request.headers.get("User-Agent");
     const decision = chooseEdition({
       path: url.pathname,
       cookie: request.headers.get("Cookie"),
       country: request.headers.get("CF-IPCountry") || request.cf?.country,
       acceptLanguage: request.headers.get("Accept-Language"),
-      userAgent: request.headers.get("User-Agent"),
+      userAgent: ua,
       query: url.search,
     });
     if (decision.action === "redirect") return redirectResponse(decision, url);
-    return env.ASSETS.fetch(request);
+    const asset = await env.ASSETS.fetch(request);
+    const extra = {};
+    if (decision.clearCookie) extra.clearCookie = true;
+    if (decision.action === "hub") extra.vary = "Accept-Language, Cookie";
+    const visitCc = editionFromPath(url.pathname);
+    if (visitCc && !isCrawler(ua) && parseCookie(request.headers.get("Cookie")) !== visitCc) {
+      extra.setCookie = visitCc;
+    }
+    return applySiteHeaders(asset, request, extra);
   },
 };

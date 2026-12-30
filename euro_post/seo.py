@@ -115,19 +115,26 @@ def json_ld(obj) -> str:
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
-def render_robots() -> str:
+def render_robots(indexable_ccs: set[str] | None = None) -> str:
     blocks = "User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {u}\nAllow: /\n\n" for u in AI_CRAWLERS)
     lines = [f"Sitemap: {BASE}/sitemap.xml"]
+    allowed = indexable_ccs if indexable_ccs is not None else {ed["cc"] for ed in EDITIONS}
     for ed in EDITIONS:
+        if ed["cc"] not in allowed:
+            continue
         lines.append(f"Sitemap: {BASE}/{ed['cc']}/sitemap.xml")
         lines.append(f"Sitemap: {BASE}/{ed['cc']}/news-sitemap.xml")
     return blocks + "\n".join(lines) + "\n"
 
 
-def render_sitemap_index(lastmod: str, edition_lastmods: dict[str, str] | None = None) -> str:
+def render_sitemap_index(lastmod: str, edition_lastmods: dict[str, str] | None = None,
+                         indexable_ccs: set[str] | None = None) -> str:
     items = [f"<sitemap><loc>{BASE}/sitemap-hub.xml</loc><lastmod>{lastmod}</lastmod></sitemap>"]
     edition_lastmods = edition_lastmods or {}
+    allowed = indexable_ccs if indexable_ccs is not None else {ed["cc"] for ed in EDITIONS}
     for ed in EDITIONS:
+        if ed["cc"] not in allowed:
+            continue
         lm = edition_lastmods.get(ed["cc"]) or lastmod
         items.append(f"<sitemap><loc>{BASE}/{ed['cc']}/sitemap.xml</loc><lastmod>{lm}</lastmod></sitemap>")
     return ('<?xml version="1.0" encoding="utf-8"?>'

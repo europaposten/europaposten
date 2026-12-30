@@ -14,7 +14,7 @@ from .articles import load_all_articles
 from .data import data_page_tables, data_files
 from .editions import EDITIONS, SITE
 from .i18n import assert_all_languages, sections_for, t, format_date
-from . import analytics, render, seo
+from . import analytics, headers, images, render, seo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public-euro-post"
@@ -22,6 +22,7 @@ STATIC = ROOT / "static"
 IMAGES = ROOT / "content" / "billeder"
 I18N = ROOT / "editions" / "i18n"
 EDITIONS_FILE = ROOT / "editions" / "editions.json"
+IMAGE_CACHE = ROOT / ".cache" / "euro-post-images"
 
 PAGES = [
     ("om-os", "about_title", "about_summary", "about_body"),
@@ -72,6 +73,29 @@ def build():
 
     now = dt.datetime.now(dk.TZ)
     hub_dato = kilde_dato(EDITIONS_FILE, I18N / "en.json", ROOT / "euro_post" / "build.py") or "2026-12-30"
+    for ed in EDITIONS:
+        dest = OUT / ed["cc"]
+        for article in articles_by_cc[ed["cc"]]:
+            if article.illustration.startswith("grafik/"):
+                target = dest / article.illustration
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(article.illustration_source, target)
+            elif getattr(article, "generated_svg", None) is not None:
+                target = OUT / "billeder" / article.illustration
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(article.generated_svg, encoding="utf-8")
+    images.build_variants(articles_by_cc, IMAGES, ROOT / "content" / "euro-post", OUT, IMAGE_CACHE)
+    for ed in EDITIONS:
+        for article in articles_by_cc[ed["cc"]]:
+            if getattr(article, "generated_svg", None) is not None:
+                svg_path = OUT / "billeder" / article.illustration
+                if svg_path.is_file():
+                    images.generate_for_file(svg_path, article.image_url, OUT, IMAGE_CACHE)
+            elif article.illustration.startswith("grafik/"):
+                gpath = OUT / ed["cc"] / article.illustration
+                if gpath.is_file():
+                    images.generate_for_file(gpath, article.image_url, OUT, IMAGE_CACHE)
+    indexable_ccs = {ed["cc"] for ed in EDITIONS if not render.edition_is_thin(articles_by_cc[ed["cc"]])}
     write(OUT / "index.html", render.render_hub(articles_by_cc))
     write(OUT / "llms.txt", seo.render_hub_llms())
     write(OUT / "llms-full.txt", seo.render_hub_llms_full(articles_by_cc))
@@ -92,7 +116,7 @@ def build():
         canonical_path="privacy/"))
     write_euro_post_indexes(OUT, articles_by_cc)
     write_discovery(OUT, "theeuropost.eu")
-    write(OUT / "robots.txt", seo.render_robots())
+    write(OUT / "robots.txt", seo.render_robots(indexable_ccs))
     file_lastmods = []
     for rel in data_files():
         src = ROOT / rel if rel.startswith("static/") else STATIC / rel[len("data/"):] if rel.startswith("data/") else ROOT / rel
@@ -114,15 +138,6 @@ def build():
     for ed in EDITIONS:
         arts = articles_by_cc[ed["cc"]]
         dest = OUT / ed["cc"]
-        for article in arts:
-            if article.illustration.startswith("grafik/"):
-                target = dest / article.illustration
-                target.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(article.illustration_source, target)
-            elif getattr(article, "generated_svg", None) is not None:
-                target = OUT / "billeder" / article.illustration
-                target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_text(article.generated_svg, encoding="utf-8")
         write(dest / "index.html", render.render_index(ed, arts, articles_by_cc))
         for a in arts:
             write(dest / a.url / "index.html", render.render_article(ed, a, arts, articles_by_cc))
@@ -235,12 +250,18 @@ def build():
 
     write(OUT / "sitemap.xml", seo.render_sitemap_index(
         max([hub_dato] + list(edition_lastmods.values()) + [lm for _p, lm in file_lastmods]),
-        edition_lastmods))
+        edition_lastmods, indexable_ccs))
     nf = render.layout(EDITIONS[0], "/", t(EDITIONS[0]["lang"], "not_found"),
                        f'<header class="page-head"><h1>{dk.esc(t("en", "not_found"))}</h1>'
                        f'<p><a href="/">{dk.esc(t("en", "go_home"))}</a></p></header>',
                        robots="noindex")
     write(OUT / "404.html", nf)
+    mapping = headers.fingerprint_static(STATIC, OUT / "static")
+    for html_path in OUT.rglob("*.html"):
+        text = html_path.read_text(encoding="utf-8")
+        rewritten = headers.rewrite_asset_urls(text, mapping)
+        if rewritten != text:
+            html_path.write_text(rewritten, encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     n_arts = sum(len(v) for v in articles_by_cc.values())
     print(f"Bygget The Euro Post: {len(EDITIONS)} udgaver, {n_arts} artikler til {OUT}")

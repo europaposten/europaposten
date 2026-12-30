@@ -109,13 +109,18 @@ class EuroPostBuildTests(unittest.TestCase):
         html = render.render_index(de, [], {})
         self.assertIn('content="noindex, follow"', html)
         about = render.render_static_page(fr, "om-os", "À propos", "Résumé", "<p>Texte</p>", {})
-        self.assertIn('content="noindex, follow"', about)
+        self.assertNotIn("noindex", about)
         hub = (self.out / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("noindex", hub)
+        from euro_post.render import edition_is_thin
         for ed in EDITIONS:
-            if load_edition_articles(ed):
-                front = (self.out / ed["cc"] / "index.html").read_text(encoding="utf-8")
-                self.assertNotIn("noindex", re.search(r'<meta name="robots" content="([^"]*)"', front).group(1), ed["cc"])
+            arts = load_edition_articles(ed)
+            front = (self.out / ed["cc"] / "index.html").read_text(encoding="utf-8")
+            robots = re.search(r'<meta name="robots" content="([^"]*)"', front).group(1)
+            if edition_is_thin(arts):
+                self.assertIn("noindex", robots, ed["cc"])
+            else:
+                self.assertNotIn("noindex", robots, ed["cc"])
 
     def test_lokale_navne_og_udgivne_artikler(self):
         from euro_post.articles import load_edition_articles
@@ -157,7 +162,11 @@ class EuroPostBuildTests(unittest.TestCase):
 
     def test_robots_og_llms(self):
         robots = (self.out / "robots.txt").read_text(encoding="utf-8")
-        self.assertEqual(robots, render_robots())
+        from euro_post.articles import load_all_articles
+        from euro_post.render import edition_is_thin
+        arts = load_all_articles()
+        indexable = {ed["cc"] for ed in EDITIONS if not edition_is_thin(arts[ed["cc"]])}
+        self.assertEqual(robots, render_robots(indexable))
         for ua in AI:
             self.assertIn(f"User-agent: {ua}\nAllow: /", robots)
         self.assertIn("Sitemap: https://theeuropost.eu/sitemap.xml", robots)
@@ -233,7 +242,7 @@ class EuroPostBuildTests(unittest.TestCase):
             self.assertIn('hreflang="de-DE"', html)
             self.assertIn('hreflang="x-default"', html)
             self.assertIn("og:type", html)
-            self.assertIn("/static/style.css", html)
+            self.assertRegex(html, r"/static/style(?:\.[0-9a-f]{8})?\.css")
             self.assertNotIn("noindex", html)
             sm = (OUT / "de" / "sitemap.xml").read_text(encoding="utf-8")
             self.assertIn("test-euro-post-budget", sm)

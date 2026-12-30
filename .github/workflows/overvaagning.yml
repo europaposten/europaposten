@@ -1,0 +1,60 @@
+# Ugentlig teknisk overvågning af theeuropost.eu. Ingen betalte tjenester.
+name: Overvågning The Euro Post
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Tjek links i sitemaps
+        continue-on-error: true
+        id: links
+        run: python3 scripts/overvaagning_links.py --out overvaagning-links.json
+      - name: Vælg Lighthouse-adresser
+        id: pick
+        run: python3 scripts/overvaagning_lighthouse.py --pick-out lighthouse-urls.json
+      - name: Kør Lighthouse CI
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          urls = json.loads(Path("lighthouse-urls.json").read_text())["urls"]
+          Path("lighthouserc.json").write_text(json.dumps({
+            "ci": {
+              "collect": {
+                "url": urls,
+                "numberOfRuns": 1,
+                "settings": {"formFactor": "mobile", "screenEmulation": {"mobile": True}, "onlyCategories": ["performance", "accessibility", "seo"]}
+              },
+              "assert": {
+                "assertions": {
+                  "categories:performance": ["error", {"minScore": 0.85}],
+                  "categories:accessibility": ["error", {"minScore": 0.95}],
+                  "categories:seo": ["warn", {"minScore": 1}]
+                }
+              },
+              "upload": {"target": "filesystem", "outputDir": ".lighthouseci"}
+            }
+          }), encoding="utf-8")
+          PY
+          npx --yes @lhci/cli@0.14.0 autorun --config=lighthouserc.json || true
+      - name: Vurdér Lighthouse-budgetter
+        continue-on-error: true
+        run: python3 scripts/overvaagning_lighthouse.py --reports .lighthouseci --pick-out lighthouse-urls.json --judge-out overvaagning-lighthouse.json
+      - name: Opdatér overvågnings-issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/overvaagning_issue.py
