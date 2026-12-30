@@ -32,6 +32,17 @@ TYPE_KEYS = {
 DK_DEFAULTS = {"lang": "da", "country": "DK", "edition": "euro-post"}
 
 
+# The Euro Post kopierer kun originalbillederne til /billeder/ i roden.
+INLINE_IMG_RE = re.compile(
+    r'(<figure class="story-illustration inline-illustration"><img )src="\.\./\.\./billeder/([^"]+)"'
+    r'(?: srcset="[^"]*" sizes="[^"]*")?'
+)
+
+
+def euro_inline_images(body_html: str) -> str:
+    return INLINE_IMG_RE.sub(lambda m: f'{m.group(1)}src="/billeder/{m.group(2)}"', body_html)
+
+
 class EuroArticle:
     def __init__(self, path: Path, edition: dict, defaults: dict | None = None):
         meta, body = build.parse_front_matter(path.read_text(encoding="utf-8"), path)
@@ -119,7 +130,7 @@ class EuroArticle:
         self.story = parse_story(meta, path)
         self.scope = parse_scope(meta, path, self.date, self.story)
         self.body_md = body
-        self.body_html = build.markdown(body)
+        self.body_html = euro_inline_images(build.markdown(body))
         words = len(re.findall(r"\w+", body))
         self.minutes = max(1, round(words / 200))
         self.url = f"artikler/{self.slug}/"
