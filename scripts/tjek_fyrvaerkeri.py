@@ -73,10 +73,10 @@ def main() -> int:
         text = f.read_text(encoding="utf-8")
         meta, body = build.parse_front_matter(text, f)
         cc = f.parts[-3] if "euro-post" in f.parts else "dk"
+        name = f"{cc}/{f.name}"
         if cc != "dk" and cc not in EDITION_CCS:
             errors.append(f"{name}: mappen content/euro-post/{cc} er ikke en udgave, så artiklen bliver ikke udgivet")
         editions.add(cc)
-        name = f"{cc}/{f.name}"
         for req in ("title", "date", "summary", "section", "slug", "story", "scope"):
             if not str(meta.get(req, "")).strip():
                 errors.append(f"{name}: mangler {req}")
@@ -91,16 +91,16 @@ def main() -> int:
         if meta.get("illustration") != PHOTO:
             errors.append(f"{name}: illustration skal være {PHOTO} (er {meta.get('illustration')!r})")
         cap = str(meta.get("illustration_caption", ""))
-    if "F1" not in cap or "18" not in cap:
-        errors.append(f"{name}: billedteksten henviser ikke til kategori-tabellen i teksten")
-    if not str(meta.get("illustration_alt", "")).strip():
-        errors.append(f"{name}: illustration_alt mangler")
-    for key, expected in (("illustration_photographer", PHOTOGRAPHER), ("illustration_license", LICENSE), ("illustration_license_url", LICENSE_URL), ("illustration_source", SOURCE)):
-        if meta.get(key) != expected:
-            errors.append(f"{name}: {key} skal være {expected!r} (er {meta.get(key)!r})")
-    credit = str(meta.get("illustration_credit", ""))
-    if PHOTOGRAPHER not in credit or "Pexels" not in credit:
-        errors.append(f"{name}: illustration_credit krediterer ikke fotografen/Pexels")
+        if "F1" not in cap or "18" not in cap:
+            errors.append(f"{name}: billedteksten henviser ikke til kategori-tabellen i teksten")
+        if not str(meta.get("illustration_alt", "")).strip():
+            errors.append(f"{name}: illustration_alt mangler")
+        for key, expected in (("illustration_photographer", PHOTOGRAPHER), ("illustration_license", LICENSE), ("illustration_license_url", LICENSE_URL), ("illustration_source", SOURCE)):
+            if meta.get(key) != expected:
+                errors.append(f"{name}: {key} skal være {expected!r} (er {meta.get(key)!r})")
+        credit = str(meta.get("illustration_credit", ""))
+        if PHOTOGRAPHER not in credit or "Pexels" not in credit:
+            errors.append(f"{name}: illustration_credit krediterer ikke fotografen/Pexels")
         if "407" not in body:
             errors.append(f"{name}: nøgletal 407 (mio. euro import 2024) mangler")
         if "58" in body and not re.search(r"58[.,]3", body):
