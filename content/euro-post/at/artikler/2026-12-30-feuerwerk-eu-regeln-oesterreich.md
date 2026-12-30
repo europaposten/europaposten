@@ -7,7 +7,12 @@ summary: "In Österreich ist F2-Feuerwerk im Ortsgebiet grundsätzlich verboten,
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Satiregrafik: EU-Kategorien F1-F4, Mindestalter 12, 16, 18 Jahre; F4 nur für Profis."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "feuerwerk-eu-regeln-oesterreich"
+section: "politik"
+lang: "de"
+country: "AT"
+edition: "euro-post"
 sources:
   - title: "Richtlinie 2013/29/EU (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32013L0029"
