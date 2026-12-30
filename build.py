@@ -2312,6 +2312,9 @@ if __name__ == "__main__":
         build()
     elif args[0] == "ny" and len(args) >= 2:
         new_article(args[1], args[2] if len(args) > 2 else "politik")
+    elif args[0] == "euro-post":
+        from euro_post.build import build as build_euro_post
+        build_euro_post()
     elif args[0] == "serve":
         serve(int(args[1]) if len(args) > 1 else 8080)
     else:

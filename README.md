@@ -124,6 +124,15 @@ Mappen `public/` er hele sitet og kan lægges på enhver statisk webhost.
 - Hvert push/merge til `main` bygger og udgiver sitet via `.github/workflows/pages.yml`.
 - `build.py` skriver en `CNAME`-fil i `public/` ud fra `base_url` i `config.ini`. Ved udgivelse via GitHub Actions er det dog indstillingen *Custom domain* under Settings → Pages, der gælder.
 
+### The Euro Post (theeuropost.eu)
+De 27 landeudgaver bygges separat og rører ikke `public/`:
+
+```bash
+python3 build_euro_post.py
+```
+
+Output ligger i `public-euro-post/`. Udgivelse sker på Cloudflare (Worker + static assets). DNS, secrets og token-rettigheder står i [docs/theeuropost-dns.md](docs/theeuropost-dns.md). Indhold: `content/euro-post/<cc>/artikler/`.
+
 ### Alternativer
 - **Cloudflare Pages:** forbind GitHub-repositoriet, build-kommando `python3 build.py`, output-mappe `public`. Gratis, hurtigt og god til eget domæne.
 - **Netlify:** samme opsætning (build: `python3 build.py`, publish: `public`), eller træk `public/`-mappen ind på app.netlify.com/drop for en hurtig test.
