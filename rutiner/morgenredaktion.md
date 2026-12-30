@@ -26,4 +26,5 @@ Prioritet: 1) danske MEP-stemmer efter plenarafstemninger, 2) ministersvar og sa
 - Højst én artikel med tidspunkt mellem 05:45 og 06:30; de øvrige mindst 40 minutter fra hinanden; mindst én efter kl. 10:00. Tidspunktet i front matter mindst 5 minutter før merge.
 - "Kort fortalt" højst i hver tredje artikel, FAQ højst i hver femte, aldrig begge.
 - Ingen video. Stilguiden `stil/europaposten-stemme.md`.
+- Hver ny dataartikel angiver `scope: eu` eller `scope: national`. EU-historier laves til alle 27 udgaver med `scripts/generate_story.py`. Nationale danske historier findes kun på dansk.
 - TODO: Eu Nyheder udfylder: præcis rutinetekst og SoMe-kø.

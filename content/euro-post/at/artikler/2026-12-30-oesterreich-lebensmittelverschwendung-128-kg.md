@@ -3,6 +3,8 @@ title: "Österreich wirft 128 Kilo Lebensmittel pro Kopf weg, knapp unter dem EU
 seo_title: "Österreich: 128 kg Lebensmittelabfälle pro Kopf"
 slug: oesterreich-lebensmittelverschwendung-128-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: AT
 lang: de

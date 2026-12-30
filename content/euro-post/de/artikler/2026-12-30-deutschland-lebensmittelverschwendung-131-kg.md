@@ -3,6 +3,8 @@ title: "Deutschland lag 2023 bei 131 Kilo Lebensmittelabfällen pro Kopf"
 seo_title: "Deutschland: 131 Kilo Lebensmittelabfälle pro Kopf"
 slug: deutschland-lebensmittelverschwendung-131-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: DE
 lang: de

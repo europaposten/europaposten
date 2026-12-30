@@ -3,6 +3,8 @@ title: "Nederland verspilt 129 kilo voedsel per inwoner, evenveel als het EU-gem
 seo_title: "Nederland verspilt 129 kilo voedsel per inwoner"
 slug: nederland-voedselverspilling-129-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: NL
 lang: nl

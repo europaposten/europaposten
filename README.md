@@ -41,6 +41,8 @@ eu-nyheder/
    author: Europaposten-redaktionen
    featured: ja                   # valgfri – tophistorie kun på udgivelsesdagen (dansk tid)
    draft: ja                      # kladder bygges ikke; skriv nej, når artiklen skal udgives
+   scope: national                # eu = alle 27 udgaver, national = kun Danmark. Påkrævet på nye artikler
+   story: kort-story-slug         # valgfri – samme id i alle sprogversioner af én EU-historie
    sources:                       # internt kildearkiv; vises kun som liste i long reads
      - Kildens navn og titel | https://link-til-kilden
      - Endnu en kilde | https://...
@@ -132,6 +134,8 @@ python3 build_euro_post.py
 ```
 
 Output ligger i `public-euro-post/`. Udgivelse sker på Cloudflare (Worker + static assets). DNS, secrets og token-rettigheder står i [docs/theeuropost-dns.md](docs/theeuropost-dns.md). Indhold: `content/euro-post/<cc>/artikler/` — undtagen DK-udgaven, som spejler europaposten.dk og læser `content/artikler/` direkte med DK-defaults (se `DK_DEFAULTS` i `euro_post/articles.py` og afvigelsestesten `tests/test_dk_spejling.py`).
+
+EU-dækkende datahistorier laves til alle 27 udgaver med `python3 scripts/generate_story.py`. Se [docs/story-generator.md](docs/story-generator.md). Hver ny dataartikel skal have `scope: eu` eller `scope: national`.
 
 ### Alternativer
 - **Cloudflare Pages:** forbind GitHub-repositoriet, build-kommando `python3 build.py`, output-mappe `public`. Gratis, hurtigt og god til eget domæne.

@@ -2,6 +2,8 @@
 title: "Danmark smider 261 kilo mad ud pr. indbygger, næstmest i EU"
 slug: danmark-madspild-261-kilo-naestmest-eu
 date: 2026-12-30 07:23
+story: food-waste-2024
+scope: eu
 section: klima-miljoe
 type: Nyhed
 kicker: EU i tal

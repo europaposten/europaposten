@@ -136,6 +136,13 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .sources li{margin:4px 0;overflow-wrap:anywhere}
 .ai-note{font-size:.85rem;color:var(--muted);margin-top:16px}
 .related{margin-top:48px}
+.other-countries{margin:32px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.other-countries h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px}
+.other-countries ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 16px}
+.other-countries li{font-size:.92rem}
+.other-countries a{font-weight:600;text-decoration:none}
+.other-countries a:hover{text-decoration:underline}
+.other-country-title{display:block;color:var(--muted);font-size:.82rem}
 
 /* Lister: sektion/arkiv */
 .page-head{border-bottom:1px solid var(--ink);margin-bottom:24px}

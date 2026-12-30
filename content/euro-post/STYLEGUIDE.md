@@ -54,7 +54,7 @@ Rules for language:
 
 - **Denmark: one source, two addresses.** theeuropost.eu/dk/ and europaposten.dk must always be identical in articles and content (Silas, 30.12.2026). The build must generate both from the same source automatically. Do not write, copy or maintain DK articles separately, and do not double-publish by hand. If the two differ, that is a bug in the build, not an editorial choice. Because the Danish text then exists on two domains, every /dk/ page must set its canonical to the same article on europaposten.dk, and both sites must carry hreflang="da" links to each other. europaposten.dk is the primary address for Danish.
 
-- Write in the edition's language from the start. Do not translate a Danish article sentence by sentence. A shared data story may start from the same dataset, but each edition gets its own lead, its own local angle and its own national sources.
+- Write in the edition's language from the start. Do not translate a Danish article sentence by sentence. A shared data story may start from the same dataset, but each edition gets its own lead, its own local angle and its own national sources. Shared stories use `story:` and `scope: eu`, and drafts for all 27 editions come from `scripts/generate_story.py`. National stories use `scope: national` and stay in one edition. Danish national stories exist only in Danish.
 - Use the language's own conventions for numbers, dates, quotation marks and currency. Examples: 1.234,5 in German, 1 234,5 in French, 1,234.5 in English. Use the quotation marks of the language („…“, «…», “…”).
 - Name institutions correctly in the local language, and keep the distinctions in section 3 of the editorial guidelines: European Commission, Council of the EU, European Council, Council of Europe, Court of Justice of the EU, European Court of Human Rights.
 - Countries that share a language (Germany/Austria, Greece/Cyprus, Belgium/Netherlands, France/Luxembourg) still get separate articles. Never publish the same text in two editions with only the country name swapped.
@@ -178,7 +178,8 @@ Silas (30.12.2026): The Euro Post must follow all the same SEO, GEO and LLM rule
 - [ ] Structured data validates (Rich Results Test / schema validator).
 
 **Site and indexation**
-- [ ] Canonical URL on every page, pointing to the edition's own URL on theeuropost.eu.
+- [ ] Canonical URL on every page. Other editions point to their own URL on theeuropost.eu. Every `/dk/` page points to the same page on europaposten.dk.
+- [ ] A shared EU story uses the same `story:` id in every edition, `scope: eu`, hreflang between the versions (Danish hreflang points to europaposten.dk) and a "read in other countries" block.
 - [ ] `hreflang` between editions that cover the same story, plus `x-default`. Editions in the same language (de-AT/de-DE, el-CY/el-GR, nl-BE/nl-NL, fr-FR/fr-LU/fr-BE) use language-region codes.
 - [ ] The front page redirect by country and language does not apply to crawlers. Googlebot sees `x-default` and the hreflang links.
 - [ ] A sitemap per edition, all URLs with `lastmod`, plus a news sitemap with the last 48 hours.
@@ -245,6 +246,8 @@ author: The Euro Post
 summary: "Lead in the edition's language."
 description: "Unique meta description, 120-155 characters."
 draft: ja
+scope: eu          # eu = all 27 editions, national = this country only. Required on new articles
+story: food-waste-2024   # same id in every language version of a shared story
 # canonical: https://...   # optional: use only when another URL is the primary address of this article
 illustration: grafik/file.png
 illustration_alt: "..."

@@ -3,6 +3,8 @@ title: "España es el país de la UE que menos comida desperdicia: 54 kilos por 
 seo_title: "España desperdicia 54 kilos de comida por habitante"
 slug: espana-desperdicio-alimentario-54-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: ES
 lang: es

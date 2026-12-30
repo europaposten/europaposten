@@ -3,6 +3,8 @@ title: "Eestis tekkis 101 kilo toidujäätmeid inimese kohta, 30 kilo vähem kui
 seo_title: "Eesti: 101 kilo toidujäätmeid inimese kohta"
 slug: eesti-toidujaatmed-101-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: EE
 lang: et

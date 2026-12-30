@@ -3,6 +3,8 @@ title: "Η Ελλάδα πετά 208 κιλά τρόφιμα ανά κάτοικ
 seo_title: "Ελλάδα: 208 κιλά σπατάλης τροφίμων ανά κάτοικο"
 slug: ellada-spatili-trofimon-208-kila
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: GR
 lang: el

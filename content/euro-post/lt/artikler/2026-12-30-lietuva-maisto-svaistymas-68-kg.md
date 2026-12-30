@@ -3,6 +3,8 @@ title: "Lietuvoje 2024 metais susidarė 68 kg maisto atliekų vienam gyventojui,
 seo_title: "Lietuva: 68 kg maisto atliekų vienam gyventojui"
 slug: lietuva-maisto-svaistymas-68-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: LT
 lang: lt

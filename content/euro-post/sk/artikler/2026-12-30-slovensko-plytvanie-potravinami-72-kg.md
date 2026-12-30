@@ -3,6 +3,8 @@ title: "Slovensko vyhodilo 72 kíl potravín na obyvateľa, tretie najmenej v E�
 seo_title: "Slovensko: 72 kíl potravinového odpadu na obyvateľa"
 slug: slovensko-plytvanie-potravinami-72-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: SK
 lang: sk

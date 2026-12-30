@@ -3,6 +3,8 @@ title: "Η Κύπρος πετά τα περισσότερα τρόφιμα αν
 seo_title: "Κύπρος: 295 κιλά σπατάλης τροφίμων ανά κάτοικο"
 slug: kypros-spatili-trofimon-295-kila
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: CY
 lang: el

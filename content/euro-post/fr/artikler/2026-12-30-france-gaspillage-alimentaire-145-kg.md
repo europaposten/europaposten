@@ -3,6 +3,8 @@ title: "La France gaspille 145 kilos de nourriture par habitant, et le chiffre a
 seo_title: "France : 145 kilos de gaspillage alimentaire par habitant"
 slug: france-gaspillage-alimentaire-145-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: FR
 lang: fr

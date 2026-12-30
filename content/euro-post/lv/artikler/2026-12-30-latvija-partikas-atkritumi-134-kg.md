@@ -3,6 +3,8 @@ title: "Latvij훮 rodas 134 kilogrami p훮rtikas atkritumu uz iedz카vot훮ju, un m�
 seo_title: "Latvija: 134 kilogrami p훮rtikas atkritumu uz iedz카vot훮ju"
 slug: latvija-partikas-atkritumi-134-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: LV
 lang: lv

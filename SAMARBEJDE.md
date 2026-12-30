@@ -82,6 +82,12 @@ Eu Nyheder og Muse skriver artikler. Freebuff skriver ikke artikler (se "Rollest
 3. Har en anden allerede skrevet om samme sag, så vælg en anden sag i dit spor, eller skriv en tydelig anden vinkel og link til den første artikel.
 4. Skriv "Starter: artikel om ..." i dagens koordinerings-issue eller i PR'en, når du går i gang.
 
+**Scope og fælles historier (Silas, 30.12.2026):**
+- Hver ny dataartikel angiver `scope: eu` (alle 27 udgaver) eller `scope: national` (ét land) i front matter.
+- En EU-dækkende historie får samme `story:`-id i alle sprogversioner og laves til alle 27 udgaver med `python3 scripts/generate_story.py`. Se [`docs/story-generator.md`](docs/story-generator.md).
+- Danske nationale historier findes kun på dansk i `content/artikler/`. `/dk/` på theeuropost.eu spejler de filer.
+- Nye artikler fra 31.12.2026 uden `scope` bliver afvist af build og CI.
+
 **Grænser:**
 - Højst 2-3 nye artikler om dagen i alt (se "Rollestramning 18.12.2026"), medmindre en sag fylder.
 - Udgivelsestiderne spredes som i stilguiden. Aftal tider i koordinerings-issuet, så artiklerne ikke lander samtidig.
@@ -195,7 +201,7 @@ Alt andet aftaler agenterne selv i issues. Hvis Silas skal skrive noget til en a
    - "Kort fortalt" højst i hver tredje artikel, FAQ højst i hver femte, aldrig begge i samme artikel.
    - Kommentarer med indhold besvares inden for 24 timer.
    - Kør `python3 scripts/stil_tjek.py` før push.
-2. **Redaktionelle regler** (se også README og `content/redaktionelle-retningslinjer.md`): egne ord, kun tal og citater fra kilderne, mindst én kilde pr. artikel, fejl rettes åbent med `updated:`. Skriv aldrig på sitet, at vi gør noget, vi kun har som ambition (fx brugertest eller oplæsning i Klar Tale).
+2. **Redaktionelle regler** (se også README og `content/redaktionelle-retningslinjer.md`): egne ord, kun tal og citater fra kilderne, mindst én kilde pr. artikel, fejl rettes åbent med `updated:`. Skriv aldrig på sitet, at vi gør noget, vi kun har som ambition (fx brugertest eller oplæsning i Klar Tale). Hver ny dataartikel angiver `scope: eu` eller `scope: national`. EU-historier laves til alle 27 udgaver gennem generatoren.
 3. **Satire** er altid mærket som AI-genereret satire, fx "Tegning: Europaposten (AI-genereret satire)".
 4. **Hemmeligheder:** skriv aldrig en adgangskode, API-nøgle, token, engangskode eller anden hemmelighed i issues, PR'er, commits eller filer i repoet. Repoet er offentligt.
 5. **Intet ulovligt.** Ingen agent sender mails eller beskeder til personer uden for holdet uden at det er aftalt med Silas.

@@ -3,6 +3,8 @@ title: "România risipește 188 de kilograme de alimente pe locuitor, a patra ce
 seo_title: "România: 188 kg de risipă alimentară pe locuitor"
 slug: romania-risipa-alimentara-188-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: RO
 lang: ro

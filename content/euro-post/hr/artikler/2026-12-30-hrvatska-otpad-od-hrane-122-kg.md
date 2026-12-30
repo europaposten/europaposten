@@ -3,6 +3,8 @@ title: "Hrvatska baca 122 kilograma hrane po stanovniku, malo ispod prosjeka EU-
 seo_title: "Hrvatska: 122 kilograma otpada od hrane po stanovniku"
 slug: hrvatska-otpad-od-hrane-122-kg
 date: 2026-12-30
+story: food-waste-2024
+scope: eu
 edition: euro-post
 country: HR
 lang: hr

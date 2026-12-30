@@ -9,6 +9,7 @@ import build
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
 from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, org_id, person_ld, dataset_creator_ld
+from .stories import dk_has_counterpart, other_countries_html, other_country_links
 
 BASE = SITE["base_url"].rstrip("/")
 
@@ -24,7 +25,7 @@ def _switcher(current_cc: str | None, lang: str) -> str:
 
 def layout(edition, root, title, content, description=None, active=None, extra_head="",
            canonical_path=None, seo_title=None, robots=None, page_path="", articles_by_cc=None,
-           article_slug=None, is_hub=False, article_type=None):
+           article_slug=None, is_hub=False, article_type=None, story=None):
     lang = "en" if is_hub else edition["lang"]
     navn = SITE["name"] if is_hub else edition["name"]
     sections = {} if is_hub else sections_for(lang)
@@ -40,21 +41,23 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     canon = abs_url("" if is_hub else f"{edition['cc']}/{canonical_path or ''}")
     if canonical_path == "" or is_hub:
         canon = BASE + "/" if is_hub else abs_url(edition["cc"] + "/")
-    # DK-udgaven spejler europaposten.dk, så den danske tekst findes på to
-    # domæner. Canonical peger på europaposten.dk (primær), og hreflang="da"
-    # peger samme sted, så de to kopier ikke konkurrerer i søgning.
-    # Kun sider der findes med samme sti på europaposten.dk (forside, sektion,
-    # arkiv, artikler). Faste sider som om-os og vilkaar beholder deres egen
-    # canonical, så vi aldrig peger på en adresse, der ikke findes der.
-    dk_mirror = ((not is_hub) and edition["cc"] == "dk"
-                 and (page_path == "" or page_path.startswith(("sektion/", "artikler/", "arkiv/"))))
+    # DK-udgaven spejler europaposten.dk. Canonical og hreflang peger på
+    # europaposten.dk for hver /dk/-side, der har en modpart der.
+    dk_mirror = (not is_hub) and edition["cc"] == "dk" and dk_has_counterpart(page_path)
     if dk_mirror:
         canon = dk_primary_url(page_path, article_type=article_type or "")
     extra = extra_head
     if 'rel="canonical"' not in extra:
         extra = f'<link rel="canonical" href="{build.esc(canon)}">\n<meta property="og:url" content="{build.esc(canon)}">\n' + extra
-    if dk_mirror:
+    if story and articles_by_cc:
+        href = hreflang_links(page_path, article_slug=article_slug, articles_by_cc=articles_by_cc, story=story)
+        if not href and dk_mirror:
+            href = (f'<link rel="alternate" hreflang="da" href="{build.esc(canon)}">\n'
+                    f'<link rel="alternate" hreflang="da-DK" href="{build.esc(canon)}">\n'
+                    f'<link rel="alternate" hreflang="x-default" href="{build.esc(BASE + "/")}">')
+    elif dk_mirror:
         href = (f'<link rel="alternate" hreflang="da" href="{build.esc(canon)}">\n'
+                f'<link rel="alternate" hreflang="da-DK" href="{build.esc(canon)}">\n'
                 f'<link rel="alternate" hreflang="x-default" href="{build.esc(BASE + "/")}">')
     else:
         href = hreflang_links("" if is_hub else page_path, article_slug=article_slug, articles_by_cc=articles_by_cc)
@@ -259,6 +262,12 @@ def render_article(edition, a, arts, articles_by_cc):
     meta_desc = build.seo_beskrivelse(a.description or a.summary)
     absu = abs_url(f"{edition['cc']}/{a.url}")
     canon = dk_primary_url(a.url, article_type=a.type) if edition["cc"] == "dk" else absu
+    story = getattr(a, "story", "") if getattr(a, "scope", "") == "eu" else ""
+    other_html = ""
+    if story:
+        other_html = other_countries_html(
+            other_country_links(articles_by_cc, story, edition["cc"]),
+            t(lang, "read_other_countries"), build.esc)
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": edition["name"], "item": abs_url(edition["cc"] + "/")},
         {"@type": "ListItem", "position": 2, "name": a.section_name, "item": abs_url(f"{edition['cc']}/sektion/{a.section}/")},
@@ -332,6 +341,7 @@ def render_article(edition, a, arts, articles_by_cc):
   </header>
   {kort}
   <div class="story-body">{a.body_html}</div>
+  {other_html}
   <footer class="story-foot">
     {faq_html}{sources}
     <p class="ai-note">{build.esc(t(lang, 'ai_note', editor=SITE['editor'], email=SITE['contact_email']))} <a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, 'ai_use'))}</a></p>
@@ -342,7 +352,7 @@ def render_article(edition, a, arts, articles_by_cc):
     return layout(edition, root, a.seo_title or a.title, content, description=meta_desc, active=a.section,
                   extra_head=head, canonical_path=a.url, page_path=a.url,
                   articles_by_cc=articles_by_cc, article_slug=a.slug,
-                  robots=edition_robots(arts), article_type=a.type)
+                  robots=edition_robots(arts), article_type=a.type, story=story or None)
 
 
 def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None):
