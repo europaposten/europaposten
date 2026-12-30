@@ -145,6 +145,8 @@ Bemærk: Siden "404.html" bruger links fra domænets rod (`/`) og virker derfor 
 
 ## Søgeside og mobil
 
+The Euro Post og Europaposten har en offentlig MCP-server på `https://mcp.theeuropost.eu/mcp`. Opsætning står på `/mcp/` og i [`docs/mcp.md`](docs/mcp.md).
+
 `build.py` laver også en søgeside på `/soeg/`. Den er ren JavaScript og henter et lille indeks (`soeg-data.json`) med titel, manchet, emne og sektion for hver artikel. Der er ingen ekstra programmer at installere. Sitet har også et web-app-manifest (`manifest.webmanifest`) og et `theme-color`-tag, så siden kan lægges på hjemskærmen på mobilen med navn og ikon. Søgesiden er sat til `noindex`, så søgeresultater ikke ender i Google.
 
 ## Senere: annoncer og affiliate

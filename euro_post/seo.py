@@ -225,6 +225,7 @@ def render_llms(edition: dict, arts) -> str:
              f"- [{t(lang, 'data')}]({b}data/)",
              f"- [RSS]({b}rss.xml), [sitemap]({b}sitemap.xml)",
              f"- [Hub]({BASE}/), [llms-full.txt]({b}llms-full.txt)",
+             f"- [MCP](https://mcp.theeuropost.eu/mcp): read-only news and EU data. Setup: {BASE}/mcp/",
              f"- {SITE['contact_email']}", ""]
     if arts:
         lines += ["## Latest", ""]
@@ -269,7 +270,11 @@ def render_hub_llms() -> str:
              f"- [Open data]({BASE}/data/)", ""]
     for ed in EDITIONS:
         lines.append(f"- [{ed['name']}]({abs_url(ed['cc'] + '/')}) — [llms.txt]({abs_url(ed['cc'] + '/llms.txt')})")
-    lines += ["", "## Optional", "", f"- [llms-full.txt]({BASE}/llms-full.txt)", ""]
+    lines += ["", "## MCP", "",
+             f"- Endpoint: https://mcp.theeuropost.eu/mcp",
+             f"- Setup: {BASE}/mcp/",
+             f"- Article index: {BASE}/api/articles.json",
+             "", "## Optional", "", f"- [llms-full.txt]({BASE}/llms-full.txt)", ""]
     return "\n".join(lines)
 
 

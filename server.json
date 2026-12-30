@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.europaposten/euro-post",
+  "title": "The Euro Post",
+  "description": "Read-only news and EU data from The Euro Post and Europaposten.",
+  "version": "1.0.0",
+  "websiteUrl": "https://theeuropost.eu/mcp/",
+  "repository": {
+    "url": "https://github.com/europaposten/europaposten",
+    "source": "github",
+    "id": "1407040004",
+    "subfolder": "workers/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.theeuropost.eu/mcp"
+    }
+  ]
+}
