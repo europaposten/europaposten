@@ -1,20 +1,22 @@
 ---
 title: "Πυροτεχνήματα στην Κύπρο: απαγορευμένα χωρίς άδεια, από το Πάσχα ως την Πρωτοχρονιά"
 date: 2026-12-30
-category: "Κοινωνία"
-tags: [πυροτεχνήματα, Πρωτοχρονιά, ΕΕ, Κύπρος]
+slug: pyrotechnika-kanones-ee-kypros
+edition: euro-post
+country: CY
+lang: el
+section: politik
+type: Nyhed
+draft: nej
 summary: "Στην Κύπρο η κατοχή και χρήση πυροτεχνημάτων χωρίς άδεια είναι αδίκημα, με την αστυνομία να εντείνει ελέγχους το Πάσχα και την Πρωτοχρονιά."
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Σατιρικό γράφημα: κατηγορίες ΕΕ F1-F4, ηλικιακά όρια 12, 16 και 18 ετών· F4 μόνο για επαγγελματίες."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: eu
 sources:
-  - title: "Οδηγία 2013/29/ΕΕ για τα είδη πυροτεχνίας (EUR-Lex)"
-    url: "https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=celex%3A32013L0029"
-  - title: "Ευρωπαϊκή Επιτροπή: Evaluation of Directive 2013/29/EU, SWD(2025) 268"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268"
-  - title: "Αστυνομία Κύπρου: Πυροτεχνήματα και κροτίδες – απαγορεύσεις"
-    url: "https://www.police.gov.cy/police/police.nsf/All/pyrotechnimata"
+  - Οδηγία 2013/29/ΕΕ για τα είδη πυροτεχνίας (EUR-Lex) | https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=celex%3A32013L0029
+  - Ευρωπαϊκή Επιτροπή: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
+  - Αστυνομία Κύπρου: Πυροτεχνήματα και κροτίδες – απαγορεύσεις | https://www.cypruspolicenews.com/archives/29952
 ---
 
 **Λευκωσία.** Η Κύπρος ανήκει στα αυστηρότερα καθεστώτα της ΕΕ: η κατοχή, πώληση και χρήση πυροτεχνημάτων και κροτίδων χωρίς άδεια απαγορεύεται, και η αστυνομία πραγματοποιεί επιχειρήσεις κατασχέσεων κυρίως πριν από το Πάσχα – με τις «λαμπρατζιές» – και την Πρωτοχρονιά.
@@ -28,6 +30,6 @@ sources:
 
 Το άρθρο 4 παράγραφος 2 της οδηγίας 2013/29/ΕΕ επιτρέπει στα κράτη να περιορίζουν ή να απαγορεύουν τις κατηγορίες F2 και F3 για το κοινό. Η Επιτροπή κατέγραψε το 2025 ότι τέτοιες απαγορεύσεις συνυπάρχουν με παράνομες εισαγωγές.
 
-Η ΕΕ εισήγαγε το 2024 πυροτεχνικά είδη αξίας περίπου 407 εκατομμυρίων ευρώ, σχεδόν όλα από την Κίνα. Στην Κύπρο, το νόμιμο θέαμα είναι μόνο το αδειοδοτημένο.
+Η ΕΕ εισήγαγε το 2024 πυροτεχνικά είδη αξίας περίπου 407 εκατομμυρίων ευρώ, το μεγαλύτερο μέρος από την Κίνα. Στην Κύπρο, το νόμιμο θέαμα είναι μόνο το αδειοδοτημένο.
 
-*Η ίδια ιστορία στις υπόλοιπες 26 εκδόσεις του The Euro Post.*
+**Πηγές:** [Οδηγία 2013/29/ΕΕ για τα είδη πυροτεχνίας (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=celex%3A32013L0029) · [Ευρωπαϊκή Επιτροπή: Evaluation of Directive 2013/29/EU, SWD(2025) 268](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268) · [Αστυνομία Κύπρου: Πυροτεχνήματα και κροτίδες – απαγορεύσεις](https://www.cypruspolicenews.com/archives/29952)
