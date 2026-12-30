@@ -1,27 +1,9 @@
 ---
+story: fyrvaerkeri-eu-2026
 title: "Feux d'artifice au Luxembourg : petit pays, autorisation communale"
-date: 2026-12-30
 slug: feux-artifice-regles-ue-luxembourg
-edition: euro-post
-country: LU
-lang: fr
-section: politik
-type: Nyhed
-draft: nej
 summary: "Au Luxembourg, tirer un feu d'artifice demande en pratique l'accord de la commune, et les voisins français, belges et allemands appliquent chacun leurs règles à quelques kilomètres."
-illustration: fyrvaerkeri-stockfoto.jpg
-illustration_caption: Photo d’illustration de feux d’artifice dans le ciel nocturne. Les catégories F1-F4 et les limites d’âge de 12, 16 et 18 ans figurent dans le tableau du texte.
-illustration_alt: Feux d’artifice explosant dans un ciel nocturne sombre
-illustration_credit: Photo: Craig Adderley / Pexels
-illustration_photographer: Craig Adderley
-illustration_license: Pexels License
-illustration_license_url: https://www.pexels.com/license/
-illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
-story: "fyrvaerkeri-eu-2026"
-scope: eu
 sources:
-  - Directive 2013/29/UE (EUR-Lex) | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A32013L0029
-  - Commission européenne : Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
   - Guichet.lu : Autorisation pour un feu d'artifice | https://guichet.public.lu/fr/citoyens/loisirs/milieu-associatif/organisation-manifestation/autorisation-manifestation.html
 ---
 

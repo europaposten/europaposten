@@ -95,3 +95,16 @@ Each edition has its charts in content/euro-post/<cc>/grafik/. An article uses o
 ## Local names
 
 Each edition's local newspaper name is the name field in editions/editions.json. The Euro Post remains the name of the hub.
+
+## Fælles historiefil (pan-EU-historier)
+
+En historie i flere udgaver skrives som én fælles historiefil og et kort overlay pr. udgave:
+
+```
+content/euro-post/stories/<story-id>/story.md
+content/euro-post/<cc>/artikler/<dato>-<slug>.md   # starter med story: <story-id>
+```
+
+Historiefilen har de fælles fakta, billedet eller grafen (én gang), fælles kilder og billedtekster pr. udgave. Overlayet har udgavens egen nationale vinkel: lokal rubrik, lokal indledning, mindst ét substantielt lokalt afsnit og lokale kilder. Resten arves ved bygning. En SVG-skabelon med `{{pladsholdere}}` og `svg.<lang>.<nøgle>` giver én graf med lokaliseret tekst pr. udgave. Bygningen fejler, hvis et udgivet overlay mangler lokal vinkel eller lokal kilde. Den fælles tekst udgives aldrig alene som en udgaves artikel.
+
+Ny historie: `python3 scripts/ny_historie.py <story-id> --editions all`. Danmark skrives fortsat som almindelig artikel i `content/artikler/`. Se afsnit 12 i `STYLEGUIDE.md`.

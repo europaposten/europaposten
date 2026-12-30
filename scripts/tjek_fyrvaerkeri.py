@@ -18,6 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import build  # noqa: E402
+from euro_post.editions import EDITION_BY_CC  # noqa: E402
+from euro_post.story_files import is_overlay, merge_overlay  # noqa: E402
 
 STORY = "fyrvaerkeri-eu-2026"
 PHOTO = "fyrvaerkeri-stockfoto.jpg"
@@ -73,6 +75,9 @@ def main() -> int:
         text = f.read_text(encoding="utf-8")
         meta, body = build.parse_front_matter(text, f)
         cc = f.parts[-3] if "euro-post" in f.parts else "dk"
+        if cc != "dk" and is_overlay(meta):
+            # Overlay: tjek den flettede artikel (historiefil + overlay), som den udgives.
+            meta, body, _story = merge_overlay(meta, body, EDITION_BY_CC[cc], f)
         name = f"{cc}/{f.name}"
         if cc != "dk" and cc not in EDITION_CCS:
             errors.append(f"{name}: mappen content/euro-post/{cc} er ikke en udgave, så artiklen bliver ikke udgivet")

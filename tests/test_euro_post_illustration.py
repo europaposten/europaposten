@@ -43,11 +43,24 @@ def is_published(text):
     return field(front_matter(text), "draft").lower() not in DRAFT_TRUE
 
 
+def story_visual(text):
+    """Overlay til en fælles historiefil arver illustrationen fra story.md."""
+    match = re.search(r"^story:\s*[\"']?([a-z0-9-]+)", front_matter(text), re.M)
+    if not match:
+        return False
+    story = EURO_POST / "stories" / match.group(1) / "story.md"
+    if not story.is_file():
+        return False
+    story_text = story.read_text(encoding="utf-8")
+    front = front_matter(story_text)
+    return has_visual(story_text) or bool(re.search(r"^illustration_template:\s*\S", front, re.M))
+
+
 def missing_visuals():
     missing = []
     for path in sorted(EURO_POST.glob("*/artikler/*.md")):
         text = path.read_text(encoding="utf-8")
-        if is_published(text) and not has_visual(text):
+        if is_published(text) and not has_visual(text) and not story_visual(text):
             missing.append(str(path.relative_to(ROOT)))
     return missing
 

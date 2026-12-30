@@ -10,6 +10,7 @@ import build
 from .editions import EDITION_BY_CC
 from .i18n import sections_for, t
 from .stories import parse_scope, parse_story, validate_story_clusters
+from .story_files import is_overlay, load_stories, merge_overlay
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "euro-post"
@@ -43,9 +44,19 @@ def euro_inline_images(body_html: str) -> str:
     return INLINE_IMG_RE.sub(lambda m: f'{m.group(1)}src="/billeder/{m.group(2)}"', body_html)
 
 
+def _blank_ill(meta: dict) -> bool:
+    """Overlayet har ikke selv valgt en illustration."""
+    return not str(meta.get("_overlay_illustration", "") or "").strip()
+
+
 class EuroArticle:
     def __init__(self, path: Path, edition: dict, defaults: dict | None = None):
         meta, body = build.parse_front_matter(path.read_text(encoding="utf-8"), path)
+        # Overlay til en fælles historiefil: arv alt, som overlayet ikke selv har.
+        story_file = None
+        if not defaults and is_overlay(meta):
+            meta, body, story_file = merge_overlay(meta, body, edition, path)
+        self.story_file = story_file
         for key, value in (defaults or {}).items():
             if not str(meta.get(key, "")).strip():
                 meta[key] = value
@@ -117,8 +128,17 @@ class EuroArticle:
             self.image_url = f"/{edition['cc']}/grafik/{name}"
             if not self.illustration_source.is_file():
                 raise ValueError(f"{path.name}: grafen '{self.illustration}' findes ikke")
-        elif self.illustration and not (IMAGES / self.illustration).exists():
+        elif (self.illustration and not (IMAGES / self.illustration).exists()
+              and not (story_file is not None and story_file.template and _blank_ill(meta))):
             raise ValueError(f"{path.name}: billedet '{self.illustration}' findes ikke i content/billeder/")
+        # SVG-skabelon i historiefilen: én graf, lokaliseret pr. udgave ved bygning.
+        self.generated_svg = None
+        if story_file is not None and story_file.template and _blank_ill(meta):
+            name = story_file.svg_output_name(edition)
+            self.generated_svg = story_file.render_svg(edition)
+            self.illustration = name
+            self.illustration_source = None
+            self.image_url = f"/billeder/{name}"
         self.illustration_caption = (meta.get("illustration_caption") or "").strip()
         canonical = str(meta.get("canonical") or "").strip()
         if canonical:
@@ -168,6 +188,7 @@ def load_edition_articles(edition: dict, include_drafts: bool = False) -> list[E
 
 
 def load_all_articles() -> dict[str, list[EuroArticle]]:
+    load_stories(refresh=True)
     articles = {cc: load_edition_articles(ed) for cc, ed in EDITION_BY_CC.items()}
     validate_story_clusters(articles)
     return articles

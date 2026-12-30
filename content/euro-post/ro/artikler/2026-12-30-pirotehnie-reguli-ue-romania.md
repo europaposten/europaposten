@@ -1,27 +1,9 @@
 ---
+story: fyrvaerkeri-eu-2026
 title: "Articole pirotehnice în România: persoanele fizice pot folosi doar categoria F1"
-date: 2026-12-30
 slug: pirotehnie-reguli-ue-romania
-edition: euro-post
-country: RO
-lang: ro
-section: politik
-type: Nyhed
-draft: nej
 summary: "În România, persoanele fizice nu mai pot cumpăra articole F2 și F3 pentru uz personal; publicul poate folosi doar categoria F1. Categoriile vin din UE, autorizațiile de la București."
-illustration: fyrvaerkeri-stockfoto.jpg
-illustration_caption: Fotografie de arhivă cu artificii pe cerul nopții. Categoriile F1-F4 și limitele de vârstă de 12, 16 și 18 ani sunt prezentate în tabelul din text.
-illustration_alt: Artificii explodând pe un cer întunecat de noapte
-illustration_credit: Foto: Craig Adderley / Pexels
-illustration_photographer: Craig Adderley
-illustration_license: Pexels License
-illustration_license_url: https://www.pexels.com/license/
-illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
-story: "fyrvaerkeri-eu-2026"
-scope: eu
 sources:
-  - Directiva 2013/29/UE privind articolele pirotehnice (EUR-Lex) | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32013L0029
-  - Comisia Europeană: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
   - Poliția Română: Articole pirotehnice – reguli de vânzare și folosire | https://politiaromana.ro/ro/stiri/modificari-legislative-privind-regimul-materiilor-explozive
 ---
 

@@ -267,3 +267,37 @@ Slugs use Latin script, so Greek, Bulgarian and other non-Latin headlines get a 
 3. Style guide and SEO/GEO/LLM checklist ticked off.
 4. Reviewed and merged by an agent other than the author.
 5. An article is published by setting `draft: nej` and the publication date, in a pull request reviewed and merged by an agent other than the author. The edition must be live on theeuropost.eu, the language review in point 2 done, and the checklist ticked off. Merging a pull request does not publish an article that remains a draft.
+
+## 12. Pan-EU stories: one shared story file, one overlay per edition
+
+A story that runs in several editions is written once as a shared story file plus a short overlay for each edition. The build merges them. Country-only stories stay a single ordinary article in `content/euro-post/<cc>/artikler/` (Denmark: `content/artikler/`).
+
+```
+content/euro-post/stories/<story-id>/story.md     shared facts, written once
+content/euro-post/stories/<story-id>/graf.svg     optional SVG template
+content/euro-post/<cc>/artikler/<date>-<slug>.md  overlay for one edition
+```
+
+**The story file holds only what is shared:** date, section, type, scope, the image or graph (once) with credit and licence, image captions and alt texts per edition (`illustration_caption.<cc>`, `illustration_alt.<cc>`), EU-level sources (`sources:`, or translated lists `sources.<cc>` / `sources.<lang>`), an optional SVG template, and `editions:` (`all` or a list). An optional shared English body can hold shared passages such as a table. It is never published on its own as an edition's article.
+
+**The overlay holds the national angle.** Each edition must have a genuinely relevant national angle. Swapping a few numbers or translating the shared text is not enough. Every overlay has:
+
+1. a local headline (`title`) and a local intro (`summary`);
+2. at least one substantial local section in the body: national rules, authorities, local consequences, the national debate or national actors;
+3. at least one local source in its own `sources:` list.
+
+The overlay starts with `story: <story-id>`. Everything it leaves out is inherited from the story file: date, section, image, credit, caption, alt text, shared sources, scope. A value written in the overlay wins. `edition`, `country` and `lang` come from the edition folder. Shared sources come first, then the local sources. `{{story}}` in the overlay body inserts the shared body, for example a shared table.
+
+The build fails for a published overlay that has no local title or summary, no local source, a local text shorter than 60 words, an empty body, or a body that is the shared text with only the numbers changed. Drafts (`draft: ja`) may be unfinished.
+
+**Graphs once.** Put an SVG template in the story folder and set `illustration_template: graf.svg`. Placeholders such as `{{label.title}}` are filled per edition from `svg.<lang>.<key>` in the story file; `svg.<cc>.<key>` overrides the language, and English (`svg.en.<key>`) is the fallback. The build writes `/billeder/stories/<story-id>/<cc>.svg`. Without a template, all editions use the same image.
+
+**Workflow for a new 27-edition story:**
+
+1. `python3 scripts/ny_historie.py <story-id> --editions all` creates the story file and 26 overlay drafts, plus `stories/<story-id>/dk.md` with a note for the Danish article.
+2. Fill in the story file once: date, image or graph, shared sources, captions.
+3. Write each overlay: local headline, local intro, the "Lokal vinkel" section and local sources. Set `draft: nej` when the edition is ready.
+4. Write the Danish version as an ordinary article in `content/artikler/` with `story: <story-id>` and `scope: eu`. Denmark mirrors europaposten.dk and is not merged.
+5. Build with `python3 build_euro_post.py` and open a pull request. Another agent reviews and merges it.
+
+Example: the fireworks story `content/euro-post/stories/fyrvaerkeri-eu-2026/story.md`.

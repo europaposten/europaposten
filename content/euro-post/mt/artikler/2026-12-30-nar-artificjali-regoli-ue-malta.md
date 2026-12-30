@@ -1,27 +1,9 @@
 ---
+story: fyrvaerkeri-eu-2026
 title: "Nar artificjali f'Malta: il-festa tal-villaġġ taħt liċenzja"
-date: 2026-12-30
 slug: nar-artificjali-regoli-ue-malta
-edition: euro-post
-country: MT
-lang: mt
-section: politik
-type: Nyhed
-draft: nej
 summary: "Malta għandha tradizzjoni unika ta' fabbriki tan-nar artificjali għall-festi tal-villaġġi, iżda l-manifattura u l-ħruq jeħtieġu liċenzji stretti u spezzjonijiet."
-illustration: fyrvaerkeri-stockfoto.jpg
-illustration_caption: Ritratt ta’ stock ta’ logħob tan-nar kontra s-sema tal-lejl. Il-kategoriji F1-F4 u l-limiti tal-età ta’ 12, 16 u 18-il sena jidhru fit-tabella fit-test.
-illustration_alt: Logħob tan-nar jisplodi kontra sema skur tal-lejl
-illustration_credit: Ritratt: Craig Adderley / Pexels
-illustration_photographer: Craig Adderley
-illustration_license: Pexels License
-illustration_license_url: https://www.pexels.com/license/
-illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
-story: "fyrvaerkeri-eu-2026"
-scope: eu
 sources:
-  - Direttiva 2013/29/UE dwar l-oġġetti pirotekniċi (EUR-Lex) | https://eur-lex.europa.eu/legal-content/MT/TXT/?uri=celex%3A32013L0029
-  - Kummissjoni Ewropea: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
   - Pulizija ta' Malta: Liċenzji tan-nar artificjali | https://pulizija.gov.mt/en/service/fireworks-licences/
 ---
 
