@@ -26,6 +26,8 @@ class HeaderBuildTests(unittest.TestCase):
         self.assertIn("frame-ancestors 'self'", CSP)
         self.assertIn("googletagmanager.com", CSP)
         self.assertIn("google-analytics.com", CSP)
+        self.assertIn("static.cloudflareinsights.com", CSP)
+        self.assertIn("cloudflareinsights.com", CSP)
 
 
 if __name__ == "__main__":

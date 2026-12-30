@@ -64,6 +64,7 @@ test("security headers and hashed asset cache", () => {
   assert.equal(res.headers.get("Strict-Transport-Security"), "max-age=31536000; includeSubDomains");
   assert.match(res.headers.get("Content-Security-Policy"), /frame-ancestors 'self'/);
   assert.match(res.headers.get("Content-Security-Policy"), /googletagmanager/);
+  assert.match(res.headers.get("Content-Security-Policy"), /static\.cloudflareinsights\.com/);
   assert.equal(res.headers.get("X-Content-Type-Options"), "nosniff");
   assert.equal(res.headers.get("Referrer-Policy"), "strict-origin-when-cross-origin");
   assert.equal(res.headers.get("Cache-Control"), "public, max-age=31536000, immutable");
