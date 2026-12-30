@@ -43,3 +43,10 @@ For danske opsparere betyder en højere indlånsrente, at bankerne får mere for
 Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europapostens API (api.europaposten.dk); de nationale renter er under indhentning til API'et, se issue #516.
 
 *Kilder: ECB, Danmarks Nationalbank og de øvrige nationale centralbanker (se story-filen indlaansrente-eu-2026).*
+
+
+## Danmark i 2026: den lokale udvikling
+
+Nationalbankens rente steg i tre trin i løbet af året: fra 1,60 procent ved årets begyndelse til 1,85 procent den 12. juni, 2,10 procent den 11. september og 2,35 procent den 18. december.
+
+![Lokal graf: Danmarks renteudvikling i 2026](/billeder/indlaansrente-2026-dk.svg)
