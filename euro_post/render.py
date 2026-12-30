@@ -1,0 +1,366 @@
+"""HTML rendering for The Euro Post. Same CVI as europaposten.dk; name and language change."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+
+import build
+
+from .editions import EDITIONS, SITE
+from .i18n import format_date, sections_for, t
+from .seo import abs_url, hreflang_links, json_ld, org_ld, person_ld, dataset_creator_ld
+
+BASE = SITE["base_url"].rstrip("/")
+
+
+def _switcher(current_cc: str | None, lang: str) -> str:
+    opts = [f'<option value="">{build.esc(t(lang, "hub"))}</option>']
+    for ed in EDITIONS:
+        sel = " selected" if ed["cc"] == current_cc else ""
+        opts.append(f'<option value="{ed["cc"]}"{sel}>{build.esc(ed["country_name"])} ({build.esc(ed["language_name"])})</option>')
+    return (f'<label class="edition-switcher-label">{build.esc(t(lang, "switch_edition"))} '
+            f'<select class="edition-switcher" data-edition-switcher>{"".join(opts)}</select></label>')
+
+
+def layout(edition, root, title, content, description=None, active=None, extra_head="",
+           canonical_path=None, seo_title=None, robots=None, page_path="", articles_by_cc=None,
+           article_slug=None, is_hub=False):
+    lang = "en" if is_hub else edition["lang"]
+    navn = SITE["name"] if is_hub else edition["name"]
+    sections = {} if is_hub else sections_for(lang)
+    now = dt.datetime.now(build.TZ)
+    cur = ' aria-current="page"'
+    nav = ""
+    if not is_hub:
+        nav = "".join(
+            f'<li><a href="{root}sektion/{slug}/"{cur if slug == active else ""}>{build.esc(name)}</a></li>'
+            for slug, name in sections.items())
+    page_title = seo_title or (build.seo_titel(title, navn) if title != navn else title)
+    description = build.seo_beskrivelse(description) if description else None
+    canon = abs_url("" if is_hub else f"{edition['cc']}/{canonical_path or ''}")
+    if canonical_path == "" or is_hub:
+        canon = BASE + "/" if is_hub else abs_url(edition["cc"] + "/")
+    extra = extra_head
+    if 'rel="canonical"' not in extra:
+        extra = f'<link rel="canonical" href="{build.esc(canon)}">\n<meta property="og:url" content="{build.esc(canon)}">\n' + extra
+    href = hreflang_links("" if is_hub else page_path, article_slug=article_slug, articles_by_cc=articles_by_cc)
+    locale = "en_GB" if is_hub else edition["locale"]
+    desc = description or (t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"]))
+    img = BASE + "/static/og-default.png"
+    og = ""
+    if "og:type" not in extra:
+        og = (f'<meta property="og:type" content="website">\n<meta property="og:title" content="{build.esc(page_title)}">\n'
+              f'<meta property="og:description" content="{build.esc(desc)}">\n'
+              f'<meta property="og:locale" content="{locale}">\n<meta property="og:image" content="{build.esc(img)}">\n'
+              '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+              f'<meta name="twitter:description" content="{build.esc(desc)}">')
+    website_ld = json_ld({
+        "@context": "https://schema.org", "@type": "WebSite",
+        "@id": (BASE + "/#website") if is_hub else abs_url(edition["cc"] + "/") + "#website",
+        "name": navn, "url": canon if is_hub else abs_url(edition["cc"] + "/"),
+        "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+    })
+    rss = "" if is_hub else f'<link rel="alternate" type="application/rss+xml" title="{build.esc(navn)}" href="{root}rss.xml">'
+    home = "/" if is_hub else root
+    date_s = format_date(lang, now, with_weekday=True)
+    skip = t(lang, "skip")
+    top_links = (
+        f'<a href="{root}soeg/">{build.esc(t(lang, "search"))}</a>'
+        f'<a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a>'
+        f'<a href="{root}om-os/">{build.esc(t(lang, "about"))}</a>'
+        f'<a href="{root}rss.xml">{build.esc(t(lang, "rss"))}</a>'
+        if not is_hub else f'<a href="/">{build.esc(t("en", "hub"))}</a>'
+    )
+    footer_about = ""
+    if not is_hub:
+        footer_about = (
+            f'<li><a href="{root}om-os/">{build.esc(t(lang, "about_page"))}</a></li>'
+            f'<li><a href="{root}redaktion-og-metode/">{build.esc(t(lang, "editorial"))}</a></li>'
+            f'<li><a href="{root}redaktionelle-retningslinjer/">{build.esc(t(lang, "guidelines"))}</a></li>'
+            f'<li><a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, "ai_use"))}</a></li>'
+            f'<li><a href="{root}rettelser-og-klager/">{build.esc(t(lang, "corrections"))}</a></li>'
+            f'<li><a href="{root}privatlivspolitik/">{build.esc(t(lang, "privacy"))}</a></li>'
+            f'<li><a href="{root}vilkaar/">{build.esc(t(lang, "terms"))}</a></li>'
+            f'<li><a href="{root}data/">{build.esc(t(lang, "data"))}</a></li>'
+            f'<li><a href="{root}arkiv/">{build.esc(t(lang, "archive"))}</a> · <a href="{root}rss.xml">RSS</a></li>'
+        )
+    tagline = t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
+    ai_footer = t(lang, "ai_footer")
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{build.esc(page_title)}</title>
+<meta name="description" content="{build.esc(desc)}">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/eu-data-charts.css">
+<link rel="stylesheet" href="/static/euro-post.css">
+{rss}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+{website_ld}
+<meta name="robots" content="{robots or 'max-image-preview:large'}">
+<meta property="og:site_name" content="{build.esc(SITE['name'])}">
+<meta name="twitter:card" content="summary_large_image">
+{og}
+{href}
+{extra}
+</head>
+<body>
+<a class="skip" href="#indhold">{build.esc(skip)}</a>
+<header class="masthead">
+  <div class="topbar wrap">
+    <span class="today">{build.esc(date_s)}</span>
+    <span class="topbar-links">{top_links}{_switcher(None if is_hub else edition["cc"], lang)}</span>
+  </div>
+  <div class="brand wrap">
+    <a href="{home}" class="logo">{build.esc(SITE['name'])}</a>
+    <p class="tagline">{build.esc(tagline if is_hub else edition['country_name'])}</p>
+  </div>
+  <nav class="sections" aria-label="{build.esc(t(lang, 'sections_label'))}">
+    <ul class="wrap"><li><a href="{home if is_hub else root}"{' aria-current="page"' if active == 'forside' else ''}>{build.esc(t(lang, 'home'))}</a></li>{nav}</ul>
+  </nav>
+</header>
+<main id="indhold" class="wrap">
+{content}
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="logo small">{build.esc(SITE['name'])}</p>
+      <p>{build.esc(desc)}</p>
+    </div>
+    <div>
+      <p><strong>{build.esc(t(lang, 'footer_sections'))}</strong></p>
+      <ul>{''.join(f'<li><a href="{root}sektion/{s}/">{build.esc(n)}</a></li>' for s, n in sections.items())}</ul>
+    </div>
+    <div>
+      <p><strong>{build.esc(t(lang, 'footer_about'))}</strong></p>
+      <ul>{footer_about}<li><a href="/">{build.esc(t(lang, 'hub'))}</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p><strong>{build.esc(t(lang, 'editor_label'))}:</strong> {build.esc(SITE['editor'])} · <strong>{build.esc(t(lang, 'contact_label'))}:</strong> <a href="mailto:{build.esc(SITE['contact_email'])}">{build.esc(SITE['contact_email'])}</a></p>
+    <p>{build.esc(t(lang, 'publisher_label'))}: {build.esc(SITE['publisher'])} (CVR {build.esc(SITE['publisher_cvr'])}).</p>
+  </div>
+  <p class="wrap fineprint">{build.esc(ai_footer)} © {now.year} {build.esc(SITE['name'])}</p>
+</footer>
+<script src="/static/js/eu-data-charts.js" defer></script>
+<script src="/static/js/eu-data-packs.js" defer></script>
+<script src="/static/euro-post-switcher.js" defer></script>
+</body>
+</html>
+"""
+
+
+def card(a, root, size="normal"):
+    tag = "h2" if size == "lead" else "h3"
+    return f"""<article class="teaser teaser-{size}">
+  <a class="teaser-link" href="{root}{a.url}">
+    <p class="kicker kicker-{a.section}">{build.esc(a.type_name)} · {build.esc(a.kicker or a.section_name)}</p>
+    <{tag} class="teaser-title">{build.esc(a.title)}</{tag}>
+    <p class="teaser-summary">{build.esc(a.summary)}</p>
+  </a>
+  <p class="meta">{build.esc(t(a.lang, 'edited_by'))} {build.esc(SITE['editor'])} · <time datetime="{a.date.isoformat()}">{build.esc(format_date(a.lang, a.date))}</time></p>
+</article>"""
+
+
+def render_hub(articles_by_cc):
+    items = []
+    for ed in EDITIONS:
+        n = len(articles_by_cc.get(ed["cc"], []))
+        items.append(
+            f'<a href="/{ed["cc"]}/" data-set-edition="{ed["cc"]}"><strong>{build.esc(ed["country_name"])}</strong>'
+            f'<span>{build.esc(ed["name"])} · {build.esc(ed["language_name"])} · {n}</span></a>'
+        )
+    content = f"""
+<header class="page-head">
+  <h1>{build.esc(t('en', 'hub_title'))}</h1>
+  <p>{build.esc(t('en', 'hub_intro'))}</p>
+</header>
+<h2 class="rubric">{build.esc(t('en', 'hub_choose'))}</h2>
+<div class="hub-editions">{''.join(items)}</div>
+"""
+    ld = {"@context": "https://schema.org", "@graph": [org_ld(None), person_ld(), {
+        "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/",
+        "name": SITE["name"], "inLanguage": "en", "publisher": {"@id": BASE + "/#org"},
+    }]}
+    head = json_ld(ld)
+    return layout(None, "/", SITE["name"], content, description=t("en", "hub_intro"),
+                  extra_head=head, seo_title=t("en", "hub_title"), is_hub=True, page_path="")
+
+
+def edition_robots(arts, extra=None):
+    """Tom udgave indekseres ikke, før den har mindst én artikel."""
+    if extra:
+        return extra
+    if not arts:
+        return "noindex, follow"
+    return None
+
+
+def render_index(edition, arts, articles_by_cc):
+    lang = edition["lang"]
+    root = ""
+    if not arts:
+        content = f"<p>{build.esc(t(lang, 'empty_front'))}</p>"
+    else:
+        lead = arts[0]
+        rest = arts[1:]
+        side = "".join(card(a, root, "side") for a in rest[:2])
+        grid = "".join(card(a, root) for a in rest[2:14])
+        more = f'<section class="front-more"><h2 class="rubric">{build.esc(t(lang, "more_news"))}</h2><div class="cards">{grid}</div></section>' if grid else ""
+        content = f"""
+<h1 class="visually-hidden">{build.esc(edition['name'])}</h1>
+<div class="front-top">
+  {card(lead, root, "lead")}
+  <div class="front-side-cards">{side}</div>
+</div>
+{more}
+<p class="front-archive"><a href="{root}arkiv/">{build.esc(t(lang, "all_articles"))}</a></p>
+"""
+    ld = {"@context": "https://schema.org", "@graph": [org_ld(edition), person_ld(), {
+        "@type": "WebSite", "@id": abs_url(edition["cc"] + "/") + "#website",
+        "url": abs_url(edition["cc"] + "/"), "name": edition["name"],
+        "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+    }]}
+    title = t(lang, "front_seo_title", country=edition["country_name"])
+    desc = t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
+    return layout(edition, root, edition["name"], content, description=desc, active="forside",
+                  extra_head=json_ld(ld), seo_title=title, canonical_path="", page_path="",
+                  articles_by_cc=articles_by_cc, robots=edition_robots(arts))
+
+
+def render_article(edition, a, arts, articles_by_cc):
+    lang = edition["lang"]
+    root = "../../"
+    others = [x for x in arts if x is not a]
+    related = others[:3]
+    rel_html = "".join(card(x, root) for x in related)
+    meta_desc = build.seo_beskrivelse(a.description or a.summary)
+    absu = abs_url(f"{edition['cc']}/{a.url}")
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": edition["name"], "item": abs_url(edition["cc"] + "/")},
+        {"@type": "ListItem", "position": 2, "name": a.section_name, "item": abs_url(f"{edition['cc']}/sektion/{a.section}/")},
+        {"@type": "ListItem", "position": 3, "name": a.title, "item": absu},
+    ]}
+    news = {
+        "@context": "https://schema.org", "@type": "NewsArticle",
+        "headline": a.title, "description": meta_desc,
+        "datePublished": a.date.isoformat(), "dateModified": a.modified.isoformat(),
+        "inLanguage": lang, "mainEntityOfPage": absu,
+        "author": person_ld(), "publisher": org_ld(edition),
+        "articleSection": a.section_name, "isAccessibleForFree": True,
+        "image": BASE + "/static/og-default.png",
+    }
+    faq_ld = ""
+    faq_html = ""
+    if a.faq:
+        items = a.faq[:3]
+        faq_html = ('<section class="faq"><h2>' + build.esc(t(lang, "faq_h")) + "</h2>" + "".join(
+            f"<details class=\"faq-item\"><summary>{build.inline_md(q)}</summary><p>{build.inline_md(sv)}</p></details>"
+            for q, sv in items) + "</section>")
+        faq_ld = json_ld({"@context": "https://schema.org", "@type": "FAQPage",
+                          "mainEntity": [{"@type": "Question", "name": q,
+                                          "acceptedAnswer": {"@type": "Answer", "text": sv}} for q, sv in items]})
+    kort = ""
+    if a.kort_fortalt:
+        kort = ('<aside class="kort-fortalt"><h2>' + build.esc(t(lang, "kort_fortalt")) + "</h2><ul>"
+                + "".join(f"<li>{build.inline_md(x)}</li>" for x in a.kort_fortalt) + "</ul></aside>")
+    sources = ""
+    if a.type == "long-read" and a.sources:
+        sources = '<section class="sources"><h2>' + build.esc(t(lang, "sources")) + "</h2><ul>" + "".join(
+            f'<li><a href="{build.esc(u)}" rel="noopener" target="_blank">{build.esc(n)}</a></li>' for n, u in a.sources
+        ) + "</ul></section>"
+    img_html = ""
+    og_image = (f'<meta property="og:image" content="{BASE}/static/og-default.png">\n'
+                f'<meta name="twitter:image" content="{BASE}/static/og-default.png">')
+    if a.illustration:
+        img_html = (f'<figure class="story-illustration"><img src="/billeder/{build.esc(a.illustration)}" '
+                    f'alt="{build.esc(a.illustration_alt or a.title)}"></figure>')
+        og_image = (f'<meta property="og:image" content="{BASE}/billeder/{build.esc(a.illustration)}">\n'
+                    f'<meta name="twitter:image" content="{BASE}/billeder/{build.esc(a.illustration)}">')
+    head = f"""<link rel="canonical" href="{build.esc(absu)}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{build.esc(a.title)}">
+<meta property="og:description" content="{build.esc(meta_desc)}">
+<meta name="twitter:description" content="{build.esc(meta_desc)}">
+<meta property="og:url" content="{build.esc(absu)}">
+<meta property="og:locale" content="{edition['locale']}">
+{og_image}
+<meta property="article:published_time" content="{a.date.isoformat()}">
+<meta property="article:modified_time" content="{a.modified.isoformat()}">
+{json_ld(crumbs)}
+{json_ld(news)}
+{faq_ld}
+"""
+    updated = ""
+    if a.updated:
+        updated = f" · {build.esc(t(lang, 'updated'))} <time datetime=\"{a.updated.isoformat()}\">{build.esc(format_date(lang, a.updated))}</time>"
+    content = f"""
+<article class="story">
+  <header class="story-head">
+    <p class="kicker kicker-{a.section}">{build.esc(a.type_name)} · <a href="{root}sektion/{a.section}/">{build.esc(a.section_name)}</a></p>
+    <h1>{build.esc(a.title)}</h1>
+    {img_html}
+    <p class="standfirst">{build.esc(a.summary)}</p>
+    <p class="meta">{build.esc(t(lang, 'edited_by'))} {build.esc(SITE['editor'])} · <time datetime="{a.date.isoformat()}">{build.esc(format_date(lang, a.date))}</time>{updated} · {a.minutes} {build.esc(t(lang, 'min_read'))}</p>
+  </header>
+  {kort}
+  <div class="story-body">{a.body_html}</div>
+  <footer class="story-foot">
+    {faq_html}{sources}
+    <p class="ai-note">{build.esc(t(lang, 'ai_note', editor=SITE['editor'], email=SITE['contact_email']))} <a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, 'ai_use'))}</a></p>
+  </footer>
+</article>
+<section class="related"><h2 class="rubric">{build.esc(t(lang, 'read_also'))}</h2><div class="cards">{rel_html}</div></section>
+"""
+    return layout(edition, root, a.title, content, description=meta_desc, active=a.section,
+                  extra_head=head, canonical_path=a.url, page_path=a.url,
+                  articles_by_cc=articles_by_cc, article_slug=a.slug,
+                  robots=edition_robots(arts))
+
+
+def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None):
+    lang = edition["lang"]
+    root = "../../" if canonical_path.count("/") >= 2 else "../"
+    if canonical_path.startswith("sektion/") or canonical_path.startswith("artikler/"):
+        root = "../../"
+    elif canonical_path:
+        root = "../"
+    blocks = "".join(card(a, root, "list") for a in arts) or f"<p>{build.esc(t(lang, 'empty_list'))}</p>"
+    content = f'<header class="page-head"><h1>{build.esc(title)}</h1><p>{build.esc(intro)}</p></header><div class="cards">{blocks}</div>'
+    extra = json_ld({
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "url": abs_url(f"{edition['cc']}/{canonical_path}"), "name": title,
+        "description": intro, "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+    })
+    return layout(edition, root, title, content, description=intro, active=active,
+                  extra_head=extra, canonical_path=canonical_path, page_path=canonical_path,
+                  articles_by_cc=articles_by_cc,
+                  robots=robots if robots is not None else edition_robots(arts))
+
+
+def render_static_page(edition, slug, title, summary, body_html, articles_by_cc, extra="", robots=None):
+    lang = edition["lang"]
+    root = "../"
+    content = f"""
+<article class="story about">
+  <header class="story-head"><h1>{build.esc(title)}</h1>
+  <p class="standfirst">{build.esc(summary)}</p></header>
+  <div class="story-body">{body_html}</div>
+</article>"""
+    if slug in ("om-os", "redaktion-og-metode") and not extra:
+        extra = json_ld({"@context": "https://schema.org", "@graph": [org_ld(edition), person_ld()]})
+    arts = articles_by_cc.get(edition["cc"], [])
+    return layout(edition, root, title, content, description=summary, extra_head=extra,
+                  canonical_path=f"{slug}/", page_path=f"{slug}/", articles_by_cc=articles_by_cc,
+                  robots=robots or edition_robots(arts, extra="noindex, follow" if slug == "soeg" else None))
+
+
+def page_body(edition, key_body, key_title=None):
+    lang = edition["lang"]
+    return t(lang, key_body, editor=SITE["editor"], email=SITE["contact_email"],
+             country=edition["country_name"], language=edition["language_name"],
+             domain=SITE["domain"], root="../")
