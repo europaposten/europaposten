@@ -7,7 +7,12 @@ summary: "In Deutschland darf Feuerwerk der Kategorie F2 nur an wenigen Tagen vo
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Satiregrafik: Die EU-Kategorien F1-F4 mit Mindestalter 12, 16 und 18 Jahren; F4 nur für Profis. Mitgliedstaaten dürfen verschärfen."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "silvesterfeuerwerk-eu-regeln-deutschland"
+section: "politik"
+lang: "de"
+country: "DE"
+edition: "euro-post"
 sources:
   - title: "Richtlinie 2013/29/EU über pyrotechnische Gegenstände (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32013L0029"
