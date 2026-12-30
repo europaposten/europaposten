@@ -9,10 +9,10 @@ lang: sv
 section: klima-miljoe
 type: Nyhed
 author: The Euro Post
-summary: "År 2024 uppstod 132 kilo livsmedelsavfall per person i Sverige, något över EU-snittet på 129 kilo. Det är en ökning från 122 kilo året innan. Livsmedelsindustrin stod för 48 kilo per person, mot 29 kilo per person åren innan, medan hushållen ligger kvar på samma nivå."
+summary: "År 2024 uppstod 132 kilo livsmedelsavfall per person i Sverige, något över EU-snittet på 129 kilo. Det är en ökning från 122 kilo året innan. Livsmedelsindustrin stod för 48 kilo per person, mot 29 kilo per person under åren innan, medan hushållen ligger kvar på samma nivå."
 description: "Sverige hade 132 kg livsmedelsavfall per person 2024, mot 129 kg i EU. Livsmedelsindustrin stod för 48 kg per person, mot 29 kg tidigare år."
-draft: ja
-# illustration: grafik/food-waste-se-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-se-2024.png
 illustration_alt: "Stapeldiagram över livsmedelsavfall i kilo per person i Sverige och EU 2024, per led. Livsmedelsindustrin: Sverige 48 kg, EU 25 kg."
 illustration_caption: "Livsmedelsavfall per person per led, Sverige och EU, 2024."
 illustration_credit: "Grafik: The Euro Post. Data: Eurostat (env_wasfw), 2024."
@@ -34,7 +34,7 @@ Mellan 2020 och 2023 låg den svenska siffran stilla på 121-123 kilo per person
 
 Livsmedelsindustrin stod för 48 kilo livsmedelsavfall per person 2024. Åren 2020-2023 var det 29 kilo per person varje år. I EU var siffran 25 kilo per person 2024. Ökningen i industrin motsvarar nästan hela ökningen av den svenska totalsiffran (The Euro Posts beräkning). Eurostats data förklarar inte varför.
 
-Hushållen låg kvar på 60 kilo per person, under EU-snittet på 69 kilo. Jordbruket sjönk från 9 till 2 kilo per person.
+Hushållen låg kvar på 60 kilo per person, under EU-snittet på 69 kilo. Inom jordbruket sjönk avfallet från 9 till 2 kilo per person.
 
 ## Handlingsplanen ”Fler gör mer”
 
@@ -52,4 +52,4 @@ I handel, restauranger och hushåll var genomsnittet 83 kilo per person 2021-202
 
 År 2025 hade 3,5 procent av befolkningen i Sverige inte råd med en måltid med kött, fisk eller ett vegetariskt alternativ varannan dag. I EU var andelen 8,5 procent ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). EU-direktivet ber länderna att uppmuntra donation av livsmedel, så att överskott i första hand går till människor.
 
-Livsmedelsavfall mäts där det uppstår, inte där maten äts. Siffrorna säger därför inte hur mycket av det som slängdes som fortfarande hade kunnat ätas. De går ändå att jämföra mellan länder, eftersom alla mäter enligt samma EU-metod.
+Livsmedelsavfall mäts där det uppstår, inte där maten äts. Siffrorna säger därför inte hur mycket av det som slängdes som fortfarande hade kunnat ätas. Det går ändå att jämföra siffrorna mellan länder, eftersom alla mäter enligt samma EU-metod.

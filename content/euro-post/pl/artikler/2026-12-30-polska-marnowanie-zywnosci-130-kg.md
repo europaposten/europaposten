@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "W 2024 roku w Polsce zmarnowano 130 kg żywności na mieszkańca, przy średniej unijnej 129 kg. Rolnictwo odpowiada za 22 kg na mieszkańca, ponad dwa razy więcej niż w UE. Od 2020 roku wskaźnik powoli rośnie, a sklepy powyżej 250 mkw. mają obowiązek przekazywać niesprzedaną żywność organizacjom."
 description: "Polska zmarnowała 130 kg żywności na mieszkańca w 2024 roku, przy średniej UE 129 kg. W rolnictwie to 22 kg na mieszkańca, ponad dwa razy więcej niż w UE."
-draft: ja
-# illustration: grafik/food-waste-pl-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-pl-2024.png
 illustration_alt: "Wykres słupkowy marnowania żywności w kilogramach na mieszkańca w Polsce i UE w 2024 roku, według etapów. Rolnictwo: Polska 22 kg, UE 10 kg."
 illustration_caption: "Marnowanie żywności na mieszkańca według etapów, Polska i UE, 2024."
 illustration_credit: "Grafika: The Euro Post. Dane: Eurostat (env_wasfw), 2024."
@@ -30,11 +30,11 @@ W 2024 roku na każdego mieszkańca Polski przypadało 130 kg zmarnowanej żywno
 
 Wskaźnik rośnie powoli, ale konsekwentnie: 120 kg na mieszkańca w 2020 roku, 123 kg w 2022, 127 kg w 2023 i 130 kg w 2024 roku.
 
-## Rolnictwo waży więcej niż w innych krajach
+## Rolnictwo powyżej średniej unijnej
 
-W polskim rolnictwie i rybołówstwie powstało 22 kg odpadów żywnościowych na mieszkańca, ponad dwa razy więcej niż 10 kg w UE. Więcej w tym etapie miały tylko Cypr, Rumunia i Grecja.
+W polskim rolnictwie i rybołówstwie powstały 22 kg odpadów żywnościowych na mieszkańca, ponad dwa razy więcej niż 10 kg w UE. Więcej odpadów na tym etapie powstało tylko na Cyprze, w Rumunii i w Grecji.
 
-Gospodarstwa domowe wyrzuciły 70 kg na mieszkańca, tyle samo co średnia UE. Przetwórstwo żywności odpowiadało za 16 kg, mniej niż 25 kg w UE. Handel był na poziomie 13 kg, a gastronomia 9 kg.
+Gospodarstwa domowe wyrzuciły 70 kg na mieszkańca, prawie tyle samo co średnia UE wynosząca 69 kg. Przetwórstwo żywności odpowiadało za 16 kg, mniej niż 25 kg w UE. Handel był na poziomie 13 kg, a gastronomia 9 kg.
 
 ## Ustawa o przeciwdziałaniu marnowaniu żywności
 
@@ -52,4 +52,4 @@ W handlu, gastronomii i gospodarstwach domowych średnia z lat 2021-2023 wynosi�
 
 W 2025 roku 3,0 procent mieszkańców Polski nie mogło sobie pozwolić na posiłek z mięsem, rybą lub wegetariańskim odpowiednikiem co drugi dzień. W UE było to 8,5 procent ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). Unijna dyrektywa zobowiązuje państwa do zachęcania do przekazywania żywności, tak aby nadwyżki trafiały najpierw do ludzi.
 
-Żywność jest marnowana tam, gdzie powstają odpady, a nie tam, gdzie jest zjadana. Dlatego dane nie mówią, ile z wyrzuconej żywności nadawało się jeszcze do jedzenia. Można je jednak porównywać między krajami, bo wszystkie mierzą według tej samej metody UE.
+Odpady żywnościowe mierzy się tam, gdzie powstają, a nie tam, gdzie żywność jest zjadana. Dlatego dane nie mówią, ile z wyrzuconej żywności nadawało się jeszcze do jedzenia. Można je jednak porównywać między krajami, bo wszystkie kraje mierzą według tej samej metody UE.

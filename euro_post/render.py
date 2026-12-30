@@ -8,7 +8,7 @@ import build
 
 from .editions import EDITIONS, SITE
 from .i18n import format_date, sections_for, t
-from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, person_ld, dataset_creator_ld
+from .seo import abs_url, dk_primary_url, hreflang_links, json_ld, org_ld, org_id, person_ld, dataset_creator_ld
 
 BASE = SITE["base_url"].rstrip("/")
 
@@ -72,7 +72,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
         "@context": "https://schema.org", "@type": "WebSite",
         "@id": (BASE + "/#website") if is_hub else abs_url(edition["cc"] + "/") + "#website",
         "name": navn, "url": canon if is_hub else abs_url(edition["cc"] + "/"),
-        "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+        "inLanguage": lang, "publisher": {"@id": org_id(None if is_hub else edition)},
     })
     rss = "" if is_hub else f'<link rel="alternate" type="application/rss+xml" title="{build.esc(navn)}" href="{root}rss.xml">'
     home = "/" if is_hub else root
@@ -115,7 +115,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 {website_ld}
 <meta name="robots" content="{robots or 'max-image-preview:large'}">
-<meta property="og:site_name" content="{build.esc(SITE['name'])}">
+<meta property="og:site_name" content="{build.esc(navn)}">
 <meta name="twitter:card" content="summary_large_image">
 {og}
 {href}
@@ -129,8 +129,8 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     <span class="topbar-links">{top_links}{_switcher(None if is_hub else edition["cc"], lang)}</span>
   </div>
   <div class="brand wrap">
-    <a href="{home}" class="logo">{build.esc(SITE['name'])}</a>
-    <p class="tagline">{build.esc(tagline if is_hub else edition['country_name'])}</p>
+    <a href="{home}" class="logo">{build.esc(navn)}</a>
+    <p class="tagline">{build.esc(tagline if is_hub else edition['country_name'] + " · " + SITE['name'])}</p>
   </div>
   <nav class="sections" aria-label="{build.esc(t(lang, 'sections_label'))}">
     <ul class="wrap"><li><a href="{home if is_hub else root}"{' aria-current="page"' if active == 'forside' else ''}>{build.esc(t(lang, 'home'))}</a></li>{nav}</ul>
@@ -142,7 +142,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 <footer class="footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="logo small">{build.esc(SITE['name'])}</p>
+      <p class="logo small">{build.esc(navn)}</p>
       <p>{build.esc(desc)}</p>
     </div>
     <div>
@@ -237,9 +237,13 @@ def render_index(edition, arts, articles_by_cc):
     ld = {"@context": "https://schema.org", "@graph": [org_ld(edition), person_ld(), {
         "@type": "WebSite", "@id": abs_url(edition["cc"] + "/") + "#website",
         "url": abs_url(edition["cc"] + "/"), "name": edition["name"],
-        "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+        "inLanguage": lang, "publisher": {"@id": org_id(edition)},
     }]}
-    title = t(lang, "front_seo_title", country=edition["country_name"])
+    translated = t(lang, "front_seo_title", country=edition["country_name"])
+    suffix = translated.split(" – ", 1)[1] if " – " in translated else ""
+    title = edition["name"]
+    if suffix and len(f"{title} – {suffix}") <= build.TITEL_MAKS:
+        title = f"{title} – {suffix}"
     desc = t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
     return layout(edition, root, edition["name"], content, description=desc, active="forside",
                   extra_head=json_ld(ld), seo_title=title, canonical_path="", page_path="",
@@ -264,7 +268,7 @@ def render_article(edition, a, arts, articles_by_cc):
         "@context": "https://schema.org", "@type": "NewsArticle",
         "headline": a.title, "description": meta_desc,
         "datePublished": a.date.isoformat(), "dateModified": a.modified.isoformat(),
-        "inLanguage": lang, "mainEntityOfPage": absu,
+        "inLanguage": lang, "mainEntityOfPage": a.canonical or canon,
         "author": person_ld(), "publisher": org_ld(edition),
         "articleSection": a.section_name, "isAccessibleForFree": True,
         "image": BASE + "/static/og-default.png",
@@ -292,16 +296,20 @@ def render_article(edition, a, arts, articles_by_cc):
     og_image = (f'<meta property="og:image" content="{BASE}/static/og-default.png">\n'
                 f'<meta name="twitter:image" content="{BASE}/static/og-default.png">')
     if a.illustration:
-        img_html = (f'<figure class="story-illustration"><img src="/billeder/{build.esc(a.illustration)}" '
-                    f'alt="{build.esc(a.illustration_alt or a.title)}"></figure>')
-        og_image = (f'<meta property="og:image" content="{BASE}/billeder/{build.esc(a.illustration)}">\n'
-                    f'<meta name="twitter:image" content="{BASE}/billeder/{build.esc(a.illustration)}">')
-    head = f"""<link rel="canonical" href="{build.esc(canon)}">
+        caption = " ".join(x for x in (a.illustration_caption, a.illustration_credit) if x)
+        caption_html = f"<figcaption>{build.esc(caption)}</figcaption>" if caption else ""
+        img_html = (f'<figure class="story-illustration"><img src="{build.esc(a.image_url)}" '
+                    f'alt="{build.esc(a.illustration_alt or a.title)}">{caption_html}</figure>')
+        og_image = (f'<meta property="og:image" content="{build.esc(BASE + a.image_url)}">\n'
+                    f'<meta name="twitter:image" content="{build.esc(BASE + a.image_url)}">')
+        news["image"] = BASE + a.image_url
+    canonical = a.canonical or canon
+    head = f"""<link rel="canonical" href="{build.esc(canonical)}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{build.esc(a.title)}">
 <meta property="og:description" content="{build.esc(meta_desc)}">
 <meta name="twitter:description" content="{build.esc(meta_desc)}">
-<meta property="og:url" content="{build.esc(canon)}">
+<meta property="og:url" content="{build.esc(canonical)}">
 <meta property="og:locale" content="{edition['locale']}">
 {og_image}
 <meta property="article:published_time" content="{a.date.isoformat()}">
@@ -331,7 +339,7 @@ def render_article(edition, a, arts, articles_by_cc):
 </article>
 <section class="related"><h2 class="rubric">{build.esc(t(lang, 'read_also'))}</h2><div class="cards">{rel_html}</div></section>
 """
-    return layout(edition, root, a.title, content, description=meta_desc, active=a.section,
+    return layout(edition, root, a.seo_title or a.title, content, description=meta_desc, active=a.section,
                   extra_head=head, canonical_path=a.url, page_path=a.url,
                   articles_by_cc=articles_by_cc, article_slug=a.slug,
                   robots=edition_robots(arts), article_type=a.type)
@@ -349,7 +357,7 @@ def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, act
     extra = json_ld({
         "@context": "https://schema.org", "@type": "CollectionPage",
         "url": abs_url(f"{edition['cc']}/{canonical_path}"), "name": title,
-        "description": intro, "inLanguage": lang, "publisher": {"@id": BASE + "/#org"},
+        "description": intro, "inLanguage": lang, "publisher": {"@id": org_id(edition)},
     })
     return layout(edition, root, title, content, description=intro, active=active,
                   extra_head=extra, canonical_path=canonical_path, page_path=canonical_path,

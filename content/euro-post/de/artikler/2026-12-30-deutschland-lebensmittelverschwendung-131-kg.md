@@ -10,9 +10,9 @@ section: klima-miljoe
 type: Nyhed
 author: The Euro Post
 summary: "Deutschland hat für 2024 noch keine Zahlen an Eurostat gemeldet. Für 2023 weist die Statistik 131 Kilo pro Kopf aus, fast genau so viel wie der EU-Durchschnitt. Die Haushalte verursachen 58 Prozent davon, und in der Lebensmittelherstellung sind die Abfälle seit 2021-2023 um 14 Prozent gestiegen."
-description: "Deutschland meldete für 2023 131 kg Lebensmittelabfälle pro Kopf, so viel wie der EU-Schnitt. 58 Prozent entstehen in den Haushalten."
-draft: ja
-# illustration: grafik/food-waste-de-2023.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+description: "Deutschland meldete für 2023 131 kg Lebensmittelabfälle pro Kopf, fast so viel wie der EU-Schnitt. 58 Prozent entstehen in den Haushalten."
+draft: nej
+illustration: grafik/food-waste-de-2023.png
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Deutschland 2023 und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. Haushalte: Deutschland 76 kg, EU 69 kg."
 illustration_caption: "Lebensmittelabfälle pro Kopf nach Bereich, Deutschland 2023 und EU 2024."
 illustration_credit: "Grafik: The Euro Post. Daten: Eurostat (env_wasfw)."
@@ -27,7 +27,7 @@ sources:
 
 131 Kilo Lebensmittel pro Kopf: So viel wurde in Deutschland 2023 weggeworfen, dem letzten Jahr, für das Deutschland Zahlen an [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) gemeldet hat. Für 2024 fehlt der deutsche Wert noch. In der EU waren es 2024 im Schnitt 129 Kilo.
 
-In Tonnen ist Deutschland wegen seiner Größe der größte Einzelposten der EU. 2023 fielen 10,9 Millionen Tonnen Lebensmittelabfälle an, knapp ein Fünftel der 57,9 Millionen Tonnen, die 2024 in der gesamten EU anfielen (Berechnung von The Euro Post). Die Statistik zählt essbare und nicht essbare Teile mit, also auch Schalen und Knochen.
+In Tonnen ist Deutschland wegen seiner Größe das Land mit der größten Menge der EU. 2023 fielen 10,9 Millionen Tonnen Lebensmittelabfälle an, knapp ein Fünftel der 57,9 Millionen Tonnen, die 2024 in der gesamten EU anfielen (Berechnung von The Euro Post). Die Statistik zählt essbare und nicht essbare Teile mit, also auch Schalen und Knochen.
 
 ## Der größte Teil entsteht zu Hause
 

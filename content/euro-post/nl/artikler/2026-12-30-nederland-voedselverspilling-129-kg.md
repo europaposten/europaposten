@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "Nederland zat in 2024 met 129 kilo per inwoner precies op het EU-gemiddelde. Dat is wel meer dan de 116 kilo van 2023. De voedingsindustrie is goed voor 56 kilo per inwoner, ruim twee keer zoveel als in de EU, terwijl huishoudens en horeca juist minder verspillen."
 description: "Nederland verspilde in 2024 129 kg voedsel per inwoner, evenveel als de EU. In 2023 was dat nog 116 kg. De voedingsindustrie zit op 56 kg per inwoner."
-draft: ja
-# illustration: grafik/food-waste-nl-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-nl-2024.png
 illustration_alt: "Staafdiagram van voedselverspilling in kilo per inwoner in Nederland en de EU in 2024, per schakel. Voedingsindustrie: Nederland 56 kg, EU 25 kg. Huishoudens: Nederland 51 kg, EU 69 kg."
 illustration_caption: "Voedselverspilling per inwoner per schakel, Nederland en EU, 2024."
 illustration_credit: "Grafiek: The Euro Post. Data: Eurostat (env_wasfw), 2024."
@@ -42,7 +42,7 @@ Volgens de [richtlijn (EU) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/189
 
 Voor de Nederlandse industrie lag het gemiddelde in 2021-2023 op ongeveer 957.000 ton per jaar. Het doel is rond 861.000 ton. In 2024 was het 1,01 miljoen ton, 5,4 procent meer dan in de vergelijkingsperiode (berekening van The Euro Post).
 
-Voor handel, restaurants en huishoudens was het gemiddelde 62 kilo per inwoner in 2021-2023, en het doel is ongeveer 43 kilo. In 2024 was het ook 62 kilo. Nederland moet daar dus nog ongeveer 30 procent vanaf halen.
+Voor handel, restaurants en huishoudens was het gemiddelde 62 kilo per inwoner in 2021-2023, en het doel is ongeveer 43 kilo. In 2024 was het ook 62 kilo. Nederland moet die hoeveelheid dus nog met ongeveer 30 procent verminderen.
 
 ## Waar het beleid op inzet
 

@@ -1,5 +1,5 @@
 ---
-title: "België verspilt 137 kilo voedsel per inwoner, de industrie weegt dubbel zo zwaar als in de EU"
+title: "België verspilt 137 kilo voedsel per inwoner, industrie verspilt twee keer het EU-gemiddelde"
 seo_title: "België verspilt 137 kilo voedsel per inwoner"
 slug: belgie-voedselverspilling-137-kg
 date: 2026-12-30
@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "In 2024 werd in België 137 kilo voedsel per inwoner verspild, 8 kilo meer dan het EU-gemiddelde. De voedingsindustrie is goed voor 50 kilo per inwoner, tegenover 25 kilo in de EU. De industrie heeft haar verspilling wel al met 6 procent verminderd tegenover 2021-2023."
 description: "België verspilde in 2024 137 kg voedsel per inwoner, tegenover 129 kg in de EU. De voedingsindustrie is goed voor 50 kg per inwoner."
-draft: ja
-# illustration: grafik/food-waste-be-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-be-2024.png
 illustration_alt: "Staafdiagram van voedselverspilling in kilo per inwoner in België en de EU in 2024, per schakel: landbouw, voedingsindustrie, handel, restaurants en huishoudens. Voedingsindustrie: België 50 kg, EU 25 kg."
 illustration_caption: "Voedselverspilling per inwoner per schakel, België en EU, 2024."
 illustration_credit: "Grafiek: The Euro Post. Data: Eurostat (env_wasfw), 2024."
@@ -25,7 +25,7 @@ sources:
   - "Eurostat: Kan zich geen maaltijd met vlees, vis of vegetarisch alternatief veroorloven (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
 ---
 
-Elke inwoner van België was in 2024 goed voor 137 kilo voedselverspilling. Dat blijkt uit de nieuwste cijfers van [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die op 29 september 2026 werden gepubliceerd. In de hele EU was dat gemiddeld 129 kilo. België staat daarmee op de zevende plaats van de 27 lidstaten (berekening van The Euro Post).
+In België werd in 2024 per inwoner 137 kilo voedsel verspild. Dat blijkt uit de nieuwste cijfers van [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die op 29 september 2026 werden gepubliceerd. In de hele EU was dat gemiddeld 129 kilo. België staat daarmee op de zevende plaats van de 27 lidstaten (berekening van The Euro Post).
 
 In totaal ging het om 1,62 miljoen ton. Eurostat telt zowel eetbare als niet-eetbare delen mee, zoals schillen en beenderen. De cijfers zeggen dus niet hoeveel voedsel nog gegeten had kunnen worden, maar ze zijn wel vergelijkbaar tussen landen, omdat iedereen volgens dezelfde EU-methode meet.
 
@@ -47,7 +47,7 @@ De [richtlijn (EU) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) le
 
 Voor de industrie is België op weg: het doel komt neer op ongeveer 566.000 ton, en in 2024 zat de sector daar nog 4 procent boven.
 
-Voor handel, restaurants en huishoudens is de afstand groter. In 2021-2023 was dat samen gemiddeld 84 kilo per inwoner, en het doel is ongeveer 59 kilo. In 2024 was het nog altijd 84 kilo. België moet daar dus nog ongeveer 30 procent van schrappen.
+Voor handel, restaurants en huishoudens is de afstand groter. In 2021-2023 was dat samen gemiddeld 84 kilo per inwoner, en het doel is ongeveer 59 kilo. In 2024 was het nog altijd 84 kilo. België moet die hoeveelheid dus nog met ongeveer 30 procent verminderen.
 
 ## Voedsel dat naar mensen kan gaan
 

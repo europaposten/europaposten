@@ -10,9 +10,9 @@ section: klima-miljoe
 type: Nyhed
 author: The Euro Post
 summary: "V roku 2024 pripadlo na Slovensku 72 kíl potravinového odpadu na obyvateľa, kým priemer EÚ bol 129 kíl. Oproti roku 2023 je to pokles o štvrtinu. V potravinárskej výrobe klesol odpad na polovicu oproti priemeru rokov 2021-2023."
-description: "Slovensko vyprodukovalo 72 kg potravinového odpadu na obyvateľa v roku 2024, tretie najmenej v EÚ. V roku 2023 to bolo 97 kg."
-draft: ja
-# illustration: grafik/food-waste-sk-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+description: "Na Slovensku vzniklo v roku 2024 72 kg potravinového odpadu na obyvateľa, tretie najmenej v EÚ. V roku 2023 to bolo 97 kg."
+draft: nej
+illustration: grafik/food-waste-sk-2024.png
 illustration_alt: "Stĺpcový graf potravinového odpadu v kilogramoch na obyvateľa na Slovensku a v EÚ v roku 2024 podľa fáz. Domácnosti: Slovensko 49 kg, EÚ 69 kg."
 illustration_caption: "Potravinový odpad na obyvateľa podľa fáz, Slovensko a EÚ, 2024."
 illustration_credit: "Grafika: The Euro Post. Dáta: Eurostat (env_wasfw), 2024."
@@ -24,19 +24,19 @@ sources:
   - "Eurostat: Nemôžu si dovoliť jedlo s mäsom alebo rybou (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
 ---
 
-Na každého obyvateľa Slovenska pripadlo v roku 2024 72 kíl potravinového odpadu, vyplýva z najnovších údajov [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) z 29. septembra 2026. Priemer EÚ bol 129 kíl. Menej vyhodili len Španielsko s 54 kilami a Litva so 68 kilami.
+Na každého obyvateľa Slovenska pripadlo v roku 2024 72 kíl potravinového odpadu, vyplýva z najnovších údajov [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) z 29. septembra 2026. Priemer EÚ bol 129 kíl. Menej potravinového odpadu vzniklo len v Španielsku (54 kíl) a v Litve (68 kíl).
 
 Spolu išlo o 390 000 ton. Eurostat započítava jedlé aj nejedlé časti, napríklad šupky a kosti.
 
 ## Výrazný pokles za jeden rok
 
-Ešte v roku 2023 bolo slovenské číslo 97 kíl na obyvateľa. V rokoch 2020 až 2023 sa pohybovalo medzi 97 a 107 kilami. V roku 2024 kleslo na 72 kíl, teda o štvrtinu.
+Ešte v roku 2023 to bolo na Slovensku 97 kíl na obyvateľa. V rokoch 2020 až 2023 sa tento údaj pohyboval medzi 97 a 107 kilami. V roku 2024 klesol na 72 kíl, teda o štvrtinu.
 
-Pokles sa týka viacerých častí reťazca. Domácnosti vyhodili 49 kíl na obyvateľa, kým v rokoch predtým to bolo okolo 65 kíl. Výroba potravín klesla z 15 kíl v roku 2023 na 11 kíl. Údaje Eurostatu nevysvetľujú, prečo sa čísla zmenili, a pri takom skoku môže ísť aj o zmenu spôsobu merania.
+Pokles sa týka viacerých častí reťazca. Domácnosti vyhodili 49 kíl na obyvateľa, kým v predchádzajúcich rokoch to bolo okolo 65 kíl. Vo výrobe potravín klesol odpad z 15 kíl v roku 2023 na 11 kíl. Údaje Eurostatu nevysvetľujú, prečo sa čísla zmenili, a pri takom skoku môže ísť aj o zmenu spôsobu merania.
 
 ## Kde odpad vzniká
 
-Domácnosti tvoria 68 percent potravinového odpadu na Slovensku, hoci ich 49 kíl na obyvateľa je menej ako 69 kíl v EÚ (výpočet The Euro Post). Obchod bol na 6 kíl, reštaurácie na 3 kilá a výroba potravín na 11 kíl, všetko pod priemerom EÚ.
+Na domácnosti pripadá 68 percent potravinového odpadu na Slovensku, hoci ich 49 kíl na obyvateľa je menej ako 69 kíl v EÚ (výpočet The Euro Post). V obchode vzniklo 6 kíl, v reštauráciách 3 kilá a vo výrobe potravín 11 kíl, vo všetkých prípadoch menej ako priemer EÚ.
 
 ## Pravidlá pre darovanie
 
@@ -44,11 +44,11 @@ Slovenský zákon o potravinách umožňuje daňové úľavy pre podniky, ktoré
 
 ## Ciele EÚ do roku 2030
 
-Podľa [smernice (EÚ) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) musí každá krajina do konca roka 2030 znížiť potravinový odpad v spracovaní a výrobe o 10 percent. V obchode, reštauráciách a domácnostiach spolu musí klesnúť o 30 percent na obyvateľa. Porovnáva sa s priemerom rokov 2021-2023 a smernicu treba prevziať do 17. júna 2027.
+Podľa [smernice (EÚ) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) musí každá krajina do konca roka 2030 znížiť potravinový odpad v spracovaní a výrobe o 10 percent. V obchode, reštauráciách a domácnostiach spolu musí klesnúť o 30 percent na obyvateľa. Porovnáva sa s priemerom rokov 2021-2023 a smernicu treba preniesť do vnútroštátneho práva do 17. júna 2027.
 
 Vo výrobe potravín bol priemer rokov 2021-2023 na Slovensku asi 116 000 ton ročne. V roku 2024 to bolo 57 500 ton, teda o polovicu menej (výpočet The Euro Post). Cieľ pre výrobu je tak už splnený, ak čísla zostanú na tejto úrovni.
 
-V obchode, reštauráciách a domácnostiach bol priemer 73 kíl na obyvateľa v rokoch 2021-2023 a cieľ je asi 51 kíl. V roku 2024 to bolo 58 kíl. Slovensku chýba ešte približne 12 percent.
+V obchode, reštauráciách a domácnostiach bol priemer v rokoch 2021-2023 73 kíl na obyvateľa a cieľ je asi 51 kíl. V roku 2024 to bolo 58 kíl. Slovensko musí tento odpad znížiť ešte približne o 12 percent.
 
 ## Keď na jedlo nie sú peniaze
 

@@ -57,15 +57,20 @@ def hreflang_links(page_path: str, *, article_slug: str | None = None, articles_
     return "\n".join(links)
 
 
+def org_id(edition: dict | None = None) -> str:
+    if edition is None:
+        return BASE + "/#org"
+    return abs_url(edition["cc"] + "/") + "#org"
+
+
 def org_ld(edition: dict | None = None) -> dict:
     url = BASE + "/"
-    name = SITE["name"]
     lang = "en" if edition is None else edition["lang"]
     prefix = "" if edition is None else edition["prefix"]
-    return {
+    data = {
         "@type": "NewsMediaOrganization",
         "@id": url + "#org",
-        "name": name,
+        "name": SITE["name"],
         "legalName": SITE["publisher"],
         "taxID": "DK" + SITE["publisher_cvr"],
         "url": url,
@@ -78,6 +83,19 @@ def org_ld(edition: dict | None = None) -> dict:
         "privacyPolicy": abs_url(prefix + "privatlivspolitik/"),
         "masthead": abs_url(prefix + "redaktion-og-metode/"),
     }
+    if edition is not None:
+        data.update({
+            "@id": org_id(edition),
+            "name": edition["name"],
+            "url": abs_url(edition["cc"] + "/"),
+            "parentOrganization": {
+                "@type": "NewsMediaOrganization",
+                "@id": BASE + "/#org",
+                "name": SITE["name"],
+                "url": BASE + "/",
+            },
+        })
+    return data
 
 
 def person_ld() -> dict:
@@ -148,7 +166,7 @@ def render_news_sitemap(edition: dict, arts, now=None) -> str:
     recent = [a for a in arts if now - a.date <= dt.timedelta(hours=48) and a.date <= now]
     body = "".join(
         f"<url><loc>{build.esc(abs_url(edition['cc'] + '/' + a.url))}</loc><news:news>"
-        f"<news:publication><news:name>{build.esc(SITE['name'])}</news:name>"
+        f"<news:publication><news:name>{build.esc(edition['name'])}</news:name>"
         f"<news:language>{edition['lang']}</news:language></news:publication>"
         f"<news:publication_date>{a.date.isoformat()}</news:publication_date>"
         f"<news:title>{build.esc(a.title)}</news:title></news:news></url>"

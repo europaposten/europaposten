@@ -36,7 +36,7 @@ python3 build_euro_post.py
 
 ## The first 27 articles and the style guide
 
-Draft content for The Euro Post, Europaposten's editions for all 27 EU countries (issue #487). Everything here is a draft. The current `build.py` only reads `content/artikler/*.md`, so nothing in this folder is published on europaposten.dk.
+Content for The Euro Post, Europaposten's editions for all 27 EU countries (issue #487). The first 27 country articles were published on 30 December 2026; files with draft status remain unpublished. The current `build.py` only reads `content/artikler/*.md`, so nothing in this folder is published on europaposten.dk.
 
 ## Structure
 
@@ -51,7 +51,7 @@ content/euro-post/
 
 ## Front matter
 
-Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-1), `date`, `slug`, `title`, `seo_title` (under 60 characters), `summary`, a unique `description` (meta description, 120 to 155 characters), `section`, `type`, `author`, `sources` and illustration fields. All articles have `draft: ja`.
+Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-1), `date`, `slug`, `title`, `seo_title` (under 60 characters), `summary`, a unique `description` (meta description, 120 to 155 characters), `section`, `type`, `author`, `sources` and illustration fields. `seo_title` is used for the page title. The optional `canonical` field sets the canonical URL to another absolute https URL.
 
 ## Editions and languages
 
@@ -63,7 +63,7 @@ Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-
 | cy | Cyprus | el | Separate article from Greece |
 | cz | Czechia | cs | |
 | de | Germany | de | 2023 data |
-| dk | Denmark | da | europaposten.dk stays the Danish edition; Muse decides whether DK on theeuropost.eu links there |
+| dk | Denmark | da | Named Europaposten. Mirrors content/artikler/ from europaposten.dk |
 | ee | Estonia | et | |
 | es | Spain | es | |
 | fi | Finland | fi | |
@@ -76,7 +76,7 @@ Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-
 | lt | Lithuania | lt | |
 | lu | Luxembourg | fr | French chosen |
 | lv | Latvia | lv | |
-| mt | Malta | mt | Needs a native-speaker check |
+| mt | Malta | mt | Thorough language review before publication |
 | nl | Netherlands | nl | |
 | pl | Poland | pl | |
 | pt | Portugal | pt | |
@@ -86,13 +86,10 @@ Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-
 | sk | Slovakia | sk | |
 
 
-## Charts and PR #488
+## Charts
 
-Each edition has its chart in `content/euro-post/<cc>/grafik/`. The architecture in #488 (`euro_post/articles.py`) only accepts lead images from `content/billeder/`, and it checks this even for drafts, so an `illustration: grafik/...` makes `build_euro_post.py` fail. The charts are therefore kept in the edition folder, and the `illustration:` line is commented out in each article. Putting the charts in `content/billeder/` would copy them into europaposten.dk's `public/billeder/`.
+Each edition has its charts in content/euro-post/<cc>/grafik/. An article uses one with illustration: grafik/file.png. The Euro Post build copies published charts to /<cc>/grafik/ on theeuropost.eu only. Other lead images can still come from content/billeder/.
 
-Muse decides one of these:
-1. Let `euro_post` read lead images from `content/euro-post/<cc>/grafik/` and serve them under `/<cc>/grafik/`.
-2. Copy `content/euro-post/<cc>/grafik/` into the Euro Post output only, not into europaposten.dk.
+## Local names
 
-After that, uncomment the `illustration:` line in the 27 articles.
-
+Each edition's local newspaper name is the name field in editions/editions.json. The Euro Post remains the name of the hub.

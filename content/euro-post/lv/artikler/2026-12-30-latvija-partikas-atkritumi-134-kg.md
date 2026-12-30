@@ -9,10 +9,10 @@ lang: lv
 section: klima-miljoe
 type: Nyhed
 author: The Euro Post
-summary: "2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, nedaudz vairāk par ES vidējo rādītāju 129 kilogrami. Mājsaimniecības radīja 86 kilogramus uz iedzīvotāju, un kopš 2022. gada šis daudzums pieaug. Pārtikas ražošanā atkritumu kļuvis mazāk."
+summary: "2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, nedaudz vairāk par ES vidējo rādītāju, kas bija 129 kilogrami. Mājsaimniecības radīja 86 kilogramus uz iedzīvotāju, un kopš 2022. gada šis daudzums pieaug. Pārtikas ražošanā atkritumu kļuvis mazāk."
 description: "Latvijā 2024. gadā radās 134 kg pārtikas atkritumu uz iedzīvotāju, ES vidēji 129 kg. Mājsaimniecības radīja 86 kg uz iedzīvotāju."
-draft: ja
-# illustration: grafik/food-waste-lv-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-lv-2024.png
 illustration_alt: "Stabiņu diagramma par pārtikas atkritumiem kilogramos uz iedzīvotāju Latvijā un ES 2024. gadā pa posmiem. Mājsaimniecības: Latvija 86 kg, ES 69 kg."
 illustration_caption: "Pārtikas atkritumi uz iedzīvotāju pa posmiem, Latvija un ES, 2024."
 illustration_credit: "Grafiks: The Euro Post. Dati: Eurostat (env_wasfw), 2024."
@@ -32,11 +32,11 @@ Latvijas rādītājs samazinājās no 145 kilogramiem uz iedzīvotāju 2020. gad
 
 ## Mājsaimniecības izmet visvairāk
 
-Mājsaimniecības radīja 86 kilogramus pārtikas atkritumu uz iedzīvotāju, vairāk nekā 69 kilogrami ES. Tas ir 64 procenti no visiem pārtikas atkritumiem Latvijā (The Euro Post aprēķins). Mājsaimniecību daudzums pieauga no 71 kilograma 2022. gadā līdz 86 kilogramiem 2024. gadā.
+Mājsaimniecības radīja 86 kilogramus pārtikas atkritumu uz iedzīvotāju, vairāk nekā 69 kilogrami ES. Tas ir 64 procenti no visiem pārtikas atkritumiem Latvijā (The Euro Post aprēķins). Mājsaimniecību pārtikas atkritumu daudzums pieauga no 71 kilograma 2022. gadā līdz 86 kilogramiem 2024. gadā.
 
-Pārējos posmos Latvija ir tuvu ES vidējam līmenim vai zem tā. Pārtikas ražošana bija 15 kilogrami uz iedzīvotāju, tirdzniecība 11 kilogrami un ēdināšana 10 kilogrami.
+Pārējos posmos Latvija ir tuvu ES vidējam līmenim vai zem tā. Pārtikas ražošanā radās 15 kilogrami uz iedzīvotāju, tirdzniecībā 11 kilogramu un ēdināšanā 10 kilogramu.
 
-Klimata un enerģētikas ministrija 2025. gada jūlijā rakstīja, ka mājsaimniecībās pārtikas atkritumi visbiežāk rodas uzglabāšanas, nepietiekamas plānošanas vai derīguma termiņu pārpratumu dēļ ([KEM](https://www.kem.gov.lv/lv/jaunums/partikas-atkritumu-apjoms-latvija-joprojam-liels-visvairak-tie-rodas-majsaimniecibas)). Ministrijas pētījumā minētais kopējais daudzums, 144 kilogrami uz iedzīvotāju, atšķiras no Eurostat skaitļa, jo aprēķini var atšķirties.
+Klimata un enerģētikas ministrija 2025. gada jūlijā rakstīja, ka mājsaimniecībās pārtikas atkritumi visbiežāk rodas uzglabāšanas, nepietiekamas plānošanas vai derīguma termiņu pārpratumu dēļ ([KEM](https://www.kem.gov.lv/lv/jaunums/partikas-atkritumu-apjoms-latvija-joprojam-liels-visvairak-tie-rodas-majsaimniecibas)). Ministrijas pētījumā minētais kopējais daudzums, 144 kilogrami uz iedzīvotāju, atšķiras no Eurostat skaitļa, jo izmantotās aprēķinu metodes var atšķirties.
 
 ## Mērķis: uz pusi mazāk līdz 2030. gadam
 
@@ -48,10 +48,10 @@ Saskaņā ar [Direktīvu (ES) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/
 
 Pārtikas ražošanā 2021.-2023. gada vidējais rādītājs Latvijā bija aptuveni 30 400 tonnu gadā. 2024. gadā tie bija 27 500 tonnu, par 9,7 procentiem mazāk (The Euro Post aprēķins). Ražošana tātad jau ir tuvu mērķim.
 
-Tirdzniecībā, ēdināšanā un mājsaimniecībās vidējais rādītājs bija 95 kilogrami uz iedzīvotāju 2021.-2023. gadā, un mērķis ir aptuveni 67 kilogrami. 2024. gadā tie bija 107 kilogrami. Latvijai šis daudzums jāsamazina par aptuveni 38 procentiem, un tā ir lielākā atstarpe līdz mērķim ES.
+Tirdzniecībā, ēdināšanā un mājsaimniecībās vidējais rādītājs bija 95 kilogrami uz iedzīvotāju 2021.-2023. gadā, un mērķis ir aptuveni 67 kilogrami. 2024. gadā tie bija 107 kilogrami. Latvijai šis daudzums jāsamazina par aptuveni 38 procentiem, un nevienai citai ES valstij līdz šim mērķim nav jāsamazina tik liela daļa.
 
 ## Kad ēdienam nepietiek naudas
 
 2025. gadā 7,9 procenti Latvijas iedzīvotāju nevarēja atļauties katru otro dienu maltīti ar gaļu, zivīm vai veģetāru alternatīvu. ES šis īpatsvars bija 8,5 procenti ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). ES direktīva aicina valstis veicināt pārtikas ziedošanu, lai pārpalikumi vispirms nonāktu pie cilvēkiem.
 
-Latvijā Ministru kabineta noteikumi Nr. 514 no 2020. gada atvieglo tādas pārtikas nodošanu labdarībai, kurai beidzies minimālais derīguma termiņš, nosakot orientējošus termiņus atsevišķām pārtikas grupām.
+Latvijā 2020. gada Ministru kabineta noteikumi Nr. 514 atvieglo tādas pārtikas nodošanu labdarībai, kurai beidzies minimālais derīguma termiņš, nosakot orientējošus termiņus atsevišķām pārtikas grupām.

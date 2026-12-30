@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import build
 
@@ -94,8 +95,26 @@ class EuroArticle:
             self.illustration = self.illustration[len("billeder/"):]
         self.illustration_alt = (meta.get("illustration_alt") or "").strip()
         self.illustration_credit = (meta.get("illustration_credit") or "").strip()
-        if self.illustration and not (IMAGES / self.illustration).exists():
+        self.illustration_source = IMAGES / self.illustration if self.illustration else None
+        self.image_url = f"/billeder/{self.illustration}" if self.illustration else ""
+        if self.illustration.startswith("grafik/"):
+            name = self.illustration[len("grafik/"):]
+            if not name or Path(name).name != name or name in (".", ".."):
+                raise ValueError(f"{path.name}: ugyldig graf '{self.illustration}'")
+            self.illustration_source = CONTENT / edition["cc"] / "grafik" / name
+            self.image_url = f"/{edition['cc']}/grafik/{name}"
+            if not self.illustration_source.is_file():
+                raise ValueError(f"{path.name}: grafen '{self.illustration}' findes ikke")
+        elif self.illustration and not (IMAGES / self.illustration).exists():
             raise ValueError(f"{path.name}: billedet '{self.illustration}' findes ikke i content/billeder/")
+        self.illustration_caption = (meta.get("illustration_caption") or "").strip()
+        canonical = str(meta.get("canonical") or "").strip()
+        if canonical:
+            parsed = urlsplit(canonical)
+            if parsed.scheme != "https" or not parsed.netloc or any(c.isspace() for c in canonical):
+                raise ValueError(f"{path.name}: canonical skal være en absolut https-URL")
+        self.canonical = canonical
+        self.seo_title = str(meta.get("seo_title") or "").strip()
         self.body_md = body
         self.body_html = build.markdown(body)
         words = len(re.findall(r"\w+", body))

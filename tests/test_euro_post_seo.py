@@ -1,6 +1,7 @@
 """SEO, GEO and LLM checks for all 27 Euro Post editions."""
 import datetime as dt
 import json
+from html import unescape as html_unescape
 import re
 import unittest
 from pathlib import Path
@@ -13,10 +14,6 @@ from euro_post.seo import render_robots
 
 ROOT = Path(__file__).resolve().parent.parent
 AI = ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended")
-
-
-def dt_now_prefix():
-    return dt.datetime.now(dk.TZ).strftime("%Y-%m-%dT%H:%M")
 
 
 class EuroPostBuildTests(unittest.TestCase):
@@ -94,15 +91,69 @@ class EuroPostBuildTests(unittest.TestCase):
         second = (self.out / "de" / "sitemap.xml").read_text(encoding="utf-8")
         self.assertEqual(re.findall(r"<lastmod>[^<]+</lastmod>", first),
                          re.findall(r"<lastmod>[^<]+</lastmod>", second))
-        self.assertNotIn(dt_now_prefix(), first)
+        # Sammenlign med kildefilernes git-dato frem for det aktuelle minut:
+        # en commit, der netop er lavet, har samme minut som bygget.
+        self.assertNotIn("<lastmod></lastmod>", first)
+        for ed in [e for e in EDITIONS if e["cc"] == "de"]:
+            sources = [ROOT / "editions" / "i18n" / f"{ed['lang']}.json", ROOT / "editions" / "editions.json"]
+            dates = [d for d in (dk.git_dato(p) for p in sources) if d]
+            if dates:
+                page = "https://theeuropost.eu/de/om-os/"
+                self.assertIn(f"<url><loc>{page}</loc><lastmod>{max(dates)}</lastmod>", first)
 
     def test_tom_udgave_er_noindex(self):
-        html = (self.out / "de" / "index.html").read_text(encoding="utf-8")
+        from euro_post import render
+        from euro_post.articles import load_edition_articles
+        de = next(e for e in EDITIONS if e["cc"] == "de")
+        fr = next(e for e in EDITIONS if e["cc"] == "fr")
+        html = render.render_index(de, [], {})
         self.assertIn('content="noindex, follow"', html)
-        about = (self.out / "fr" / "om-os" / "index.html").read_text(encoding="utf-8")
+        about = render.render_static_page(fr, "om-os", "À propos", "Résumé", "<p>Texte</p>", {})
         self.assertIn('content="noindex, follow"', about)
         hub = (self.out / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("noindex", hub)
+        for ed in EDITIONS:
+            if load_edition_articles(ed):
+                front = (self.out / ed["cc"] / "index.html").read_text(encoding="utf-8")
+                self.assertNotIn("noindex", re.search(r'<meta name="robots" content="([^"]*)"', front).group(1), ed["cc"])
+
+    def test_lokale_navne_og_udgivne_artikler(self):
+        from euro_post.articles import load_edition_articles
+        names = [e["name"] for e in EDITIONS if e["cc"] != "se"]
+        self.assertEqual(len(names), len(set(names)))
+        hub = (self.out / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<a href="/" class="logo">The Euro Post</a>', hub)
+        for ed in EDITIONS:
+            cc = ed["cc"]
+            pages = [self.out / cc / "index.html"]
+            for art in load_edition_articles(ed):
+                page = self.out / cc / art.url / "index.html"
+                self.assertTrue(page.exists(), str(page))
+                pages.append(page)
+                html = page.read_text(encoding="utf-8")
+                expected = art.canonical or f"https://theeuropost.eu/{cc}/{art.url}"
+                if cc == "dk" and not art.canonical:
+                    from euro_post.seo import dk_primary_url
+                    expected = dk_primary_url(art.url, article_type=art.type)
+                self.assertEqual(re.findall(r'<link rel="canonical" href="([^"]*)"', html), [expected], cc)
+                if art.illustration:
+                    self.assertTrue((self.out / art.image_url.lstrip("/")).is_file(), cc)
+            for page in pages:
+                html = page.read_text(encoding="utf-8")
+                esc = dk.esc(ed["name"])
+                self.assertIn(f'class="logo">{esc}</a>', html, str(page))
+                self.assertIn(f'<meta property="og:site_name" content="{esc}">', html, str(page))
+                title = re.search(r"<title>(.*?)</title>", html).group(1)
+                self.assertLessEqual(len(html_unescape(title)), dk.TITEL_MAKS, str(page))
+            front = pages[0].read_text(encoding="utf-8")
+            self.assertIn(dk.esc(ed["name"]), re.search(r"<title>(.*?)</title>", front).group(1))
+            orgs = []
+            for block in re.findall(r'application/ld\+json">(.*?)<\/script>', front):
+                data = json.loads(block)
+                orgs += [x for x in data.get("@graph", [data]) if x.get("@type") == "NewsMediaOrganization"]
+            self.assertEqual(len(orgs), 1, cc)
+            self.assertEqual(orgs[0]["name"], ed["name"])
+            self.assertEqual(orgs[0]["parentOrganization"]["name"], "The Euro Post")
 
     def test_robots_og_llms(self):
         robots = (self.out / "robots.txt").read_text(encoding="utf-8")

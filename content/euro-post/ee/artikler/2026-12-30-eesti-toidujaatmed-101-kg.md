@@ -11,8 +11,8 @@ type: Nyhed
 author: The Euro Post
 summary: "2024. aastal tekkis Eestis 101 kilo toidujäätmeid inimese kohta, samal ajal kui EL-i keskmine oli 129 kilo. Aasta varem oli Eesti näitaja 131 kilo. Langus tuli peamiselt kodumajapidamistest ja põllumajandusest, kuid toiduainetööstuses tekkis jäätmeid rohkem."
 description: "Eestis tekkis 2024. aastal 101 kg toidujäätmeid inimese kohta, aasta varem 131 kg. EL-i keskmine oli 129 kg inimese kohta."
-draft: ja
-# illustration: grafik/food-waste-ee-2024.png  (grafen ligger i udgavens grafik-mappe; #488 læser kun content/billeder/, se README)
+draft: nej
+illustration: grafik/food-waste-ee-2024.png
 illustration_alt: "Tulpdiagramm toidujäätmetest kilogrammides inimese kohta Eestis ja EL-is 2024. aastal etappide kaupa. Kodumajapidamised: Eesti 48 kg, EL 69 kg."
 illustration_caption: "Toidujäätmed inimese kohta etappide kaupa, Eesti ja EL, 2024."
 illustration_credit: "Graafik: The Euro Post. Andmed: Eurostat (env_wasfw), 2024."
@@ -31,7 +31,7 @@ Kokku tekkis 139 000 tonni toidujäätmeid. Eurostat loeb nii söödavad kui ka 
 
 Aastatel 2020-2023 püsis Eesti näitaja 125 ja 134 kilo vahel inimese kohta. 2024. aastal langes see 131 kilolt 101 kilole.
 
-Langus tuli peamiselt kahest kohast. Kodumajapidamised viskasid ära 48 kilo inimese kohta, aasta varem 78 kilo. Põllumajanduses ja kalanduses tekkis 4 kilo inimese kohta, aasta varem 17 kilo. Toiduainetööstuses aga kasvas kogus 17 kilolt 28 kilole inimese kohta. Eurostati andmed ei ütle, miks näitajad muutusid, ja nii suure hüppe taga võib olla ka mõõtmisviisi muutus.
+Langus toimus peamiselt kahes valdkonnas. Kodumajapidamised viskasid ära 48 kilo inimese kohta, aasta varem 78 kilo. Põllumajanduses ja kalanduses tekkis 4 kilo inimese kohta, aasta varem 17 kilo. Toiduainetööstuses aga kasvas kogus 17 kilolt 28 kilole inimese kohta. Eurostati andmed ei ütle, miks näitajad muutusid, ja nii suure hüppe taga võib olla ka mõõtmisviisi muutus.
 
 Kodumajapidamised annavad 48 protsenti Eesti toidujäätmetest (The Euro Posti arvutus).
 
@@ -41,7 +41,7 @@ Eesti toidujäätmete tekke vältimise kava on osa riigi jäätmekavast aastatek
 
 ## EL-i eesmärgid aastaks 2030
 
-[Direktiivi (EL) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) järgi peab iga riik 2030. aasta lõpuks vähendama toidujäätmeid töötlemises ja tootmises 10 protsenti. Jaekaubanduses, toitlustuses ja kodumajapidamistes kokku peavad need vähenema 30 protsenti inimese kohta. Võrdlus tehakse aastate 2021-2023 keskmisega ning direktiiv tuleb üle võtta hiljemalt 17. juunil 2027.
+[Direktiivi (EL) 2025/1892](https://eur-lex.europa.eu/eli/dir/2025/1892/oj) järgi peab iga riik 2030. aasta lõpuks vähendama toidujäätmeid töötlemises ja tootmises 10 protsenti. Jaekaubanduses, toitlustuses ja kodumajapidamistes kokku peavad need vähenema 30 protsenti inimese kohta. Võrdluse aluseks on aastate 2021-2023 keskmine ning direktiiv tuleb üle võtta hiljemalt 17. juunil 2027.
 
 Toiduainetööstuses oli aastate 2021-2023 keskmine Eestis umbes 34 500 tonni aastas. 2024. aastal oli see 39 100 tonni ehk 13,5 protsenti rohkem (The Euro Posti arvutus).
 
@@ -49,7 +49,7 @@ Kaubanduses, toitlustuses ja kodumajapidamistes oli keskmine 90 kilo inimese koh
 
 ## Toidu kättesaadavus
 
-2025. aastal ei saanud 6,2 protsenti Eesti elanikest endale lubada üle päeva liha, kala või vegetaarset asendust sisaldavat einet. EL-is oli see osakaal 8,5 protsenti ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). EL-i direktiiv palub liikmesriikidel soodustada toidu annetamist, et ülejäägid jõuaksid kõigepealt inimesteni. Strateegia „Eesti 2035“ seab eesmärgiks vähendada toidujäätmeid ja toetada toidu ümberjagamist, märgib [Euroopa Komisjon](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/EE).
+2025. aastal ei saanud 6,2 protsenti Eesti elanikest endale lubada üle päeva liha, kala või vegetaarset asendust sisaldavat einet. EL-is oli see osakaal 8,5 protsenti ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). EL-i direktiiv palub liikmesriikidel soodustada toidu annetamist, et ülejäägid jõuaksid kõigepealt inimesteni. Strateegia „Eesti 2035” seab eesmärgiks vähendada toidujäätmeid ja toetada toidu ümberjagamist, märgib [Euroopa Komisjon](https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/EE).
 
 Toidujäätmeid mõõdetakse seal, kus need tekivad, mitte seal, kus toit ära süüakse. Seetõttu ei näita statistika, kui suur osa ära visatud toidust oleks veel süüa kõlvanud.
 
