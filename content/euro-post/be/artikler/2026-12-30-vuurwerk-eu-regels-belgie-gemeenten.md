@@ -7,7 +7,12 @@ summary: "België kent geen landelijk vuurwerkverbod, maar de meeste gemeenten v
 illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
 illustration_caption: "Satiregrafiek: EU-categorieën F1-F4, minimumleeftijd 12, 16 en 18 jaar; F4 alleen voor professionals."
 story: "fyrvaerkeri-eu-2026"
-scope: "country"
+scope: "eu"
+slug: "vuurwerk-eu-regels-belgie-gemeenten"
+section: "politik"
+lang: "nl"
+country: "BE"
+edition: "euro-post"
 sources:
   - title: "Richtlijn 2013/29/EU (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=celex%3A32013L0029"
