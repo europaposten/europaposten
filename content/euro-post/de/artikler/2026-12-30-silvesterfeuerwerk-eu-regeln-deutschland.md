@@ -16,7 +16,7 @@ scope: eu
 sources:
   - Richtlinie 2013/29/EU über pyrotechnische Gegenstände (EUR-Lex) | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32013L0029
   - EU-Kommission: Evaluation of Directive 2013/29/EU, SWD(2025) 268 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268
-  - Bundesregierung: Feuerwerk an Silvester – Regeln und Sicherheit | https://www.gesetze-im-internet.de/sprengv_1/__20.html
+  - 1. SprengV § 20 (gesetze-im-internet.de) | https://www.gesetze-im-internet.de/sprengv_1/__20.html
 ---
 
 **Berlin.** Der deutsche Silvesterabend ist ein Verkaufssprint: Feuerwerk der Kategorie F2 darf an Privatpersonen nur an den letzten drei Werktagen des Jahres abgegeben werden, gezündet werden darf es grundsätzlich nur am 31. Dezember und 1. Januar. Städte können Verbotszonen ausweisen, etwa rund um Krankenhäuser, Kirchen und Altstädte.
@@ -34,4 +34,4 @@ Die EU importierte 2024 Pyrotechnik für rund 407 Millionen Euro, das meiste aus
 
 Für Silvester gilt: nur CE-geprüfte Ware mit BAM- beziehungsweise EU-Konformität, keine Importe aus dem Kofferraum – und die Verbotszone der eigenen Stadt geht der Tradition vor.
 
-**Quellen:** [Richtlinie 2013/29/EU über pyrotechnische Gegenstände (EUR-Lex)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32013L0029) · [EU-Kommission: Evaluation of Directive 2013/29/EU, SWD(2025) 268](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268) · [Bundesregierung: Feuerwerk an Silvester – Regeln und Sicherheit](https://www.gesetze-im-internet.de/sprengv_1/__20.html)
+**Quellen:** [Richtlinie 2013/29/EU über pyrotechnische Gegenstände (EUR-Lex)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32013L0029) · [EU-Kommission: Evaluation of Directive 2013/29/EU, SWD(2025) 268](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0268) · [1. SprengV § 20 (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sprengv_1/__20.html)
