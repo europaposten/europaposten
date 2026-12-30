@@ -34,3 +34,9 @@ Für Deutschland, als größtes Euroland und Sitz der EZB in Frankfurt, ist das 
 | Rumänien | 6,50 % |
 
 Die Daten stammen von der EZB und den nationalen Notenbanken und werden über die API von Europaposten (api.europaposten.dk) bereitgestellt; die nationalen Zinsen werden derzeit in die API aufgenommen (Issue #516).
+
+## Deutschland 2026: die lokale Entwicklung
+
+Der EZB-Einlagenzins stieg in drei Schritten: 2,00 % zu Jahresbeginn, 2,25 % ab 17. Juni, 2,50 % ab 16. September und 2,75 % ab 23. Dezember.
+
+![Lokale Grafik: Zinsentwicklung 2026](/billeder/indlaansrente-2026-de.svg)
