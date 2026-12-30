@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Nederland heeft besloten tot een landelijk verbod op consumentenvuurwerk sinds 1 augustus 2026. Daarmee gebruikt Den Haag maximaal de ruimte die de EU-richtlijn 2013/29/EU lidstaten geeft om strenger te zijn."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satiregrafiek: de EU-categorieën F1-F4 met minimumleeftijden 12, 16 en 18 jaar; F4 alleen voor professionals. Lidstaten mogen strenger zijn."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stockfoto van vuurwerk tegen de nachthemel. De categorieën F1-F4 en de leeftijdsgrenzen van 12, 16 en 18 jaar staan in de tabel in de tekst.
+illustration_alt: Vuurwerk dat ontploft tegen een donkere nachthemel
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

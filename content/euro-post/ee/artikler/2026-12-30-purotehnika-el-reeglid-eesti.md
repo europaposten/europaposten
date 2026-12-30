@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Eestis saab pürotehnikat osta ka veebist, kus Eesti e-poed kontrollivad enne ostu ostja vanust. ELi direktiiv annab kategooriad, Eesti müügireeglid."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satiiriline graafik: ELi kategooriad F1-F4, vanusepiirid 12, 16 ja 18 aastat; F4 ainult professionaalidele."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Arhiivifoto ilutulestikust öötaeva taustal. Kategooriad F1-F4 ning vanusepiirid 12, 16 ja 18 aastat on toodud tekstis olevas tabelis.
+illustration_alt: Ilutulestik plahvatamas tumeda öötaeva taustal
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

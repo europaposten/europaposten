@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Faktatjek af fyrværkerihistorien (story: fyrvaerkeri-eu-2026) i alle 27 udgaver.
 
-Tjekker frontmatter, nøgletal mod SWD(2025) 268, den delte SVG, kildelinks i brødteksten
+Tjekker frontmatter, nøgletal mod SWD(2025) 268, det delte stockfoto, kildelinks i brødteksten
 og at der ikke er nyhedsbrev, "Læs i andre lande"-blok, krydshenvisning til andre udgaver
 eller rettelsesnote. Med --links tjekkes også HTTP-status for alle kilde-URL'er.
 
@@ -20,11 +20,14 @@ sys.path.insert(0, str(ROOT))
 import build  # noqa: E402
 
 STORY = "fyrvaerkeri-eu-2026"
-SVG = "fyrvaerkeri-eu-kategorier-satire.svg"
+PHOTO = "fyrvaerkeri-stockfoto.jpg"
+PHOTOGRAPHER = "Craig Adderley"
+LICENSE = "Pexels License"
+LICENSE_URL = "https://www.pexels.com/license/"
+SOURCE = "https://www.pexels.com/photo/fireworks-display-1503520/"
 # SWD(2025) 268: import ca. 407 mio. euro (2024); 60 Safety Gate-indberetninger (2024),
 # det højeste antal siden 2015; 58,3 % (233 af 400) ikke-konforme i ICSMS-kontrol.
 FIGURES = ("407", "58")
-SATIRE_WORDS = ("satir", "satyr", "satiir", "szatir", "satīr", "satíric", "σατιρ", "сатир")
 FORBIDDEN = (
     r"nyhedsbrev", r"newsletter", r"Læs i andre lande", r"andre lande",
     r"øvrige 26 udgaver", r"other 26 editions", r"übrigen 26 Ausgaben", r"26 autres éditions",
@@ -64,16 +67,16 @@ def main() -> int:
     files = articles()
     editions = set()
     urls: dict[str, str] = {}
-    if not (ROOT / "content/billeder" / SVG).is_file():
-        errors.append(f"SVG mangler: content/billeder/{SVG}")
+    if not (ROOT / "content/billeder" / PHOTO).is_file():
+        errors.append(f"Stockfoto mangler: content/billeder/{PHOTO}")
     for f in files:
         text = f.read_text(encoding="utf-8")
         meta, body = build.parse_front_matter(text, f)
         cc = f.parts[-3] if "euro-post" in f.parts else "dk"
+        name = f"{cc}/{f.name}"
         if cc != "dk" and cc not in EDITION_CCS:
             errors.append(f"{name}: mappen content/euro-post/{cc} er ikke en udgave, så artiklen bliver ikke udgivet")
         editions.add(cc)
-        name = f"{cc}/{f.name}"
         for req in ("title", "date", "summary", "section", "slug", "story", "scope"):
             if not str(meta.get(req, "")).strip():
                 errors.append(f"{name}: mangler {req}")
@@ -85,11 +88,19 @@ def main() -> int:
             errors.append(f"{name}: scope skal være eu for en historie i flere udgaver (er {meta.get('scope')!r})")
         if meta.get("section") not in SECTIONS:
             errors.append(f"{name}: ukendt sektion {meta.get('section')!r}")
-        if meta.get("illustration") != SVG:
-            errors.append(f"{name}: illustration skal være {SVG} (er {meta.get('illustration')!r})")
-        cap = str(meta.get("illustration_caption", "")).lower()
-        if not any(w in cap for w in SATIRE_WORDS):
-            errors.append(f"{name}: billedteksten angiver ikke, at grafikken er satire")
+        if meta.get("illustration") != PHOTO:
+            errors.append(f"{name}: illustration skal være {PHOTO} (er {meta.get('illustration')!r})")
+        cap = str(meta.get("illustration_caption", ""))
+        if "F1" not in cap or "18" not in cap:
+            errors.append(f"{name}: billedteksten henviser ikke til kategori-tabellen i teksten")
+        if not str(meta.get("illustration_alt", "")).strip():
+            errors.append(f"{name}: illustration_alt mangler")
+        for key, expected in (("illustration_photographer", PHOTOGRAPHER), ("illustration_license", LICENSE), ("illustration_license_url", LICENSE_URL), ("illustration_source", SOURCE)):
+            if meta.get(key) != expected:
+                errors.append(f"{name}: {key} skal være {expected!r} (er {meta.get(key)!r})")
+        credit = str(meta.get("illustration_credit", ""))
+        if PHOTOGRAPHER not in credit or "Pexels" not in credit:
+            errors.append(f"{name}: illustration_credit krediterer ikke fotografen/Pexels")
         if "407" not in body:
             errors.append(f"{name}: nøgletal 407 (mio. euro import 2024) mangler")
         if "58" in body and not re.search(r"58[.,]3", body):

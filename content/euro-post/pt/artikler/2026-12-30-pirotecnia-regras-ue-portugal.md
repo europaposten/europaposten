@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Em Portugal, a venda e o uso de artigos pirotécnicos F2 e F3 dependem de licenciamento e fiscalização da PSP. A diretiva europeia define as categorias; Lisboa define quem pode vender."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Gráfico satírico: categorias UE F1-F4, idades mínimas 12, 16 e 18 anos; F4 só para profissionais."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Fotografia de arquivo de fogo de artifício contra o céu noturno. As categorias F1-F4 e os limites de idade de 12, 16 e 18 anos constam da tabela no texto.
+illustration_alt: Fogo de artifício a explodir contra um céu noturno escuro
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

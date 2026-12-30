@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "U Hrvatskoj je uporaba pirotehnike F2 i F3 dopuštena samo od 27. prosinca do 1. siječnja, a petarde i redenici su zabranjeni. Kategorije određuje EU, kalendar Zagreb."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satirička grafika: kategorije EU F1-F4, dobne granice 12, 16 i 18 godina; F4 samo za profesionalce."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Fotografija vatrometa na noćnom nebu iz fotoarhive. Kategorije F1-F4 i dobne granice od 12, 16 i 18 godina navedene su u tablici u tekstu.
+illustration_alt: Vatromet koji eksplodira na tamnom noćnom nebu
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

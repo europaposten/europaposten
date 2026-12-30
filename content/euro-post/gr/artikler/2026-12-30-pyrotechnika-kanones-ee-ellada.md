@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Στην Ελλάδα η πώληση και χρήση πυροτεχνημάτων απαιτεί άδεια και περιορίζεται σε επαγγελματίες και αδειοδοτημένα καταστήματα. Οι κατηγορίες είναι ευρωπαϊκές, οι άδειες ελληνικές."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Σατιρικό γράφημα: κατηγορίες ΕΕ F1-F4, ηλικιακά όρια 12, 16 και 18 ετών· F4 μόνο για επαγγελματίες."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Φωτογραφία αρχείου με πυροτεχνήματα στον νυχτερινό ουρανό. Οι κατηγορίες F1-F4 και τα όρια ηλικίας 12, 16 και 18 ετών αναφέρονται στον πίνακα του κειμένου.
+illustration_alt: Πυροτεχνήματα που εκρήγνυνται στον σκοτεινό νυχτερινό ουρανό
+illustration_credit: Φωτογραφία: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

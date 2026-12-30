@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Sverige har höjt åldersgränsen till 18 år för fyrverkerier och kräver tillstånd för raketer med styrpinne. EU-direktivet sätter golvet, kommunerna sätter taken."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satirgrafik: EU-kategorierna F1-F4, åldersgränser 12, 16 och 18 år; F4 endast för proffs."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stockfoto av fyrverkerier mot natthimlen. Kategorierna F1-F4 och åldersgränserna 12, 16 och 18 år framgår av tabellen i texten.
+illustration_alt: Fyrverkerier som exploderar mot en mörk natthimmel
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

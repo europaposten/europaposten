@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "V Sloveniji so petarde kategorij F2 in F3 prepovedane vse leto, pokajoče izdelke F1 pa je dovoljeno uporabljati le od 31. decembra do 1. januarja. Kategorije določa EU, omejitve Ljubljana."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satirična grafika: kategorije EU F1-F4, starostne meje 12, 16 in 18 let; F4 samo za strokovnjake."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Arhivska fotografija ognjemeta na nočnem nebu. Kategorije F1-F4 in starostne omejitve 12, 16 in 18 let so navedene v tabeli v besedilu.
+illustration_alt: Ognjemet, ki eksplodira na temnem nočnem nebu
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

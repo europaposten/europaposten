@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "In Deutschland darf Feuerwerk der Kategorie F2 nur an wenigen Tagen vor Silvester verkauft werden. Kategorien, CE-Zeichen und Mindestalter stammen aus der EU-Richtlinie 2013/29/EU – die Strenge ist national."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satiregrafik: Die EU-Kategorien F1-F4 mit Mindestalter 12, 16 und 18 Jahren; F4 nur für Profis. Mitgliedstaaten dürfen verschärfen."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stockfoto von Feuerwerk vor dem Nachthimmel. Die Kategorien F1-F4 und die Altersgrenzen von 12, 16 und 18 Jahren stehen in der Tabelle im Text.
+illustration_alt: Feuerwerk, das vor dunklem Nachthimmel explodiert
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

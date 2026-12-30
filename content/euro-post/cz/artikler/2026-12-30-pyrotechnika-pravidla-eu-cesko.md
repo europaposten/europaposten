@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Česko zpřísnilo pravidla pro pyrotechniku včetně zákazových zón kolem nemocnic, domovů pro seniory a útulků. Kategorie a CE značení určuje EU, zóny Praha."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satirická grafika: kategorie EU F1-F4, věkové hranice 12, 16 a 18 let; F4 jen pro profesionály."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Fotografie ohňostroje na pozadí noční oblohy z fotobanky. Kategorie F1-F4 a věkové hranice 12, 16 a 18 let jsou uvedeny v tabulce v textu.
+illustration_alt: Ohňostroj vybuchující na pozadí tmavé noční oblohy
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

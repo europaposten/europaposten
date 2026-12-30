@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Lietuvoje F2 ir F3 pirotechnika parduodama tik pilnamečiams, o savivaldybės gali riboti naudojimą. Kategorijas nustato ES, tylą – taryba."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satyrinė grafika: ES kategorijos F1-F4, amžiaus ribos 12, 16 ir 18 metų; F4 tik profesionalams."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Archyvinė fejerverkų nuotrauka nakties danguje. F1-F4 kategorijos ir 12, 16 bei 18 metų amžiaus ribos nurodytos tekste esančioje lentelėje.
+illustration_alt: Fejerverkai, sprogstantys tamsiame nakties danguje
+illustration_credit: Nuotrauka: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

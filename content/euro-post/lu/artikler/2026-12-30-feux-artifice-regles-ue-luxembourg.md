@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Au Luxembourg, tirer un feu d'artifice demande en pratique l'accord de la commune, et les voisins français, belges et allemands appliquent chacun leurs règles à quelques kilomètres."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Graphique satirique : catégories UE F1-F4, âges minimum 12, 16, 18 ans ; F4 pour professionnels."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Photo d’illustration de feux d’artifice dans le ciel nocturne. Les catégories F1-F4 et les limites d’âge de 12, 16 et 18 ans figurent dans le tableau du texte.
+illustration_alt: Feux d’artifice explosant dans un ciel nocturne sombre
+illustration_credit: Photo: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

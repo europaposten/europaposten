@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Na Slovensku sa kategórie F2 a F3 predávajú len dospelým a obce môžu používanie pyrotechniky obmedziť. Kategórie určuje EÚ, Silvester samospráva."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satirická grafika: kategórie EÚ F1-F4, vekové hranice 12, 16 a 18 rokov; F4 len pre profesionálov."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Fotografia ohňostroja na pozadí nočnej oblohy z fotobanky. Kategórie F1-F4 a vekové hranice 12, 16 a 18 rokov sú uvedené v tabuľke v texte.
+illustration_alt: Ohňostroj vybuchujúci na pozadí tmavej nočnej oblohy
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

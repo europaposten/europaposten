@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "W Polsce wyroby F2 i F3 sprzedaje się wyłącznie osobom pełnoletnim, a gminy mogą ograniczać używanie. Jednocześnie polskie sklepy obsługują klientów z Niemiec."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Grafika satyryczna: kategorie UE F1-F4, wiek minimalny 12, 16 i 18 lat; F4 tylko dla profesjonalistów."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Zdjęcie stockowe fajerwerków na tle nocnego nieba. Kategorie F1-F4 oraz granice wieku 12, 16 i 18 lat podano w tabeli w tekście.
+illustration_alt: Fajerwerki wybuchające na tle ciemnego nocnego nieba
+illustration_credit: Zdjęcie: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:
