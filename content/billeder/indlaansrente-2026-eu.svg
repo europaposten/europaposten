@@ -11,5 +11,5 @@
 <text x="70" y="485">Danmark</text><rect x="300" y="460" width="141" height="34" fill="#2e7d6b"/><text x="456" y="485">2,35 %</text>
 <text x="70" y="545">Sverige</text><rect x="300" y="520" width="120" height="34" fill="#5b8c5a"/><text x="435" y="545">2,00 %</text>
 </g>
-<text x="70" y="625" font-family="Arial,sans-serif" font-size="18" fill="#556">Kilder: ECB, Danmarks Nationalbank, Sveriges Riksbank, ČNB, NBP, MNB, BNR · Data: api.europaposten.dk (issue #516)</text>
+<text x="70" y="625" font-family="Arial,sans-serif" font-size="18" fill="#556">Kilder: ECB, Danmarks Nationalbank, Sveriges Riksbank, ČNB, NBP, MNB, BNR</text>
 </svg>

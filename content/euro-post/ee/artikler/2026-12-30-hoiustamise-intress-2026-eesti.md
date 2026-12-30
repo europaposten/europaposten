@@ -9,7 +9,9 @@ illustration_alt: "Keskpankade intressimäärade graafik 2026. aasta lõpus"
 illustration_caption: "Keskpankade intressimäärade graafik 2026. aasta lõpus"
 illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
 sources:
-  - ECB Data Portal: https://data.ecb.europa.eu/
+  - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  - ECB MFI interest rate statistics (MIR) | https://data.ecb.europa.eu/data/datasets/MIR
+  - Eesti Pank | https://www.eestipank.ee/
 ---
 
 Euroopa Keskpanga hoiustamise püsivõimaluse intressimäär lõpetab 2026. aasta **2,75 %** juures. Viimane tõus jõustus 23. detsembril, pärast 2,25 % juunis ja 2,50 % septembris. Aasta algas 2,00 % juures.
@@ -18,11 +20,13 @@ Euroopa Keskpanga hoiustamise püsivõimaluse intressimäär lõpetab 2026. aast
 
 Eesti jagab seda määra 21 euroala riigiga. Hoiustajad võivad loota veidi parematele hoiuseintressidele, samas kui muutuva intressiga laenud kallinevad, sõltuvalt sellest, kui kiiresti pangad tõusu klientidele edasi annavad.
 
-![Kohalik graafik: intressimäära kulg 2026. aastal](/billeder/indlaansrente-2026-ee.svg)
+Kuidas EKP intressitõusud Eesti pankadesse jõudsid, näitab EKP pangaintresside statistika: uute tähtajaliste hoiuste eest maksid Eesti pangad kodumajapidamistele 2026. aasta oktoobris keskmiselt 2,65 %, 2025. aasta detsembris 2,13 %. Uued eluasemelaenud kodumajapidamistele maksid 2026. aasta oktoobris keskmiselt 4,51 %, 2025. aasta detsembris 3,73 %. Euroalal olid vastavad keskmised 2026. aasta oktoobris hoiustel 2,53 % ja eluasemelaenudel 3,69 %.
+
+!billede indlaansrente-2026-ee.svg | Kohalik graafik: intressimäära kulg 2026. aastal | Kohalik graafik: intressimäära kulg 2026. aastal | Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)
 
 Kuuel euroalavälisel EL-i riigil on oma määrad: Rumeenia 6,50 %, Ungari 5,50 %, Tšehhi 4,00 %, Poola 3,75 %, Taani 2,35 % ja Rootsi 2,00 %.
 
-![Põhigraafik: keskpankade määrad 2026. aasta lõpus](/billeder/indlaansrente-2026-eu.svg)
+!billede indlaansrente-2026-eu.svg | Põhigraafik: keskpankade määrad 2026. aasta lõpus | Põhigraafik: keskpankade määrad 2026. aasta lõpus | Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)
 
 | Piirkond | Määr 2026 lõpus |
 |---|---:|
@@ -34,4 +38,4 @@ Kuuel euroalavälisel EL-i riigil on oma määrad: Rumeenia 6,50 %, Ungari 5,50 
 | Ungari | 5,50 % |
 | Rumeenia | 6,50 % |
 
-Andmed: EKP ja riikide keskpangad, Europaposteni API kaudu (api.europaposten.dk), kogu 2026. aasta kohta; riiklikud määrad viiakse API-sse (issue #516).
+Andmed: EKP ja riikide keskpangad, Europaposteni API kaudu (api.europaposten.dk), kogu 2026. aasta kohta.

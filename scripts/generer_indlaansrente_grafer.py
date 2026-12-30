@@ -45,7 +45,7 @@ def graf(cc, serie, titel):
             f'<g font-family="Arial,sans-serif" fill="#123">{labels}</g>'
             f'<text x="90" y="610" font-family="Arial,sans-serif" font-size="20">jan 2026</text>'
             f'<text x="1010" y="610" font-family="Arial,sans-serif" font-size="20">dec 2026</text>'
-            f'<text x="70" y="650" font-family="Arial,sans-serif" font-size="17" fill="#556">Kilde: primær centralbank · Data: api.europaposten.dk (issue #516)</text></svg>\n')
+            f'<text x="70" y="650" font-family="Arial,sans-serif" font-size="17" fill="#556">Kilde: primær centralbank · Data: api.europaposten.dk</text></svg>\n')
 
 def main():
     ud = Path("content/billeder")

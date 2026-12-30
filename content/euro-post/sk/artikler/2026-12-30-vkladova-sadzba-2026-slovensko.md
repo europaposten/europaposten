@@ -9,7 +9,9 @@ illustration_alt: "Graf sadzieb centrálnych bánk na konci roka 2026"
 illustration_caption: "Graf sadzieb centrálnych bánk na konci roka 2026"
 illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
 sources:
-  - ECB Data Portal: https://data.ecb.europa.eu/
+  - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  - ECB MFI interest rate statistics (MIR) | https://data.ecb.europa.eu/data/datasets/MIR
+  - Národná banka Slovenska | https://www.nbs.sk/
 ---
 
 Vkladová sadzba Európskej centrálnej banky končí rok 2026 na **2,75 %**, po zvýšeniach v júni, septembri a 23. decembra. Rok sa začal na 2,00 %.
@@ -18,11 +20,13 @@ Vkladová sadzba Európskej centrálnej banky končí rok 2026 na **2,75 %**, po
 
 Slovensko túto sadzbu zdieľa s 21 krajinami eurozóny. Sporitelia môžu dúfať v o niečo lepšie výnosy, kým úvery s pohyblivou sadzbou zdražujú podľa toho, ako rýchlo banky zvýšenie prenesú.
 
-![Miestny graf: vývoj sadzby v roku 2026](/billeder/indlaansrente-2026-sk.svg)
+Ako sa zvýšenia ECB preniesli na banky na Slovensku, ukazujú štatistiky ECB o bankových sadzbách: za nové termínované vklady domácností platili banky na Slovensku v októbri 2026 v priemere 2,51 %, v decembri 2025 to bolo 2,08 %. Nové úvery domácnostiam na bývanie stáli v októbri 2026 v priemere 3,87 %, v decembri 2025 3,40 %. V eurozóne boli priemery v októbri 2026 2,53 % pri vkladoch a 3,69 % pri úveroch na bývanie.
+
+!billede indlaansrente-2026-sk.svg | Miestny graf: vývoj sadzby v roku 2026 | Miestny graf: vývoj sadzby v roku 2026 | Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)
 
 Šesť krajín mimo eura: Rumunsko 6,50 %, Maďarsko 5,50 %, Česko 4,00 %, Poľsko 3,75 %, Dánsko 2,35 %, Švédsko 2,00 %.
 
-![Hlavný graf: sadzby na konci roka 2026](/billeder/indlaansrente-2026-eu.svg)
+!billede indlaansrente-2026-eu.svg | Hlavný graf: sadzby na konci roka 2026 | Hlavný graf: sadzby na konci roka 2026 | Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)
 
 | Oblasť | Sadzba koniec 2026 |
 |---|---:|
@@ -34,4 +38,4 @@ Slovensko túto sadzbu zdieľa s 21 krajinami eurozóny. Sporitelia môžu dúfa
 | Maďarsko | 5,50 % |
 | Rumunsko | 6,50 % |
 
-Údaje: ECB a národné centrálne banky cez API Europaposten (api.europaposten.dk), za celý rok 2026; národné sadzby sa zavádzajú do API (issue #516).
+Údaje: ECB a národné centrálne banky cez API Europaposten (api.europaposten.dk), za celý rok 2026.

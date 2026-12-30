@@ -44,7 +44,7 @@ For danske opsparere betyder en højere indlånsrente, at bankerne får mere for
 | Ungarn | 5,50 % |
 | Rumænien | 6,50 % |
 
-Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europapostens API (api.europaposten.dk); de nationale renter er under indhentning til API'et, se issue #516.
+Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europapostens API (api.europaposten.dk).
 
 *Kilder: ECB, Danmarks Nationalbank og de øvrige nationale centralbanker (se story-filen indlaansrente-eu-2026).*
 
@@ -52,5 +52,7 @@ Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europaposten
 ## Danmark i 2026: den lokale udvikling
 
 Nationalbankens rente steg i tre trin i løbet af året: fra 1,60 procent ved årets begyndelse til 1,85 procent den 12. juni, 2,10 procent den 11. september og 2,35 procent den 18. december.
+
+Hvordan renteudviklingen slog igennem hos bankerne, viser ECB's statistik over bankrenter: Nye lån til husholdninger til boligkøb i Danmark kostede i oktober 2026 i gennemsnit 4,14 %, mod 3,52 % i december 2025.
 
 !billede indlaansrente-2026-dk.svg | Lokal graf: Danmarks renteudvikling i 2026 | "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026" | Grafik: Europaposten (egne data fra ECB Data Portal)
