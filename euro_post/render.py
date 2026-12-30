@@ -147,7 +147,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
   <div class="wrap footer-grid">
     <div>
       <p class="logo small">{build.esc(navn)}</p>
-      <p>{build.esc(desc)}</p>
+      <p>{build.esc(tagline)}</p>
     </div>
     <div>
       <p><strong>{build.esc(t(lang, 'footer_sections'))}</strong></p>
@@ -173,10 +173,10 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 
 
 def card(a, root, size="normal"):
-    tag = "h2" if size == "lead" else "h3"
+    tag = "h2" if size == "lead" else "h3"; kicker = a.section_name if (a.kicker or a.section_name).casefold() == a.type_name.casefold() else (a.kicker or a.section_name); img = f'<img class="teaser-img" src="{build.esc(a.image_url)}" alt="{build.esc(a.illustration_alt or a.title)}" loading="lazy">' if a.illustration else ""
     return f"""<article class="teaser teaser-{size}">
-  <a class="teaser-link" href="{root}{a.url}">
-    <p class="kicker kicker-{a.section}">{build.esc(a.type_name)} · {build.esc(a.kicker or a.section_name)}</p>
+  <a class="teaser-link" href="{root}{a.url}">{img}
+    <p class="kicker kicker-{a.section}">{build.esc(a.type_name)} · {build.esc(kicker)}</p>
     <{tag} class="teaser-title">{build.esc(a.title)}</{tag}>
     <p class="teaser-summary">{build.esc(a.summary)}</p>
   </a>
