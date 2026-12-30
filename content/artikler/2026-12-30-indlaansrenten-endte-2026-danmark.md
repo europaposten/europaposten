@@ -8,13 +8,14 @@ summary: "ECB hævede indlånsrenten tre gange i 2026, til 2,75 % i slutningen a
 story: indlaansrente-eu-2026
 scope: eu
 illustration: indlaansrente-2026-dk.svg
-illustration_alt: "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
-illustration_caption: "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
+illustration_alt: "Linjediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
+illustration_caption: "Linjediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
 illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
 draft: nej
 sources:
-  - ECB Data Portal: https://data.ecb.europa.eu/
-  - Europaposten API: https://api.europaposten.dk/
+  - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  - ECB MFI interest rate statistics (MIR) | https://data.ecb.europa.eu/data/datasets/MIR
+  - Danmarks Nationalbank: officielle rentesatser | https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/official-interest-rates
 kilder:
   - "ECB: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   - "Danmarks Nationalbank: https://www.nationalbanken.dk/en"
@@ -44,7 +45,7 @@ For danske opsparere betyder en højere indlånsrente, at bankerne får mere for
 | Ungarn | 5,50 % |
 | Rumænien | 6,50 % |
 
-Tallene er hentet fra ECB og de nationale centralbanker og samlet i Europapostens API (api.europaposten.dk).
+**Kilder:** [ECB: officielle rentesatser](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [ECB: bankernes udlåns- og indlånsrenter (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Danmarks Nationalbank: officielle rentesatser](https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/official-interest-rates) · [Sveriges Riksbank: styrränta](https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/policy-rate-deposit-and-lending-rate/) · [ČNB: pengepolitiske satser](https://www.cnb.cz/en/monetary-policy/instruments/) · [NBP](https://nbp.pl/) · [MNB: rentebeslutning 15. december 2026](https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-15-december-2026) · [BNR](https://www.bnr.ro/en/)
 
 *Kilder: ECB, Danmarks Nationalbank og de øvrige nationale centralbanker (se story-filen indlaansrente-eu-2026).*
 
@@ -55,4 +56,4 @@ Nationalbankens rente steg i tre trin i løbet af året: fra 1,60 procent ved å
 
 Hvordan renteudviklingen slog igennem hos bankerne, viser ECB's statistik over bankrenter: Nye lån til husholdninger til boligkøb i Danmark kostede i oktober 2026 i gennemsnit 4,14 %, mod 3,52 % i december 2025.
 
-!billede indlaansrente-2026-dk.svg | Lokal graf: Danmarks renteudvikling i 2026 | "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026" | Grafik: Europaposten (egne data fra ECB Data Portal)
+!billede indlaansrente-2026-dk.svg | Lokal graf: Danmarks renteudvikling i 2026 | "Linjediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026" | Grafik: Europaposten (egne data fra ECB Data Portal)

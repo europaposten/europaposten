@@ -38,4 +38,4 @@ A többi eurón kívüli EU-ország: Románia 6,50 %, Csehország 4,00 %, Lengye
 | Magyarország | 5,50 % |
 | Románia | 6,50 % |
 
-Adatok: MNB, EKB és a többi nemzeti jegybank, az Europaposten API-ján keresztül (api.europaposten.dk), a teljes 2026-os évre.
+**Források:** [EKB: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EKB MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Magyar Nemzeti Bank](https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-15-december-2026)

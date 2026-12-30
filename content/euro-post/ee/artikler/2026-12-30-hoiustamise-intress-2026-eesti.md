@@ -38,4 +38,4 @@ Kuuel euroalavälisel EL-i riigil on oma määrad: Rumeenia 6,50 %, Ungari 5,50 
 | Ungari | 5,50 % |
 | Rumeenia | 6,50 % |
 
-Andmed: EKP ja riikide keskpangad, Europaposteni API kaudu (api.europaposten.dk), kogu 2026. aasta kohta.
+**Allikad:** [EKP: key interest rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EKP MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Eesti Pank](https://www.eestipank.ee/)

@@ -5,8 +5,8 @@ summary: "Der Einlagenzins der Europäischen Zentralbank schließt 2026 bei 2,75
 story: indlaansrente-eu-2026
 scope: eu
 illustration: indlaansrente-2026-at.svg
-illustration_alt: "Balkendiagram der Notenbankzinsen Ende 2026"
-illustration_caption: "Balkendiagram der Notenbankzinsen Ende 2026"
+illustration_alt: "Liniendiagramm der Notenbankzinsen Ende 2026"
+illustration_caption: "Liniendiagramm der Notenbankzinsen Ende 2026"
 illustration_credit: "Grafik: Europaposten / The Euro Post (egne data fra ECB Data Portal)"
 sources:
   - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
@@ -32,7 +32,7 @@ Die sechs EU-Länder ohne Euro haben eigene Zinsen: Rumänien 6,50 Prozent, Unga
 | Ungarn | 5,50 % |
 | Rumänien | 6,50 % |
 
-Daten: EZB und nationale Notenbanken, über die API von Europaposten (api.europaposten.dk).
+**Quellen:** [EZB: Leitzinsen](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [EZB Statistik der Bankzinsen](https://data.ecb.europa.eu/data/datasets/MIR) · [Oesterreichische Nationalbank](https://www.oenb.at/)
 
 ## Österreich 2026: die lokale Entwicklung
 

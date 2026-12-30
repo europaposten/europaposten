@@ -8,7 +8,7 @@ author: Redaktionen
 title.at: "Einlagenzins endet 2026 bei 2,75 Prozent – auch für Österreich"
 summary.at: "Der Einlagenzins der Europäischen Zentralbank schließt 2026 bei 2,75 Prozent. Die letzte Erhöhung trat am 23. Dezember in Kraft, nach 2,25 Prozent im Juni und 2,50 Prozent im September.…"
 slug.at: einlagenzins-2026-oesterreich
-illustration_caption.at: "Balkendiagram der Notenbankzinsen Ende 2026"
+illustration_caption.at: "Liniendiagramm der Notenbankzinsen Ende 2026"
 title.be: "Depositorente eindigt 2026 op 2,75 % in België"
 summary.be: "De ECB verhoogde de depositorente drie keer in 2026, tot 2,75 % eind december. België deelt de rente met de 21 eurolanden."
 slug.be: depositorente-2026-belgie
@@ -32,7 +32,7 @@ illustration_caption.cz: "Graf sazeb centrálních bank na konci roku 2026"
 title.dk: "Indlånsrenten endte 2026 på 2,75 procent – Danmark på 2,35"
 summary.dk: "ECB hævede indlånsrenten tre gange i 2026, til 2,75 % i slutningen af december. Danmark følger ECB tæt med 2,35 %."
 slug.dk: indlaansrenten-endte-2026-danmark
-illustration_caption.dk: "Søjlediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
+illustration_caption.dk: "Linjediagram over ECB-indlånsrenten og de seks ikke-eurolandes centralbankrenter ved udgangen af 2026"
 title.ee: "Hoiustamise intressimäär lõpetas 2026. aasta 2,75 % juures"
 summary.ee: "Euroopa Keskpanga hoiustamise püsivõimaluse intressimäär lõpetab 2026. aasta 2,75 % juures. Viimane tõus jõustus 23. detsembril, pärast 2,25 % juunis ja 2,50 % septembris. Aasta algas…"
 slug.ee: hoiustamise-intress-2026-eesti
@@ -48,7 +48,7 @@ illustration_caption.fr: "Graphique des taux des banques centrales fin 2026"
 title.de: "Einlagenzins endet 2026 bei 2,75 Prozent"
 summary.de: "Der Einlagenzins der Europäischen Zentralbank schließt das Jahr 2026 bei 2,75 Prozent. Die letzte Erhöhung trat am 23. Dezember in Kraft, nach Schritten auf 2,25 Prozent im Juni und 2,50…"
 slug.de: einlagenzins-2026-deutschland
-illustration_caption.de: "Balkendiagram: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
+illustration_caption.de: "Liniendiagramm: EZB-Einlagenzins und die Notenbankzinsen der sechs Nicht-Euro-Länder Ende 2026"
 title.gr: "Το επιτόκιο καταθέσεων έκλεισε το 2026 στο 2,75 %"
 summary.gr: "Το επιτόκιο της διευκόλυνσης αποδοχής καταθέσεων της ΕΚΤ κλείνει το 2026 στο 2,75 %, μετά από αυξήσεις τον Ιούνιο, τον Σεπτέμβριο και στις 23 Δεκεμβρίου. Η χρονιά ξεκίνησε στο 2,00 %."
 slug.gr: epitokio-katathesis-2026-ellada
@@ -114,6 +114,6 @@ summary.se: "Europeiska centralbankens inlåningsränta slutar 2026 på 2,75 %, 
 slug.se: styrranta-2026-sverige
 illustration_caption.se: "Diagram över centralbanksräntor vid slutet av 2026"
 sources:
-  - ECB Data Portal: https://data.ecb.europa.eu/
-  - Europaposten API: https://api.europaposten.dk/
+  - ECB: Key ECB interest rates | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  - ECB MFI interest rate statistics (MIR) | https://data.ecb.europa.eu/data/datasets/MIR
 ---

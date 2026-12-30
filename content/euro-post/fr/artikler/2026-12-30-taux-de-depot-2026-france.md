@@ -38,4 +38,4 @@ Les six pays hors zone euro ont leurs propres taux : Roumanie 6,50 %, Hongrie 5,
 | Hongrie | 5,50 % |
 | Roumanie | 6,50 % |
 
-Données : BCE et banques centrales nationales, via l'API d'Europaposten (api.europaposten.dk), pour toute l'année 2026.
+**Sources:** [BCE: taux directeurs](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) · [BCE MFI interest rate statistics (MIR)](https://data.ecb.europa.eu/data/datasets/MIR) · [Banque de France](https://www.banque-france.fr/)
