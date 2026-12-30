@@ -61,13 +61,15 @@ class TestTrovardighed(unittest.TestCase):
             "2026-11672",
             "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/",
             "/redaktion-og-metode/",
-            "/ugen-i-eu/",
+            "/for-ai/",
             "/eu-grafer/",
             "/type/ministersvar/",
             "https://api.europaposten.dk",
             "FabGras Consulting ApS",
         ):
             self.assertIn(needle, txt)
+        # Ugen i EU står i den fulde guide, som nu ligger i llms-full.txt.
+        self.assertIn("/ugen-i-eu/", build.render_llms_full(site, sections, arts))
 
     def test_ekstern_forfatter_byline_og_person_schema(self):
         site, sections = _site_and_sections()

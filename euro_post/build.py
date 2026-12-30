@@ -75,6 +75,12 @@ def build():
     write(OUT / "index.html", render.render_hub(articles_by_cc))
     write(OUT / "llms.txt", seo.render_hub_llms())
     write(OUT / "llms-full.txt", seo.render_hub_llms_full(articles_by_cc))
+    import for_ai
+    _rec = for_ai.euro_hub_record(articles_by_cc)
+    write(OUT / "for-ai" / "index.html", for_ai.euro_hub_html(_rec, articles_by_cc))
+    write(OUT / "for-ai.html", for_ai.euro_hub_html(_rec, articles_by_cc, root="/"))
+    write(OUT / "for-ai.json", for_ai.dumps(_rec))
+    write(OUT / "for-ai.txt", for_ai.euro_hub_txt(_rec))
     write(OUT / "mcp" / "index.html", render.render_hub_mcp())
     write_euro_post_indexes(OUT, articles_by_cc)
     write_discovery(OUT, "theeuropost.eu")
