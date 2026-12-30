@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Jokainen painos julkaisee HTML-taulukoita maastaan. Alla olevat tiedostot ovat yhteiset lähteet. Niitä saa käyttää uudelleen lähdemerkinnällä CC BY 4.0 -lisenssillä.</p>",
   "hub_about_title": "Tietoa The Euro Postista",
   "hub_about_summary": "The Euro Post julkaisee täyden EU-uutispainoksen jokaiselle 27 jäsenmaalle.",
+  "share": "Jaa artikkeli",
+  "link_copied": "Linkki kopioitu",
+  "read_aloud": "Kuuntele",
+  "stop_reading": "Lopeta kuuntelu",
+  "search_no_results": "Yksikään artikkeli ei vastaa hakuasi.",
+  "search_results": "tulosta",
   "menu": "Valikko"
 }

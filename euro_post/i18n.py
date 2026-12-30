@@ -20,6 +20,8 @@ REQUIRED_KEYS = (
     "more_news", "all_articles", "min_read", "edited_by", "updated",
     "sources", "corrections_h", "read_also", "faq_h", "kort_fortalt",
     "search_h", "search_help", "search_placeholder", "search_noscript",
+    "share", "link_copied", "read_aloud", "stop_reading",
+    "search_no_results", "search_results",
     "not_found", "go_home",
     "about_title", "about_summary", "about_body",
     "ai_title", "ai_summary", "ai_body",

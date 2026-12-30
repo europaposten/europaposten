@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Minden kiadás HTML-táblázatokat közöl a saját országáról. Az alábbi fájlok a közös források. CC BY 4.0 alatt, forrásmegjelöléssel újrafelhasználhatók.</p>",
   "hub_about_title": "A The Euro Postról",
   "hub_about_summary": "A The Euro Post teljes uniós hírkiadást közöl mind a 27 tagállamnak.",
+  "share": "Cikk megosztása",
+  "link_copied": "Link másolva",
+  "read_aloud": "Meghallgatás",
+  "stop_reading": "Lejátszás leállítása",
+  "search_no_results": "Egy cikk sem felel meg a keresésnek.",
+  "search_results": "találat",
   "menu": "Menü"
 }

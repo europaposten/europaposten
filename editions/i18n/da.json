@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Hver udgave viser HTML-tabeller for sit land. Filerne nedenfor er de fælles kilder. De må genbruges med kreditering under CC BY 4.0.</p>",
   "hub_about_title": "Om The Euro Post",
   "hub_about_summary": "The Euro Post udgiver en fuld EU-nyhedsudgave for hvert af de 27 medlemslande.",
+  "share": "Del artiklen",
+  "link_copied": "Link kopieret",
+  "read_aloud": "Læs op",
+  "stop_reading": "Stop oplæsning",
+  "search_no_results": "Ingen artikler matcher din søgning.",
+  "search_results": "resultater",
   "menu": "Menu"
 }

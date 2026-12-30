@@ -26,18 +26,14 @@ Hvis et bidrag er trukket ved en fejl, dobbelt eller med forkert beløb, skal du
 
 Bidrag til Europaposten er ikke fradragsberettigede gaver. Europaposten er ikke en godkendt velgørende organisation.
 
-## 4. Nyhedsbrev
-
-Nyhedsbrevet Ugen i EU er gratis. Tilmelding kræver ikke bidrag, og bidrag kræver ikke tilmelding til nyhedsbrevet. Du kan altid afmelde nyhedsbrevet via linket i mailen.
-
-## 5. Brug af indhold
+## 4. Brug af indhold
 
 Du må gerne læse, dele links og citere Europapostens artikler med kildeangivelse. Kopiering af hele artikler, billeder eller tegninger kræver tilladelse, medmindre andet fremgår af artiklen eller ophavsretsloven giver ret til brug. Fejl i artikler rettes efter vores [rettelsespolitik](/rettelser-og-klager/).
 
-## 6. Ændringer
+## 5. Ændringer
 
 Vi kan opdatere disse vilkår, for eksempel hvis bidragsbeløb, betalingsflow eller lovkrav ændrer sig. Den gældende version står altid på denne side med dato for seneste opdatering. Ændringer gælder fremadrettet; er du uenig i en ændring, kan du stoppe et månedligt bidrag, før næste betaling trækkes.
 
-## 7. Kontakt
+## 6. Kontakt
 
 Spørgsmål om bidrag, betalinger eller disse vilkår: [{{email}}](mailto:{{email}}).

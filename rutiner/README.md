@@ -27,7 +27,6 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Freebuffs daglige artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Freebuff | Muse | dagligt, PR klar senest kl. 15.00 | overtaget af Freebuff 17.12.2026 |
 | [Fredag: long read](fredag-longread.md) | Freebuff | Muse | hver anden fredag | overtaget af Freebuff 17.12.2026 |
 | [Ugentlig AI-synlighed](ai-synlighed.md) | Freebuff | Muse | mandag 09:00 | overtaget af Freebuff 17.12.2026 |
-| [Nyhedsbrev](nyhedsbrev.md) | Muse | Freebuff (tekstudkast) | søndag 20:45 | overtaget af Muse 17.12.2026 (#392) |
 | [Reddit](reddit.md) | Muse | – | hverdage 18:40 | overtaget af Muse 17.12.2026 (#392) |
 | [Flipboard og Mastodon](flipboard-mastodon.md) | Muse | – | hverdage 13:40 | overtaget af Muse 17.12.2026 (#392); Mastodon afventer |
 | [Månedlig: puljer og kendskabsrapport](maanedlig-puljer.md) | Freebuff | Muse | den 1. i måneden 09:30 | overtaget af Freebuff 17.12.2026 |

@@ -654,7 +654,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
     </div>
     <div>
       <p><strong>Om {esc(site['navn'])}</strong></p>
-      <ul><li><a href="https://theeuropost.eu/">Del af The Euro Post</a></li><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv og nyhedsbrev</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="{root}nyhedsbrev/">Nyhedsbrev: Ugen i EU</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li><li><a href="{root}mcp/">MCP</a></li></ul>
+      <ul><li><a href="https://theeuropost.eu/">Del af The Euro Post</a></li><li><a href="{root}redaktion-og-metode/">Redaktion og metode</a></li><li><a href="{root}om-os/">Om Europaposten og redaktionen</a></li><li><a href="{root}forfatter/">Redaktion og skribenter</a></li><li><a href="{root}redaktionelle-retningslinjer/">Redaktionelle retningslinjer</a></li><li><a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a></li><li><a href="{root}rettelser-og-klager/">Rettelser og klager</a></li><li><a href="{root}ugen-i-eu/">Ugen i EU – arkiv</a></li><li><a href="{root}eu-grafer/">EU-grafer</a></li><li><a href="{root}om-eu/">Om EU – forklaringer</a></li><li><a href="{root}kronik/">Kronikker</a></li><li><a href="{root}emner/">Emner og artikeltyper</a></li><li><a href="https://t.me/europaposten" rel="noopener" target="_blank">Telegram: @europaposten</a></li><li><a href="https://whatsapp.com/channel/0029VbE4AJECBtxH2zLPMs2E" rel="noopener" target="_blank">WhatsApp: Europaposten – EU-nyheder</a></li><li><a href="https://bsky.app/profile/sfabricius.bsky.social" rel="noopener" target="_blank">Bluesky: @sfabricius.bsky.social</a></li><li><a href="{root}vilkaar/">Vilkår for brug og bidrag</a></li><li><a href="{root}privatlivspolitik/">Privatlivspolitik</a></li>{'<li><a href="' + root + 'privatlivspolitik/#3-cookies-og-google-analytics" data-cookie-indstillinger>Cookieindstillinger</a></li>' if site.get("ga4_measurement_id") else ''}<li><a href="{root}arkiv/">Arkiv</a> · <a href="{root}rss.xml">RSS</a></li><li><a href="{root}data/">Åbne data</a></li><li><a href="{root}mcp/">MCP</a></li></ul>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -1072,7 +1072,7 @@ def render_index(site, sections, arts, now=None):
 </div>
 {ad_slot(site, "forside-banner")}
 {more}
-<p class="front-archive">Få <a href="{root}ugen-i-eu/">Ugen i EU</a> gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a> · <a href="{root}eu-grafer/">Se alle EU-grafer</a>.</p>
+<p class="front-archive">Få <a href="{root}ugen-i-eu/">Ugen i EU</a> hver søndag · <a href="{root}eu-grafer/">Se alle EU-grafer</a>.</p>
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
 {ad_slot(site, "forside-sidebar")}
 """
@@ -1345,7 +1345,7 @@ def render_article(site, sections, a: Article, arts):
     {corr_html}
     {f'<section class="sources"><h2>Kilder</h2><ul>{sources}</ul></section>' if sources else ''}
     {kronik_note_html(site, a, root) if er_kronik(a) else f'<p class="ai-note">Ansvarshavende redaktør {esc(site.get('redaktoer', ''))} står inde for indholdet og har det redaktionelle og juridiske ansvar. Kunstig intelligens er brugt som værktøj til research og første udkast på baggrund af de nævnte kilder. Har du fundet en fejl? <a href="mailto:{esc(site['kontakt_email'])}">Skriv til os</a> · <a href="{root}rettelser-og-klager/">Rettelser og klager</a> · <a href="{root}saadan-bruger-vi-ai/">Sådan bruger vi AI</a>.</p>'}
-    <p class="ai-note">Få Ugen i EU gratis hver søndag: <a href="{root}nyhedsbrev/">Tilmeld dig nyhedsbrevet</a>.</p>
+    <p class="ai-note">Læs <a href="{root}ugen-i-eu/">Ugen i EU</a> hver søndag.</p>
   </footer>
 </article>
 {ad_slot(site, "artikel-bund")}
@@ -1401,7 +1401,6 @@ PAGES = {
     "ugen-i-eu": SIDER / "ugen-i-eu.md",
     "eu-grafer": SIDER / "eu-grafer.md",
     "om-eu": SIDER / "om-eu.md",
-    "nyhedsbrev": SIDER / "nyhedsbrev.md",
     "vilkaar": SIDER / "vilkaar.md",
     "data": SIDER / "data.md",
     "mcp": SIDER / "mcp.md",
@@ -1577,17 +1576,6 @@ def render_page(site, sections, path: Path, arts=(), slug=None):
         extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     elif slug in ("ugen-i-eu", "om-eu"):
         extra = collection_page_ld(site, title, meta.get("summary", ""), f"{slug}/")
-    elif slug == "nyhedsbrev":
-        abs_url = f"{site['base_url']}/nyhedsbrev/"
-        ld = {"@context": "https://schema.org", "@type": "WebPage", "@id": abs_url + "#webpage", "url": abs_url,
-              "name": title, "description": meta.get("summary", ""), "inLanguage": "da",
-              "isPartOf": {"@id": site["base_url"] + "/#website"},
-              "publisher": {"@id": site["base_url"] + "/#org"},
-              "about": {"@type": "CreativeWorkSeries", "@id": site["base_url"] + "/ugen-i-eu/#serie",
-                        "name": "Ugen i EU", "url": site["base_url"] + "/ugen-i-eu/",
-                        "description": "Europapostens gratis nyhedsbrev hver søndag med ugens vigtigste EU-sager med dansk vinkel."},
-              "potentialAction": {"@type": "SubscribeAction", "target": abs_url}}
-        extra = '<script type="application/ld+json">' + _json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     elif slug == "data":
         abs_url = f"{site['base_url']}/data/"
         filer = data_filer()
@@ -2134,7 +2122,7 @@ def render_llms(site, sections, arts) -> str:
              "- [Pressenævnets liste over anmeldte medier](https://www.pressenaevnet.dk/hvem-kan-man-klage-over/): uafhængig registrering af europaposten.dk 3. december 2026 (sag nr. 2026-11672)", "",
              "## Centrale indgange og hub-sider", "",
              f"- [Forside]({b}/): de nyeste EU-nyheder med dansk vinkel",
-             f"- [Ugen i EU]({b}/ugen-i-eu/): fast søndagsoverblik, komplet arkiv og gratis nyhedsbrev ([tilmelding]({b}/nyhedsbrev/))",
+             f"- [Ugen i EU]({b}/ugen-i-eu/): fast søndagsoverblik, komplet arkiv",
              f"- [EU-grafer]({b}/eu-grafer/): alle datagrafer, der sammenligner Danmark med EU-27 på officielle primærdata",
              f"- [Ministersvar]({b}/type/ministersvar/): danske ministres svar til Folketinget om EU-sager med direkte link til ft.dk",
              f"- [Åbne data]({b}/data/) og [Åbent EU-data-API](https://api.europaposten.dk): 11 åbne EU-datasæt uden API-nøgle (CC BY 4.0, inkl. /v1/ontology og /v1/datapackage.json)",

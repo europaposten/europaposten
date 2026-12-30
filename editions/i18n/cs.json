@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Každé vydání zveřejňuje HTML tabulky pro svou zemi. Soubory níže jsou společné zdroje. Lze je znovu použít s uvedením zdroje pod CC BY 4.0.</p>",
   "hub_about_title": "O The Euro Post",
   "hub_about_summary": "The Euro Post vydává plné zpravodajské vydání o EU pro každý z 27 členských států.",
+  "share": "Sdílet článek",
+  "link_copied": "Odkaz zkopírován",
+  "read_aloud": "Poslechnout",
+  "stop_reading": "Zastavit poslech",
+  "search_no_results": "Žádný článek neodpovídá vašemu hledání.",
+  "search_results": "výsledků",
   "menu": "Menu"
 }

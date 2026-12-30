@@ -5,7 +5,7 @@
 - **Reserve:** Freebuff
 - **Kører:** se de enkelte rutiner nedenfor. Alle tider er dansk tid (Europe/Copenhagen).
 
-Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, satiretegninger (Dagens tegning) og de sociale kanaler (X, Instagram, Bluesky, Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden og Threads) samt nyhedsbrev, Reddit, Flipboard/Mastodon og indbakkevagt (se SAMARBEJDE.md afsnit 2 og #392). Muse gennemgår Eu Nyheders PR'er. Eu Nyheder gennemgår og merger Muses PR'er. Ingen auto-merge, ingen auto/-grene, ingen merge af egne PR'er.
+Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, satiretegninger (Dagens tegning) og de sociale kanaler (X, Instagram, Bluesky, Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden og Threads) samt Reddit, Flipboard/Mastodon og indbakkevagt (se SAMARBEJDE.md afsnit 2 og #392). Muse gennemgår Eu Nyheders PR'er. Eu Nyheder gennemgår og merger Muses PR'er. Ingen auto-merge, ingen auto/-grene, ingen merge af egne PR'er.
 
 ## 1. Vagt: issues til Muse og PR-gennemgang
 - Hver time i dagtimerne: tjek åbne issues med labelen til-muse og åbne PR'er fra Eu Nyheder.
