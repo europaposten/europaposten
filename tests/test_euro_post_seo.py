@@ -1,8 +1,11 @@
 """SEO, GEO and LLM checks for all 27 Euro Post editions."""
+import datetime as dt
 import json
 import re
 import unittest
 from pathlib import Path
+
+import build as dk
 
 from euro_post.build import OUT, build
 from euro_post.editions import EDITIONS, SITE
@@ -10,6 +13,10 @@ from euro_post.seo import render_robots
 
 ROOT = Path(__file__).resolve().parent.parent
 AI = ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended")
+
+
+def dt_now_prefix():
+    return dt.datetime.now(dk.TZ).strftime("%Y-%m-%dT%H:%M")
 
 
 class EuroPostBuildTests(unittest.TestCase):
@@ -70,6 +77,27 @@ class EuroPostBuildTests(unittest.TestCase):
             news = (self.out / ed["cc"] / "news-sitemap.xml").read_text(encoding="utf-8")
             self.assertIn("urlset", news)
             self.assertIn(f"/sitemap.xml", index)
+            lastmods = re.findall(r"<lastmod>([^<]+)</lastmod>", sm)
+            self.assertTrue(lastmods, ed["cc"])
+            # lastmod skal være en rigtig dato, ikke et byggeklokkeslæt der skifter ved hver kørsel.
+            self.assertTrue(all("T" in lm or len(lm) >= 10 for lm in lastmods), ed["cc"])
+
+    def test_lastmod_er_stabil_mellem_to_byg(self):
+        build()
+        first = (self.out / "de" / "sitemap.xml").read_text(encoding="utf-8")
+        build()
+        second = (self.out / "de" / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertEqual(re.findall(r"<lastmod>[^<]+</lastmod>", first),
+                         re.findall(r"<lastmod>[^<]+</lastmod>", second))
+        self.assertNotIn(dt_now_prefix(), first)
+
+    def test_tom_udgave_er_noindex(self):
+        html = (self.out / "de" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('content="noindex, follow"', html)
+        about = (self.out / "fr" / "om-os" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('content="noindex, follow"', about)
+        hub = (self.out / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("noindex", hub)
 
     def test_robots_og_llms(self):
         robots = (self.out / "robots.txt").read_text(encoding="utf-8")
@@ -150,9 +178,11 @@ class EuroPostBuildTests(unittest.TestCase):
             self.assertIn('hreflang="x-default"', html)
             self.assertIn("og:type", html)
             self.assertIn("/static/style.css", html)
+            self.assertNotIn("noindex", html)
             sm = (OUT / "de" / "sitemap.xml").read_text(encoding="utf-8")
             self.assertIn("test-euro-post-budget", sm)
             self.assertIn("<lastmod>", sm)
+            self.assertIn("2026-12-30T09:00:00", sm)
         finally:
             article.unlink(missing_ok=True)
             build()

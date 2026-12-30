@@ -191,6 +191,15 @@ def render_hub(articles_by_cc):
                   extra_head=head, seo_title=t("en", "hub_title"), is_hub=True, page_path="")
 
 
+def edition_robots(arts, extra=None):
+    """Tom udgave indekseres ikke, før den har mindst én artikel."""
+    if extra:
+        return extra
+    if not arts:
+        return "noindex, follow"
+    return None
+
+
 def render_index(edition, arts, articles_by_cc):
     lang = edition["lang"]
     root = ""
@@ -220,7 +229,7 @@ def render_index(edition, arts, articles_by_cc):
     desc = t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
     return layout(edition, root, edition["name"], content, description=desc, active="forside",
                   extra_head=json_ld(ld), seo_title=title, canonical_path="", page_path="",
-                  articles_by_cc=articles_by_cc)
+                  articles_by_cc=articles_by_cc, robots=edition_robots(arts))
 
 
 def render_article(edition, a, arts, articles_by_cc):
@@ -309,10 +318,11 @@ def render_article(edition, a, arts, articles_by_cc):
 """
     return layout(edition, root, a.title, content, description=meta_desc, active=a.section,
                   extra_head=head, canonical_path=a.url, page_path=a.url,
-                  articles_by_cc=articles_by_cc, article_slug=a.slug)
+                  articles_by_cc=articles_by_cc, article_slug=a.slug,
+                  robots=edition_robots(arts))
 
 
-def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None):
+def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, active=None, robots=None):
     lang = edition["lang"]
     root = "../../" if canonical_path.count("/") >= 2 else "../"
     if canonical_path.startswith("sektion/") or canonical_path.startswith("artikler/"):
@@ -328,10 +338,11 @@ def render_list(edition, title, intro, arts, articles_by_cc, canonical_path, act
     })
     return layout(edition, root, title, content, description=intro, active=active,
                   extra_head=extra, canonical_path=canonical_path, page_path=canonical_path,
-                  articles_by_cc=articles_by_cc)
+                  articles_by_cc=articles_by_cc,
+                  robots=robots if robots is not None else edition_robots(arts))
 
 
-def render_static_page(edition, slug, title, summary, body_html, articles_by_cc, extra=""):
+def render_static_page(edition, slug, title, summary, body_html, articles_by_cc, extra="", robots=None):
     lang = edition["lang"]
     root = "../"
     content = f"""
@@ -342,8 +353,10 @@ def render_static_page(edition, slug, title, summary, body_html, articles_by_cc,
 </article>"""
     if slug in ("om-os", "redaktion-og-metode") and not extra:
         extra = json_ld({"@context": "https://schema.org", "@graph": [org_ld(edition), person_ld()]})
+    arts = articles_by_cc.get(edition["cc"], [])
     return layout(edition, root, title, content, description=summary, extra_head=extra,
-                  canonical_path=f"{slug}/", page_path=f"{slug}/", articles_by_cc=articles_by_cc)
+                  canonical_path=f"{slug}/", page_path=f"{slug}/", articles_by_cc=articles_by_cc,
+                  robots=robots or edition_robots(arts, extra="noindex, follow" if slug == "soeg" else None))
 
 
 def page_body(edition, key_body, key_title=None):
