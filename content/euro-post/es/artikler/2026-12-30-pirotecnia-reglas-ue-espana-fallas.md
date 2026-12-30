@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "España vive la pólvora todo el año, pero la venta de F2 y F3 está limitada por edad y a establecimientos autorizados. La Comisión citó en 2025 una incautación de 80 kilos en las Fallas."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Gráfico satírico: categorías UE F1-F4, edades mínimas 12, 16 y 18 años; F4 solo para profesionales."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Foto de archivo de fuegos artificiales contra el cielo nocturno. Las categorías F1-F4 y los límites de edad de 12, 16 y 18 años figuran en la tabla del texto.
+illustration_alt: Fuegos artificiales explotando contra un cielo nocturno oscuro
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Ireland is the EU's strictest fireworks regime: apart from low-hazard Category 1 fireworks, only licensed professional operators may use them. The EU directive sets categories and age floors – Dublin sets a near-ban."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satire chart: EU categories F1-F4 with minimum ages 12, 16 and 18; F4 for professionals only. Member states may go stricter – Ireland does."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stock photo of fireworks against the night sky. The F1-F4 categories and the age limits of 12, 16 and 18 are shown in the table in the text.
+illustration_alt: Fireworks exploding against a dark night sky
+illustration_credit: Photo: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

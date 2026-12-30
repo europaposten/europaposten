@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Latvijā F2 un F3 pirotehniku pārdod tikai pilngadīgajiem, un pašvaldības var ierobežot lietošanu. Kategorijas nosaka ES, klusumu – dome."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satīriska grafika: ES kategorijas F1-F4, vecuma ierobežojumi 12, 16 un 18 gadi; F4 tikai profesionāļiem."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Arhīva fotoattēls ar uguņošanu nakts debesīs. F1-F4 kategorijas un vecuma ierobežojumi 12, 16 un 18 gadi ir norādīti tabulā tekstā.
+illustration_alt: Uguņošana, kas sprāgst tumšās nakts debesīs
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

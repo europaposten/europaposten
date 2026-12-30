@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Suomessa ilotulitteita saa käyttää ilman ilmoitusta vain 31.12. klo 18–1.1. klo 2, ja ikäraja on 18 vuotta. EU-direktiivi antaa luokat, Suomi aikataulun."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satiirigrafiikka: EU-luokat F1-F4, ikärajat 12, 16 ja 18 vuotta; F4 vain ammattilaisille."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Kuvapankkikuva ilotulitteista yötaivaalla. Luokat F1-F4 sekä ikärajat 12, 16 ja 18 vuotta on esitetty tekstin taulukossa.
+illustration_alt: Ilotulitteita räjähtämässä tummaa yötaivasta vasten
+illustration_credit: Kuva: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

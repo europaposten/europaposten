@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "En France, les catégories F2 et F3 sont réservées aux adultes et de nombreuses communes interdisent les pétards au Nouvel An. Le cadre vient de la directive européenne 2013/29/UE, la sévérité des préfectures."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Graphique satirique : les catégories européennes F1-F4, âges minimum 12, 16 et 18 ans ; F4 réservée aux professionnels. Les États peuvent durcir."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Photo d’illustration de feux d’artifice dans le ciel nocturne. Les catégories F1-F4 et les limites d’âge de 12, 16 et 18 ans figurent dans le tableau du texte.
+illustration_alt: Feux d’artifice explosant dans un ciel nocturne sombre
+illustration_credit: Photo: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

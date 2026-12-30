@@ -7,9 +7,14 @@ type: Nyhed
 draft: nej
 author: "Europaposten"
 summary: "Danmark sælger kun fyrværkeri i et kort decembervindue, men CE-mærket, kategorierne F1-F4 og aldersgrænserne kommer fra EU. Kommissionens evaluering fra 2025 viser, hvorfor grænsehandel og ulovlig import stadig presser reglerne."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Satiregraf: EU's fire kategorier F1-F4 med aldersgrænserne 12, 16 og 18 år – og F4 kun til professionelle. Medlemslandene må stramme."
-illustration_credit: "Europaposten"
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stockfoto af fyrværkeri mod nattehimlen. Kategorierne F1-F4 og aldersgrænserne 12, 16 og 18 år fremgår af tabellen i teksten.
+illustration_alt: Fyrværkeri, der eksploderer mod en mørk nattehimmel
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

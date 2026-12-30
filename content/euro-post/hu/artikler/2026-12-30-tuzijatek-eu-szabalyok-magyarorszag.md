@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "Magyarországon a lakossági tűzijáték december 28–31. között vásárolható, és szilveszter este 6-tól újév reggel 6-ig használható. A kategóriákat az EU, az időablakot Budapest szabja."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Szatirikus grafika: az EU F1-F4 kategóriái, korhatárok 12, 16 és 18 év; F4 csak szakembereknek."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Stockfotó tűzijátékról az éjszakai égbolton. Az F1-F4 kategóriák és a 12, 16 és 18 éves korhatárok a szövegben található táblázatban szerepelnek.
+illustration_alt: Tűzijáték robban a sötét éjszakai égbolton
+illustration_credit: Fotó: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

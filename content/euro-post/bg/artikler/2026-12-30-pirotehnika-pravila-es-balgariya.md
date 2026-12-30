@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "В България изделията F2 и F3 се продават само на пълнолетни от лицензирани търговци, а общините могат да ограничават употребата. Категориите са европейски, лицензите – български."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Сатирична графика: категориите на ЕС F1-F4, възрастови граници 12, 16 и 18 години; F4 само за професионалисти."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Стокова снимка на фойерверки на фона на нощното небе. Категориите F1-F4 и възрастовите граници от 12, 16 и 18 години са посочени в таблицата в текста.
+illustration_alt: Фойерверки, избухващи на фона на тъмно нощно небе
+illustration_credit: Снимка: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:

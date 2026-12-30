@@ -9,8 +9,14 @@ section: politik
 type: Nyhed
 draft: nej
 summary: "In Italia F2 e F3 si vendono ai maggiorenni, ma centinaia di comuni vietano i botti a Capodanno. La direttiva UE fissa le categorie, i sindaci le ordinanze."
-illustration: "fyrvaerkeri-eu-kategorier-satire.svg"
-illustration_caption: "Grafico satirico: categorie UE F1-F4, età minime 12, 16 e 18 anni; F4 solo per professionisti."
+illustration: fyrvaerkeri-stockfoto.jpg
+illustration_caption: Foto di repertorio di fuochi d’artificio contro il cielo notturno. Le categorie F1-F4 e i limiti di età di 12, 16 e 18 anni sono indicati nella tabella nel testo.
+illustration_alt: Fuochi d’artificio che esplodono contro un cielo notturno scuro
+illustration_credit: Foto: Craig Adderley / Pexels
+illustration_photographer: Craig Adderley
+illustration_license: Pexels License
+illustration_license_url: https://www.pexels.com/license/
+illustration_source: https://www.pexels.com/photo/fireworks-display-1503520/
 story: "fyrvaerkeri-eu-2026"
 scope: eu
 sources:
