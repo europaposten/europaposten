@@ -1,6 +1,6 @@
 ---
-title: "Au Luxembourg, 130 kilos de nourriture gaspillés par habitant, surtout à la maison"
-seo_title: "Luxembourg : 130 kilos de gaspillage par habitant"
+title: "Au Luxembourg, 130 kilos de déchets alimentaires par habitant, surtout à la maison"
+seo_title: "Luxembourg : 130 kilos de déchets alimentaires par habitant"
 slug: luxembourg-gaspillage-alimentaire-130-kg
 date: 2026-12-30
 story: food-waste-2024
@@ -11,12 +11,13 @@ lang: fr
 section: klima-miljoe
 type: Nyhed
 author: The Euro Post
-summary: "Le Luxembourg a gaspillé 130 kilos de nourriture par habitant en 2024, quasiment comme la moyenne de l'UE. Les ménages en produisent 81 kilos, contre 69 dans l'UE, soit 62 pour cent du total. Le pays reconnaît aux clients le droit d'emporter les restes de leur repas au restaurant."
-description: "Le Luxembourg a gaspillé 130 kg de nourriture par habitant en 2024. Les ménages en produisent 81 kg, contre 69 kg dans l'UE, soit 62 pour cent du total."
+summary: "Le Luxembourg a produit 130 kilos de déchets alimentaires par habitant en 2024, quasiment comme la moyenne de l'UE. Les déchets alimentaires comprennent aussi les parties non comestibles, comme les épluchures et les os. Les ménages en produisent 81 kilos, contre 69 dans l'UE, soit 62 pour cent du total. Le pays reconnaît aux clients le droit d'emporter les restes de leur repas au restaurant."
+description: "Le Luxembourg a produit 130 kg de déchets alimentaires par habitant en 2024. Les ménages en produisent 81 kg, contre 69 kg dans l'UE, soit 62 pour cent du total."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-lu-2024.png
-illustration_alt: "Diagramme en barres du gaspillage alimentaire en kilos par habitant au Luxembourg et dans l'UE en 2024, par étape. Ménages : Luxembourg 81 kg, UE 69 kg."
-illustration_caption: "Gaspillage alimentaire par habitant et par étape, Luxembourg et UE, 2024."
+illustration_alt: "Diagramme en barres des déchets alimentaires en kilos par habitant au Luxembourg et dans l'UE en 2024, par étape. Ménages : Luxembourg 81 kg, UE 69 kg."
+illustration_caption: "Déchets alimentaires par habitant et par étape, Luxembourg et UE, 2024."
 illustration_credit: "Graphique : The Euro Post. Données : Eurostat (env_wasfw), 2024."
 sources:
   - "Eurostat : Déchets alimentaires par activité NACE Rév. 2 (env_wasfw) | https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table"
@@ -24,15 +25,19 @@ sources:
   - "EUR-Lex : Directive (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Commission européenne : Luxembourg, page pays sur le gaspillage alimentaire | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LU"
   - "Eurostat : Incapacité à s'offrir un repas avec viande, poisson ou équivalent (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
+rettelser:
+  - Corrigé le 30.12.2026 | Dans la première version, le titre parlait de nourriture gaspillée. Les chiffres d'Eurostat portent sur les déchets alimentaires, qui comprennent aussi les parties non comestibles comme les épluchures et les os. Il manquait aussi la réserve selon laquelle l'Espagne ne couvre que partiellement les déchets alimentaires non comestibles des ménages, si bien que la comparaison entre pays n'est pas tout à fait homogène. Le titre et le texte ont été corrigés. Merci à Selina Juul, de Stop Spild Af Mad, qui nous l'a signalé.
 ---
 
 Le Luxembourg a produit 130 kilos de déchets alimentaires par habitant en 2024, selon [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table). La moyenne de l'UE était de 129 kilos. Le Grand-Duché se situe donc au milieu du classement européen, à la 14e place (calcul de The Euro Post).
 
 En tout, cela fait 87.700 tonnes. Comme partout, Eurostat additionne les parties comestibles et non comestibles, épluchures et os compris.
 
-## Le gaspillage se joue à la maison
+Une réserve s'impose pour comparer les pays : selon une [présentation de la Commission européenne](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) à la plateforme européenne sur les pertes et le gaspillage alimentaires d'octobre 2026, l'Espagne ne couvre que partiellement les déchets alimentaires non comestibles des ménages. Certains résidus, comme les épluchures et les os, n'y sont pas comptés. Le chiffre espagnol, très bas, de 54 kilos par habitant n'est donc pas entièrement comparable à celui des autres pays.
 
-Au Luxembourg, 81 kilos par habitant viennent des ménages, contre 69 kilos dans l'UE. Les ménages représentent ainsi 62 pour cent du gaspillage du pays (calcul de The Euro Post).
+## Les déchets alimentaires viennent surtout des ménages
+
+Au Luxembourg, 81 kilos par habitant viennent des ménages, contre 69 kilos dans l'UE. Les ménages représentent ainsi 62 pour cent des déchets alimentaires du pays (calcul de The Euro Post).
 
 Les autres étapes sont proches de la moyenne européenne ou en dessous. L'industrie agroalimentaire est à 19 kilos par habitant contre 25 dans l'UE, le commerce à 10 kilos comme dans l'UE, et la restauration à 9 kilos contre 15.
 

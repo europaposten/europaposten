@@ -1,5 +1,5 @@
 ---
-title: "Österreich wirft 128 Kilo Lebensmittel pro Kopf weg, knapp unter dem EU-Schnitt"
+title: "In Österreich fielen 2024 128 Kilo Lebensmittelabfälle pro Kopf an, knapp unter dem EU-Schnitt"
 seo_title: "Österreich: 128 kg Lebensmittelabfälle pro Kopf"
 slug: oesterreich-lebensmittelverschwendung-128-kg
 date: 2026-12-30
@@ -13,6 +13,7 @@ type: Nyhed
 author: The Euro Post
 summary: "Mit 128 Kilo pro Kopf lag Österreich 2024 knapp unter dem EU-Durchschnitt von 129 Kilo. In der Gastronomie fallen aber deutlich mehr Abfälle an als im EU-Schnitt, und die Abfälle der Lebensmittelherstellung sind seit der Vergleichsperiode 2021-2023 um 18 Prozent gestiegen."
 description: "Österreich: 128 kg Lebensmittelabfälle pro Kopf 2024, knapp unter dem EU-Schnitt von 129 kg. In der Gastronomie sind es 25 kg, in der EU 15 kg."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-at-2024.png
 illustration_alt: "Balkendiagramm: Lebensmittelabfälle in Kilo pro Kopf in Österreich und in der EU 2024, nach Landwirtschaft, Herstellung, Handel, Gastronomie und Haushalten. In der Gastronomie liegt Österreich bei 25 kg, die EU bei 15 kg."
@@ -24,11 +25,15 @@ sources:
   - "EUR-Lex: Richtlinie (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Europäische Kommission: Österreich, Länderseite zu Lebensmittelabfällen | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/AT"
   - "Eurostat: Kann sich keine Mahlzeit mit Fleisch, Fisch oder vegetarischer Alternative leisten (ilc_mdes03) | https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table"
+rettelser:
+  - Korrigiert am 30.12.2026 | In der ersten Fassung wurde für Eurostats Zahlen zu Lebensmittelabfällen, die auch nicht essbare Teile wie Schalen und Knochen umfassen, teilweise von weggeworfenen Lebensmitteln gesprochen. Außerdem fehlte der Hinweis, dass Spanien nicht essbare Lebensmittelabfälle aus Haushalten nur teilweise erfasst und der Vergleich zwischen den Ländern deshalb nicht ganz einheitlich ist. Überschrift und Text sind korrigiert. Danke an Selina Juul von Stop Spild Af Mad, die darauf hingewiesen hat.
 ---
 
-In Österreich wurden 2024 pro Kopf 128 Kilo Lebensmittel weggeworfen. Das zeigt die jüngste Erhebung von [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die am 29. September 2026 veröffentlicht wurde. Der EU-Durchschnitt lag bei 129 Kilo. Österreich liegt damit im Mittelfeld, an 17. Stelle der 27 Mitgliedstaaten (Berechnung von The Euro Post).
+In Österreich fielen 2024 pro Kopf 128 Kilo Lebensmittelabfälle an. Das zeigt die jüngste Erhebung von [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table), die am 29. September 2026 veröffentlicht wurde. Der EU-Durchschnitt lag bei 129 Kilo. Österreich liegt damit im Mittelfeld, an 17. Stelle der 27 Mitgliedstaaten (Berechnung von The Euro Post).
 
-Insgesamt waren es 1,18 Millionen Tonnen. Gezählt werden essbare und nicht essbare Teile, also auch Schalen, Knochen und Kaffeesud. Die Zahl sagt deshalb nicht, wie viel davon noch hätte gegessen werden können. Weil alle Länder nach derselben EU-Methode messen, lassen sich die Werte aber vergleichen.
+Insgesamt waren es 1,18 Millionen Tonnen. Gezählt werden essbare und nicht essbare Teile, also auch Schalen, Knochen und Kaffeesud. Die Zahl sagt deshalb nicht, wie viel davon noch hätte gegessen werden können. Die Werte lassen sich aber nicht ganz direkt zwischen den Ländern vergleichen.
+
+Ein Vorbehalt gilt für den Vergleich: Laut einer [Präsentation der Europäischen Kommission](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) für die EU-Plattform zu Lebensmittelverlusten und -verschwendung vom Oktober 2026 erfasst Spanien bei den Haushalten nicht essbare Lebensmittelabfälle nur teilweise. Bestimmte Reste wie Schalen und Knochen sind dort nicht mitgezählt. Spaniens niedriger Wert von 54 Kilo pro Kopf ist deshalb nicht voll mit den Werten der anderen Länder vergleichbar.
 
 ## In der Gastronomie fallen mehr Abfälle an
 

@@ -1,6 +1,6 @@
 ---
-title: "Polska marnuje 130 kg żywności na mieszkańca, prawie tyle co średnia UE"
-seo_title: "Polska: 130 kg zmarnowanej żywności na mieszkańca"
+title: "W Polsce powstało 130 kg odpadów żywnościowych na mieszkańca, prawie tyle co średnia UE"
+seo_title: "Polska: 130 kg odpadów żywnościowych na mieszkańca"
 slug: polska-marnowanie-zywnosci-130-kg
 date: 2026-12-30
 story: food-waste-2024
@@ -11,12 +11,13 @@ lang: pl
 section: klima-miljoe
 type: Nyhed
 author: The Euro Post
-summary: "W 2024 roku w Polsce zmarnowano 130 kg żywności na mieszkańca, przy średniej unijnej 129 kg. Rolnictwo odpowiada za 22 kg na mieszkańca, ponad dwa razy więcej niż w UE. Od 2020 roku wskaźnik powoli rośnie, a sklepy powyżej 250 mkw. mają obowiązek przekazywać niesprzedaną żywność organizacjom."
-description: "Polska zmarnowała 130 kg żywności na mieszkańca w 2024 roku, przy średniej UE 129 kg. W rolnictwie to 22 kg na mieszkańca, ponad dwa razy więcej niż w UE."
+summary: "W 2024 roku w Polsce powstało 130 kg odpadów żywnościowych na mieszkańca, przy średniej unijnej 129 kg. Odpady żywnościowe obejmują także części niejadalne, na przykład obierki i kości. Rolnictwo odpowiada za 22 kg na mieszkańca, ponad dwa razy więcej niż w UE. Od 2020 roku wskaźnik powoli rośnie, a sklepy powyżej 250 mkw. mają obowiązek przekazywać niesprzedaną żywność organizacjom."
+description: "W Polsce powstało 130 kg odpadów żywnościowych na mieszkańca w 2024 roku, przy średniej UE 129 kg. W rolnictwie to 22 kg na mieszkańca, ponad dwa razy więcej niż w UE."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-pl-2024.png
-illustration_alt: "Wykres słupkowy marnowania żywności w kilogramach na mieszkańca w Polsce i UE w 2024 roku, według etapów. Rolnictwo: Polska 22 kg, UE 10 kg."
-illustration_caption: "Marnowanie żywności na mieszkańca według etapów, Polska i UE, 2024."
+illustration_alt: "Wykres słupkowy odpadów żywnościowych w kilogramach na mieszkańca w Polsce i UE w 2024 roku, według etapów. Rolnictwo: Polska 22 kg, UE 10 kg."
+illustration_caption: "Odpady żywnościowe na mieszkańca według etapów, Polska i UE, 2024."
 illustration_credit: "Grafika: The Euro Post. Dane: Eurostat (env_wasfw), 2024."
 sources:
   - "Eurostat: Odpady żywnościowe według działalności NACE Rev. 2 (env_wasfw) | https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table"
@@ -24,11 +25,15 @@ sources:
   - "EUR-Lex: Dyrektywa (UE) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Dziennik Ustaw: Ustawa z dnia 19 lipca 2019 r. o przeciwdziałaniu marnowaniu żywności | https://dziennikustaw.gov.pl/du/2019/1680"
   - "Komisja Europejska: Polska, strona państwa członkowskiego | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/PL"
+rettelser:
+  - Sprostowanie z 30.12.2026 | W pierwszej wersji tytuł i tekst mówiły o zmarnowanej żywności. Dane Eurostatu dotyczą odpadów żywnościowych, które obejmują także części niejadalne, na przykład obierki i kości. Brakowało też zastrzeżenia, że Hiszpania tylko częściowo uwzględnia niejadalne odpady żywnościowe z gospodarstw domowych, więc porównanie między krajami nie jest całkiem jednolite. Tytuł i tekst zostały poprawione. Dziękujemy Selinie Juul ze Stop Spild Af Mad, która zwróciła nam na to uwagę.
 ---
 
-W 2024 roku na każdego mieszkańca Polski przypadało 130 kg zmarnowanej żywności. Tak wynika z najnowszych danych [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) opublikowanych 29 września 2026 roku. Średnia w UE wyniosła 129 kg. Polska zajmuje 15. miejsce wśród 27 państw członkowskich (obliczenia The Euro Post).
+W 2024 roku na każdego mieszkańca Polski przypadało 130 kg odpadów żywnościowych. Tak wynika z najnowszych danych [Eurostatu](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) opublikowanych 29 września 2026 roku. Średnia w UE wyniosła 129 kg. Polska zajmuje 15. miejsce wśród 27 państw członkowskich (obliczenia The Euro Post).
 
-Łącznie zmarnowano 4,76 mln ton żywności. Dane dla Polski Eurostat oznacza jako szacunki. Statystyka obejmuje zarówno części jadalne, jak i niejadalne, na przykład obierki i kości.
+Łącznie powstało 4,76 mln ton odpadów żywnościowych. Dane dla Polski Eurostat oznacza jako szacunki. Statystyka obejmuje zarówno części jadalne, jak i niejadalne, na przykład obierki i kości.
+
+Jest jedno zastrzeżenie przy porównaniach między krajami: według [prezentacji Komisji Europejskiej](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) dla unijnej platformy ds. strat i marnotrawienia żywności z października 2026 roku Hiszpania tylko częściowo uwzględnia niejadalne odpady żywnościowe z gospodarstw domowych. Niektóre resztki, na przykład obierki i kości, nie są tam liczone. Dlatego niski wynik Hiszpanii, 54 kg na mieszkańca, nie jest w pełni porównywalny z wynikami innych krajów.
 
 Wskaźnik rośnie powoli, ale konsekwentnie: 120 kg na mieszkańca w 2020 roku, 123 kg w 2022, 127 kg w 2023 i 130 kg w 2024 roku.
 
@@ -54,4 +59,4 @@ W handlu, gastronomii i gospodarstwach domowych średnia z lat 2021-2023 wynosi�
 
 W 2025 roku 3,0 procent mieszkańców Polski nie mogło sobie pozwolić na posiłek z mięsem, rybą lub wegetariańskim odpowiednikiem co drugi dzień. W UE było to 8,5 procent ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes03/default/table)). Unijna dyrektywa zobowiązuje państwa do zachęcania do przekazywania żywności, tak aby nadwyżki trafiały najpierw do ludzi.
 
-Odpady żywnościowe mierzy się tam, gdzie powstają, a nie tam, gdzie żywność jest zjadana. Dlatego dane nie mówią, ile z wyrzuconej żywności nadawało się jeszcze do jedzenia. Można je jednak porównywać między krajami, bo wszystkie kraje mierzą według tej samej metody UE.
+Odpady żywnościowe mierzy się tam, gdzie powstają, a nie tam, gdzie żywność jest zjadana. Dlatego dane nie mówią, ile z wyrzuconej żywności nadawało się jeszcze do jedzenia. Nie można ich jednak porównywać między krajami całkiem bezpośrednio.

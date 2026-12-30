@@ -13,6 +13,7 @@ type: Nyhed
 author: The Euro Post
 summary: "Vuonna 2024 Suomessa syntyi 104 kiloa ruokajätettä asukasta kohden, kun EU:n keskiarvo oli 129 kiloa. Elintarviketeollisuuden ruokajäte oli 37 prosenttia pienempi kuin vuosien 2021-2023 keskiarvo, joten Suomi on jo saavuttanut EU:n tavoitteen tälle vaiheelle."
 description: "Suomessa syntyi vuonna 2024 104 kg ruokajätettä asukasta kohden, EU:ssa keskimäärin 129 kg. Elintarviketeollisuuden jäte väheni 37 prosenttia."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-fi-2024.png
 illustration_alt: "Pylväskaavio ruokajätteestä kiloina asukasta kohden Suomessa ja EU:ssa vuonna 2024 vaiheittain. Kotitaloudet: Suomi 60 kg, EU 69 kg."
@@ -24,11 +25,15 @@ sources:
   - "EUR-Lex: Direktiivi (EU) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Luonnonvarakeskus: Ruokahävikki | https://www.luke.fi/fi/ajankohtaista/teemat-ja-kampanjat/ruokahavikki"
   - "Euroopan komissio: Suomi, jäsenvaltiosivu | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/FI"
+rettelser:
+  - Oikaistu 30.12.2026 | Artikkelista puuttui varaus siitä, että Espanja kattaa kotitalouksien syömäkelvottoman ruokajätteen vain osittain, joten maiden välinen vertailu ei ole täysin yhdenmukainen. Varaus on lisätty. Kiitos Selina Juulille Stop Spild Af Mad -järjestöstä, joka huomautti asiasta.
 ---
 
 Suomessa syntyi vuonna 2024 104 kiloa ruokajätettä asukasta kohden, kertovat [Eurostatin](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) uusimmat tiedot, jotka julkaistiin 29. syyskuuta 2026. EU:n keskiarvo oli 129 kiloa. Suomi on 19. sijalla 27 jäsenmaan joukossa (The Euro Postin laskelma).
 
 Yhteensä ruokajätettä syntyi 585 000 tonnia. Eurostat laskee mukaan sekä syötävät että syömäkelvottomat osat, kuten kuoret ja luut. Eurostat on merkinnyt Suomen vuoden 2024 tiedot poikkeavalla määritelmällä kerätyiksi, joten vertailussa muihin maihin kannattaa olla varovainen.
+
+Maiden välisessä vertailussa on yksi varaus: Euroopan komission lokakuussa 2026 ruokahävikkiä ja ruokajätettä käsittelevälle EU-foorumille pitämän [esityksen](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) mukaan Espanja kattaa kotitalouksien syömäkelvottoman ruokajätteen vain osittain. Tiettyjä jätteitä, kuten kuoria ja luita, ei lasketa mukaan. Siksi Espanjan alhainen luku, 54 kiloa asukasta kohden, ei ole täysin vertailukelpoinen muiden maiden lukujen kanssa.
 
 Suomen luku on vaihdellut: 113 kiloa asukasta kohden vuonna 2020, 109 kiloa vuonna 2022, 127 kiloa vuonna 2023 ja 104 kiloa vuonna 2024.
 

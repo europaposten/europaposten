@@ -13,6 +13,7 @@ type: Nyhed
 author: The Euro Post
 summary: "2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, nedaudz vairāk par ES vidējo rādītāju, kas bija 129 kilogrami. Mājsaimniecības radīja 86 kilogramus uz iedzīvotāju, un kopš 2022. gada šis daudzums pieaug. Pārtikas ražošanā atkritumu kļuvis mazāk."
 description: "Latvijā 2024. gadā radās 134 kg pārtikas atkritumu uz iedzīvotāju, ES vidēji 129 kg. Mājsaimniecības radīja 86 kg uz iedzīvotāju."
+updated: 2026-12-30 12:30
 draft: nej
 illustration: grafik/food-waste-lv-2024.png
 illustration_alt: "Stabiņu diagramma par pārtikas atkritumiem kilogramos uz iedzīvotāju Latvijā un ES 2024. gadā pa posmiem. Mājsaimniecības: Latvija 86 kg, ES 69 kg."
@@ -24,11 +25,15 @@ sources:
   - "EUR-Lex: Direktīva (ES) 2025/1892 | https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
   - "Klimata un enerģētikas ministrija: Pārtikas atkritumu apjoms Latvijā joprojām liels | https://www.kem.gov.lv/lv/jaunums/partikas-atkritumu-apjoms-latvija-joprojam-liels-visvairak-tie-rodas-majsaimniecibas"
   - "Eiropas Komisija: Latvija, dalībvalsts lapa | https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/memberstatepage/show/LV"
+rettelser:
+  - Labots 30.12.2026 | Rakstā trūka atrunas, ka Spānija tikai daļēji uzskaita mājsaimniecību neēdamos pārtikas atkritumus, tāpēc valstu salīdzinājums nav pilnībā vienāds. Atruna ir pievienota. Paldies Selinai Jūlai no Stop Spild Af Mad, kura uz to norādīja.
 ---
 
 2024. gadā Latvijā radās 134 kilogrami pārtikas atkritumu uz iedzīvotāju, liecina jaunākie [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table) dati, kas publicēti 2026. gada 29. septembrī. ES vidējais rādītājs bija 129 kilogrami. Latvija ir 10. vietā starp 27 dalībvalstīm (The Euro Post aprēķins).
 
 Kopā tie bija 251 000 tonnu. Eurostat uzskaita gan ēdamās, gan neēdamās daļas, piemēram, mizas un kaulus.
+
+Salīdzinot valstis, jāņem vērā viena atruna: saskaņā ar Eiropas Komisijas 2026. gada oktobra [prezentāciju](https://food.ec.europa.eu/document/download/1cde583b-38fb-4975-95e9-2d4a73ef0d8b_en?filename=fw_eu-platform_20261021_sub-flwm_pres05.pdf) ES platformai par pārtikas zudumiem un pārtikas izšķērdēšanu Spānija tikai daļēji uzskaita mājsaimniecību neēdamos pārtikas atkritumus. Dažas atliekas, piemēram, mizas un kauli, netiek ieskaitītas. Tāpēc Spānijas zemais rādītājs, 54 kilogrami uz iedzīvotāju, nav pilnībā salīdzināms ar citu valstu rādītājiem.
 
 Latvijas rādītājs samazinājās no 145 kilogramiem uz iedzīvotāju 2020. gadā līdz 123 kilogramiem 2022. gadā, bet pēc tam atkal pieauga: 127 kilogrami 2023. gadā un 134 kilogrami 2024. gadā.
 
