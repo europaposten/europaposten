@@ -131,7 +131,7 @@ De 27 landeudgaver bygges separat og rører ikke `public/`:
 python3 build_euro_post.py
 ```
 
-Output ligger i `public-euro-post/`. Udgivelse sker på Cloudflare (Worker + static assets). DNS, secrets og token-rettigheder står i [docs/theeuropost-dns.md](docs/theeuropost-dns.md). Indhold: `content/euro-post/<cc>/artikler/`.
+Output ligger i `public-euro-post/`. Udgivelse sker på Cloudflare (Worker + static assets). DNS, secrets og token-rettigheder står i [docs/theeuropost-dns.md](docs/theeuropost-dns.md). Indhold: `content/euro-post/<cc>/artikler/` — undtagen DK-udgaven, som spejler europaposten.dk og læser `content/artikler/` direkte med DK-defaults (se `DK_DEFAULTS` i `euro_post/articles.py` og afvigelsestesten `tests/test_dk_spejling.py`).
 
 ### Alternativer
 - **Cloudflare Pages:** forbind GitHub-repositoriet, build-kommando `python3 build.py`, output-mappe `public`. Gratis, hurtigt og god til eget domæne.
