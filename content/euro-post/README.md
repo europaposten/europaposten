@@ -63,7 +63,7 @@ Every article has `edition: euro-post`, `country` (upper case), `lang` (ISO 639-
 | cy | Cyprus | el | Separate article from Greece |
 | cz | Czechia | cs | |
 | de | Germany | de | 2023 data |
-| dk | Denmark | da | Named Europaposten. The first article has a canonical link to the corresponding europaposten.dk article |
+| dk | Denmark | da | Named Europaposten. Mirrors content/artikler/ from europaposten.dk; the separate copy here is an unused draft |
 | ee | Estonia | et | |
 | es | Spain | es | |
 | fi | Finland | fi | |
