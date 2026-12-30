@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Fiecare ediție publică tabele HTML pentru țara sa. Fișierele de mai jos sunt sursele comune. Pot fi reutilizate cu credit sub CC BY 4.0.</p>",
   "hub_about_title": "Despre The Euro Post",
   "hub_about_summary": "The Euro Post publică o ediție completă de știri UE pentru fiecare dintre cele 27 de state membre.",
+  "share": "Distribuie articolul",
+  "link_copied": "Link copiat",
+  "read_aloud": "Ascultă",
+  "stop_reading": "Oprește ascultarea",
+  "search_no_results": "Niciun articol nu corespunde căutării.",
+  "search_results": "rezultate",
   "menu": "Meniu"
 }

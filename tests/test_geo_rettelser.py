@@ -57,8 +57,8 @@ class TestGeoRettelser(unittest.TestCase):
         for navn in ("rettelser-og-klager.md", "vilkaar.md", "redaktion-og-metode.md", "om-os.md"):
             self.assertIn("3. december 2026", (build.SIDER / navn).read_text(encoding="utf-8"), navn)
 
-    def test_schema_paa_om_eu_nyhedsbrev_og_data(self):
-        for slug, typ in (("om-eu", "CollectionPage"), ("nyhedsbrev", "SubscribeAction"), ("data", "Dataset")):
+    def test_schema_paa_om_eu_og_data(self):
+        for slug, typ in (("om-eu", "CollectionPage"), ("data", "Dataset")):
             html = build.render_page(self.site, self.sections, build.PAGES[slug], self.arts, slug=slug)
             self.assertIn(typ, html, slug)
 

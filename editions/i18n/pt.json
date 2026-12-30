@@ -128,5 +128,11 @@
   "hub_data_intro": "<p>Cada edição publica tabelas HTML do seu país. Os ficheiros abaixo são as fontes comuns. Reutilização com crédito sob CC BY 4.0.</p>",
   "hub_about_title": "Sobre o The Euro Post",
   "hub_about_summary": "O The Euro Post publica uma edição completa de notícias da UE para cada um dos 27 Estados-Membros.",
+  "share": "Partilhar artigo",
+  "link_copied": "Link copiado",
+  "read_aloud": "Ouvir",
+  "stop_reading": "Parar de ouvir",
+  "search_no_results": "Nenhum artigo corresponde à sua pesquisa.",
+  "search_results": "resultados",
   "menu": "Menu"
 }
