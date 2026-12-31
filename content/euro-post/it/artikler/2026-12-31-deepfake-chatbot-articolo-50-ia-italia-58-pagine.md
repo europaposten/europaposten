@@ -36,6 +36,8 @@ In Italia le regole valgono direttamente, senza attendere una traduzione naziona
 
 La sequenza temporale aiuta a capire perché molte aziende in Italia si sono mosse tardi. Il codice di condotta della Commissione europea sulla marcatura dei contenuti generati dall'IA è arrivato il 10 giugno 2026, è volontario e contava circa 190 firmatari alla fine di luglio 2026. Le linee guida della Commissione sull'articolo 50 sono seguite a luglio 2026. L'articolo 50 si applica dal 2 agosto 2026 e la scadenza transitoria per la marcatura leggibile meccanicamente è terminata il 2 dicembre 2026. Il Digital Omnibus, Regolamento (UE) 2026/1744, ha rinviato le regole ad alto rischio, ma non l'articolo 50.
 
+Il punto di contatto nazionale è l'[Agenzia per la cybersicurezza nazionale](https://www.acn.gov.it/portale/en/) (ACN).
+
 Un esempio dalla Danimarca mostra quanto lavoro si nasconda dietro una disposizione apparentemente breve: Digitaliseringsstyrelsen ha pubblicato il 10 dicembre 2026 una guida di 58 pagine dedicata soltanto all'articolo 50, oltre quattro mesi dopo l'inizio dell'applicazione. Mikkel Rosenvold l'ha criticata il 31 dicembre 2026 [su X](https://x.com/rosenvoldgeo/status/2138540113260900502), scrivendo che se ci si chiede perché le imprese europee sono indietro su IA e innovazione non serve guardare oltre; è una critica attribuita a lui, non un dato ufficiale.
 
 Per l'Italia la conseguenza è pratica. Ogni uso visibile ai clienti in Italia –chatbot, immagine sintetica, deepfake o testo su questioni di interesse pubblico– richiede la sua segnalazione specifica. Le imprese italiane non possono cavarsela con un avviso generico, perché l'articolo 50 distingue i casi uno per uno.

@@ -36,6 +36,8 @@ Velvoitteet koskevat yritysten ja viranomaisten tarjoajia ja käyttöönottajia,
 
 Aikajana tekee tilanteesta terävän myös Suomessa. Euroopan komissio julkaisi vapaaehtoiset käytännesäännöt tekoälyn tuottaman sisällön merkitsemisestä 10. kesäkuuta 2026, ja niillä oli heinäkuun 2026 loppuun mennessä noin 190 allekirjoittajaa. Komission artiklaa 50 koskevat ohjeet tulivat heinäkuussa 2026. Velvoitteita alettiin soveltaa 2. elokuuta 2026, ja koneellisesti luettavan merkitsemisen siirtymäaika päättyi 2. joulukuuta 2026. Digital Omnibus, asetus (EU) 2026/1744, lykkäsi korkean riskin sääntöjä mutta ei artiklaa 50.
 
+Kansallinen yhteyspiste on [Traficom](https://www.traficom.fi/fi/tekoalyn-saantely).
+
 Yksi esimerkki Tanskasta näyttää, kuinka painava yksi artikla voi olla: Digitaliseringsstyrelsen julkaisi 10. joulukuuta 2026 oppaan „Mærkning og oplysning om brug af AI“, 58 sivua pelkästä artiklasta 50, yli neljä kuukautta sääntöjen soveltamisen alkamisen jälkeen. Mikkel Rosenvold kritisoi sitä 31. joulukuuta 2026 [X:ssä](https://x.com/rosenvoldgeo/status/2138540113260900502) ja kirjoitti, ettei eurooppalaisyritysten tekoäly- ja innovaatiojälkeenjäämisen syytä tarvitse etsiä kauempaa; kyse on hänen kritiikistään, ei todistetusta selityksestä.
 
 Suomessa käytännön johtopäätös on yksinkertainen: jokainen asiakkaalle näkyvä tekoälyn käyttö on käytävä läpi erikseen, ei yhdellä yleisellä lupauksella. Chatbot, synteettinen kuva, syväväärennös ja yleistä etua koskeva teksti eivät ole Suomessa sama riski eivätkä sama merkintä, vaikka kaikki kuuluvat artiklan 50 piiriin.

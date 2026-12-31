@@ -37,6 +37,8 @@ Calendarul european a fost strâns și pentru România. Comisia Europeană și-a
 
 Sprijinul practic pentru companiile românești este, prin urmare, mai ales european. În Germania, Franța și Țările de Jos nu a fost găsit un ghid național echivalent, iar Suedia și Irlanda au doar pagini web scurte. Pentru companiile din România, sprijinul comun rămâne codul Comisiei și orientările Comisiei, la verificarea chatboților, imaginilor și textelor publice. În România, aceste documente dau interpretarea comună a celor cinci cerințe.
 
+Punctul național de contact este [ANCOM](https://www.ancom.ro/category/ai/), a cărui desemnare, potrivit [listei Comisiei](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act), așteaptă încă adoptarea definitivă la nivel național.
+
 Un exemplu arată amploarea întrebărilor: în Danemarca, pe 10 decembrie 2026, a apărut un ghid de 58 de pagini exclusiv despre articolul 50, la peste patru luni după intrarea în aplicare a regulilor. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) a criticat acest lucru pe 31 decembrie pe X, arătând că un singur punct al regulilor UE a cerut o explicație atât de lungă pentru companiile daneze și legându-l de întârzierea companiilor europene la IA și inovare. Este critica lui, nu o constatare oficială.
 
 În practică, o companie românească nu poate lăsa marcarea pe seama impresiei clientului. Informarea despre chatbot, marcarea lizibilă de mașini a conținutului sintetic și dezvăluirea deepfake-ului sunt în România obligații separate, chiar dacă privesc adesea același site, aceeași campanie și același furnizor.

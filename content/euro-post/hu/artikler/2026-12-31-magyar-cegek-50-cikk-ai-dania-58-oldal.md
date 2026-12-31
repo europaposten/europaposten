@@ -37,6 +37,8 @@ Az európai menetrend Magyarország számára is szoros volt. Az Európai Bizott
 
 A magyar cégek gyakorlati támasza ezért elsősorban európai. Németországban, Franciaországban és Hollandiában nem találtak hasonló nemzeti útmutatót; Svédországnak és Írországnak csak rövid weboldalai vannak. A magyar cégek a Bizottság kódexére és iránymutatásaira támaszkodhatnak chatbotjaik, képeik és nyilvános szövegeik ellenőrzésekor. Magyarországon ezek a dokumentumok adják a közös értelmezést az öt követelményhez.
 
+A nemzeti kapcsolattartó pont a [Tudományos és Technológiai Minisztérium](https://kormany.hu/kormanyzat/tudomanyos-es-technologiai-miniszterium).
+
 Egy példa mutatja a kérdések súlyát: Dániában 2026. december 10-én 58 oldalas útmutató jelent meg kizárólag az 50. cikkről, több mint négy hónappal a szabályok hatálybalépése után. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) december 31-én az X-en bírálta ezt, rámutatva, hogy az uniós szabályok egyetlen pontja ilyen hosszú magyarázatot igényelt a dán cégek számára, és ezt az európai cégek AI-ban és innovációban való lemaradásával kötötte össze. Ez Rosenvold véleménye, nem hivatalos megállapítás.
 
 A gyakorlatban ez azt jelenti, hogy egy magyar cég nem bízhatja a vásárló megérzésére az AI-jelölést. A chatbotról szóló tájékoztatás, a szintetikus tartalom géppel olvasható jelölése és a deepfake feltüntetése Magyarországon külön kötelezettség, még ha gyakran ugyanazt a honlapot, kampányt és beszállítót érintik is.

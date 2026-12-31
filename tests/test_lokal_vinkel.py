@@ -18,6 +18,18 @@ historien fra samme dag blev omskrevet, så den også overholder den):
 2. I brødteksten må intet enkelt fremmed land nævnes flere gange end
    eget land. Et fremmed land som eksempel (fx Danmarks 58-siders
    vejledning) er tilladt, men det må ikke fylde mere end eget land.
+3. Eget land skal nævnes mindst én gang i brødteksten, og
+   overskriften skal nævne eget land eller landets tilsyn
+   (TILSYN_STAMMER nedenfor, fra Kommissionens liste over nationale
+   kontaktpunkter under AI-forordningen, læst 31.12.2026; Østrig,
+   Belgien og Kroatien har ingen indgang på listen, så der skal
+   overskriften nævne landet selv). Freebuffs gennemgang af PR #544
+   (issue #545): uden denne regel bestod et kort uden ét ord om eget
+   land.
+4. Datoen tages fra `date` i front matter, ellers fra filnavnets
+   dato-præfiks (78 delte historier fra december 2026 har kun
+   filnavnsdato). Mangler begge, fejler testen i stedet for at lade
+   artiklen bestå dato-filteret i stilhed (issue #545).
 
 Optællingen bruger ordstammer (landenavn + adjektiv på udgivelses-
 sprogene), så bøjningsformer tæller med. Kun brødteksten tæller i
@@ -77,6 +89,39 @@ LAND_STAMMER = {
     "se": ["sverige", "sweden", "schweden", "suède", "suecia", "suécia", "svezia", "szwecj", "švédsk", "svédország", "švedij", "zviedrij", "rootsi", "ruotsi", "σουηδ", "швеци", "swedish", "svensk"],
 }
 
+# Landets tilsyn/kontaktpunkt: navn og forkortelse som ordstammer,
+# fra Kommissionens liste over nationale kontaktpunkter under
+# AI-forordningen (læst 31.12.2026). Tom liste = ingen indgang på
+# Kommissionens liste (at, be, hr).
+TILSYN_STAMMER = {
+    "at": [],
+    "be": [],
+    "bg": ["комисия за регулиране на съобщенията", "крс"],
+    "cy": ["επίτροπος επικοινωνιών", "επιτρόπου επικοινωνιών"],
+    "cz": ["český telekomunikační úřad", "čtú"],
+    "de": ["bundesnetzagentur"],
+    "ee": ["tarbijakaitse ja tehnilise järelevalve amet", "ttja"],
+    "ie": ["ai office of ireland", "oifig is"],
+    "gr": ["αρχή προστασίας δεδομένων"],
+    "es": ["agencia española de supervisión de inteligencia artificial", "aesia"],
+    "fr": ["dgccrf", "direction générale de la concurrence"],
+    "hr": [],
+    "it": ["agenzia per la cybersicurezza nazionale", "acn"],
+    "lt": ["ryšių reguliavimo tarnyba", "rrt"],
+    "lu": ["commission nationale pour la protection des données", "cnpd"],
+    "lv": ["patērētāju tiesību aizsardzības centrs", "ptac"],
+    "mt": ["awtorità maltija għall-innovazzjoni diġitali", "mdia"],
+    "nl": ["rijksinspectie digitale infrastructuur", "rdi"],
+    "pl": ["komisja rozwoju i bezpieczeństwa sztucznej inteligencji", "kribsi"],
+    "pt": ["anacom"],
+    "ro": ["ancom"],
+    "si": ["agencija za komunikacijska omrežja", "akos"],
+    "sk": ["ministerstvo investícií", "mirri"],
+    "fi": ["traficom"],
+    "se": ["post- och telestyrelsen", "pts"],
+    "hu": ["tudományos és technológiai minisztérium"],
+}
+
 
 def _tael(tekst, stammer):
     # Unikke match-positioner, så overlappende stammer (irland/irlanda)
@@ -116,12 +161,28 @@ class LokalVinkelTests(unittest.TestCase):
             fm, tekst = _front_matter_og_tekst(path)
             if "story" not in fm:  # kun delte historier
                 continue
-            if fm.get("date", "") < REGEL_FRA:
+            dato = fm.get("date", "")
+            if not dato:
+                m = re.match(r"(\d{4}-\d{2}-\d{2})-", path.name)
+                dato = m.group(1) if m else ""
+            if not dato:
+                fejl.append(
+                    f"{path}: delt historie uden date i front matter "
+                    "og uden dato i filnavnet"
+                )
+                continue
+            if dato < REGEL_FRA:
                 continue
             if fm.get("draft", "").lower() in ("ja", "yes", "true"):
                 continue
             titel = fm.get("title", "")
             eget_titel = _tael(titel, LAND_STAMMER[cc])
+            tilsyn_titel = _tael(titel, TILSYN_STAMMER.get(cc, []))
+            if eget_titel == 0 and tilsyn_titel == 0:
+                fejl.append(
+                    f"{path}: overskriften nævner hverken eget land ({cc}) "
+                    f"eller landets tilsyn: {titel}"
+                )
             for fremmed, stammer in LAND_STAMMER.items():
                 if fremmed == cc:
                     continue
@@ -130,6 +191,10 @@ class LokalVinkelTests(unittest.TestCase):
                         f"{path}: overskriften nævner fremmed land ({fremmed}): {titel}"
                     )
             eget = _tael(tekst, LAND_STAMMER[cc])
+            if eget == 0:
+                fejl.append(
+                    f"{path}: eget land ({cc}) nævnes ikke i brødteksten"
+                )
             for fremmed, stammer in LAND_STAMMER.items():
                 if fremmed == cc:
                     continue

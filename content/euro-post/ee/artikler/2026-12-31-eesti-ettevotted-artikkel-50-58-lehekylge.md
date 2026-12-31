@@ -38,6 +38,8 @@ Eesti ettevõtete ühine tugi on Euroopa Komisjoni vabatahtlik koodeks tehisaru 
 
 Digital Omnibus, määrus (EL) 2026/1744, lükkas edasi kõrge riskiga süsteemide reeglid, kuid mitte artiklit 50. Eesti ettevõte ei saa seega läbipaistvuskohustusi edasilükkamise ootuses kõrvale jätta.
 
+Riiklik kontaktpunkt on [Tarbijakaitse ja Tehnilise Järelevalve Amet](https://ttja.ee/ariklient/ohutus/tooted-teenused/tehisintellektisusteemid); selle määramine ootab [komisjoni nimekirja](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act) järgi veel lõplikku heakskiitu riiklikul tasandil.
+
 Näiteks Taani avaldas 10. detsembril 2026 58-leheküljelise juhendi ainult artikli 50 kohta — rohkem kui neli kuud pärast kohustuste kehtima hakkamist. Mikkel Rosenvold kritiseeris seda [X-is](https://x.com/rosenvoldgeo/status/2138540113260900502) kui näidet sellest, miks Euroopa ettevõtted tehisarus ja innovatsioonis maha jäävad; see on tema hinnang, mitte tõestatud põhjus.
 
 Eesti ettevõtte praktiline järeldus on lihtne: iga kliendile nähtav tehisarukasutus tuleks läbi vaadata eraldi, mitte ühe üldise lubadusega. Juturobot, sünteetiline pilt, süvavõltsing ja avalikku huvi puudutav tekst ei ole sama risk ega sama märgistus, kuigi kõik kuuluvad artikkel 50 alla.

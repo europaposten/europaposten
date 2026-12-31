@@ -37,6 +37,8 @@ Harmonogram dla polskich firm był napięty. Kodeks postępowania Komisji Europe
 
 Praktyczne wsparcie dla firm w Polsce jest więc przede wszystkim europejskie. W Niemczech, Francji i Holandii nie znaleziono odpowiednika krajowych wytycznych, a Szwecja i Irlandia mają jedynie krótkie strony internetowe. Polskie firmy mogą oprzeć się na kodeksie i wytycznych Komisji, sprawdzając chatboty, materiały graficzne i teksty publikowane z pomocą AI. W Polsce to właśnie te dokumenty wyznaczają wspólny punkt odniesienia dla firm i instytucji.
 
+Krajowym punktem kontaktowym jest [Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji](https://www.gov.pl/web/cyfryzacja/ustawa-o-systemach-ai--bezpieczny-rozwoj-sztucznej-inteligencji-w-polsce) (KRiBSI).
+
 Jeden przykład pokazuje skalę pytań: w Danii 10 grudnia 2026 r. opublikowano 58-stronicowe wytyczne wyłącznie o artykule 50, ponad cztery miesiące po wejściu zasad w życie. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) skrytykował to 31 grudnia na X, wskazując, że jeden punkt przepisów unijnych wymagał tak długiego wyjaśnienia dla duńskich firm, i łącząc to z opóźnieniem europejskich firm w AI i innowacjach. To jego ocena, a nie urzędowe ustalenie.
 
 W praktyce polska firma nie może zostawić oznaczenia domysłowi klienta. Informacja o chatbocie, oznaczenie czytelne maszynowo i ujawnienie deepfake'a to odrębne obowiązki w Polsce, nawet gdy dotyczą tej samej strony internetowej, tej samej kampanii i tego samego dostawcy.

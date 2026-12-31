@@ -38,6 +38,8 @@ Der Kalender ist der wunde Punkt — auch für Österreich. [Artikel 50 der Vero
 
 Österreichische Unternehmen sind für die praktische Umsetzung auf das Material der Kommission verwiesen: den [freiwilligen Verhaltenskodex zur Kennzeichnung KI-generierter Inhalte](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) vom 10. Juni 2026, Ende Juli 2026 von rund 190 Parteien unterzeichnet, und die Leitlinien zu Artikel 50 vom Juli 2026. Das ist der Weg, der in der EU bleibt, solange nationale Erklärungen rar sind.
 
+Auf der [Liste der Kommission über die nationalen Kontaktpunkte](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act) steht für Österreich noch kein Eintrag (Stand: 31. Dezember 2026).
+
 Wie viel Erklärung dieser eine Artikel verlangt, zeigt ein Beispiel: Dänemark veröffentlichte am 10. Dezember 2026 eine Anleitung von 58 Seiten allein zu Artikel 50, mehr als vier Monate nach Geltungsbeginn und nach der Übergangsfrist. Mikkel Rosenvold kritisierte das am 31. Dezember 2026 auf X und schrieb, wer sich frage, warum europäische Unternehmen bei KI und Innovation zurücklägen, müsse nicht weiter suchen; [sein Beitrag](https://x.com/rosenvoldgeo/status/2138540113260900502) ist eine Meinung, keine amtliche Feststellung.
 
 Für ein österreichisches Unternehmen ist die Aufgabe konkret: Chatbot-Hinweise, maschinenlesbare Kennzeichnungen und Deepfake-Offenlegungen auf Grundlage der Verordnung und der Kommissionsdokumente in Ordnung bringen. Österreichs Betriebe können sich dabei nicht auf eine spätere Frist berufen — die Pflicht gilt bereits.

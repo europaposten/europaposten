@@ -36,6 +36,8 @@ L-obbligi huma mmirati lejn fornituri u implimentaturi f'kumpaniji u awtoritajie
 
 Iż-żmien jagħmel l-istorja aktar qawwija għal Malta wkoll. Il-Kummissjoni Ewropea ħarġet il-kodiċi volontarju tagħha dwar l-immarkar ta' kontenut iġġenerat mill-IA fl-10 ta' Ġunju 2026, b'madwar 190 firmatarju sa tmiem Lulju 2026, u l-linji gwida tagħha dwar l-Artikolu 50 f'Lulju 2026. L-obbligi bdew japplikaw fit-2 ta' Awwissu 2026, u l-iskadenza tranżitorja għall-immarkar li jinqara mill-magni kienet it-2 ta' Diċembru 2026. Id-Digital Omnibus, ir-Regolament (UE) 2026/1744, pospona r-regoli ta' riskju għoli iżda mhux l-Artikolu 50.
 
+Il-punt ta' kuntatt nazzjonali huwa l-[Awtorità Maltija għall-Innovazzjoni Diġitali](https://mdia.gov.mt/services/artificial-intelligence/) (MDIA).
+
 Eżempju mid-Danimarka juri kemm tista' tiżen regola waħda: id-Digitaliseringsstyrelsen ippubblikat fl-10 ta' Diċembru 2026 gwida ta' 58 paġna dwar l-Artikolu 50 biss, aktar minn erba' xhur wara li r-regoli bdew japplikaw. Mikkel Rosenvold ikkritikaha fil-31 ta' Diċembru 2026 [fuq X](https://x.com/rosenvoldgeo/status/2138540113260900502), billi kiteb li min jistaqsi għaliex il-kumpaniji Ewropej huma lura fl-IA u fl-innovazzjoni m'għandux għalfejn iħares aktar 'il bogħod; din hija l-kritika tiegħu, attribwita lilu, mhux fatt ippruvat.
 
 Għal Malta, il-konklużjoni hija prattika. Kull użu viżibbli għall-klijenti f'Malta –chatbot, immaġni sintetika, deepfake jew test dwar kwistjonijiet ta' interess pubbliku– jeħtieġ l-iżvelar jew l-immarkar tiegħu stess. In-negozji f'Malta ma jistgħux isolvuha b'dikjarazzjoni ġenerali, għax l-Artikolu 50 jiddistingwi kull każ għalih.

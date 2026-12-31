@@ -38,6 +38,8 @@ Lietuvos įmonių bendra atrama yra Europos Komisijos savanoriškas DI sukurto t
 
 Digital Omnibus, Reglamentas (ES) 2026/1744, atidėjo didelės rizikos taisykles, bet ne 50 straipsnį. Lietuvos įmonė todėl skaidrumo pareigų negali atidėti laukdama atidėjimo.
 
+Nacionalinis kontaktinis punktas – [Lietuvos Respublikos ryšių reguliavimo tarnyba](https://www.rrt.lt/) (RRT).
+
 Pavyzdžiui, Danija 2026 m. gruodžio 10 d. paskelbė 58 puslapių vadovą vien apie 50 straipsnį — daugiau nei po keturių mėnesių nuo pareigų taikymo pradžios. Mikkel Rosenvold jį [X platformoje](https://x.com/rosenvoldgeo/status/2138540113260900502) kritikavo kaip pavyzdį, kodėl Europos įmonės atsilieka DI ir inovacijų srityje; tai jo kritika, o ne įrodytas paaiškinimas.
 
 Lietuvos įmonei praktinė išvada paprasta: kiekvieną klientui matomą DI naudojimą reikėtų peržiūrėti atskirai, o ne vienu bendru pažadu. Pokalbių robotas, sintetinis vaizdas, giluminė klastotė ir viešojo intereso tekstas nėra ta pati rizika ar tas pats žymėjimas, nors visi patenka į 50 straipsnį.

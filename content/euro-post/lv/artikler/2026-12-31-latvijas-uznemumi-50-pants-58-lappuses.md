@@ -38,6 +38,8 @@ Latvijas uzņēmumu kopīgais balsts ir Eiropas Komisijas brīvprātīgais kodek
 
 Digital Omnibus, Regula (ES) 2026/1744, atlika augsta riska noteikumus, bet ne 50. pantu. Latvijas uzņēmums tāpēc pārredzamības pienākumus nevar atlikt, gaidot atlikšanu.
 
+Valsts kontaktpunkts ir [Patērētāju tiesību aizsardzības centrs](https://www.ptac.gov.lv/lv) (PTAC).
+
 Piemēram, Dānija 2026. gada 10. decembrī publicēja 58 lappušu ceļvedi tikai par 50. pantu — vairāk nekā četrus mēnešus pēc pienākumu piemērošanas sākuma. Mikkel Rosenvold to [platformā X](https://x.com/rosenvoldgeo/status/2138540113260900502) kritizēja kā piemēru tam, kāpēc Eiropas uzņēmumi atpaliek MI un inovācijā; tā ir viņa kritika, nevis pierādīts skaidrojums.
 
 Latvijas uzņēmumam praktiskais secinājums ir vienkāršs: katrs klientam redzamais MI lietojums jāizskata atsevišķi, nevis ar vienu vispārīgu solījumu. Tērzēšanas robots, sintētisks attēls, dziļviltojums un sabiedrībai nozīmīgs teksts nav viens un tas pats risks vai marķējums, lai gan visi ietilpst 50. pantā.

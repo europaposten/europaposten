@@ -38,6 +38,8 @@ Le calendrier est le point sensible, aussi au Luxembourg. [L'article 50 du règl
 
 Les entreprises luxembourgeoises sont renvoyées, pour la mise en œuvre pratique, aux documents de la Commission : le [code de conduite volontaire sur le marquage des contenus générés par l'IA](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) du 10 juin 2026, signé par environ 190 acteurs fin juillet 2026, et les lignes directrices sur l'article 50 de juillet 2026. C'est la voie qui reste dans l'UE tant que les explications nationales sont rares.
 
+Le point de contact national est la [Commission nationale pour la protection des données](https://cnpd.public.lu/fr.html) (CNPD), dont la désignation, selon la [liste de la Commission](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act), attend encore son adoption définitive au niveau national.
+
 L'ampleur de l'explication qu'exige ce seul article se mesure à un exemple : le Danemark a publié le 10 décembre 2026 un guide de 58 pages consacré uniquement à l'article 50, plus de quatre mois après l'entrée en application et après le délai transitoire. Mikkel Rosenvold l'a critiqué le 31 décembre 2026 sur X, écrivant que qui se demande pourquoi les entreprises européennes sont en retard sur l'IA et l'innovation n'a pas besoin de chercher plus loin ; [son message](https://x.com/rosenvoldgeo/status/2138540113260900502) est une opinion, pas un constat officiel.
 
 Pour une entreprise luxembourgeoise, la tâche est concrète : mettre en ordre mentions de chatbot, marquages lisibles par machine et signalements de deepfakes à partir du règlement et des documents de la Commission. Au Luxembourg comme ailleurs dans l'UE, l'obligation n'attend pas.

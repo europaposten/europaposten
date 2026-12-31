@@ -37,6 +37,8 @@ Evropski časovni načrt je bil tesen tudi za Slovenijo. Kodeks Evropske komisij
 
 Praktična opora za slovenska podjetja je zato predvsem evropska. V Nemčiji, Franciji in na Nizozemskem primerljivih nacionalnih navodil niso našli; Švedska in Irska imata le kratki spletni strani. Slovenska podjetja se lahko oprejo na kodeks in smernice Komisije pri pregledu klepetalnih robotov, slik, videoposnetkov in javnih besedil. V Sloveniji prav ti dokumenti dajejo skupno razlago petih zahtev.
 
+Nacionalna kontaktna točka je [Agencija za komunikacijska omrežja in storitve Republike Slovenije](https://www.akos-rs.si/) (AKOS).
+
 En primer pokaže obseg vprašanj: na Danskem so 10. decembra 2026 izšla navodila na 58 straneh izključno o 50. členu, več kot štiri mesece po začetku veljavnosti pravil. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) je to 31. decembra na X kritiziral in poudaril, da je ena točka pravil EU zahtevala tako dolgo razlago za danska podjetja, ter to povezal z zaostajanjem evropskih podjetij pri AI in inovacijah. To je Rosenvoldova kritika, ne uradno ugotovljeno dejstvo.
 
 V praksi to pomeni, da slovensko podjetje označevanja ne more prepustiti vtisu stranke. Obvestilo o klepetalnem robotu, strojno berljiva oznaka sintetične vsebine in razkritje deepfake vsebine so v Sloveniji ločene obveznosti, tudi kadar se pogosto nanašajo na isto spletno mesto, isto kampanjo in istega dobavitelja.
