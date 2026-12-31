@@ -1,0 +1,20 @@
+{
+  "dataset": "ai-vejledning-artikel-50",
+  "story": "ai-vejledning-artikel-50",
+  "title": "Gennemsigtighedsforpligtelsen i AI-forordningens artikel 50: tidslinje og dansk vejledning",
+  "retrieved": "2026-12-31",
+  "sources": [
+    {"name": "Digitaliseringsstyrelsen: Maerkning og oplysning om brug af AI (58 sider, 10.12.2026)", "url": "https://digst.dk/media/hgibivki/maerkning-og-oplysning-om-brug-af-ai-1.pdf"},
+    {"name": "Forordning (EU) 2024/1689 artikel 50 og 113", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32024R1689"},
+    {"name": "Kommissionens adfaerdskodeks om maerkning af AI-genereret indhold (10.6.2026)", "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"}
+  ],
+  "timeline": [
+    {"date": "2026-06-10", "event": "commission_code_of_practice"},
+    {"date": "2026-07-20", "event": "commission_guidelines"},
+    {"date": "2026-08-02", "event": "article_50_applies_eu"},
+    {"date": "2026-12-02", "event": "transitional_deadline_machine_readable_marking"},
+    {"date": "2026-12-10", "event": "danish_guidance_58_pages"}
+  ],
+  "danish_guidance": {"pages": 58, "published": "2026-12-10", "covers": "article_50_only", "requirements": 5},
+  "rerun_note": "Genkoer om et aar: tjek om andre lande har udgivet vejledninger, og om Kommissionens kodeks har faaet flere underskrivere."
+}
