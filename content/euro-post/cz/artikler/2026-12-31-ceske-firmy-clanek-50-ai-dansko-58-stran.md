@@ -37,6 +37,8 @@ Evropský časový plán byl pro Česko těsný. Kodex Evropské komise pro ozna
 
 Praktická opora pro české firmy je proto hlavně evropská. V Německu, Francii a Nizozemsku nebyl nalezen srovnatelný národní návod; Švédsko a Irsko mají jen krátké webové stránky. České firmy se mohou opřít o kodex a pokyny Komise při kontrole chatbotů, obrázků, videí a veřejných textů. V Česku právě tyto dokumenty dávají firmám společný výklad pěti požadavků.
 
+Národním kontaktním místem je [Český telekomunikační úřad](https://ctu.gov.cz/en/ctu), jehož určení podle [seznamu Komise](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act) ještě čeká na konečné schválení na národní úrovni.
+
 Jeden příklad ukazuje rozsah otázek: v Dánsku vyšel 10. prosince 2026 návod o 58 stranách výhradně k článku 50, více než čtyři měsíce po začátku platnosti pravidel. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) to 31. prosince na X kritizoval s tím, že jeden bod unijních pravidel vyžadoval tak dlouhé vysvětlení pro dánské firmy, a spojil to se zaostáváním evropských firem v AI a inovacích. Jde o jeho hodnocení, nikoli o úředně zjištěný fakt.
 
 Konkrétně to znamená, že česká firma nemůže spoléhat na to, že si zákazník umělý původ obsahu domyslí sám. Oznámení o chatbotu, strojově čitelné označení syntetického obsahu a přiznání deepfaku jsou v Česku samostatné povinnosti, i když se v praxi často týkají téhož webu, téže kampaně a téhož dodavatele.

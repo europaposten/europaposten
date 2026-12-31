@@ -38,6 +38,8 @@ De kalender is het pijnpunt, ook in België. [Artikel 50 van verordening (EU) 20
 
 Belgische bedrijven worden voor de praktische invulling verwezen naar het materiaal van de Commissie: de [vrijwillige gedragscode voor het markeren van AI-gegenereerde inhoud](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) van 10 juni 2026, eind juli 2026 ondertekend door ongeveer 190 partijen, en de richtsnoeren over artikel 50 van juli 2026. Dat is de route die ook elders in de EU overblijft zolang nationale uitleg schaars is.
 
+Op de [lijst van de Commissie met nationale contactpunten](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act) staat voor België nog geen vermelding (stand van zaken op 31 december 2026).
+
 Hoeveel uitleg dat ene artikel vraagt, blijkt uit een voorbeeld: Denemarken publiceerde op 10 december 2026 een handleiding van 58 pagina's alleen over artikel 50, ruim vier maanden na de ingangsdatum en na de overgangstermijn. Mikkel Rosenvold bekritiseerde dat op 31 december 2026 op X en schreef dat wie zich afvraagt waarom Europese bedrijven achterlopen op AI en innovatie niet verder hoeft te zoeken; [zijn bericht](https://x.com/rosenvoldgeo/status/2138540113260900502) is een mening, geen officiële vaststelling.
 
 Voor een Belgisch bedrijf is de opdracht concreet: chatbotmeldingen, machinaal leesbare markeringen en deepfake-meldingen in orde brengen op basis van de verordening en de Commissiedocumenten. In België geldt de plicht al — uitstel is er niet.

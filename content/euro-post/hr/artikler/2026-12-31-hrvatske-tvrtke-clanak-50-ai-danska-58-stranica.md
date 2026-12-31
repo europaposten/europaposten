@@ -37,6 +37,8 @@ Europski raspored bio je zbijen i za Hrvatsku. Kodeks Europske komisije za ozna�
 
 Praktična potpora za hrvatske tvrtke stoga je prije svega europska. U Njemačkoj, Francuskoj i Nizozemskoj nisu pronađene usporedive nacionalne smjernice; Švedska i Irska imaju samo kratke internetske stranice. Hrvatske tvrtke mogu se osloniti na kodeks i smjernice Komisije kada provjeravaju chatbotove, slike, videozapise i javne tekstove. U Hrvatskoj upravo ti dokumenti daju zajedničko tumačenje pet zahtjeva.
 
+Na [popisu Komisije s nacionalnim kontaktnim točkama](https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act) za Hrvatsku još nema upisa (stanje 31. prosinca 2026.).
+
 Jedan primjer pokazuje razmjer pitanja: u Danskoj su 10. prosinca 2026. objavljene smjernice od 58 stranica isključivo o članku 50., više od četiri mjeseca nakon početka primjene pravila. [Mikkel Rosenvold](https://x.com/rosenvoldgeo/status/2138540113260900502) kritizirao je to 31. prosinca na X-u, istaknuvši da je jedna točka pravila EU-a zahtijevala tako dugo objašnjenje za danske tvrtke i povezavši to sa zaostajanjem europskih tvrtki u AI-ju i inovacijama. To je Rosenvoldova kritika, a ne službeno utvrđena činjenica.
 
 U praksi to znači da hrvatska tvrtka označavanje ne može prepustiti dojmu kupca. Obavijest o chatbotu, strojno čitljiva oznaka sintetičkog sadržaja i otkrivanje deepfakea u Hrvatskoj su zasebne obveze, čak i kada se često odnose na istu internetsku stranicu, istu kampanju i istog dobavljača.
