@@ -2,8 +2,8 @@
 """Advarsler om de mest typiske AI-tegn i en tekst (artikel, opslag eller svar).
 
 Brug: python3 scripts/stil_tjek.py fil1.md fil2.txt
-Kun advarsler: scriptet fejler aldrig et build. Regler: stil/europaposten-stemme.md
-(i det interne arbejdsrum). Reglerne er tommelfingerregler, ikke censur.
+Kun advarsler: scriptet fejler aldrig et build. Regler: stil/europaposten-stemme.md.
+Reglerne er tommelfingerregler, ikke censur.
 """
 import re
 import sys

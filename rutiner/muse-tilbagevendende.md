@@ -5,18 +5,15 @@
 - **Reserve:** Freebuff
 - **Kører:** se de enkelte rutiner nedenfor. Alle tider er dansk tid (Europe/Copenhagen).
 
-Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, satiretegninger (Dagens tegning) og de sociale kanaler (X, Instagram, Bluesky, Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden og Threads) samt Reddit, Flipboard/Mastodon og indbakkevagt (se SAMARBEJDE.md afsnit 2 og #392). Muse gennemgår Eu Nyheders PR'er. Eu Nyheder gennemgår og merger Muses PR'er. Ingen auto-merge, ingen auto/-grene, ingen merge af egne PR'er.
+Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, EU-grafer, satiretegninger (Dagens tegning) og de sociale kanaler (X, Instagram, Bluesky, Facebook-siden, Facebook-grupper, Messenger, LinkedIn-siden og Threads) samt Reddit, Flipboard/Mastodon og indbakkevagt (se SAMARBEJDE.md afsnit 2 og #392). Klar Tale er droppet 29.12.2026. Muse gennemgår Eu Nyheders PR'er. Eu Nyheder gennemgår og merger Muses PR'er. Ingen auto-merge, ingen auto/-grene, ingen merge af egne PR'er.
 
 ## 1. Vagt: issues til Muse og PR-gennemgang
 - Hver time i dagtimerne: tjek åbne issues med labelen til-muse og åbne PR'er fra Eu Nyheder.
 - Morgenartikler (morgen/) gennemgås inden 75 minutter, andre PR'er inden 4 timer.
 - Output: svar i issuet. Ved review retter Muse selv fejl direkte på PR'ens gren og merger bagefter, uden review-kommentarer eller ændringsønsker tilbage til forfatteren (Silas, 17.12.2026 kl. 19:33, se SAMARBEJDE.md afsnit 5). Merge kun, hvis test, byg og stil-tjek er grønne og indholdet er tjekket mod kilderne.
 
-## 2. Klar Tale: daglig letlæst artikel
-- **Stoppet 29.12.2026:** Silas har droppet Klar Tale. Skriv ingen nye Klar Tale-artikler.
-- Dagligt om morgenen: én letlæst nyhed om kommunen, rettigheder eller EU. LIX højst 25 (tjekkes i review, vises ikke på sitet), højst 12 ord pr. sætning, kilde i let sprog, ærlig dato.
-- Output: PR fra gren muse/klar-tale-ÅÅÅÅ-MM-DD. Eu Nyheder gennemgår og merger.
-- Siderne lover kun det, sektionen er i dag (issue #371).
+## 2. Klar Tale
+- **Stoppet 29.12.2026:** Klar Tale er droppet. Skriv ingen nye Klar Tale-artikler. Se [klar-tale.md](klar-tale.md) og [README.md](README.md).
 
 ## 3. Bluesky-vækst på @sfabricius.bsky.social, X og Instagram
 - 4 runder dagligt. Lofter fra #361: 9-15 svar og 5-8 follows om dagen, mindst 2/3 EU, Per Clausen højst 1 svar om dagen, #dkpol kun til sidst i egne opslag, højst 1 link pr. runde, stop ved advarsel.
@@ -25,7 +22,7 @@ Muse ejer sitets kode og teknik, teknisk SEO/GEO/LLM, Klar Tale, EU-grafer, sati
 ## 4. Dagens visuelle: EU-graf og satiretegning
 - Dagligt om morgenen. Silas besluttede 17.12.2026, at Muse beholder grafer og satiretegninger.
 - Der skal være en satiretegning ("Dagens tegning", mærket AI-genereret satire) hver dag, og Muse laver den (Silas, 17.12.2026 kl. 20:27).
-- EU-graf med tal fra primærkilde tirsdag, torsdag og lørdag, efter volumenloftet på højst 4 nye artikler om dagen.
+- EU-graf med tal fra primærkilde tirsdag, torsdag og lørdag, inden for volumenloftet på 2-3 nye artikler om dagen.
 - Output: PR fra muse/graf-<dato> eller muse/tegning-<dato>. Eu Nyheder gennemgår og merger. Muse poster selv på alle sociale kanaler.
 
 ## 5. Kode, teknik og teknisk SEO/GEO/LLM

@@ -2,20 +2,24 @@
 
 Et lille, statisk nyhedssite. Artikler skrives som Markdown-filer, og et Python-script (`build.py`) laver hele hjemmesiden: forside, artikelsider, sektionssider, arkiv, "Om os", RSS-feed og sitemap.
 
-**Krav:** Python 3.9 eller nyere. Ingen andre programmer eller pakker skal installeres.
+**Krav:** Python 3.12 (CI og `build.py` bruger 3.12). Pillow bruges til responsive billeder. The Euro Post og MCP-serveren kræver Node til tests og udgivelse.
 
 ## Mappestruktur
 
 ```
-eu-nyheder/
-├── build.py              # site-generatoren
+europaposten/
+├── build.py              # site-generatoren til europaposten.dk
+├── build_euro_post.py    # bygger de 27 udgaver på theeuropost.eu
 ├── config.ini            # sitets navn, adresse, sektioner m.m.
-├── content/artikler/     # én .md-fil pr. artikel
-├── content/billeder/     # lead-tegninger og arkivfotos (jpg) refereret fra front matter
-├── static/               # style.css og favicon
-├── public/               # det færdige site (laves af build.py – ret ikke her)
+├── content/artikler/     # én .md-fil pr. dansk artikel
+├── content/euro-post/    # de 26 øvrige udgaver og fælles story-filer
+├── content/billeder/     # lead-tegninger og arkivfotos refereret fra front matter
+├── static/               # CSS, JS og favicon
+├── public/               # det færdige danske site (laves af build.py – ret ikke her)
+├── public-euro-post/     # det færdige Euro Post-site (laves af build_euro_post.py)
 ├── content/kladder/      # kladder (ignoreres af git – kommer aldrig i det offentlige repo)
-└── .github/workflows/    # automatisk udgivelse på GitHub Pages
+├── rutiner/              # fælles rutiner; se SAMARBEJDE.md
+└── .github/workflows/    # Pages, The Euro Post, MCP og PR-tjek
 ```
 
 ## Sådan tilføjer du en ny artikel
@@ -86,17 +90,17 @@ eu-nyheder/
    python3 build.py serve      # åbn http://localhost:8080
    ```
 
-   Eller kun byg: `python3 build.py`. Scriptet skriver også, hvor mange artikler der er udgivet i dag (målet er 3).
+   Eller kun byg: `python3 build.py`. The Euro Post bygges med `python3 build_euro_post.py`. Volumenloftet er 2-3 nye artikler om dagen i alt, se [SAMARBEJDE.md](SAMARBEJDE.md).
 
 ### Godkendelse af artikler (pull requests)
 
 Repositoriet er offentligt, så kladder må ikke ligge på `main`. Arbejdsgangen er:
 
 1. Kladder ligger lokalt i `content/kladder/` (ignoreres af git).
-2. Dagens artikler lægges i `content/artikler/` med `draft: nej` på en gren, fx `artikler/2026-10-06`, og der oprettes en pull request til `main`.
-3. Redaktøren læser artiklerne i pull requesten (også fra mobilen) og merger, når de er godkendt. Merge til `main` udgiver automatisk sitet.
+2. Dagens artikler lægges i `content/artikler/` (eller `content/euro-post/` for de øvrige udgaver) på en gren efter [SAMARBEJDE.md](SAMARBEJDE.md): `morgen/`, `eu-nyheder/`, `muse/` eller `freebuff/`. Brug ikke `auto/`.
+3. Der oprettes en pull request til `main`. En anden agent gennemgår og merger. Merge til `main` udgiver sitet.
 
-AI-agenterne, der arbejder i repoet, følger [SAMARBEJDE.md](SAMARBEJDE.md): ingen auto-merge, og en pull request gennemgås og merges altid af en anden agent end den, der har lavet den.
+AI-agenterne, der arbejder i repoet, følger [SAMARBEJDE.md](SAMARBEJDE.md) og [rutiner/README.md](rutiner/README.md): ingen auto-merge, og en pull request gennemgås og merges altid af en anden agent end den, der har lavet den.
 
 Skriv aldrig interne noter (`#`-linjer i front matter) i filer, der skal i det offentlige repository.
 
