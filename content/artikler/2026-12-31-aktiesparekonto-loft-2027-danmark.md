@@ -12,8 +12,10 @@ edition: euro-post
 story: aktiesparekonto-loft-2027
 scope: eu
 illustration: aktiesparekonto-loft-2027.svg
-illustrationAlt: "Søjlediagram over indbetalingsloftet på den danske aktiesparekonto: 174.200 kr. i 2026 og 179.300 kr. gældende fra 1. januar 2027 i blåt, og skatteaftalens skraverede søjler på 257.300 kr. i 2027, 334.300 kr. i 2028 og 514.600 kr. i 2029."
-illustrationCaption: "Det gældende loft stiger kun 5.100 kr. til nytår. De store spring kræver, at Folketinget vedtager skatteaftalen. Grafik: Europaposten. Kilder: Skat.dk og Skatte- og Vækstministeriet."
+illustration_alt: "Søjlediagram over indbetalingsloftet på den danske aktiesparekonto: 174.200 kr. i 2026 og 179.300 kr. gældende fra 1. januar 2027 i blåt, og skatteaftalens skraverede søjler på 257.300 kr. i 2027, 334.300 kr. i 2028 og 514.600 kr. i 2029."
+illustration_caption: "Det gældende loft stiger kun 5.100 kr. til nytår. De store spring kræver, at Folketinget vedtager skatteaftalen."
+illustration_credit: "Grafik: Europaposten. Kilder: Skat.dk og Skatte- og Vækstministeriet."
+api_data: content/data/aktiesparekonto-loft-2027.json
 sources:
   - title: "Skatte- og Vækstministeriet: Aftaletekst for skattereformen (12. november 2026)"
     url: https://svmn.dk/media/pxscl3pa/aftaletekst-skattereform.pdf
