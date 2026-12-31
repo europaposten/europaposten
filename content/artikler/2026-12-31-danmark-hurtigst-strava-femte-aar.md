@@ -22,7 +22,7 @@ sources:
 api_data: content/data/strava-hurtigst-2026.json
 ---
 
-Danmark kan ikke følge med sig selv, når det gælder tempo på Strava. For femte år i træk er Danmark det hurtigste land i appens årlige opgørelse, med et gennemsnit på 5:39 minutter pr. kilometer i 2026.
+Ingen kan følge med de danske løbere, når det gælder tempo på Strava. For femte år i træk er Danmark det hurtigste land i appens årlige opgørelse, med et gennemsnit på 5:39 minutter pr. kilometer i 2026.
 
 Bag Danmark kommer Irland med 5:44, Italien med 5:45, Spanien med 5:48 og Japan med 5:50, ifølge [Runner's World](https://www.runnersworld.com/uk/news/a74575876/denmark-fastest-country-strava/) og Stravas [Year in Sport-rapport for 2026](https://www.prnewswire.com/news-releases/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health-302953274.html). Runner's World peger på det flade terræn — højeste punkt er Yding Skovhøj med 172 meter — løbekulturen i København og Aarhus og hurtige løb som Copenhagen Marathon.
 
