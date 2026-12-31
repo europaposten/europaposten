@@ -6,7 +6,7 @@ The drafts are starting points. Each edition still needs its own lead, local
 angle and national sources before publication. Do not publish the drafts as-is.
 
 Examples:
-    python3 scripts/generate_story.py --spec content/stories/food-waste-2024.json
+    python3 scripts/generate_story.py --spec sti/til/food-waste-2024.json
     python3 scripts/generate_story.py --spec spec.json --from-eurostat
     python3 scripts/generate_story.py --spec spec.json --dry-run
 """

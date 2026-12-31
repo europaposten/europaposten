@@ -2,8 +2,11 @@ public/
 public-euro-post/
 .cache/
 workers/mcp/node_modules/
+workers/theeuropost/node_modules/
 __pycache__/
+*.pyc
 .DS_Store
+docs/skaermbilleder/
 # Interne filer – må ikke ligge i det offentlige repository
 synlighedsplan.*
 stoettemuligheder.md

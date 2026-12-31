@@ -47,19 +47,19 @@ Danmark skrives kun i `content/artikler/`. `/dk/` på theeuropost.eu spejler de 
 Tal i spec-filen:
 
 ```bash
-python3 scripts/generate_story.py --spec content/stories/hicp-2026-11.json
+python3 scripts/generate_story.py --spec sti/til/hicp-2026-11.json
 ```
 
 Hent seneste periode fra Eurostat:
 
 ```bash
-python3 scripts/generate_story.py --spec content/stories/hicp-2026-11.json --from-eurostat
+python3 scripts/generate_story.py --spec sti/til/hicp-2026-11.json --from-eurostat
 ```
 
 Læs seneste punkt i en grafpakke, hvis pakken har alle lande:
 
 ```bash
-python3 scripts/generate_story.py --spec content/stories/hicp-2026-11.json --chart static/data/eu-platform/charts/dk_hicp_vs_eu.json
+python3 scripts/generate_story.py --spec sti/til/hicp-2026-11.json --chart static/data/eu-platform/charts/dk_hicp_vs_eu.json
 ```
 
 De nuværende grafpakker har kun Danmark og EU. Til alle 27 lande skal tallene komme fra spec-filen eller fra Eurostat.
