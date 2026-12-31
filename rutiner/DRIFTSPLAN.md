@@ -262,6 +262,15 @@ Nuværende praksis (STYLEGUIDE afsnit 12 og editions.json):
 - **Reel lokal vinkel er kravet, ikke oversættelse.** Skriv på udgivelsessproget
   fra start. Lande med samme sprog (DE/AT, GR/CY, BE/NL, FR/LU) får separate
   artikler; aldrig samme tekst med kun landenavnet skiftet.
+- **Eget land er hovedvinklen (Silas, 31.12.2026).** Den, der skriver en
+  udgaves version af en delt historie, skriver om udgivelsens eget land: dets
+  tilsyn og vejledning eller mangel på samme, hvad reglen betyder for landets
+  virksomheder og borgere, dets frister og debat. Andre lande er kun eksempel,
+  aldrig hovedhistorien; Danmark får højst ét kort eksempelafsnit i de øvrige
+  26 udgaver, også når historien udspringer af en dansk sag. Overskriften bærer
+  den lokale vinkel og nævner ikke et fremmed land. `tests/test_lokal_vinkel.py`
+  håndhæver det i CI: den fejler, hvis overskriften nævner et fremmed EU-land,
+  eller teksten nævner et fremmed land flere gange end eget land.
 - **Noindex-grænse:** `thin_edition_min_articles: 5` i editions.json. En udgave
   med under 5 artikler er tynd og holdes ude af indeksering, til den har nok
   reelt indhold. Ingen tynde sider: ingen uredigerede maskinoversættelser og
