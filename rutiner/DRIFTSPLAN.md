@@ -111,6 +111,7 @@ er de aftalte; forslag er markeret.
 | Forklarende | "Sådan vedtages en EU-lov"-typen, evergreen | Indgår i man/ons/fre-sporet | Muse |
 | Satire/tegning | "Dagens tegning", hver dag ca. kl. 07:31 | Dagligt, illustration oveni, erstatter ikke artiklen | Muse |
 | Ugen i EU | Ugens overblik, i plenaruger de danske MEP'ers stemmer | Søndag aften, udgives mandag | Muse |
+| MEP-mailinterview | Mailinterview med minimum ét MEP, spørgsmål/svar til citat | Hver måned forsøges minimum ét (Silas, 31.12.2026) | Muse |
 | Kronik (indsendt) | Gæstekronikker med synlig Opinion-mærkning | Efter indsendelse og redaktionel godkendelse, ingen fast kvote | Muse vurderer, Silas beslutter ved tvivl |
 | Pressemeddelelse | Aldrig ordret; kun som tip til egen historie | Ingen kvote; se regler nedenfor | Den, der skriver historien |
 | Rettelse | Åben rettelse i artiklen plus rettelseslog | Straks ved fejl, se nedenfor | Forfatteren eller den, der opdager fejlen |
@@ -132,6 +133,16 @@ Faste regler på tværs af typer:
   person (Silas, 23.12.2026). Ingen falske fakta om personer; vi er tilmeldt
   Pressenævnet (europaposten.dk; theeuropost.eu må ikke hævde det, før det er
   afklaret, STYLEGUIDE afsnit 5).
+- **MEP-mailinterview (Silas, 31.12.2026):** hver måned forsøges
+  mailinterview med minimum ét MEP. Muse ejer det: vælger kandidat (danske
+  MEP'er først, derefter relevante udvalgsformænd/ordførere), forbereder sig
+  meget grundigt og skriver som en menneskelig journalist — kort, konkret
+  henvendelse med 5-7 korte spørgsmål, der kan svares på til citat, aldrig
+  samme skabelon til alle. Mailudkast holdes til Silas' godkendelse før
+  afsendelse. Interviewet publiceres som artikel på dansk og i relevante
+  udgaver med lokal vinkel, spørgsmål/svar til citat, citater til gennemsyn
+  før publicering, ingen opfundne svar. Månedens forberedelse og log lægges
+  i `rutiner/mep-interview-ÅÅÅÅ-MM.md`.
 - **Kronikker:** synlig Opinion-mærkning, forfatterens navn, portræt og kort bio,
   note om at teksten er forfatterens egen holdning. `OpinionNewsArticle` i
   struktureret data, nyheder bruger `NewsArticle`. Vi udgiver ikke ledere.

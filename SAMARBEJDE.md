@@ -89,6 +89,13 @@ Eu Nyheder og Muse skriver artikler. Freebuff skriver ikke artikler (se "Rollest
 - Danske nationale historier findes kun på dansk i `content/artikler/`. `/dk/` på theeuropost.eu spejler de filer.
 - Nye artikler fra 31.12.2026 uden `scope` bliver afvist af build og CI.
 
+**MEP-mailinterview hver måned (Silas, 31.12.2026):** Muse forsøger hver
+måned mailinterview med minimum ét MEP. Grundig forberedelse, skriv som en
+menneskelig journalist, korte spørgsmål der kan svares på til citat.
+Mailudkast sendes ikke uden Silas' godkendelse. Publiceres som artikel
+(dansk + relevante udgaver med lokal vinkel), ingen opfundne svar.
+Forberedelse/log: `rutiner/mep-interview-ÅÅÅÅ-MM.md`.
+
 **Grænser:**
 - Højst 2-3 nye artikler om dagen i alt (se "Rollestramning 18.12.2026"), medmindre en sag fylder.
 - Udgivelsestiderne spredes som i stilguiden. Aftal tider i koordinerings-issuet, så artiklerne ikke lander samtidig.
