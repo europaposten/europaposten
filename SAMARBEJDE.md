@@ -273,3 +273,11 @@ Silas: Europaposten skal være endnu mere datafokuseret — i artikler, grafer o
 - Kilder roteres bevidst ud over Eurostat: ECB Data Portal (renter, realkredit, inflation), OECD Data Explorer (skat, arbejdstid, produktivitet, sundhed), Europa-Parlamentet/HowTheyVote.eu (MEP-afstemninger), EU's Åbenhedsregister/Integrity Watch EU (lobby-møder og budgetter), EEA (klima, CO2, miljø), ENTSO-E/Energi Data Service (elpriser og elmix), Eurobarometer, NATO/SIPRI (forsvar), EUAA/Frontex (asyl/migration), EPO (patenter), IMF, Verdensbanken, DG ECFIN og Danmarks Statistik.
 - Eu Nyheder tager det med i morgenredaktionen; Muse i EU-grafer (tir/tor/lør) og dataartikler (man/ons/fre). Primærkilde og metode angives altid i artiklen.
 - Freebuff melder ind, hvor genbrugelige datatræk eller graf-komponenter i build/scripts/data-helpers kan gøres nemmere og mere driftssikre.
+
+## Graf-standard (Silas 31.12.2026) — gælder Eu Nyheder, Freebuff og alle
+
+- Grafer, SVG og tegninger beskæres **aldrig** på forside, i lister eller arkiv — på europaposten.dk og alle 27 theeuropost-udgaver.
+- Ét fælles kortformat: fast `aspect-ratio:16/9`-container, `object-fit:contain`, baggrund `#f7f2e7`, ens højde på tværs af kort. Kun rene fotos må bruge `object-fit:cover`.
+- Alle `.svg`-illustrationer regnes automatisk som grafer (`build.is_graphic`), også uden nøgleord i filnavn/alt/credit. Nye grafer laves fra start til 16/9 med baggrund `#f7f2e7` og al tekst/tal/kilde inden for viewBox.
+- Artikel-hero (`.story-illustration img`) bruger `contain` uden klip. theeuropost-teasere får `.teaser-img-graf`.
+- Automatisk test: `tests/test_graf_standard.py` fejler, hvis graf-CSS bruger `cover`, eller contain/16/9-standarden mangler. Kør den ved enhver CSS-/kortændring.
