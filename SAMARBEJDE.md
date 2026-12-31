@@ -88,6 +88,7 @@ Eu Nyheder og Muse skriver artikler. Freebuff skriver ikke artikler (se "Rollest
 - Sprogversionerne af en fælles historie forbindes kun med hreflang-tags. Vis ikke en blok med links til andre lande under artiklerne (Silas, 30.12.2026).
 - Danske nationale historier findes kun på dansk i `content/artikler/`. `/dk/` på theeuropost.eu spejler de filer.
 - Nye artikler fra 31.12.2026 uden `scope` bliver afvist af build og CI.
+- **Eget land er hovedvinklen (Silas, 31.12.2026).** Den, der skriver en udgaves version af en delt historie, skriver om udgivelsens eget land: dets tilsyn og vejledning eller mangel på samme, hvad reglen betyder for landets virksomheder og borgere, dets frister og debat. Andre lande er kun eksempel, aldrig hovedhistorien; Danmark får højst ét kort eksempelafsnit i de øvrige 26 udgaver, også når historien udspringer af en dansk sag. Overskriften bærer den lokale vinkel og nævner ikke et fremmed land. `tests/test_lokal_vinkel.py` håndhæver det i CI.
 
 **MEP-mailinterview hver måned (Silas, 31.12.2026):** Muse forsøger hver
 måned mailinterview med minimum ét MEP. Grundig forberedelse, skriv som en

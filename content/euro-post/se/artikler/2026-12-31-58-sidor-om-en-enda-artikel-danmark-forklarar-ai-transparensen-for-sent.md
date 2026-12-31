@@ -1,20 +1,20 @@
 ---
-title: "58 sidor om en enda artikel: Danmark förklarar AI-transparensen för sent, Sverige nöjer sig med en webbsida"
+title: "Sverige nöjer sig med en webbsida om AI-transparens – men kraven gäller redan för svenska företag"
 slug: 58-sidor-om-en-enda-artikel-danmark-forklarar-ai-transparensen-for-sent
 date: 2026-12-31
 author: The Euro Post
 section: politik
 type: Nyhed
 kicker: EU-graf
-summary: "Danmark har gett ut en vägledning på 58 sidor om artikel 50 i AI-förordningen, över fyra månader efter att reglerna började gälla. I Sverige har Post- och telestyrelsen en kort webbsida om transparensreglerna."
+summary: "Sedan den 2 augusti 2026 ska svenska företag berätta när kunder talar med en chattbott och märka AI-genererat innehåll. Post- och telestyrelsen har en kort webbsida om reglerna i Sverige, och övergångsfristen för maskinläsbar märkning gick ut den 2 december 2026."
 lang: sv
 country: se
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
 illustration: ai-artikel-50-tidslinje-sv.svg
-illustration_alt: "Tidslinje för artikel 50 från kommissionens uppförandekod den 10 juni 2026 till den danska vägledningen den 10 december 2026"
-illustration_caption: "Reglerna i artikel 50 gäller sedan den 2 augusti 2026, den danska vägledningen kom först den 10 december 2026. Grafik: The Euro Post. Källa: Digitaliseringsstyrelsen och EUR-Lex."
+illustration_alt: "Tidslinje för artikel 50 i Sverige från kommissionens uppförandekod den 10 juni 2026 till övergångsfristens slut den 2 december 2026"
+illustration_caption: "Artikel 50 gäller i Sverige sedan den 2 augusti 2026, och övergångsfristen för maskinläsbar märkning gick ut den 2 december 2026. Grafik: The Euro Post. Källa: Digitaliseringsstyrelsen och EUR-Lex."
 illustration_credit: The Euro Post
 sources:
   - title: "Digitaliseringsstyrelsen: Mærkning og oplysning om brug af AI"
@@ -32,16 +32,14 @@ sources:
 api_data: content/data/ai-vejledning-artikel-50.json
 ---
 
-Svenska företag som använder chattbottar eller publicerar AI-genererade bilder omfattas sedan den 2 augusti 2026 av transparenskravet i artikel 50 i AI-förordningen. I Sverige har Post- och telestyrelsen, med ett tillfälligt uppdrag på området, lagt upp en [kort webbsida om transparensreglerna](https://pts.se/ai/ai-forordningen/transparensregler/). Någon stor svensk vägledning är det inte. I Danmark blev det tvärtom: en vägledning på 58 sidor, men den kom över fyra månader för sent.
+Svenska företag som låter en chattbott svara kunder, publicerar AI-genererade bilder eller använder en video som liknar en verklig person lever redan under transparenskravet i artikel 50 i AI-förordningen. Reglerna gäller direkt i Sverige sedan den 2 augusti 2026, enligt [förordning (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32024R1689). Det är alltså inte en kommande skyldighet som företag i Sverige kan vänta in, utan krav som redan ska vara inbyggda i tjänsterna.
 
-Den danska Digitaliseringsstyrelsen gav den 10 december 2026 ut [vägledningen »Mærkning og oplysning om brug af AI«](https://digst.dk/nyheder/nyhedsarkiv/2026/december/ny-dansk-vejledning-krav-om-gennemsigtighed-ved-brug-af-ai). Den behandlar bara artikel 50 och vänder sig till leverantörer och användare i företag och myndigheter. Rent privat användning är undantagen.
+För företag i Sverige innehåller artikel 50 fem krav. Användare ska informeras när de talar med en chattbott eller ett annat interaktivt system. Syntetiskt innehåll ska märkas maskinläsbart. Känsloigenkänning och biometrisk kategorisering utlöser informationskrav. Deepfakes ska redovisas som sådana. Och vissa AI-texter om frågor av allmänt intresse ska märkas, med undantag vid mänsklig redaktionell kontroll. Kraven riktar sig till leverantörer och användare i företag och myndigheter, medan rent privat användning är undantagen.
 
-Mikkel Rosenvold skrev den 31 december 2026 på X att den danska staten har gett ut en vägledning på 58 sidor som bara täcker en punkt i EU-förordningen, och att den som undrar varför europeiska företag ligger efter på AI och innovation inte behöver leta längre. [Inlägget](https://x.com/rosenvoldgeo/status/2138540113260900502) är hans kritik, inte ett myndighetsbesked. Men kontrasten mellan Danmarks 58 sidor och Sveriges korta webbsida visar hur olika länderna har tagit sig an samma krav.
+I Sverige är den nationella vägledningen kort. Post- och telestyrelsen, som har ett tillfälligt uppdrag på området, har lagt upp en [kort webbsida om transparensreglerna](https://pts.se/ai/ai-forordningen/transparensregler/). Någon omfattande svensk vägledning har myndigheten inte gett ut. För svenska företag betyder det att den praktiska hjälpen i Sverige i stor utsträckning består av förordningstexten, PTS korta sida och materialet från EU-nivå.
 
-Artikel 50 innehåller fem krav. Användare ska informeras när de talar med en chattbott eller ett annat interaktivt system. Syntetiskt innehåll ska märkas maskinläsbart. Känsloigenkänning och biometrisk kategorisering utlöser informationskrav. Deepfakes ska redovisas som sådana. Och vissa AI-texter om frågor av allmänt intresse ska märkas, med undantag vid mänsklig redaktionell kontroll.
+Tidslinjen lämnar lite utrymme för att skjuta upp arbetet. Kommissionen presenterade den 10 juni 2026 en [frivillig uppförandekod för märkning av AI-genererat innehåll](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content), med omkring 190 undertecknare i slutet av juli 2026, och i juli 2026 kom kommissionens riktlinjer om artikel 50. Artikel 50 gäller från den 2 augusti 2026, och för system som redan fanns på marknaden före det datumet löpte övergångsfristen för maskinläsbar märkning ut den 2 december 2026. Digital Omnibus, förordning (EU) 2026/1744, sköt upp högriskreglerna men inte artikel 50.
 
-Tidslinjen gör förseningen tydlig. [Artikel 50 i förordning (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32024R1689) gäller från den 2 augusti 2026. För system som redan fanns på marknaden före det datumet löpte övergångsfristen för maskinläsbar märkning ut den 2 december 2026. Den danska vägledningen kom alltså efter båda datumen. Digital Omnibus, förordning (EU) 2026/1744, sköt upp högriskreglerna men inte artikel 50.
+Ett exempel från Danmark visar hur mycket förklaring en enda artikel kan kräva: Digitaliseringsstyrelsen gav den 10 december 2026 ut en vägledning på 58 sidor om bara artikel 50, över fyra månader efter att reglerna började gälla. Mikkel Rosenvold kritiserade det den 31 december 2026 [på X](https://x.com/rosenvoldgeo/status/2138540113260900502) och skrev att den som undrar varför europeiska företag ligger efter på AI och innovation inte behöver leta längre; det är hans kritik, inte ett myndighetsbesked.
 
-Från EU-nivå fanns material tidigare. Kommissionen presenterade den 10 juni 2026 en [frivillig uppförandekod för märkning av AI-genererat innehåll](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content), med omkring 190 undertecknare i slutet av juli 2026, och i juli 2026 kom kommissionens riktlinjer om artikel 50. Det är det material svenska företag i praktiken har att luta sig mot, tillsammans med PTS korta sida.
-
-För svenska företag innebär det att chattbottinformation, märkning och deepfake-redovisning måste byggas på förordningstexten och kommissionens dokument, med en tillfällig tillsynsmyndighet som ännu inte har gett någon omfattande vägledning. Danmark visar hur mycket förklaring en enda artikel kräver. Sverige har valt den korta vägen, och företagen får fylla i resten själva.
+För Sverige är slutsatsen praktisk snarare än principiell. Varje kundnära AI-användning i Sverige – chattbott, syntetisk bild, deepfake och text om frågor av allmänt intresse – måste prövas för sig, eftersom kraven skiljer sig åt. Sverige har valt den korta vägen med en webbsida, och svenska företag får själva fylla i resten med stöd av kommissionens kod och riktlinjer.
