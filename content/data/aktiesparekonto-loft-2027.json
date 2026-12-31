@@ -1,0 +1,48 @@
+{
+  "dataset": "aktiesparekonto-loft",
+  "version": "2026-12-31",
+  "api_target": "api.europaposten.dk / api.theeuropost.eu",
+  "note": "Struktureret dataserie til genkørsel om et år. Gældende og aftalt loft holdes adskilt. Kilder er primære.",
+  "denmark": {
+    "scheme": "aktiesparekonto",
+    "tax_rate_percent": 17,
+    "tax_type": "lagerbeskatning",
+    "ordinary_tax_percent": [27, 42],
+    "cap_series_dkk": [
+      {"year": 2026, "cap": 174200, "status": "in_force"},
+      {"year": 2027, "cap": 179300, "status": "in_force_from_2027-01-01"},
+      {"year": 2027, "cap": 257300, "status": "agreed_not_enacted", "agreement_date": "2026-11-12", "bill_expected": "2027-02/Q1"},
+      {"year": 2028, "cap": 334300, "status": "agreed_not_enacted", "price_level": 2027, "indexed": true, "basis": "original_deposits_from_2028"},
+      {"year": 2029, "cap": 514600, "status": "agreed_not_enacted", "price_level": 2027, "indexed": true}
+    ]
+  },
+  "eu_council_mapping_2026_10_active": ["CZ","DK","EE","FI","FR","HU","LT","LV","PL","SE","SI","SK"],
+  "legislated_for_2027": ["ES","HR","IE","RO"],
+  "also_existing_outside_council_list": ["IT"],
+  "pension_only_from_2027": ["DE"],
+  "no_general_account": ["AT","BE","BG","CY","GR","LU","MT","NL","PT"],
+  "schemes": {
+    "SE": {"name": "ISK", "cap": null, "tax_free_sek_2026": 300000, "template_tax_percent_of_value_approx": 1.065},
+    "FR": {"name": "PEA", "cap_eur": 150000, "social_charges_percent_2026_after_5_years": 18.6, "scope": "EU/EEA shares"},
+    "FI": {"name": "osakesaastotili", "cap_eur": 100000, "tax_percent_on_withdrawal_gain": [30, 34], "scope": "shares only"},
+    "IT": {"name": "PIR", "cap_eur_per_year": 40000, "cap_eur_total": 200000, "tax_free_after_years": 5, "scope": "Italian weighting"},
+    "HU": {"name": "TBSZ", "cap": null, "tax_percent": {"under_3_years": 15, "after_3_years": 10, "after_5_years": 0}},
+    "EE": {"name": "investeerimiskonto", "cap": null, "tax": "deferred_until_withdrawal_above_deposits"},
+    "LV": {"name": "ieguldijumu konts", "cap": null, "tax_percent_on_excess_withdrawal": 20},
+    "LT": {"name": "investicine saskaita", "cap": null, "tax": "deferred_until_withdrawal"},
+    "PL": {"name": "IKE/OKI", "note": "IKE is pension-locked, OKI is the free account"},
+    "CZ": {"name": "DIP", "note": "pension-like", "deduction_cap_czk_per_year": 48000, "withdrawal": "age 60 and 10 years"},
+    "SK": {"name": "dlhodobe investicne sporenie", "note": "15-year lock-in, pension-like"},
+    "SI": {"name": "INR", "note": "tax falls with holding period 5/10/15 years"},
+    "ES": {"name": "Cuenta de Ahorro e Inversion Financia Europa", "status": "legislated_for_2027"},
+    "HR": {"name": "hrvatski investicijski racun", "status": "legislated_for_2027", "law": "NN 149/2026"},
+    "IE": {"name": "savings and investment account", "status": "legislated_for_2027", "law": "Finance Act 2026"},
+    "RO": {"name": "CEI", "status": "adopted_2026_for_2027"},
+    "DE": {"name": "Altersvorsorgedepot", "status": "pension_from_2027_not_free_account"}
+  },
+  "sources": [
+    "https://svmn.dk/media/pxscl3pa/aftaletekst-skattereform.pdf",
+    "https://skat.dk/borger/aktier-og-andre-vaerdipapirer/aktiesparekonto",
+    "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX%3A32025H2029"
+  ]
+}
