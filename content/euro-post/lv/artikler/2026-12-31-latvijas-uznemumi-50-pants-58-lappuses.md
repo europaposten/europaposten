@@ -12,7 +12,7 @@ country: lv
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-lv.svg
 illustration_alt: "50. panta laika līnija no Komisijas 2026. gada 10. jūnija kodeksa līdz Dānijas 2026. gada 10. decembra ceļvedim"
 illustration_caption: "50. pants piemērojams no 2026. gada 2. augusta; Dānijas ceļvedis iznāca 10. decembrī. Grafiks: The Euro Post. Avots: Digitaliseringsstyrelsen un EUR-Lex."
 illustration_credit: The Euro Post

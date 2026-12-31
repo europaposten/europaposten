@@ -12,7 +12,7 @@ country: mt
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-mt.svg
 illustration_alt: "Kronoloġija tal-Artikolu 50 mill-kodiċi tal-Kummissjoni tal-10 ta' Ġunju 2026 sal-gwida Daniża tal-10 ta' Diċembru 2026"
 illustration_caption: "L-Artikolu 50 japplika mit-2 ta' Awwissu 2026; il-gwida Daniża ħarġet fl-10 ta' Diċembru. Grafika: The Euro Post. Sors: Digitaliseringsstyrelsen u EUR-Lex."
 illustration_credit: The Euro Post

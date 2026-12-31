@@ -12,7 +12,7 @@ country: sk
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-sk.svg
 illustration_alt: "Časová os článku 50 od kódexu Komisie z 10. júna 2026 po dánsky návod z 10. decembra 2026"
 illustration_caption: "Článok 50 platí od 2. augusta 2026, dánsky návod vyšiel 10. decembra. Graf: The Euro Post. Zdroje: Digitaliseringsstyrelsen a EUR-Lex."
 illustration_credit: The Euro Post

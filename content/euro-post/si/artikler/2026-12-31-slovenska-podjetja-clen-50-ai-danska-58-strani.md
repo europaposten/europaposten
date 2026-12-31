@@ -12,7 +12,7 @@ country: si
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-sl.svg
 illustration_alt: "Časovnica 50. člena od kodeksa Komisije 10. junija 2026 do danskih navodil 10. decembra 2026"
 illustration_caption: "50. člen velja od 2. avgusta 2026, danska navodila so izšla 10. decembra. Graf: The Euro Post. Vira: Digitaliseringsstyrelsen in EUR-Lex."
 illustration_credit: The Euro Post

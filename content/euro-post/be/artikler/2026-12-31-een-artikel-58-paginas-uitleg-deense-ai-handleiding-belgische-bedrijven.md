@@ -12,7 +12,7 @@ country: be
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-nl.svg
 illustration_alt: "Tijdlijn voor artikel 50 van de gedragscode van de Commissie op 10 juni 2026 tot de Deense handleiding op 10 december 2026"
 illustration_caption: "De regels van artikel 50 gelden sinds 2 augustus 2026, de Deense handleiding verscheen pas op 10 december 2026. Grafiek: The Euro Post. Bron: Digitaliseringsstyrelsen en EUR-Lex."
 illustration_credit: The Euro Post

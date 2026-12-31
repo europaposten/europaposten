@@ -12,7 +12,7 @@ country: se
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-sv.svg
 illustration_alt: "Tidslinje för artikel 50 från kommissionens uppförandekod den 10 juni 2026 till den danska vägledningen den 10 december 2026"
 illustration_caption: "Reglerna i artikel 50 gäller sedan den 2 augusti 2026, den danska vägledningen kom först den 10 december 2026. Grafik: The Euro Post. Källa: Digitaliseringsstyrelsen och EUR-Lex."
 illustration_credit: The Euro Post

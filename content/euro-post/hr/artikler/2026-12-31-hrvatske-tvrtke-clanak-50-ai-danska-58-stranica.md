@@ -12,7 +12,7 @@ country: hr
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-hr.svg
 illustration_alt: "Vremenska crta članka 50., od kodeksa Komisije 10. lipnja 2026. do danskih smjernica 10. prosinca 2026."
 illustration_caption: "Članak 50. vrijedi od 2. kolovoza 2026., a danske smjernice objavljene su 10. prosinca. Grafikon: The Euro Post. Izvori: Digitaliseringsstyrelsen i EUR-Lex."
 illustration_credit: The Euro Post

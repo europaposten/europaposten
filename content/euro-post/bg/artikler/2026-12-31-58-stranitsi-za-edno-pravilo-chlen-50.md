@@ -12,7 +12,7 @@ country: bg
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-bg.svg
 illustration_alt: "Хронология на член 50 от кодекса на Европейската комисия на 10 юни 2026 г. до датското ръководство на 10 декември 2026 г."
 illustration_caption: "Член 50 влезе в сила на 2 август 2026 г., а датското ръководство дойде на 10 декември. Графика: The Euro Post. Източник: Digitaliseringsstyrelsen и EUR-Lex."
 illustration_credit: The Euro Post

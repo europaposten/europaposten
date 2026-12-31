@@ -12,7 +12,7 @@ country: lt
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-lt.svg
 illustration_alt: "50 straipsnio laiko juosta nuo Komisijos 2026 m. birželio 10 d. kodekso iki Danijos 2026 m. gruodžio 10 d. vadovo"
 illustration_caption: "50 straipsnis taikomas nuo 2026 m. rugpjūčio 2 d.; Danijos vadovas išleistas gruodžio 10 d. Grafikas: The Euro Post. Šaltinis: Digitaliseringsstyrelsen ir EUR-Lex."
 illustration_credit: The Euro Post

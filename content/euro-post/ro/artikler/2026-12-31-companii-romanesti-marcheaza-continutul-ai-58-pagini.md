@@ -12,7 +12,7 @@ country: ro
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-ro.svg
 illustration_alt: "Cronologia articolului 50, de la codul Comisiei din 10 iunie 2026 până la ghidul danez din 10 decembrie 2026"
 illustration_caption: "Articolul 50 se aplică din 2 august 2026; ghidul danez a apărut pe 10 decembrie. Grafic: The Euro Post. Sursa: Digitaliseringsstyrelsen și EUR-Lex."
 illustration_credit: The Euro Post

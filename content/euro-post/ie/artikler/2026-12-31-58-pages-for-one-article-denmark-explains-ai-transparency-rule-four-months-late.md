@@ -12,7 +12,7 @@ country: ie
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-en.svg
 illustration_alt: "Timeline for Article 50 from the Commission's code of practice on 10 June 2026 to the Danish guide on 10 December 2026"
 illustration_caption: "The Article 50 rules have applied since 2 August 2026, while the Danish guide only appeared on 10 December 2026. Chart: The Euro Post. Source: Digitaliseringsstyrelsen and EUR-Lex."
 illustration_credit: The Euro Post

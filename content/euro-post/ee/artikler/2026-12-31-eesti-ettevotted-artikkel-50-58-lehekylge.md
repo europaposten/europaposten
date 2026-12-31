@@ -12,7 +12,7 @@ country: ee
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-et.svg
 illustration_alt: "Artikkel 50 ajajoon komisjoni 10. juuni 2026 koodeksist Taani 10. detsembri 2026 juhendini"
 illustration_caption: "Artikkel 50 kehtib alates 2. augustist 2026; Taani juhend ilmus 10. detsembril. Graafik: The Euro Post. Allikas: Digitaliseringsstyrelsen ja EUR-Lex."
 illustration_credit: The Euro Post

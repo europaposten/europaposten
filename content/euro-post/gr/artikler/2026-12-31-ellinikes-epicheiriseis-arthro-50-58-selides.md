@@ -12,7 +12,7 @@ country: gr
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-el.svg
 illustration_alt: "Χρονολόγιο του άρθρου 50 από τον κώδικα της Επιτροπής στις 10 Ιουνίου 2026 έως τον δανικό οδηγό στις 10 Δεκεμβρίου 2026"
 illustration_caption: "Το άρθρο 50 εφαρμόζεται από τις 2 Αυγούστου 2026· ο δανικός οδηγός εκδόθηκε στις 10 Δεκεμβρίου. Γράφημα: The Euro Post. Πηγή: Digitaliseringsstyrelsen και EUR-Lex."
 illustration_credit: The Euro Post

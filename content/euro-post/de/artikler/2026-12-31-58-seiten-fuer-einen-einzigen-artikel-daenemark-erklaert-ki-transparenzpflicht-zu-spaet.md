@@ -12,7 +12,7 @@ country: de
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-de.svg
 illustration_alt: "Zeitstrahl zu Artikel 50 vom Verhaltenskodex der Kommission am 10. Juni 2026 bis zur dänischen Anleitung am 10. Dezember 2026"
 illustration_caption: "Die Regeln des Artikels 50 gelten seit dem 2. August 2026, die dänische Anleitung erschien erst am 10. Dezember 2026. Grafik: The Euro Post. Quelle: Digitaliseringsstyrelsen und EUR-Lex."
 illustration_credit: The Euro Post
