@@ -1,48 +1,48 @@
 ---
-title: "Malta has the EU's second-cheapest household electricity at 12.68 cent"
+title: "Malta għandha t-tieni l-irħas elettriku għad-djar fl-UE bi 12,68 ċenteżmu"
 slug: electricity-price-malta-second-cheapest-eu
 date: 2026-12-31
 author: The Euro Post
 section: oekonomi
 type: Nyhed
-kicker: EU chart
-summary: "Maltese households paid a provisional average of 12.68 euro cent per kWh in the first half of 2026, second cheapest in the EU. The EU average is 28.32 cent."
-lang: en
+kicker: Grafika tal-UE
+summary: "Id-djar Maltin ħallsu medja provviżorja ta' 12,68 ċenteżmu tal-euro għal kull kWh fl-ewwel nofs tal-2026, it-tieni l-irħas fl-UE. Il-medja tal-UE hija 28,32 ċenteżmu."
+lang: mt
 country: mt
 edition: euro-post
 story: elpris-eu-2026
 scope: eu
 illustration: elpris-eu-2026.svg
-illustrationAlt: "Bar chart of household electricity prices in all 27 EU countries in the first half of 2026, from Ireland at 38.71 euro cent per kWh to Hungary at 11.39. Denmark is highlighted in red at 23.75."
-illustrationCaption: "Household electricity prices, first half of 2026, including taxes and levies. Denmark highlighted. Chart: The Euro Post. Source: Eurostat nrg_pc_204."
+illustration_alt: "Grafika b'vireg tal-prezzijiet tal-elettriku għad-djar fis-27 pajjiż tal-UE fl-ewwel nofs tal-2026, mill-Irlanda bi 38,71 ċenteżmu tal-euro għal kull kWh sal-Ungerija bi 11,39. Id-Danimarka hija mmarkata bl-aħmar bi 23,75."
+illustration_caption: "Prezzijiet tal-elettriku għad-djar, l-ewwel nofs tal-2026, bit-taxxi. Id-Danimarka mmarkata. Grafika: The Euro Post. Sors: Eurostat nrg_pc_204."
 sources:
   - title: "Eurostat: Electricity prices for household consumers (nrg_pc_204)"
     url: https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
 api_data: content/data/elpris-eu-2026.json
 ---
 
-**In short:** Malta ranks 26th of 27 countries at a provisional 12.68 euro cent per kWh. Only Hungary, at 11.39 cent, is cheaper. A year earlier Malta's price was 12.61 cent. The EU average is 28.32 cent, more than double Malta's price.
+**Fil-qosor:** Malta tinsab fis-26 post minn 27 pajjiż bi prezz provviżorju ta' 12,68 ċenteżmu tal-euro għal kull kWh. L-Ungerija biss, bi 11,39 ċenteżmu, hija irħas. Sena ilu l-prezz ta' Malta kien 12,61 ċenteżmu. Il-medja tal-UE hija 28,32 ċenteżmu, aktar mid-doppju tal-prezz ta' Malta.
 
-## Denmark fell, Romania jumped
+## Id-Danimarka niżlet, ir-Rumanija telgħet
 
-The biggest fall was in Denmark, from 34.85 to 23.75 cent, because the tax element dropped from 16.62 to 4.86 cent. Denmark now ranks 17th, below the EU average. Romania rose most, from 19.18 to 28.36 cent. Ireland is most expensive at 38.71 cent, about three times Malta's price.
+L-akbar tnaqqis kien fid-Danimarka, minn 34,85 għal 23,75 ċenteżmu, għax il-parti tat-taxxa niżlet minn 16,62 għal 4,86 ċenteżmu. Id-Danimarka issa tinsab fis-17 post, taħt il-medja tal-UE. Ir-Rumanija telgħet l-aktar, minn 19,18 għal 28,36 ċenteżmu. L-Irlanda hija l-aktar għalja bi 38,71 ċenteżmu, madwar tliet darbiet il-prezz ta' Malta.
 
-| Country | 2025-S1 | 2026-S1 |
+| Pajjiż | 2025-S1 | 2026-S1 |
 | --- | ---: | ---: |
-| Ireland | 32.31 | 38.71 |
-| Malta | 12.61 | 12.68 |
-| Denmark | 34.85 | 23.75 |
-| EU average | 28.79 | 28.32 |
-| Hungary | 10.40 | 11.39 |
+| Irlanda | 32,31 | 38,71 |
+| Malta | 12,61 | 12,68 |
+| Danimarka | 34,85 | 23,75 |
+| Medja tal-UE | 28,79 | 28,32 |
+| Ungerija | 10,40 | 11,39 |
 
-## How the figures are calculated
+## Kif huma kkalkulati ċ-ċifri
 
-Eurostat publishes half-yearly prices (nrg_pc_204) for households using 2,500 to 4,999 kWh a year, including all taxes and levies. The latest period is the first half of 2026, updated on 19 October 2026; Malta's figure is provisional. These are period averages, not the price paid by one household on one day.
+Il-Eurostat jippubblika prezzijiet ta' kull sitt xhur (nrg_pc_204) għad-djar li jużaw minn 2.500 sa 4.999 kWh fis-sena, bit-taxxi kollha. L-aħħar perjodu huwa l-ewwel nofs tal-2026, aġġornat fid-19 ta' Ottubru 2026; iċ-ċifra ta' Malta hija provviżorja. Dawn huma medji tal-perjodu, mhux il-prezz ta' dar waħda f'jum wieħed.
 
 ## FAQ
 
-**How far below the EU average is Malta?**
-By 15.64 cent per kWh. At 4,000 kWh a year that is about 626 euro.
+**Kemm tinsab Malta taħt il-medja tal-UE?**
+Bi 15,64 ċenteżmu għal kull kWh. B'4.000 kWh fis-sena dan huwa madwar 626 euro.
 
-**Which country is most expensive?**
-Ireland, at 38.71 cent per kWh.
+**Liema pajjiż huwa l-aktar għali?**
+L-Irlanda, bi 38,71 ċenteżmu għal kull kWh.
