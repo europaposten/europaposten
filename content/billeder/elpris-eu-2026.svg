@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 900" width="1080" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1080" height="900" fill="#ffffff"/>
+<text x="40" y="44" font-size="30" font-weight="700" fill="#14213d">Elpriser for husstande i EU, 2026-S1</text>
+<text x="40" y="72" font-size="17" fill="#444444">Eurocent pr. kWh, inkl. afgifter og moms, 2.500-4.999 kWh/år. Danmark fremhævet.</text>
+<g font-size="16" fill="#14213d">
+<text x="40" y="104">IE</text><rect x="90" y="90" width="760" height="18" fill="#9db8d2"/><text x="860" y="104">38,71</text>
+<text x="40" y="132">DE</text><rect x="90" y="118" width="711" height="18" fill="#9db8d2"/><text x="811" y="132">36,18</text>
+<text x="40" y="160">BE</text><rect x="90" y="146" width="702" height="18" fill="#9db8d2"/><text x="802" y="160">35,75</text>
+<text x="40" y="188">AT</text><rect x="90" y="174" width="640" height="18" fill="#9db8d2"/><text x="740" y="188">32,60</text>
+<text x="40" y="216">IT</text><rect x="90" y="202" width="617" height="18" fill="#9db8d2"/><text x="717" y="216">31,42</text>
+<text x="40" y="244">SE</text><rect x="90" y="230" width="602" height="18" fill="#9db8d2"/><text x="702" y="244">30,62</text>
+<text x="40" y="272">PL</text><rect x="90" y="258" width="589" height="18" fill="#9db8d2"/><text x="689" y="272">29,99</text>
+<text x="40" y="300">CZ</text><rect x="90" y="286" width="566" height="18" fill="#9db8d2"/><text x="666" y="300">28,84</text>
+<text x="40" y="328">RO</text><rect x="90" y="314" width="557" height="18" fill="#9db8d2"/><text x="657" y="328">28,36</text>
+<text x="40" y="356">FI</text><rect x="90" y="342" width="529" height="18" fill="#9db8d2"/><text x="629" y="356">26,94</text>
+<text x="40" y="384">CY</text><rect x="90" y="370" width="528" height="18" fill="#9db8d2"/><text x="628" y="384">26,88</text>
+<text x="40" y="412">ES</text><rect x="90" y="398" width="493" height="18" fill="#9db8d2"/><text x="593" y="412">25,09</text>
+<text x="40" y="440">FR</text><rect x="90" y="426" width="488" height="18" fill="#9db8d2"/><text x="588" y="440">24,85</text>
+<text x="40" y="468">NL</text><rect x="90" y="454" width="479" height="18" fill="#9db8d2"/><text x="579" y="468">24,40</text>
+<text x="40" y="496">LU</text><rect x="90" y="482" width="474" height="18" fill="#9db8d2"/><text x="574" y="496">24,15</text>
+<text x="40" y="524">EL</text><rect x="90" y="510" width="472" height="18" fill="#9db8d2"/><text x="572" y="524">24,01</text>
+<text x="40" y="552" font-weight="700">DK</text><rect x="90" y="538" width="466" height="18" fill="#c8102e"/><text x="566" y="552" font-weight="700">23,75</text>
+<text x="40" y="580">PT</text><rect x="90" y="566" width="465" height="18" fill="#9db8d2"/><text x="565" y="580">23,67</text>
+<text x="40" y="608">LV</text><rect x="90" y="594" width="425" height="18" fill="#9db8d2"/><text x="525" y="608">21,62</text>
+<text x="40" y="636">EE</text><rect x="90" y="622" width="416" height="18" fill="#9db8d2"/><text x="516" y="636">21,18</text>
+<text x="40" y="664">SI</text><rect x="90" y="650" width="416" height="18" fill="#9db8d2"/><text x="516" y="664">21,18</text>
+<text x="40" y="692">LT</text><rect x="90" y="678" width="397" height="18" fill="#9db8d2"/><text x="497" y="692">20,23</text>
+<text x="40" y="720">SK</text><rect x="90" y="706" width="390" height="18" fill="#9db8d2"/><text x="490" y="720">19,85</text>
+<text x="40" y="748">HR</text><rect x="90" y="734" width="357" height="18" fill="#9db8d2"/><text x="457" y="748">18,16</text>
+<text x="40" y="776">BG</text><rect x="90" y="762" width="263" height="18" fill="#9db8d2"/><text x="363" y="776">13,41</text>
+<text x="40" y="804">MT</text><rect x="90" y="790" width="249" height="18" fill="#9db8d2"/><text x="349" y="804">12,68</text>
+<text x="40" y="832">HU</text><rect x="90" y="818" width="224" height="18" fill="#9db8d2"/><text x="324" y="832">11,39</text>
+</g>
+<line x1="646" y1="84" x2="646" y2="842" stroke="#14213d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="652" y="84" font-size="15" fill="#14213d">EU 28,32</text>
+<text x="40" y="876" font-size="15" fill="#666666">Kilde: Eurostat nrg_pc_204. Graf: Europaposten/The Euro Post.</text>
+</svg>
