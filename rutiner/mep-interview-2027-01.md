@@ -12,8 +12,11 @@ spørgsmål/svar til citat, ingen opfundne svar.
 
 ## Hvorfor januar 2027 er et godt tidspunkt
 
-- Næste plenarsamling er 18.–21. januar 2027 i Strasbourg, og Parlamentet
-  vælger formand midt i perioden (afstemning ventet 19. januar).
+- Næste plenarsamling er 18.–21. januar 2027 i Strasbourg (Parlamentets
+  officielle kalender for 2027), og Parlamentet vælger formand midt i
+  perioden 19. januar 2027 (datoen annonceret af EPP-gruppen 9.12.2026 i
+  forbindelse med nomineringen af Roberta Metsola; tjekket 31.12.2026,
+  kilde: https://2eu.brussels/en/news/roberta-metsola-seeks-third-term-as-european-parliament-president-with-backing-from-epp-s-d-and-renew).
 - EU-budgettet 2028–2034 (MFF): Det Europæiske Råds forhandlinger er rykket
   til anden halvdel af januar 2027; Parlamentet kræver et budget svarende til
   1,27 % af EU's BNI plus 0,11 % til NextGenerationEU-gælden og vil ikke
@@ -21,8 +24,13 @@ spørgsmål/svar til citat, ingen opfundne svar.
 - De tre institutioner har underskrevet den fælles erklæring om
   lovgivningsprioriteter for 2027: MFF, opsparings- og investeringsunion,
   AI og digital suverænitet, forenkling (omnibus-pakker) og sikkerhed.
-- Digital euro: trilog-aftale er indgået, og Parlamentets afstemning ventes i
-  første halvår 2027.
+- Digital euro: Parlamentets og Rådets forhandlere nåede en foreløbig aftale
+  10.12.2026. Aftalen skal stadig vedtages formelt af Parlamentet og Rådet,
+  før den kan træde i kraft; Parlamentets pressemeddelelse sætter ingen dato
+  for afstemningen (tjekket 31.12.2026, kilde:
+  https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/).
+  Bemærk: Metsolas »afstemning i første halvår 2027« i pressemeddelelsen
+  16.12.2026 handlede om en frihandelsaftale, ikke om den digitale euro.
 
 Kilder: Europa-Parlamentets plenarside og pressemeddelelse 16.12.2026
 (Metsola til EU-lederne), fælles erklæring om lovgivningsprioriteter 2027
@@ -32,8 +40,11 @@ Kilder: Europa-Parlamentets plenarside og pressemeddelelse 16.12.2026
 ## Kandidater (prioriteret)
 
 Danske MEP'er først. Kontaktmail er den officielle
-@europarl.europa.eu-adresse (Parlamentets medlemsside linker den; adresserne
-er krydstjekket mod offentlige lister 31.12.2026).
+@europarl.europa.eu-adresse, som Parlamentets medlemsside for hvert medlem
+linker til (europarl.europa.eu/meps). Adresserne nedenfor følger
+Parlamentets faste mønster fornavn.efternavn@europarl.europa.eu og blev
+krydstjekket mod offentlige lister 31.12.2026; tjek altid den konkrete
+adresse på medlemssiden igen, før mailen sendes.
 
 ### 1. Christel Schaldemose (S&D, Socialdemokratiet) — førstevalg
 
@@ -105,8 +116,9 @@ vores læsere møder reglerne som forældre og som ansatte i virksomheder, der
 skal mærke AI-indhold. Syv korte spørgsmål, som du kan svare på til citat —
 gerne i få sætninger pr. svar:
 
-1. Parlamentet har sagt, at børn skal være mindst 16 for at bruge sociale
-   medier. Hvornår kan danske forældre regne med, at det bliver til lov?
+1. Parlamentet har vedtaget, at børn som udgangspunkt skal være mindst 16
+   for at bruge sociale medier. Hvornår kan danske forældre regne med, at
+   det bliver til lov?
 2. Hvad er den ene ting, platformene stadig slipper for let om ved i dag?
 3. Danmark brugte 58 sider på at forklare ét punkt i AI-forordningen, og
    vejledningen kom fire måneder for sent. Regulerer EU hurtigere, end
@@ -119,7 +131,7 @@ gerne i få sætninger pr. svar:
    taler om endnu?
 7. Hvad har overrasket dig mest i Parlamentet det seneste år?
 
-Passer det med svar senest fredag den 16. januar, så vi kan nå at bringe
+Passer det med svar senest fredag den 15. januar, så vi kan nå at bringe
 interviewet op til plenarsamlingen? Du får naturligvis dine citater til
 gennemsyn, før vi publicerer, og vi linker til interviewet, så du kan dele
 det. Svarer du hellere på engelsk, oversætter vi til de øvrige udgaver.
@@ -129,7 +141,15 @@ På forhånd tak.
 Med venlig hilsen
 Silas Grasø
 Chefredaktør, Europaposten
+redaktion@europaposten.dk
 europaposten.dk / theeuropost.eu
+
+Kilde til spørgsmål 1 (tjekket 31.12.2026): Parlamentet vedtog 26.11.2025
+en ikke-lovgivende rapport (483 for, 92 imod, 86 blanke) med forslag om en
+harmoniseret digital mindstealder på 16 år for sociale medier,
+videoplatforme og AI-ledsagere, med adgang for 13-16-årige med forældres
+samtykke. Ordfører var Christel Schaldemose selv. Kilde:
+https://www.europarl.europa.eu/news/en/press-room/20251120IPR31496/children-should-be-at-least-16-to-access-social-media-say-meps
 
 ## Hvis førstevalg siger nej eller ikke svarer
 
