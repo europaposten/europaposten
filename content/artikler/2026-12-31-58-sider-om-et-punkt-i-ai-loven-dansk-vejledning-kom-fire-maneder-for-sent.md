@@ -6,7 +6,7 @@ author: Europaposten
 section: politik
 type: Nyhed
 kicker: EU-graf
-summary: "Digitaliseringsstyrelsen har udgivet 58 sider om gennemsigtighedskravet i AI-forordningens artikel 50. Reglerne har gjaldt siden 2. august 2026, og vejledningen landede først 10. december."
+summary: "Digitaliseringsstyrelsen har udgivet 58 sider om gennemsigtighedskravet i AI-forordningens artikel 50. Reglerne har gældt siden 2. august 2026, og vejledningen landede først 10. december."
 lang: da
 country: dk
 edition: euro-post
@@ -34,7 +34,7 @@ Danske virksomheder, der bruger chatbots eller lægger AI-genererede billeder p�
 
 Det fik Mikkel Rosenvold til at skrive på X nytårsaftensdag: [»Staten har udgivet en 58 siders vejledning til hvordan danske virksomheder efterlever de nye EU-regler om brug af AI. Faktisk dækker vejledningen kun ét punkt (artikel 50) i EU-forordningen. Hvis man undrer sig over hvorfor europæiske virksomheder er bagud på AI og innovation behøver man ikke kigge videre.«](https://x.com/rosenvoldgeo/status/2138540113260900502) Det er hans kritik, ikke en konstatering fra myndighederne. Men tallene bag den er svære at komme udenom: 58 sider, ét punkt, over fire måneders forsinkelse i forhold til reglernes ikrafttræden.
 
-Vejledningen henvender sig til udbydere og idriftsættere i virksomheder og myndigheder. Rent privat brug er undtaget. Den deler artikel 50 op i fem krav. For det første skal brugere oplyses, når de taler med en chatbot eller et andet interaktivt system. For det andet skal syntetisk indhold mærkes maskinlæsbart. For det tredje gælder der oplysningskrav ved følelsesgenkendelse og biometrisk kategorisering. For det fjerde skal deepfakes oplyses som sådanne. Og for det femte skal visse AI-tekster om spørgsmål af offentlig interesse mærkes, med undtagelse når der har været menneskelig redaktionel kontrol.
+Vejledningen henvender sig til udbydere og idriftsættere i virksomheder og myndigheder. Rent privat brug er undtaget. Den deler artikel 50 op i fem krav. For det første skal brugere oplyses, når de taler med en chatbot eller et andet interaktivt system. For det andet skal syntetisk indhold mærkes maskinlæsbart. For det tredje gælder der oplysningskrav ved følelsesgenkendelse og biometrisk kategorisering. For det fjerde skal deepfakes oplyses som sådanne. Og for det femte skal visse AI-tekster om spørgsmål af offentlig interesse mærkes, undtagen når der har været menneskelig redaktionel kontrol.
 
 Tidslinjen er det ubehagelige. [Artikel 50 i forordning (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32024R1689) gælder fra 2. august 2026. For systemer, der allerede var på markedet før den dato, udløb overgangsfristen for maskinlæsbar mærkning 2. december 2026. Den danske vejledning kom altså også efter den frist. Digital Omnibus, forordning (EU) 2026/1744, udskød højrisikoreglerne, men ikke artikel 50. Gennemsigtighedskravet blev stående, mens den danske forklaring lod vente på sig.
 
