@@ -13,5 +13,5 @@
     <rect x="60" y="490" width="700" height="56" fill="#b3001b"/>
     <text x="780" y="528" font-size="28" font-weight="bold" fill="#1a1a1a">ca. 2.100 kr.</text>
   </g>
-  <text x="60" y="615" font-family="Arial, sans-serif" font-size="20" fill="#666666">Jævnt forbrug over døgnet og året, vinter- og sommertarif. Kilde: Energinet/DataHub, Europapostens beregning.</text>
+  <text x="60" y="615" font-family="Arial, sans-serif" font-size="18" fill="#666666">Jævnt forbrug over døgnet og året, vinter- og sommertarif. Kilde: Energinet/DataHub, Europapostens beregning.</text>
 </svg>
