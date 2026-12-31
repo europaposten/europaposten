@@ -209,7 +209,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 def card(a, root, size="normal", priority=False):
     tag = "h2" if size == "lead" else "h3"; kicker = a.section_name if (a.kicker or a.section_name).casefold() == a.type_name.casefold() else (a.kicker or a.section_name)
     sizes = {"lead": images.SIZES_LEAD, "side": images.SIZES_SIDE, "list": images.SIZES_LIST}.get(size, images.SIZES_CARD)
-    img = images.picture_html(a.image_url, a.illustration_alt or a.title, sizes=sizes, css_class="teaser-img",
+    img = images.picture_html(a.image_url, a.illustration_alt or a.title, sizes=sizes, css_class="teaser-img teaser-img-graf" if build.is_graphic(a) else "teaser-img",
                               lazy=not priority, priority=priority, esc=build.esc) if a.illustration else ""
     return f"""<article class="teaser teaser-{size}">
   <a class="teaser-link" href="{root}{a.url}">{img}

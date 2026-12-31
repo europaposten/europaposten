@@ -15,6 +15,39 @@ class ThinEditionTests(unittest.TestCase):
         cls.arts = load_all_articles()
         cls.out = OUT
 
+    def _restore_thin_threshold(self, old):
+        if old is None:
+            SITE.pop("thin_edition_min_articles", None)
+        else:
+            SITE["thin_edition_min_articles"] = old
+
+    def _assert_thin_path_with_raised_threshold(self):
+        """Når ingen udgave er tynd, må testen ikke fejle på dagens artikeltal.
+
+        Thin-stien tjekkes stadig: hæv tærsklen over alle nuværende udgaver og
+        kræv, at edition_is_thin/edition_robots så behandler dem som tynde.
+        """
+        from euro_post import render
+
+        old = SITE.get("thin_edition_min_articles")
+        try:
+            max_count = max((len(self.arts[ed["cc"]]) for ed in EDITIONS), default=0)
+            SITE["thin_edition_min_articles"] = max_count + 1
+            self.assertGreater(thin_min_articles(), max_count)
+            for ed in EDITIONS:
+                arts = self.arts[ed["cc"]]
+                self.assertTrue(
+                    render.edition_is_thin(arts),
+                    f"{ed['cc']}: skal være tynd når tærsklen er hævet over alle udgaver",
+                )
+                self.assertEqual(render.edition_robots(arts), "noindex, follow", ed["cc"])
+            self.assertTrue(render.edition_is_thin([]))
+            self.assertEqual(render.edition_robots([]), "noindex, follow")
+            self.assertFalse(render.edition_is_thin([None] * (max_count + 1)))
+            self.assertIsNone(render.edition_robots([None] * (max_count + 1)))
+        finally:
+            self._restore_thin_threshold(old)
+
     def test_threshold_er_konfigurerbar(self):
         self.assertEqual(thin_min_articles(), int(SITE.get("thin_edition_min_articles", 5)))
         self.assertGreaterEqual(thin_min_articles(), 1)
@@ -26,7 +59,7 @@ class ThinEditionTests(unittest.TestCase):
             SITE["thin_edition_min_articles"] = 1
             self.assertFalse(render.edition_is_thin([None] * 2))
         finally:
-            SITE["thin_edition_min_articles"] = old
+            self._restore_thin_threshold(old)
 
     def test_tynde_udgaver_er_noindex_paa_forside_og_sektion(self):
         found_thin = False
@@ -43,8 +76,9 @@ class ThinEditionTests(unittest.TestCase):
             else:
                 found_thick = True
                 self.assertNotIn("noindex", front, ed["cc"])
-        self.assertTrue(found_thin)
         self.assertTrue(found_thick)
+        if not found_thin:
+            self._assert_thin_path_with_raised_threshold()
 
     def test_artikler_forbliver_indekserbare(self):
         for ed in EDITIONS:
@@ -58,15 +92,22 @@ class ThinEditionTests(unittest.TestCase):
         index = (self.out / "sitemap.xml").read_text(encoding="utf-8")
         robots = (self.out / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("https://theeuropost.eu/sitemap-hub.xml", index)
+        found_thin = False
+        found_thick = False
         for ed in EDITIONS:
             loc = f"https://theeuropost.eu/{ed['cc']}/sitemap.xml"
             if edition_is_thin(self.arts[ed["cc"]]):
+                found_thin = True
                 self.assertNotIn(loc, index, ed["cc"])
                 self.assertNotIn(f"Sitemap: {loc}", robots, ed["cc"])
             else:
+                found_thick = True
                 self.assertIn(loc, index, ed["cc"])
                 self.assertIn(f"Sitemap: {loc}", robots, ed["cc"])
             self.assertTrue((self.out / ed["cc"] / "sitemap.xml").is_file())
+        self.assertTrue(found_thick)
+        if not found_thin:
+            self._assert_thin_path_with_raised_threshold()
 
 
 if __name__ == "__main__":

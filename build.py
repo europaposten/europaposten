@@ -929,6 +929,8 @@ def is_graphic(a: Article) -> bool:
     if not a.illustration:
         return False
     name = a.illustration.lower()
+    if name.split("?")[0].endswith(".svg"):
+        return True
     credit = (a.illustration_credit or "").lower()
     alt = (a.illustration_alt or "").lower()
     caption = (a.illustration_caption or "").lower()
