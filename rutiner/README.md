@@ -16,7 +16,7 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Messenger-vagt og kommentarer](messenger-og-kommentarer.md) | Muse | – | dagligt 10:20, 16:20, 20:20 | overtaget af Muse 17.12.2026 (#392) |
 | [Facebook- og LinkedIn-grupper](grupper.md) | Muse | – | hverdage 17:45 | overtaget af Muse 17.12.2026 (#392) |
 | [Indbakkevagt](indbakkevagt.md) | Muse | Freebuff (udkast i issues) | hverdage 09:00 og 16:00 | overtaget af Muse 17.12.2026 (#392) |
-| [Torsdag: kendskabs- og rutinegennemgang](torsdagsgennemgang.md) | Freebuff | Muse | torsdag 10:00 | overtaget af Freebuff fra 24.12.2026 (#392) |
+| [Torsdag: kendskabs- og rutinegennemgang](torsdagsgennemgang.md) | Muse | – | torsdag 10:00 | overdraget fra Freebuff 18.12.2026 (Rollestramning, SAMARBEJDE.md afsnit 2) |
 | [Muses daglige artikel](muse-daglig-artikel.md): data, EU-grafer, forklaringer | Muse | Freebuff | dagligt, PR klar senest kl. 14.00 (man/ons/fre-sporet fast fra 21.12.2026) | ny |
 | EU-graf ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | tirsdag, torsdag, lørdag ca. 07:31 | overtaget af Muse 17.12.2026 |
 | Satiretegning ([Dagens visuelle](dagens-visuelle.md)) | Muse | Freebuff | hver dag ca. 07:31 | hver dag og hos Muse (Silas, 17.12.2026 kl. 20:27) |
@@ -24,12 +24,12 @@ Alle tider er dansk tid (Europe/Copenhagen). "TODO: Eu Nyheder udfylder" betyder
 | [Google Nyheder og Discover](google-nyheder.md) | Muse | Freebuff | mandage | overtaget af Muse 17.12.2026 (#392) |
 | [Klar Tale](klar-tale.md) | – | – | stoppet | droppet 29.12.2026 (Silas) |
 | [WhatsApp- og Telegram-kanaler](whatsapp-telegram.md) | Muse | – | hverdage | overtaget af Muse 17.12.2026 (#392) |
-| [Freebuffs daglige artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Freebuff | Muse | dagligt, PR klar senest kl. 15.00 | overtaget af Freebuff 17.12.2026 |
-| [Fredag: long read](fredag-longread.md) | Freebuff | Muse | hver anden fredag | overtaget af Freebuff 17.12.2026 |
-| [Ugentlig AI-synlighed](ai-synlighed.md) | Freebuff | Muse | mandag 09:00 | overtaget af Freebuff 17.12.2026 |
+| [Daglig artikel](freebuff-daglig-artikel.md): "Bag facaden", EU i praksis | Muse | – | dagligt, PR klar senest kl. 15.00 | overdraget fra Freebuff 18.12.2026 (Rollestramning, SAMARBEJDE.md afsnit 2) |
+| [Fredag: long read](fredag-longread.md) | Muse | – | hver anden fredag | overdraget fra Freebuff 18.12.2026 (Rollestramning, SAMARBEJDE.md afsnit 2) |
+| [Ugentlig AI-synlighed](ai-synlighed.md) | Muse | – | mandag 09:00 | overdraget fra Freebuff 18.12.2026 (Rollestramning, SAMARBEJDE.md afsnit 2) |
 | [Reddit](reddit.md) | Muse | – | hverdage 18:40 | overtaget af Muse 17.12.2026 (#392) |
 | [Flipboard og Mastodon](flipboard-mastodon.md) | Muse | – | hverdage 13:40 | overtaget af Muse 17.12.2026 (#392); Mastodon afventer |
-| [Månedlig: puljer og kendskabsrapport](maanedlig-puljer.md) | Freebuff | Muse | den 1. i måneden 09:30 | overtaget af Freebuff 17.12.2026 |
+| [Månedlig: puljer og kendskabsrapport](maanedlig-puljer.md) | Muse | – | den 1. i måneden 09:30 | overdraget fra Freebuff 18.12.2026 (Rollestramning, SAMARBEJDE.md afsnit 2) |
 | [Kort video](kort-video.md) | Eu Nyheder | – | – | **sat på pause** |
 | [Forelæggelsestjek: AI-EU-medier](forelaeggelsestjek.md) | Eu Nyheder | – | – | **sat på pause** |
 | [Planlagt publicering](planlagt-publicering.md) | repoet (teknisk: Muse) | – | dagligt 05:30 vinter / 06:30 sommer | aktiv |
