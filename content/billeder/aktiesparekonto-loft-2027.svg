@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#f7f3ea"/>
+<defs><pattern id="hatch" width="10" height="10" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e07a2f"/><line x1="0" y1="0" x2="0" y2="10" stroke="#f7f3ea" stroke-width="3"/></pattern></defs>
+<text x="60" y="70" font-family="Georgia,serif" font-size="40" font-weight="bold" fill="#14213d">Aktiesparekonto: indbetalingsloft (kr.)</text>
+<text x="60" y="112" font-family="Arial,sans-serif" font-size="24" fill="#444">Blå = gældende loft · Skraveret orange = skatteaftale 12.11.2026, endnu ikke lov</text>
+<line x1="70" y1="560" x2="1130" y2="560" stroke="#14213d" stroke-width="3"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="110" y="421" width="150" height="139" fill="#1d4e89"/><text x="185" y="405" font-size="30" font-weight="bold" fill="#14213d">174.200</text><text x="185" y="600" font-size="28" fill="#14213d">2026</text>
+<rect x="320" y="417" width="150" height="143" fill="#1d4e89"/><text x="395" y="401" font-size="30" font-weight="bold" fill="#14213d">179.300</text><text x="395" y="600" font-size="28" fill="#14213d">2027*</text>
+<rect x="530" y="354" width="150" height="206" fill="url(#hatch)"/><text x="605" y="338" font-size="30" font-weight="bold" fill="#14213d">257.300</text><text x="605" y="600" font-size="28" fill="#14213d">2027</text>
+<rect x="740" y="293" width="150" height="267" fill="url(#hatch)"/><text x="815" y="277" font-size="30" font-weight="bold" fill="#14213d">334.300</text><text x="815" y="600" font-size="28" fill="#14213d">2028</text>
+<rect x="950" y="148" width="150" height="412" fill="url(#hatch)"/><text x="1025" y="132" font-size="30" font-weight="bold" fill="#14213d">514.600</text><text x="1025" y="600" font-size="28" fill="#14213d">2029</text>
+</g>
+<text x="60" y="645" font-family="Arial,sans-serif" font-size="21" fill="#555">* Gældende fra 1.1.2027, indtil Folketinget vedtager aftalen. 2028-2029 i 2027-niveau, indekseres. Kilde: Skat.dk og Skatte- og Vækstministeriet.</text>
+</svg>
