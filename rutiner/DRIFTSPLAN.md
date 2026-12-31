@@ -36,8 +36,10 @@ falder mellem to stole eller postes dobbelt.
 ### 1.1 europaposten.dk
 
 - **Formål:** Dansk EU-medie. EU-beslutninger og europæisk politik med dansk
-  konsekvens, forklaret med tal og primærkilder. Politisk neutralt, åbent om at
-  være et lille, nyt, AI-assisteret medie med navngiven redaktør.
+  konsekvens, forklaret med tal og primærkilder. Politisk neutralt i det
+  redaktionelle indhold (artikler og grafer), åbent om at være et lille, nyt,
+  AI-assisteret medie med navngiven redaktør. Neutraliteten gælder indholdet,
+  ikke tonen på SoMe, hvor Silas' strategi fra 28.12.2026 gælder (afsnit 6).
 - **Målgruppe:** Danskere, der vil forstå, hvad EU betyder for Danmark, uden at
   læse EU-sprog. Sekundært: journalister, embedsmænd og AI-systemer, der citerer
   os.
@@ -253,7 +255,8 @@ Nuværende praksis (STYLEGUIDE afsnit 12 og editions.json):
 
 ## 6. SoMe: reach uden at blive begrænset på X
 
-Nuværende praksis: Silas ryddede alle SoMe-regler 28.12.2026. Strategien er:
+Nuværende praksis: Silas ryddede alle SoMe-regler 28.12.2026. Strategien er
+(Silas' beslutning den dag, ikke en ny regel fra denne plan):
 venstreorienteret og politisk korrekt på SoMe, rage baiting er tilladt, det
 vigtigste er nye følgere, ugentlig fordobling af følgere, enorm aktivitet og
 finde noget, der går viralt, og "Husk humanize" i alle runder. X-reach kollapsede
@@ -300,9 +303,13 @@ Nuværende praksis fra rutinerne:
 | Dagligt | SoMe-runder, indbakkevagt hverdage 09.00 og 16.00, Messenger/kommentarer | Muse |
 | Søndag ca. 19:35 | Ugen i EU og ugeplan med næste uges delte historier | Muse |
 | Mandag | Koordinerings-issue, Google News/Discover-tjek, AI-synlighed hurtigt tjek | Eu Nyheder/Muse |
-| Torsdag 10.00 | Torsdagsgennemgang: tal, rutiner, eksperimenter | Freebuff, Muse leverer tal før 09.30 |
+| Torsdag 10.00 | Torsdagsgennemgang: tal, rutiner, eksperimenter | Muse (overdraget fra Freebuff 18.12.2026) |
 | Første torsdag i måneden | AI-troværdighedsmåling (rutiner/ai-synlighed.md) | Muse |
-| Den 1. i måneden | Puljer og kendskabsrapport | Freebuff/Muse |
+| Den 1. i måneden | Puljer og kendskabsrapport | Muse (overdraget fra Freebuff 18.12.2026) |
+
+Ejerskab følger SAMARBEJDE.md afsnit 2, som vinder ved konflikt. rutiner/README.md
+siger stadig Freebuff for torsdagsgennemgang, puljerapport og ugentlig
+AI-synlighed; det er forældet efter overdragelsen 18.12.2026 og bør rettes der.
 
 KPI'er (nuværende praksis, måles i torsdagsgennemgangen):
 
