@@ -58,7 +58,7 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 .teaser-link{text-decoration:none;display:block}
 .teaser-link:hover .teaser-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .teaser-title{font-family:var(--serif);font-weight:700;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
-.teaser-summary{margin:0;color:#333} .teaser-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 10px}
+.teaser-summary{margin:0;color:#333} .teaser-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 10px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px}
 .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .teaser-normal,.teaser-small{border-top:1px solid var(--line);padding-top:14px}
@@ -335,5 +335,5 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 @media print{.header-icon,.site-menu{display:none!important}.masthead .brand{display:block}}
 
 /* Graf-standard 31.12.2026: grafer/SVG/tegninger beskæres ALDRIG; fast 16/9, contain, #f7f2e7. Kun rene fotos maa bruge cover. */
-.teaser-img-graf{aspect-ratio:16/9;object-fit:contain;background:#f7f2e7}
+.teaser-img-graf{height:auto;aspect-ratio:16/9;object-fit:contain;background:#f7f2e7}
 .story-illustration img{max-width:100%;height:auto;object-fit:contain}
