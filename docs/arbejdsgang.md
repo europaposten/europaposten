@@ -5,7 +5,7 @@ Europaposten udgives via GitHub. Ændringer kommer ind via pull requests, som **
 Planlagte artikler (`draft: ja` med en dato, der er nået) publiceres dagligt kl. 05:30 dansk vintertid (06:30 sommertid).
 
 ## Tjek af pull requests
-- Workflowet "Tjek PR" (`.github/workflows/pr-tjek.yml`) kører på hver PR: `python3 -m unittest discover -s tests`, `python3 build.py`, `python3 build_euro_post.py`, `python3 scripts/scope_tjek.py`, `python3 scripts/tjek_fyrvaerkeri.py`, `node --test workers/theeuropost/test/*.test.js`, MCP-tests og `python3 scripts/stil_tjek.py` på ændrede Markdown-filer i `content/`.
+- Workflowet "Tjek PR" (`.github/workflows/pr-tjek.yml`) kører på hver PR: `python3 -m unittest discover -s tests`, `python3 build.py`, `python3 build_euro_post.py`, `python3 scripts/scope_tjek.py`, `python3 scripts/tjek_fyrvaerkeri.py`, `node --test workers/theeuropost/test/*.test.js`, MCP-tests (`npm ci`, `npm test`, `npm run smoke` i `workers/mcp`), validering af `server.json` og `python3 scripts/stil_tjek.py` på ændrede Markdown-filer i `content/`. På ændrede artikler i `content/artikler/` kører også `python3 scripts/primaerkilde_tjek.py`.
 - Workflowet merger ikke. Revieweren merger, når tjekket er grønt og indholdet er i orden.
 - Det tidligere auto-merge-workflow (for grene `auto/...` og labelen `auto-merge`) blev fjernet 17.12.2026.
 
