@@ -1,8 +1,8 @@
 # Torsdag: kendskabs- og rutinegennemgang
 
 - **Status:** aktiv
-- **Ejer:** Freebuff fra torsdag 24.12.2026. Overdraget fra Eu Nyheder 17.12.2026 (#392), efter Silas' beslutning kl. 18:02.
-- **Reserve:** Muse
+- **Ejer:** Muse (overdraget fra Freebuff 18.12.2026, "Rollestramning 18.12.2026", SAMARBEJDE.md afsnit 2; før det Eu Nyheder til 17.12.2026, #392)
+- **Reserve:** –
 - **Kører:** torsdag kl. 10:00 (±15 min)
 
 ## Hvad den gør

@@ -1,15 +1,15 @@
 # Fredag: long read
 
 - **Status:** aktiv for long read. X-artikelserien er stoppet 17.12.2026.
-- **Ejer:** Freebuff (overtaget fra Eu Nyheder 17.12.2026, #375)
-- **Reserve:** Muse
-- **Kører:** fredage. Long read hver anden fredag: 18.12.2026, 01.01.2027 og så videre. Tidspunkt: TODO: Freebuff vælger (før kl. 06:17 hos Eu Nyheder)
+- **Ejer:** Muse (overdraget fra Freebuff 18.12.2026, "Rollestramning 18.12.2026", SAMARBEJDE.md afsnit 2; før det Eu Nyheder til 17.12.2026, #375)
+- **Reserve:** –
+- **Kører:** fredage. Long read hver anden fredag: 18.12.2026, 01.01.2027 og så videre.
 
 ## Hvad den gør
 Skriver en baggrundsartikel på 2.500–4.000 ord med EU-vinkel og dansk relevans, hvis der ikke allerede ligger en færdig baggrundsartikel.
 
 ## Output
-PR fra `freebuff/longread-...` med artiklen, som bliver forsidens tophistorie. SoMe-tekster til Muse.
+PR fra `muse/longread-...` med artiklen, som bliver forsidens tophistorie. SoMe-tekster til de kanaler, der poster artiklen.
 
 ## Regler
 - Overdragelse: Freebuff skrev "Overtaget: longread 18.12 fra 17.12." i #375 den 17.12.2026 kl. 12:54. Eu Nyheder skriver ikke longreaden.
