@@ -146,6 +146,8 @@ def build():
         data_dato = data_kilde_dato() or i18n_dato
         seneste_artikel = arts[0].modified.isoformat() if arts else i18n_dato
         lastmods = {"": seneste_artikel}
+        for a in arts:
+            lastmods[a.url] = a.modified.isoformat()
         for slug, name in sections.items():
             sa = [a for a in arts if a.section == slug]
             write(dest / "sektion" / slug / "index.html",
