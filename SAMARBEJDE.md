@@ -91,11 +91,20 @@ Eu Nyheder og Muse skriver artikler. Freebuff skriver ikke artikler (se "Rollest
 - **Eget land er hovedvinklen (Silas, 31.12.2026).** Den, der skriver en udgaves version af en delt historie, skriver om udgivelsens eget land: dets tilsyn og vejledning eller mangel på samme, hvad reglen betyder for landets virksomheder og borgere, dets frister og debat. Andre lande er kun eksempel, aldrig hovedhistorien; Danmark får højst ét kort eksempelafsnit i de øvrige 26 udgaver, også når historien udspringer af en dansk sag. Overskriften bærer den lokale vinkel og nævner ikke et fremmed land. `tests/test_lokal_vinkel.py` håndhæver det i CI.
 
 **MEP-mailinterview hver måned (Silas, 31.12.2026):** Muse forsøger hver
-måned mailinterview med minimum ét MEP. Grundig forberedelse, skriv som en
-menneskelig journalist, korte spørgsmål der kan svares på til citat.
-Mailudkast sendes ikke uden Silas' godkendelse. Publiceres som artikel
-(dansk + relevante udgaver med lokal vinkel), ingen opfundne svar.
-Forberedelse/log: `rutiner/mep-interview-ÅÅÅÅ-MM.md`.
+måned mailinterview med minimum ét MEP og skriver som en menneskelig
+journalist. Godkendt struktur (Silas, 31.12.2026: "Det er en god struktur
+til spørgsmål"): (1) Find selv fakta først (afstemninger, lovtekst) — spørg
+aldrig om noget, der allerede står i teksten eller kan slås op. (2) Spørg
+dem, der stemte imod eller undlod at stemme, hvorfor — ikke alle. (3) Maks
+tre korte spørgsmål til citat: Hvorfor stemte du, som du gjorde? Hvad er
+din største bekymring? Har den endelige aftale ændret din holdning?
+(4) Interviewet behøver ikke være kritisk; ingen mikrofonholderi, ingen
+paragrafhysteri, ingen spørgsmål ude af kontekst. (5) Kort mail:
+præsentation i én sætning, fakta om deres stemme, spørgsmålene,
+underskrift; ingen omtale af The Euro Post i mailen. Mailudkast sendes
+ikke uden Silas' godkendelse. Publiceres som artikel (dansk + relevante
+udgaver med lokal vinkel), ingen opfundne svar. Forberedelse/log:
+`rutiner/mep-interview-ÅÅÅÅ-MM.md`.
 
 **Grænser:**
 - Højst 2-3 nye artikler om dagen i alt (se "Rollestramning 18.12.2026"), medmindre en sag fylder.

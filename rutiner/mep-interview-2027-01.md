@@ -1,170 +1,117 @@
-# MEP-mailinterview januar 2027 — forberedelse
+# MEP-mailinterview januar 2027 — log
 
-Status: UDKAST. Ingen mail er sendt. Udkastet nedenfor venter på Silas'
-godkendelse, før noget sendes (fast regel: ingen mail i Silas'/Europapostens
-navn uden hans udtrykkelige go til den konkrete mail).
+Status: Mail sendt 31.12.2026 til Kristoffer Storm og Henrik Dahl om den
+digitale euro. Svar afventes.
 
 Regel (Silas, 31.12.2026): Hver måned forsøges mailinterview med minimum ét
-MEP. Muse ejer det. Skriv som en menneskelig journalist: meget grundig
-forberedelse, korte spørgsmål, der kan svares på til citat. Interviewet
+MEP. Muse ejer det og skriver som en menneskelig journalist. Godkendt
+struktur (Silas, 31.12.2026: "Det er en god struktur til spørgsmål"):
+
+1. Find selv fakta først (afstemninger, lovtekst) — spørg aldrig om noget,
+   der allerede står i teksten eller kan slås op.
+2. Spørg dem, der stemte imod eller undlod at stemme, hvorfor — ikke alle.
+3. Maks tre korte spørgsmål til citat: Hvorfor stemte du, som du gjorde?
+   Hvad er din største bekymring? Har den endelige aftale ændret din
+   holdning?
+4. Interviewet behøver ikke være kritisk. Ingen mikrofonholderi, ingen
+   paragrafhysteri, ingen spørgsmål ude af kontekst.
+5. Kort mail: præsentation i én sætning, fakta om deres stemme,
+   spørgsmålene, underskrift. Ingen omtale af The Euro Post i mailen.
+
+Mailudkast holdes til Silas' godkendelse før afsendelse. Interviewet
 publiceres som artikel (dansk + relevante udgaver med lokal vinkel),
 spørgsmål/svar til citat, ingen opfundne svar.
 
-## Hvorfor januar 2027 er et godt tidspunkt
+## Januar 2027: den digitale euro
 
-- Næste plenarsamling er 18.–21. januar 2027 i Strasbourg (Parlamentets
-  officielle kalender for 2027), og Parlamentet vælger formand midt i
-  perioden 19. januar 2027 (datoen annonceret af EPP-gruppen 9.12.2026 i
-  forbindelse med nomineringen af Roberta Metsola; tjekket 31.12.2026,
-  kilde: https://2eu.brussels/en/news/roberta-metsola-seeks-third-term-as-european-parliament-president-with-backing-from-epp-s-d-and-renew).
-- EU-budgettet 2028–2034 (MFF): Det Europæiske Råds forhandlinger er rykket
-  til anden halvdel af januar 2027; Parlamentet kræver et budget svarende til
-  1,27 % af EU's BNI plus 0,11 % til NextGenerationEU-gælden og vil ikke
-  forhaste godkendelsen.
-- De tre institutioner har underskrevet den fælles erklæring om
-  lovgivningsprioriteter for 2027: MFF, opsparings- og investeringsunion,
-  AI og digital suverænitet, forenkling (omnibus-pakker) og sikkerhed.
-- Digital euro: Parlamentets og Rådets forhandlere nåede en foreløbig aftale
-  10.12.2026. Aftalen skal stadig vedtages formelt af Parlamentet og Rådet,
-  før den kan træde i kraft; Parlamentets pressemeddelelse sætter ingen dato
-  for afstemningen (tjekket 31.12.2026, kilde:
-  https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/).
-  Bemærk: Metsolas »afstemning i første halvår 2027« i pressemeddelelsen
-  16.12.2026 handlede om en frihandelsaftale, ikke om den digitale euro.
+Fakta fundet først: Parlamentet og Rådets forhandlere nåede en foreløbig
+aftale om den digitale euro 10.12.2026; aftalen skal stadig vedtages
+formelt (Parlamentets pressemeddelelse 10.12.2026:
+https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/).
+Ved afstemningen 9.7.2026 om forhandlingsmandatet (416 for, 169 imod, 22
+undlod; Parlamentets pressemeddelelse 9.7.2026:
+https://www.europarl.europa.eu/news/en/press-room/20260709IPR46412/)
+stemte de 15 danske MEP'er 12 for, én imod, én undlod, og én stemte ikke
+(navneafstemning: https://howtheyvote.eu/votes/195719, bygger på
+Parlamentets navneopråb):
 
-Kilder: Europa-Parlamentets plenarside og pressemeddelelse 16.12.2026
-(Metsola til EU-lederne), fælles erklæring om lovgivningsprioriteter 2027
-(EUR-Lex C/2026/6694), Parlamentets MFF-ordførere Mureșan/Tavares december
-2026.
+- Kristoffer Storm (ECR, Danmarksdemokraterne) var den eneste dansker, der
+  stemte imod.
+- Henrik Dahl (EPP, Liberal Alliance) undlod at stemme.
+- Majbritt Birkholm (PfE, Dansk Folkeparti) stemte ikke; grunden fremgår
+  ikke af afstemningsdata.
 
-## Kandidater (prioriteret)
+Derfor gik mailen til Storm og Dahl — ikke til alle 15 danske MEP'er.
 
-Danske MEP'er først. Kontaktmail er den officielle
-@europarl.europa.eu-adresse, som Parlamentets medlemsside for hvert medlem
-linker til (europarl.europa.eu/meps). Adresserne nedenfor følger
-Parlamentets faste mønster fornavn.efternavn@europarl.europa.eu og blev
-krydstjekket mod offentlige lister 31.12.2026; tjek altid den konkrete
-adresse på medlemssiden igen, før mailen sendes.
+Godkendelse og afsendelse: Silas valgte emnet (den digitale euro) og
+godkendte afsendelse til netop de to 31.12.2026 ("Send til Storm og
+Dahl") efter at have set spørgsmålene; han godkendte samtidig
+spørgsmålsstrukturen ovenfor. Mailene blev sendt 31.12.2026 kl. 16.05
+dansk tid fra silas.graso@gmail.com (Storm kl. 16:05:40, Dahl kl.
+16:05:47; verificeret i sendt post 31.12.2026, ingen bounce modtaget).
+Adresserne er Parlamentets standardformat
+fornavn.efternavn@europarl.europa.eu for de to medlemmer, hvis profiler
+er https://www.europarl.europa.eu/meps/en/257025/KRISTOFFER_STORM/home
+og https://www.europarl.europa.eu/meps/en/257028/HENRIK_DAHL/home
 
-### 1. Christel Schaldemose (S&D, Socialdemokratiet) — førstevalg
+### Sendt 31.12.2026 til Kristoffer Storm
 
-- christel.schaldemose@europarl.europa.eu
-- Parlamentets næstformand; ordfører for beskyttelse af mindreårige online og
-  formand for DSA-arbejdsgruppen; var DSA-ordfører.
-- Hvorfor nu: Digitaliseringsstyrelsens 58-siders vejledning om
-  AI-forordningens artikel 50 kom 10.12.2026, over fire måneder efter at
-  reglerne trådte i kraft — det skrev vi om 31.12. i alle 27 udgaver. Hun er
-  den dansker, der bedst kan svare på, om EU regulerer hurtigere, end
-  virksomhederne kan følge med, og hvad der sker med børn og sociale medier i
-  2027. Relevante udgaver: alle, med lokal vinkel på nationalt tilsyn.
+Til: kristoffer.storm@europarl.europa.eu
+Emne: Hvorfor stemte du imod den digitale euro?
 
-### 2. Niels Fuglsang (S&D, Socialdemokratiet)
+Kære Kristoffer Storm
 
-- niels.fuglsang@europarl.europa.eu
-- ITRE-udvalget (industri, forskning, energi) og FISC; ordfører på hurtigere
-  tilladelser til elnet og vedvarende energi (grids-pakken), foreløbig aftale
-  med Rådet 18.11.2026.
-- Hvorfor nu: Danske elpriser faldt under EU-gennemsnittet i 2026 (vores
-  artikel 31.12.). Han kan svare konkret på, hvad grids-pakken betyder for
-  danske elregninger og for vindmøller, der venter på nettilslutning.
+Jeg er chefredaktør på Europaposten, et dansk medie om EU. Du var den
+eneste danske MEP, der stemte imod den digitale euro den 9. juli. Aftalen
+faldt på plads den 10. december, og jeg vil gerne stille dig tre korte
+spørgsmål til citat:
 
-### 3. Morten Løkkegaard (Renew, Venstre)
-
-- morten.lokkegaard@europarl.europa.eu
-- ITRE, stedfortræder i ECON og IMCO; ordfører for betalingsdirektivet (PSD3),
-  aftale om bedre beskyttelse mod online-svindel december 2026.
-- Hvorfor nu: Digital euro og betalinger er 2027-sager, og han har stillet
-  skriftligt spørgsmål om uafhængig journalistik og fair betaling i AI-alderen
-  (oktober 2026) — oplagt at spørge en tidligere journalist, der nu lovgiver
-  om mediernes vilkår.
-
-### 4. Kira Marie Peter-Hansen (Greens/EFA, SF)
-
-- kira.peter-hansen@europarl.europa.eu
-- Næstformand for FISC (skatteunderudvalget), EMPL, stedfortræder i ECON og
-  JURI; ordfører for indskudsgaranti (DGSD).
-- Hvorfor nu: Aktiesparekonto-loftet og opsparings- og investeringsunionen er
-  2027-prioritet; hun kan svare på, om EU vil kopiere den danske/svenske
-  model, og hvad det betyder for almindelige danskeres opsparing.
-
-### 5. Sigrid Friis (Renew, Radikale Venstre)
-
-- sigrid.friis@europarl.europa.eu
-- ITRE, Renew-bestyrelsen.
-- Hvorfor nu: Energi og forsyningssikkerhed, russiske skyggeflåder og
-  sanktioner — sager, hvor Danmark er frontlinjestat i Østersøen.
-
-Reserve uden for Danmark, hvis alle fem siger nej: MFF-ordførerne Siegfried
-Mureșan (EPP, RO) og Carla Tavares (S&D, PT), fordi budgetforhandlingerne
-genoptages i januar.
-
-## Mailudkast til Christel Schaldemose (sendes ikke uden Silas' go)
-
-Emne: Kort mailinterview til Europaposten om børn, platforme og AI-reglerne
-
-Kære Christel Schaldemose
-
-Jeg skriver fra Europaposten, et dansk EU-medie, som siden december også
-udgiver The Euro Post med udgaver i alle 27 EU-lande. Vi dækker EU-beslutninger
-med dansk vinkel og med tal fra primære kilder — for nylig fx at
-Digitaliseringsstyrelsens vejledning om AI-forordningens artikel 50 først kom
-over fire måneder efter, at reglerne trådte i kraft.
-
-Jeg vil gerne lave et kort mailinterview med dig i januar. Du er den danske
-MEP, der sidder tættest på sagerne om børn online og platformenes ansvar, og
-vores læsere møder reglerne som forældre og som ansatte i virksomheder, der
-skal mærke AI-indhold. Syv korte spørgsmål, som du kan svare på til citat —
-gerne i få sætninger pr. svar:
-
-1. Parlamentet har vedtaget, at børn som udgangspunkt skal være mindst 16
-   for at bruge sociale medier. Hvornår kan danske forældre regne med, at
-   det bliver til lov?
-2. Hvad er den ene ting, platformene stadig slipper for let om ved i dag?
-3. Danmark brugte 58 sider på at forklare ét punkt i AI-forordningen, og
-   vejledningen kom fire måneder for sent. Regulerer EU hurtigere, end
-   virksomhederne kan følge med?
-4. Hvad skal en lille dansk virksomhed konkret gøre anderledes i 2027 på
-   grund af AI-reglerne?
-5. Budgetforhandlingerne genoptages i januar. Hvad er det vigtigste for
-   Danmark at få med i EU-budgettet 2028–2034?
-6. Hvad bliver den største EU-sag for danskerne i 2027, som næsten ingen
-   taler om endnu?
-7. Hvad har overrasket dig mest i Parlamentet det seneste år?
-
-Passer det med svar senest fredag den 15. januar, så vi kan nå at bringe
-interviewet op til plenarsamlingen? Du får naturligvis dine citater til
-gennemsyn, før vi publicerer, og vi linker til interviewet, så du kan dele
-det. Svarer du hellere på engelsk, oversætter vi til de øvrige udgaver.
-
-På forhånd tak.
+1. Hvorfor stemte du imod?
+2. Hvad er din største bekymring ved den digitale euro?
+3. Er der noget i den endelige aftale, der har ændret din holdning?
 
 Med venlig hilsen
 Silas Grasø
 Chefredaktør, Europaposten
-redaktion@europaposten.dk
-europaposten.dk / theeuropost.eu
+europaposten.dk
 
-Kilde til spørgsmål 1 (tjekket 31.12.2026): Parlamentet vedtog 26.11.2025
-en ikke-lovgivende rapport (483 for, 92 imod, 86 blanke) med forslag om en
-harmoniseret digital mindstealder på 16 år for sociale medier,
-videoplatforme og AI-ledsagere, med adgang for 13-16-årige med forældres
-samtykke. Ordfører var Christel Schaldemose selv. Kilde:
-https://www.europarl.europa.eu/news/en/press-room/20251120IPR31496/children-should-be-at-least-16-to-access-social-media-say-meps
+### Sendt 31.12.2026 til Henrik Dahl
 
-## Hvis førstevalg siger nej eller ikke svarer
+Til: henrik.dahl@europarl.europa.eu
+Emne: Hvorfor undlod du at stemme om den digitale euro?
 
-Samme form, tilpasset person og sag: Niels Fuglsang om elnet og elpriser,
-Morten Løkkegaard om betalinger, digital euro og medier, Kira Marie
-Peter-Hansen om opsparing og skat, Sigrid Friis om energi og Østersøen.
-Spørgsmål skrives om til den konkrete person — aldrig samme skabelon til alle.
-Én venlig påmindelse efter en uge, derefter næste kandidat. Log forsøg og svar
-i denne fil, så næste måned bygger videre i stedet for at starte forfra.
+Kære Henrik Dahl
 
-## Publicering
+Jeg er chefredaktør på Europaposten, et dansk medie om EU. Du undlod at
+stemme om den digitale euro den 9. juli. Aftalen faldt på plads den 10.
+december, og jeg vil gerne stille dig tre korte spørgsmål til citat:
 
-- Dansk artikel i content/artikler/ (ens på europaposten.dk og
-  theeuropost.eu/dk/), relevante udgaver med lokal vinkel — eget land først,
-  Danmark kun som eksempel.
+1. Hvorfor undlod du at stemme?
+2. Hvad er din største bekymring ved den digitale euro?
+3. Er der noget i den endelige aftale, der har ændret din holdning?
+
+Med venlig hilsen
+Silas Grasø
+Chefredaktør, Europaposten
+europaposten.dk
+
+## Historik: forkastede udkast 31.12.2026
+
+Første udkast var et mailinterview med Christel Schaldemose om børn,
+platforme og AI-reglerne med syv spørgsmål. Silas forkastede det: for
+mange spørgsmål, for meget paragrafhysteri, omtale af The Euro Post i
+mailen og spørgsmål, hvis svar allerede stod i lovforslaget (13-16-årige
+med forældresamtykke, alderskontrol via EU-app, personligt ansvar for
+platformchefer). Emnet blev skiftet til den digitale euro, og i stedet for
+at spørge alle danske MEP'er, om de støtter den — det kan slås op i
+afstemningen — blev mailen sendt til dem, der stemte imod eller undlod.
+
+## Opfølgning
+
+- Én venlig påmindelse efter en uge uden svar, derefter næste måneds emne.
+- Svar publiceres som artikel: dansk i `content/artikler/` (ens på
+  europaposten.dk og theeuropost.eu/dk/), relevante udgaver med lokal
+  vinkel — eget land først, Danmark kun som eksempel.
 - Spørgsmål og svar gengives til citat; redigering kun for længde og sprog,
   markeret hvor det sker. Ingen opfundne eller sammenklippede svar.
 - Illustration: portræt med gyldig licens eller graf; kredit og alt-tekst på
