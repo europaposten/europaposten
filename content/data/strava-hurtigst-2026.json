@@ -1,0 +1,57 @@
+{
+  "dataset": "strava-hurtigst-2026",
+  "story": "strava-hurtigst-2026",
+  "title": "Hurtigste lande på Strava 2026, gennemsnitstempo min/km",
+  "retrieved": "2026-12-31",
+  "sources": [
+    {
+      "name": "Runner's World: Denmark is the fastest country on Strava",
+      "url": "https://www.runnersworld.com/uk/news/a74575876/denmark-fastest-country-strava/"
+    },
+    {
+      "name": "Strava Year in Sport Trend Report 2026, pressemeddelelse 1.12.2026",
+      "url": "https://www.prnewswire.com/news-releases/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health-302953274.html"
+    }
+  ],
+  "unit": "minutes_per_km_average_pace_strava_users_only",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "DK",
+      "pace": "5:39",
+      "seconds_per_km": 339,
+      "note": "fastest fifth year in a row"
+    },
+    {
+      "rank": 2,
+      "country": "IE",
+      "pace": "5:44",
+      "seconds_per_km": 344
+    },
+    {
+      "rank": 3,
+      "country": "IT",
+      "pace": "5:45",
+      "seconds_per_km": 345
+    },
+    {
+      "rank": 4,
+      "country": "ES",
+      "pace": "5:48",
+      "seconds_per_km": 348
+    },
+    {
+      "rank": 5,
+      "country": "JP",
+      "pace": "5:50",
+      "seconds_per_km": 350
+    }
+  ],
+  "caveat": "Only runs logged on Strava, not whole populations. East African countries absent, likely reflecting app use rather than speed (Runner's World).",
+  "explanations_runners_world": [
+    "flat terrain, highest point Yding Skovhoj 172 m",
+    "running culture Copenhagen and Aarhus",
+    "fast races such as Copenhagen Marathon"
+  ],
+  "rerun_note": "Genkoer naeste december med Stravas nye Year in Sport-rapport."
+}
