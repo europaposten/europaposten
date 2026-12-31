@@ -134,15 +134,24 @@ Faste regler på tværs af typer:
   Pressenævnet (europaposten.dk; theeuropost.eu må ikke hævde det, før det er
   afklaret, STYLEGUIDE afsnit 5).
 - **MEP-mailinterview (Silas, 31.12.2026):** hver måned forsøges
-  mailinterview med minimum ét MEP. Muse ejer det: vælger kandidat (danske
-  MEP'er først, derefter relevante udvalgsformænd/ordførere), forbereder sig
-  meget grundigt og skriver som en menneskelig journalist — kort, konkret
-  henvendelse med 5-7 korte spørgsmål, der kan svares på til citat, aldrig
-  samme skabelon til alle. Mailudkast holdes til Silas' godkendelse før
-  afsendelse. Interviewet publiceres som artikel på dansk og i relevante
-  udgaver med lokal vinkel, spørgsmål/svar til citat, citater til gennemsyn
-  før publicering, ingen opfundne svar. Månedens forberedelse og log lægges
-  i `rutiner/mep-interview-ÅÅÅÅ-MM.md`.
+  mailinterview med minimum ét MEP. Muse ejer det og skriver som en
+  menneskelig journalist. Strukturen er godkendt af Silas 31.12.2026
+  ("Det er en god struktur til spørgsmål"):
+  1. Find selv fakta først (afstemninger, lovtekst) — spørg aldrig om noget,
+     der allerede står i teksten eller kan slås op.
+  2. Spørg dem, der stemte imod eller undlod at stemme, hvorfor — ikke alle.
+  3. Maks tre korte spørgsmål til citat: Hvorfor stemte du, som du gjorde?
+     Hvad er din største bekymring? Har den endelige aftale ændret din
+     holdning?
+  4. Interviewet behøver ikke være kritisk. Ingen mikrofonholderi, ingen
+     paragrafhysteri, ingen spørgsmål ude af kontekst.
+  5. Kort mail: præsentation i én sætning, fakta om deres stemme,
+     spørgsmålene, underskrift. Ingen omtale af The Euro Post i mailen.
+  Mailudkast holdes til Silas' godkendelse før afsendelse. Interviewet
+  publiceres som artikel på dansk og i relevante udgaver med lokal vinkel,
+  spørgsmål/svar til citat, citater til gennemsyn før publicering, ingen
+  opfundne svar. Månedens forberedelse og log lægges i
+  `rutiner/mep-interview-ÅÅÅÅ-MM.md`.
 - **Kronikker:** synlig Opinion-mærkning, forfatterens navn, portræt og kort bio,
   note om at teksten er forfatterens egen holdning. `OpinionNewsArticle` i
   struktureret data, nyheder bruger `NewsArticle`. Vi udgiver ikke ledere.
