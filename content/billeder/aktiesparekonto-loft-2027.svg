@@ -11,5 +11,5 @@
 <rect x="740" y="293" width="150" height="267" fill="url(#hatch)"/><text x="815" y="277" font-size="30" font-weight="bold" fill="#14213d">334.300</text><text x="815" y="600" font-size="28" fill="#14213d">2028</text>
 <rect x="950" y="148" width="150" height="412" fill="url(#hatch)"/><text x="1025" y="132" font-size="30" font-weight="bold" fill="#14213d">514.600</text><text x="1025" y="600" font-size="28" fill="#14213d">2029</text>
 </g>
-<text x="60" y="645" font-family="Arial,sans-serif" font-size="21" fill="#555">* Gældende fra 1.1.2027, indtil Folketinget vedtager aftalen. 2028-2029 i 2027-niveau, indekseres. Kilde: Skat.dk og Skatte- og Vækstministeriet.</text>
+<text x="60" y="645" font-family="Arial,sans-serif" font-size="19" fill="#555">* Fra 1.1.2027; 2028-2029 i 2027-niveau, indekseres. Kilde: Skat.dk, Skatte- og Vækstministeriet.</text>
 </svg>
