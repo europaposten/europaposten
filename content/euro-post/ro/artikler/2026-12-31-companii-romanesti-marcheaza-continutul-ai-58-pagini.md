@@ -1,5 +1,5 @@
 ---
-title: "Companiile românești marchează deja conținutul AI. Cinci cerințe, un singur articol și un termen deja trecut"
+title: "Companiile românești trebuie deja să marcheze conținutul AI. Cinci cerințe, un singur articol și un termen deja trecut"
 slug: companii-romanesti-marcheaza-continutul-ai-58-pagini
 date: 2026-12-31
 author: The Euro Post
