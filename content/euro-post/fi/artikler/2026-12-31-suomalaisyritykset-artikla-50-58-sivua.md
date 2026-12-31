@@ -12,7 +12,7 @@ country: fi
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-fi.svg
 illustration_alt: "Artikla 50:n aikajana komission 10. kesäkuuta 2026 käytännesäännöistä Tanskan 10. joulukuuta 2026 oppaaseen"
 illustration_caption: "Artikla 50:a sovelletaan 2. elokuuta 2026 alkaen; Tanskan opas julkaistiin 10. joulukuuta. Grafiikka: The Euro Post. Lähde: Digitaliseringsstyrelsen ja EUR-Lex."
 illustration_credit: The Euro Post

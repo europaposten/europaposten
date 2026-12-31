@@ -12,7 +12,7 @@ country: es
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-es.svg
 illustration_alt: "Cronología del artículo 50, desde el código de la Comisión del 10 de junio de 2026 hasta la guía danesa del 10 de diciembre de 2026"
 illustration_caption: "El artículo 50 se aplica desde el 2 de agosto de 2026, pero la guía danesa llegó el 10 de diciembre. Gráfico: The Euro Post. Fuentes: Digitaliseringsstyrelsen y EUR-Lex."
 illustration_credit: The Euro Post

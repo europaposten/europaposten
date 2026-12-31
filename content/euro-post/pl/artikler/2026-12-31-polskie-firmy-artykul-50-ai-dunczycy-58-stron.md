@@ -12,7 +12,7 @@ country: pl
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-pl.svg
 illustration_alt: "Oś czasu artykułu 50: od kodeksu Komisji z 10 czerwca 2026 r. do duńskich wytycznych z 10 grudnia 2026 r."
 illustration_caption: "Artykuł 50 obowiązuje od 2 sierpnia 2026 r., a duńskie wytyczne ukazały się 10 grudnia. Wykres: The Euro Post. Źródła: Digitaliseringsstyrelsen i EUR-Lex."
 illustration_credit: The Euro Post

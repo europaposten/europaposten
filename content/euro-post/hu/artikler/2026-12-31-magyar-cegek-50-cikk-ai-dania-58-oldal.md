@@ -12,7 +12,7 @@ country: hu
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-hu.svg
 illustration_alt: "Az 50. cikk idővonala a Bizottság 2026. június 10-i kódexétől a 2026. december 10-i dán útmutatóig"
 illustration_caption: "Az 50. cikk 2026. augusztus 2. óta érvényes, a dán útmutató december 10-én jelent meg. Ábra: The Euro Post. Forrás: Digitaliseringsstyrelsen és EUR-Lex."
 illustration_credit: The Euro Post

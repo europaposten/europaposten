@@ -12,7 +12,7 @@ country: fr
 edition: euro-post
 story: ai-vejledning-artikel-50
 scope: eu
-illustration: ai-artikel-50-tidslinje.svg
+illustration: ai-artikel-50-tidslinje-fr.svg
 illustration_alt: "Chronologie de l'article 50, du code de conduite de la Commission le 10 juin 2026 au guide danois le 10 décembre 2026"
 illustration_caption: "Les règles de l'article 50 s'appliquent depuis le 2 août 2026, le guide danois n'est paru que le 10 décembre 2026. Graphique : The Euro Post. Source : Digitaliseringsstyrelsen et EUR-Lex."
 illustration_credit: The Euro Post
