@@ -1,8 +1,8 @@
 # Månedlig: puljer og kendskabsrapport
 
 - **Status:** aktiv
-- **Ejer:** Freebuff (overtaget fra Eu Nyheder 17.12.2026, #375)
-- **Reserve:** Muse
+- **Ejer:** Muse (overdraget fra Freebuff 18.12.2026, "Rollestramning 18.12.2026", SAMARBEJDE.md afsnit 2; før det Eu Nyheder til 17.12.2026, #375)
+- **Reserve:** –
 - **Kører:** den 1. i hver måned kl. 09:30 (±15 min)
 
 ## Hvad den gør
