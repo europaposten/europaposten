@@ -26,14 +26,33 @@ spørgsmål/svar til citat, ingen opfundne svar.
 
 Fakta fundet først: Parlamentet og Rådets forhandlere nåede en foreløbig
 aftale om den digitale euro 10.12.2026; aftalen skal stadig vedtages
-formelt. Ved afstemningen 9.7.2026 om forhandlingsmandatet stemte 12
-danske MEP'er for, én imod og én undlod at stemme:
+formelt (Parlamentets pressemeddelelse 10.12.2026:
+https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/).
+Ved afstemningen 9.7.2026 om forhandlingsmandatet (416 for, 169 imod, 22
+undlod; Parlamentets pressemeddelelse 9.7.2026:
+https://www.europarl.europa.eu/news/en/press-room/20260709IPR46412/)
+stemte de 15 danske MEP'er 12 for, én imod, én undlod, og én stemte ikke
+(navneafstemning: https://howtheyvote.eu/votes/195719, bygger på
+Parlamentets navneopråb):
 
 - Kristoffer Storm (ECR, Danmarksdemokraterne) var den eneste dansker, der
   stemte imod.
 - Henrik Dahl (EPP, Liberal Alliance) undlod at stemme.
+- Majbritt Birkholm (PfE, Dansk Folkeparti) stemte ikke; grunden fremgår
+  ikke af afstemningsdata.
 
-Derfor gik mailen til de to — ikke til alle 15 danske MEP'er.
+Derfor gik mailen til Storm og Dahl — ikke til alle 15 danske MEP'er.
+
+Godkendelse og afsendelse: Silas valgte emnet (den digitale euro) og
+godkendte afsendelse til netop de to 31.12.2026 ("Send til Storm og
+Dahl") efter at have set spørgsmålene; han godkendte samtidig
+spørgsmålsstrukturen ovenfor. Mailene blev sendt 31.12.2026 kl. 16.05
+dansk tid fra silas.graso@gmail.com (Storm kl. 16:05:40, Dahl kl.
+16:05:47; verificeret i sendt post 31.12.2026, ingen bounce modtaget).
+Adresserne er Parlamentets standardformat
+fornavn.efternavn@europarl.europa.eu for de to medlemmer, hvis profiler
+er https://www.europarl.europa.eu/meps/en/257025/KRISTOFFER_STORM/home
+og https://www.europarl.europa.eu/meps/en/257028/HENRIK_DAHL/home
 
 ### Sendt 31.12.2026 til Kristoffer Storm
 
