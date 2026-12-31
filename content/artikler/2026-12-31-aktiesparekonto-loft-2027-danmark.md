@@ -1,5 +1,5 @@
 ---
-title: "Loftet på aktiesparekontoen tredobles på papiret — men 1. januar gælder stadig 179.300 kr."
+title: "Loftet på aktiesparekontoen næsten tredobles på papiret — men 1. januar gælder stadig 179.300 kr."
 slug: aktiesparekonto-loft-2027-danmark
 date: 2026-12-31 06:40
 author: Europaposten-redaktionen
@@ -59,7 +59,7 @@ Resten — Belgien, Bulgarien, Cypern, Grækenland, Luxembourg, Malta, Nederland
 
 Sveriges ISK har intet indbetalingsloft. De første 300.000 SEK er skattefri i 2026, og derover beskattes en skabelonindkomst på omkring 1,065 procent af værdien. Frankrigs PEA tillader 150.000 euro i indskud, og efter fem år betales kun sociale afgifter, 18,6 procent i 2026, men kun for aktier fra EU og EØS. Finlands osakesäästötili har et loft på 100.000 euro, kun aktier og 30 eller 34 procent skat af gevinsten ved udtræk.
 
-Danmark ligger midt i feltet på loft og lavt på sats. Med 514.600 kr. fra 2029 rykker Danmark op i den tunge ende, hvis Folketinget leverer det, aftalen lover.
+Danmark ligger lavt på loft og lavt på sats. Med 514.600 kr., omkring 69.000 euro, fra 2029 nærmer Danmark sig Finlands 100.000 euro, men er stadig under Frankrigs PEA, hvis Folketinget leverer det, aftalen lover.
 
 ## FAQ
 
