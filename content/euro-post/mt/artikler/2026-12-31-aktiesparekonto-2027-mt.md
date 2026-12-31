@@ -1,47 +1,49 @@
 ---
-title: "Denmark promises a 514,600-krone cap — Malta has no such account, only pensions"
-slug: share-account-cap-2027-malta
-summary: "The Danish cap rises to 179,300 kroner on 1 January 2027. The November 2026 tax deal promises 257,300 kroner in 2027 and 514,600 kroner from 2029, but it is not law yet. Malta has no general share account with preferential tax; saving runs through pension products."
-lang: en
+title: "Id-Danimarka twiegħed limitu ta' 514.600 kuruna — Malta m'għandhiex kont bħal dan, għandha pensjonijiet"
+slug: limitu-kont-ishma-2027-malta
+summary: "Il-limitu Daniż jitla' għal 179.300 kuruna fl-1 ta' Jannar 2027. Il-ftehim fiskali ta' Novembru 2026 iwiegħed 257.300 kuruna fl-2027 u 514.600 kuruna mill-2029, imma għadu mhuwiex liġi. Malta m'għandhiex kont ġenerali tal-ishma b'taxxa preferenzjali; it-tfaddil jgħaddi mill-prodotti tal-pensjoni."
+lang: mt
 country: mt
 edition: euro-post
 story: aktiesparekonto-loft-2027
 scope: eu
 illustration: aktiesparekonto-loft-2027.svg
-illustrationAlt: "Bar chart of the Danish deposit cap: 174,200 kroner in 2026 and 179,300 kroner from 1 January 2027 in blue, and the hatched bars of the tax deal at 257,300 kroner in 2027, 334,300 kroner in 2028 and 514,600 kroner in 2029."
-illustrationCaption: "The cap in force rises by only 5,100 kroner at New Year. The big jumps need a Folketing vote. Graphic: The Euro Post. Sources: Skat.dk and the Danish Ministry of Taxation and Growth."
+illustration_alt: "Grafika: 174.200 kuruna fl-2026 u 179.300 kuruna mill-1 ta' Jannar 2027 bil-blu, imbagħad 257.300 kuruna fl-2027, 334.300 kuruna fl-2028 u 514.600 kuruna fl-2029."
+illustration_caption: "Il-limitu fis-seħħ jitla' biss b'5.100 kuruna fl-Ewwel tas-Sena. Il-qabżiet il-kbar jeħtieġu vot tal-Folketing."
+illustration_credit: "Grafika: The Euro Post. Sorsi: Skat.dk u l-Ministeru Daniż tat-Taxxi u t-Tkabbir."
+api_data: content/data/aktiesparekonto-loft-2027.json
 sources:
-  - title: "Malta Tax and Customs Administration"
+  - title: "Amministrazzjoni tat-Taxxa u d-Dwana ta' Malta"
     url: https://mtca.gov.mt
-  - title: "Danish ministry: tax deal of 12 November 2026"
+  - title: "Ministeru Daniż: ftehim fiskali tat-12 ta' Novembru 2026"
     url: https://svmn.dk/media/pxscl3pa/aftaletekst-skattereform.pdf
-  - title: "Commission Recommendation (EU) 2025/2029"
-    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025H2029
+  - title: "Rakkomandazzjoni tal-Kummissjoni (UE) 2025/2029"
+    url: https://eur-lex.europa.eu/legal-content/MT/TXT/?uri=CELEX%3A32025H2029
 ---
 
-**In short:** The cap on Denmark's aktiesparekonto rises from 174,200 to 179,300 kroner on 1 January 2027. The tax deal of 12 November 2026 promises 257,300 kroner in 2027, 334,300 kroner in 2028 and 514,600 kroner from 2029. It is not law yet: the bill is expected in February or the first quarter of 2027.
+**Fil-qosor:** Il-limitu tal-aktiesparekonto Daniż jitla' minn 174.200 għal 179.300 kuruna fl-1 ta' Jannar 2027. Il-ftehim fiskali tat-12 ta' Novembru 2026 iwiegħed 257.300 kuruna fl-2027, 334.300 kuruna fl-2028 u 514.600 kuruna mill-2029. Għadu mhuwiex liġi: l-abbozz huwa mistenni fi Frar jew fl-ewwel kwart tal-2027.
 
-## Malta saves through pensions
+## Malta tfaddal permezz tal-pensjonijiet
 
-|  | Malta | Denmark: aktiesparekonto |
+|  | Malta | Danimarka: aktiesparekonto |
 | --- | --- | --- |
-| Model | No general share account, personal pension products | Free share account with no pension lock-in |
-| Tax | Withholding and income tax rules on dividends and gains | 17 per cent a year on returns |
-| Cap | Tax relief caps in pension products | 179,300 DKK from 1.1.2027, 514,600 DKK promised from 2029 |
+| Mudell | L-ebda kont ġenerali tal-ishma, prodotti personali tal-pensjoni | Kont ħieles tal-ishma mingħajr qfil tal-pensjoni |
+| Taxxa | Regoli ta' withholding u taxxa fuq id-dħul fuq dividendi u qligħ | 17 fil-mija fis-sena fuq ir-redditu |
+| Limitu | Limiti ta' tnaqqis fiskali fil-prodotti tal-pensjoni | 179.300 DKK mill-1.1.2027, 514.600 DKK imwiegħda mill-2029 |
 
-Denmark takes 17 per cent every year instead of the ordinary 27 and 42 per cent, with a deposit cap as the price. From 2028 the cap would be measured on original deposits rather than account value.
+Id-Danimarka tieħu 17 fil-mija kull sena minflok is-soltu 27 u 42 fil-mija, b'limitu fuq id-depożiti bħala prezz. Mill-2028 il-limitu jitkejjel fuq id-depożiti oriġinali minflok fuq il-valur tal-kont.
 
-## Twelve countries running, four joining
+## Tnax-il pajjiż jaħdmu, erbgħa jingħaqdu
 
-Commission Recommendation (EU) 2025/2029 calls on every member state to create simple savings and investment accounts. The Council's October 2026 mapping finds twelve active systems: Czechia, Denmark, Estonia, Finland, France, Hungary, Lithuania, Latvia, Poland, Sweden, Slovenia and Slovakia. Italy adds the PIR, and Spain, Croatia, Ireland and Romania have legislated accounts for 2027. Malta is in the group without an account, with Belgium, Bulgaria, Cyprus, Greece, Luxembourg, the Netherlands, Austria and Portugal.
+Ir-Rakkomandazzjoni tal-Kummissjoni (UE) 2025/2029 titlob lill-Istati Membri kollha joħolqu kontijiet sempliċi tat-tfaddil u l-investiment. Il-mappa tal-Kunsill ta' Ottubru 2026 issib tnax-il sistema attiva: iċ-Ċekja, id-Danimarka, l-Estonja, il-Finlandja, Franza, l-Ungerija, il-Litwanja, il-Latvja, il-Polonja, l-Isvezja, is-Slovenja u s-Slovakkja. L-Italja żżid il-PIR, u Spanja, il-Kroazja, l-Irlanda u r-Rumanija għaddew kontijiet għall-2027. Malta hija fil-grupp mingħajr kont, mal-Belġju, il-Bulgarija, Ċipru, il-Greċja, il-Lussemburgu, l-Olanda, l-Awstrija u l-Portugall.
 
 ## FAQ
 
-**Does the 257,300-krone cap apply on 1 January?**
-No. The cap is 179,300 kroner until the Folketing passes the bill.
+**Il-limitu ta' 257.300 kuruna japplika fl-1 ta' Jannar?**
+Le. Il-limitu huwa 179.300 kuruna sakemm il-Folketing jgħaddi l-liġi.
 
-**Does Malta have a share account?**
-No. Organised tax relief runs through pension products.
+**Malta għandha kont tal-ishma?**
+Le. Il-ħelsien fiskali organizzat jgħaddi mill-prodotti tal-pensjoni.
 
-**Is the Danish account a pension?**
-No. It has no pension lock-in.
+**Il-kont Daniż huwa pensjoni?**
+Le. M'għandux qfil sal-pensjoni.
