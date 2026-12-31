@@ -336,4 +336,4 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 
 /* Graf-standard 31.12.2026: grafer/SVG/tegninger beskæres ALDRIG; fast 16/9, contain, #f7f2e7. Kun rene fotos maa bruge cover. */
 .teaser-img-graf{aspect-ratio:16/9;object-fit:contain;background:#f7f2e7}
-.story-illustration img{max-width:100
+.story-illustration img{max-width:100%;height:auto;object-fit:contain}
