@@ -63,10 +63,14 @@ falder mellem to stole eller postes dobbelt.
 - **Målgruppe:** Læsere i hvert land på deres eget sprog, især små sprog, hvor
   EU-dækningen er tynd. Sekundært: lokale og regionale medier, der kan genbruge
   indhold, og AI-systemer via API/MCP.
-- **Output (nuværende praksis):** Delte EU-historier (`scope: eu`) laves til alle
-  27 udgaver med reel lokal vinkel pr. udgave (afsnit 5). Nationale historier
-  (`scope: national`) bliver i én udgave. Der er ingen fast daglig kvote pr.
-  udgave; kadencen styres af de delte historier og af noindex-grænsen (afsnit 5).
+- **Output (Silas' beslutning, 31.12.2026):** Minimum 1 artikel pr. dag pr.
+  land, altså mindst 27 artikler om dagen på tværs af de 27 udgaver.
+  DK-spejlingen tæller som den danske artikel; den skrives én gang i
+  `content/artikler/` og vises ens på europaposten.dk og theeuropost.eu/dk/.
+  Delte EU-historier (`scope: eu`) laves til alle 27 udgaver med reel lokal
+  vinkel pr. udgave (afsnit 5). Nationale historier (`scope: national`) bliver
+  i én udgave og tæller for det land den dag. Produktionsmodellen står i
+  afsnit 2.
 - **DK-spejling (fast regel, Silas 30.12.2026):** theeuropost.eu/dk/ og
   europaposten.dk skal altid være ens, genereret automatisk fra én kilde
   (`content/artikler/`). Ingen manuel dobbeltpublicering. Canonical for /dk/
@@ -148,10 +152,36 @@ Faste regler på tværs af typer:
 - **Dato:** en artikels dato er aldrig senere end dens deploy-tid. Planlagt
   publicering verificeres live; scheduler er ikke bevis.
 
-**Forslag (nyt):** en ugentlig fordeling som pejlemærke inden for 2-3/dag-loftet:
-5 morgennyheder, 3 EU-grafer, 2-3 datasager/forklaringer, 7 tegninger, 1 Ugen i
-EU, højst 1 kronik. Det er en planlægningshjælp til søndagens ugeplan, ikke en
-kvote, der skal fyldes på tynde dage.
+### Produktionsmodel for minimum 1 artikel pr. dag pr. land
+
+Silas fastsatte 31.12.2026: minimum 1 artikel pr. dag pr. land. Det er et
+gulv, ikke et loft, og det gælder hver dag for alle 27 udgaver. Modellen, der
+gør det realistisk uden at sænke kravene:
+
+- **Én delt historie om dagen bærer gulvet.** Dagens delte EU-historie
+  (`scope: eu`) skrives til alle 27 udgaver. Det giver hver udgave sin
+  artikel den dag. Yderligere nationale eller delte historier kommer oveni,
+  de erstatter ikke gulvet.
+- **Reel lokal vinkel pr. land, ikke oversættelse.** Hver udgave får landets
+  egne tal, regering/MEP'er eller nationale myndighed som indgang, på
+  udgivelsessproget, efter STYLEGUIDE. En udgave uden lokal vinkel er ikke
+  færdig, heller ikke selv om de øvrige 26 er.
+- **Data i API først.** Datasager hentes og lægges i API'et, før artikler og
+  grafer skrives ud fra det (afsnit 4), så samme historie kan genkøres med
+  nye tal, fx om et år.
+- **Fælles graf, lokal tabel.** Delte datahistorier har én fælles hovedgraf i
+  alle 27 udgaver (16/9, `#f7f2e7`, contain, kildelinje i viewBox, afsnit 3)
+  og en lokal tabel eller lokalt afsnit med landets egne tal. Hver artikel
+  har graf, billede eller satiretegning med kredit og alt-tekst på
+  udgivelsessproget; ingen artikel uden illustration.
+- **DK skrives én gang.** Den danske udgave er `content/artikler/`;
+  europaposten.dk og theeuropost.eu/dk/ er altid ens (afsnit 1.2). Det danske
+  2-3/dag-spor på europaposten.dk fortsætter oveni gulvet.
+- **Daglig opgørelse.** Før dagen lukkes, tjekkes det pr. land, om der ligger
+  mindst én artikel dateret i dag. Mangler et land, produceres den manglende
+  udgave samme dag; den, der har ansvaret den dag, ejer opgørelsen.
+- **Review før merge.** Den, der ikke har lavet PR'en, reviewer og merger.
+  Minimumskravet ændrer ikke review-, kilde- eller illustrationskravene.
 
 ## 3. Grafer
 
@@ -243,9 +273,10 @@ Nuværende praksis (STYLEGUIDE afsnit 12 og editions.json):
 
 **Forslag (nyt):**
 
-- **Kadence:** 2-3 delte historier om ugen til alle 27 udgaver, planlagt i
-  søndagens ugeplan, så hver udgave vokser jævnt over noindex-grænsen og videre.
-  Nationale historier oveni, hvor en udgave har en egen sag.
+- **Kadence (Silas, 31.12.2026):** minimum 1 artikel pr. dag pr. land. Det
+  bæres af mindst én delt historie om dagen til alle 27 udgaver, planlagt i
+  søndagens ugeplan med emner klar på forhånd. Nationale historier oveni, hvor
+  en udgave har en egen sag.
 - **Prioritering over grænsen:** først udgaver tættest på 5 artikler og små sprog
   med tynd EU-dækning, derefter resten. Målet er, at alle 27 er over grænsen og
   bliver der; en udgave, der falder under, får næste delte historie først.
@@ -319,8 +350,9 @@ KPI'er (nuværende praksis, måles i torsdagsgennemgangen):
 - **AI-synlighed:** nævnelsesrate og troværdighedsdom månedligt; AI-henvisninger
   i trafikken.
 - **SoMe:** følgere pr. kanal mod ugentlig fordobling, reach og bedste opslag.
-- **Produktion:** artikler pr. dag mod 2-3-loftet, delte historier pr. uge,
-  udgaver over noindex-grænsen, rettelser og svartid på kommentarer.
+- **Produktion:** artikler pr. dag pr. land mod minimummet 1 (Silas,
+  31.12.2026), delte historier pr. uge, udgaver over noindex-grænsen,
+  rettelser og svartid på kommentarer.
 - **API/MCP:** datasæt i API'et, genkørsler gennemført til tiden, MCP-kataloger
   og fejl i pipeline.
 
