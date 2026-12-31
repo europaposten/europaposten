@@ -13,11 +13,11 @@ edition: euro-post
 story: elpris-eu-2026
 scope: eu
 illustration: elpris-eu-2026.svg
-illustrationAlt: "Søjlediagram over elpriser for husstande i alle 27 EU-lande i første halvår 2026, rangeret fra Irland med 38,71 eurocent pr. kWh til Ungarn med 11,39. Danmark er fremhævet i rødt med 23,75, under EU-gennemsnittet på 28,32."
-illustrationCaption: "Elpriser for husstande, første halvår 2026, inkl. afgifter og moms. Danmark er fremhævet. Graf: Europaposten. Kilde: Eurostat nrg_pc_204."
+illustration_alt: "Søjlediagram over elpriser for husstande i alle 27 EU-lande i første halvår 2026, rangeret fra Irland med 38,71 eurocent pr. kWh til Ungarn med 11,39. Danmark er fremhævet i rødt med 23,75, under EU-gennemsnittet på 28,32."
+illustration_caption: "Elpriser for husstande, første halvår 2026, inkl. afgifter og moms. Danmark er fremhævet. Graf: Europaposten. Kilde: Eurostat nrg_pc_204."
+illustration_credit: Europaposten
 sources:
-  - title: "Eurostat: Electricity prices for household consumers (nrg_pc_204)"
-    url: https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
+  - Eurostat nrg_pc_204 | https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
 api_data: content/data/elpris-eu-2026.json
 ---
 
