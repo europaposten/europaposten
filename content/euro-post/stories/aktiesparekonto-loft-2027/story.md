@@ -1,17 +1,68 @@
 ---
 story: aktiesparekonto-loft-2027
+title: "Aktiesparekontoens loft 2027"
 date: 2026-12-31
 section: oekonomi
-scope: eu
+editions: all
 illustration: aktiesparekonto-loft-2027.svg
+illustration_credit: "Grafik: Europaposten/The Euro Post. Kilder: Skat.dk og Skatte- og Vækstministeriet."
 api_data: content/data/aktiesparekonto-loft-2027.json
-editions: [dk, at, be, bg, hr, cy, cz, ee, fi, fr, de, gr, hu, ie, it, lv, lt, lu, mt, nl, pl, pt, ro, sk, si, es, se]
+illustration_caption:
+  dk: "Det gældende loft stiger kun 5.100 kr. til nytår. De store spring kræver, at Folketinget vedtager skatteaftalen."
+  se: "Det gällande danska taket stiger bara 5.100 kronor vid nyår. De stora stegen kräver att Folketinget antar skatteavtalet."
+  fr: "Le plafond en vigueur ne gagne que 5.100 couronnes au Nouvel An. Les grands sauts exigent le vote de l'accord fiscal."
+  de: "Die geltende Grenze steigt zu Neujahr nur um 5.100 Kronen. Die großen Sprünge brauchen einen Beschluss des Folketing."
+  at: "Die geltende Grenze steigt zu Neujahr nur um 5.100 Kronen. Die großen Sprünge brauchen einen Beschluss des Folketing."
+  fi: "Voimassa oleva katto nousee uudenvuodena vain 5.100 kruunua. Suuret hypyt vaativat Folketingetin päätöksen."
+  it: "Il tetto in vigore sale di sole 5.100 corone a Capodanno. I grandi salti richiedono il voto del Folketing."
+  es: "El límite vigente solo sube 5.100 coronas en Año Nuevo. Los grandes saltos exigen el voto del Folketing."
+  pl: "Obowiązujący limit rośnie w Nowy Rok tylko o 5.100 koron. Wielkie skoki wymagają głosowania Folketingu."
+  hu: "Az érvényes plafon újévkor csak 5.100 koronával nő. A nagy ugrásokhoz a Folketing szavazata kell."
+  ee: "Kehtiv ülempiir tõuseb uusaastal ainult 5.100 krooni. Suured hüpped vajavad Folketingi hääletust."
+  lv: "Spēkā esošie griesti Jaungadā paceļas tikai par 5.100 kronām. Lielajiem lēcieniem vajadzīgs Folketinga balsojums."
+  lt: "Galiojančios lubos per Naujuosius metus pakyla tik 5.100 kronų. Didiesiems šuoliams reikia Folketingo balsavimo."
+  cz: "Platný limit stoupne na Nový rok jen o 5.100 korun. Velké skoky vyžadují hlasování Folketingu."
+  sk: "Platný limit stúpne na Nový rok len o 5.100 korún. Veľké skoky vyžadujú hlasovanie Folketingu."
+  si: "Veljavna meja se za novo leto dvigne le za 5.100 kron. Veliki skoki zahtevajo glasovanje Folketinga."
+  hr: "Važeći strop na Novu godinu raste samo za 5.100 kruna. Veliki skokovi traže glasovanje Folketinga."
+  ie: "The cap in force rises by only 5,100 kroner at New Year. The big jumps need a Folketing vote."
+  mt: "The cap in force rises by only 5,100 kroner at New Year. The big jumps need a Folketing vote."
+  ro: "Plafonul în vigoare urcă de Anul Nou cu doar 5.100 de coroane. Salturile mari cer votul Folketingului."
+  be: "Het geldende plafond stijgt met Nieuwjaar maar 5.100 kronen. De grote sprongen vergen een stemming in het Folketing."
+  nl: "Het geldende plafond stijgt met Nieuwjaar maar 5.100 kronen. De grote sprongen vergen een stemming in het Folketing."
+  bg: "Действащият таван се вдига на Нова година само с 5.100 крони. Големите скокове изискват гласуване на Фолкетинга."
+  cy: "Το ισχύον όριο ανεβαίνει την Πρωτοχρονιά μόνο κατά 5.100 κορόνες. Τα μεγάλα άλματα απαιτούν ψήφο του Folketing."
+  gr: "Το ισχύον όριο ανεβαίνει την Πρωτοχρονιά μόνο κατά 5.100 κορόνες. Τα μεγάλα άλματα απαιτούν ψήφο του Folketing."
+  lu: "Le plafond en vigueur ne gagne que 5.100 couronnes au Nouvel An. Les grands sauts exigent le vote de l'accord fiscal."
+  pt: "O limite em vigor sobe no Ano Novo apenas 5.100 coroas. Os grandes saltos exigem votação do Folketing."
+illustration_alt:
+  dk: "Søjlediagram: 174.200 kr. i 2026 og 179.300 kr. gældende fra 1. januar 2027 i blåt, skatteaftalens skraverede 257.300 kr. i 2027, 334.300 kr. i 2028 og 514.600 kr. i 2029."
+  se: "Stapeldiagram: 174.200 kronor 2026 och 179.300 kronor från 1 januari 2027 i blått, skatteavtalets 257.300 kronor 2027, 334.300 kronor 2028 och 514.600 kronor 2029."
+  fr: "Graphique : 174.200 couronnes en 2026 et 179.300 dès le 1er janvier 2027 en bleu, puis 257.300 en 2027, 334.300 en 2028 et 514.600 en 2029."
+  de: "Balkendiagramm: 174.200 Kronen 2026 und 179.300 Kronen ab 1. Januar 2027 in Blau, dann 257.300 Kronen 2027, 334.300 Kronen 2028 und 514.600 Kronen 2029."
+  at: "Balkendiagramm: 174.200 Kronen 2026 und 179.300 Kronen ab 1. Januar 2027 in Blau, dann 257.300 Kronen 2027, 334.300 Kronen 2028 und 514.600 Kronen 2029."
+  fi: "Pylväsdiagrammi: 174.200 kruunua 2026 ja 179.300 kruunua 1. tammikuuta 2027 alkaen sinisellä, sitten 257.300 kruunua 2027, 334.300 kruunua 2028 ja 514.600 kruunua 2029."
+  it: "Grafico: 174.200 corone nel 2026 e 179.300 dal 1° gennaio 2027 in blu, poi 257.300 nel 2027, 334.300 nel 2028 e 514.600 nel 2029."
+  es: "Gráfico: 174.200 coronas en 2026 y 179.300 desde el 1 de enero de 2027 en azul, luego 257.300 en 2027, 334.300 en 2028 y 514.600 en 2029."
+  pl: "Wykres: 174.200 koron w 2026 roku i 179.300 koron od 1 stycznia 2027 roku na niebiesko, potem 257.300 koron w 2027, 334.300 koron w 2028 i 514.600 koron w 2029 roku."
+  hu: "Oszlopdiagram: 174.200 korona 2026-ban és 179.300 korona 2027. január 1-jétől kékkel, majd 257.300 korona 2027-ben, 334.300 korona 2028-ban és 514.600 korona 2029-ben."
+  ee: "Tulpdiagramm: 174.200 krooni 2026. aastal ja 179.300 krooni alates 1. jaanuarist 2027 sinisena, seejärel 257.300 krooni 2027., 334.300 krooni 2028. ja 514.600 krooni 2029. aastal."
+  lv: "Stabiņu diagramma: 174.200 kronu 2026. gadā un 179.300 kronu no 2027. gada 1. janvāra zilā krāsā, pēc tam 257.300 kronu 2027., 334.300 kronu 2028. un 514.600 kronu 2029. gadā."
+  lt: "Stulpelinė diagrama: 174.200 kronų 2026 m. ir 179.300 kronų nuo 2027 m. sausio 1 d. mėlynai, paskui 257.300 kronų 2027 m., 334.300 kronų 2028 m. ir 514.600 kronų 2029 m."
+  cz: "Sloupcový graf: 174.200 korun v roce 2026 a 179.300 korun od 1. ledna 2027 modře, poté 257.300 korun v roce 2027, 334.300 korun v roce 2028 a 514.600 korun v roce 2029."
+  sk: "Stĺpcový graf: 174.200 korún v roku 2026 a 179.300 korún od 1. januára 2027 modro, potom 257.300 korún v roku 2027, 334.300 korún v roku 2028 a 514.600 korún v roku 2029."
+  si: "Stolpčni graf: 174.200 kron leta 2026 in 179.300 kron od 1. januarja 2027 v modri barvi, nato 257.300 kron leta 2027, 334.300 kron leta 2028 in 514.600 kron leta 2029."
+  hr: "Stupčasti grafikon: 174.200 kruna u 2026. i 179.300 kruna od 1. siječnja 2027. u plavoj boji, zatim 257.300 kruna u 2027., 334.300 kruna u 2028. i 514.600 kruna u 2029."
+  ie: "Bar chart: 174,200 kroner in 2026 and 179,300 kroner from 1 January 2027 in blue, then 257,300 kroner in 2027, 334,300 kroner in 2028 and 514,600 kroner in 2029."
+  mt: "Bar chart: 174,200 kroner in 2026 and 179,300 kroner from 1 January 2027 in blue, then 257,300 kroner in 2027, 334,300 kroner in 2028 and 514,600 kroner in 2029."
+  ro: "Grafic: 174.200 de coroane în 2026 și 179.300 de coroane de la 1 ianuarie 2027 în albastru, apoi 257.300 în 2027, 334.300 în 2028 și 514.600 în 2029."
+  be: "Staafdiagram: 174.200 kronen in 2026 en 179.300 kronen vanaf 1 januari 2027 in blauw, daarna 257.300 kronen in 2027, 334.300 kronen in 2028 en 514.600 kronen in 2029."
+  nl: "Staafdiagram: 174.200 kronen in 2026 en 179.300 kronen vanaf 1 januari 2027 in blauw, daarna 257.300 kronen in 2027, 334.300 kronen in 2028 en 514.600 kronen in 2029."
+  bg: "Диаграма: 174.200 крони през 2026 г. и 179.300 крони от 1 януари 2027 г. в синьо, след това 257.300 крони през 2027 г., 334.300 крони през 2028 г. и 514.600 крони през 2029 г."
+  cy: "Ραβδόγραμμα: 174.200 κορόνες το 2026 και 179.300 κορόνες από την 1η Ιανουαρίου 2027 με μπλε χρώμα, στη συνέχεια 257.300 κορόνες το 2027, 334.300 κορόνες το 2028 και 514.600 κορόνες το 2029."
+  gr: "Ραβδόγραμμα: 174.200 κορόνες το 2026 και 179.300 κορόνες από την 1η Ιανουαρίου 2027 με μπλε χρώμα, στη συνέχεια 257.300 κορόνες το 2027, 334.300 κορόνες το 2028 και 514.600 κορόνες το 2029."
+  lu: "Graphique : 174.200 couronnes en 2026 et 179.300 dès le 1er janvier 2027 en bleu, puis 257.300 en 2027, 334.300 en 2028 et 514.600 en 2029."
+  pt: "Gráfico: 174.200 coroas em 2026 e 179.300 coroas a partir de 1 de janeiro de 2027 a azul, depois 257.300 coroas em 2027, 334.300 coroas em 2028 e 514.600 coroas em 2029."
 ---
 
-Fælles historie for alle 27 udgaver om indbetalingsloftet på aktiesparekontoen.
-
-Den delte hovedgraf `aktiesparekonto-loft-2027.svg` (DK-loft 2026-2029, gældende i blåt og aftalt skraveret) er illustration i alle 27 artikler, med alt-tekst og billedtekst på udgivelsessproget.
-
-Tallene ligger struktureret i `content/data/aktiesparekonto-loft-2027.json`, så serien kan lægges i api.europaposten.dk/api.theeuropost.eu og artiklen genkøres om et år med nye tal. Gældende loft (174.200 kr. i 2026, 179.300 kr. fra 1.1.2027) holdes adskilt fra skatteaftalens loft (257.300 kr. i 2027, 334.300 kr. i 2028, 514.600 kr. fra 2029, ikke vedtaget).
-
-EU-status: Rådets kortlægning okt. 2026 har 12 aktive ordninger (CZ, DK, EE, FI, FR, HU, LT, LV, PL, SE, SI, SK). Italien har PIR uden for listen. Spanien, Kroatien, Irland og Rumænien har vedtaget ordninger til 2027. Tyskland får Altersvorsorgedepot som pension fra 2027. AT, BE, BG, CY, GR, LU, MT, NL og PT har ingen generel aktiesparekonto.
+Fælles historie for alle 27 udgaver om indbetalingsloftet på aktiesparekontoen. Den delte hovedgraf er illustration i alle 27 artikler. Tallene ligger struktureret i `content/data/aktiesparekonto-loft-2027.json` til API'et og genkørsel om et år.
