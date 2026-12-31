@@ -1,12 +1,12 @@
 ---
-title: "Latvija ar 21,62 centiem ir krietni zem ES vidējā līmeņa"
+title: "Latvija ar 24,15 centiem ir zem ES vidējā līmeņa"
 slug: elektribas-cena-latvija-zem-es-videja
 date: 2026-12-31
 author: The Euro Post
 section: oekonomi
 type: Nyhed
 kicker: ES grafiks
-summary: "Latvijas mājsaimniecības 2026. gada pirmajā pusē maksāja vidēji 21,62 eirocentus par kWh, 19. vietā ES. ES vidējais līmenis ir 28,32 centi."
+summary: "Latvijas mājsaimniecības 2026. gada pirmajā pusē maksāja vidēji 24,15 eirocentus par kWh, 15. vietā ES. ES vidējais līmenis ir 28,32 centi."
 lang: lv
 country: lv
 edition: euro-post
@@ -21,7 +21,7 @@ sources:
 api_data: content/data/elpris-eu-2026.json
 ---
 
-**Īsumā:** Latvija ar 21,62 eirocentiem par kWh ir 19. vietā no 27 valstīm. Pirms gada cena bija 21,09 centi. ES vidējais līmenis ir 28,32 centi.
+**Īsumā:** Latvija ar 24,15 eirocentiem par kWh ir 15. vietā no 27 valstīm. Pirms gada cena bija 24,40 centi, tātad kritums ir aptuveni viens procents. ES vidējais līmenis ir 28,32 centi.
 
 ## Dānija krita, Rumānija lēca
 
@@ -30,7 +30,7 @@ Lielākais kritums bija Dānijā, no 34,85 līdz 23,75 centiem, jo nodokļu daļ
 | Valsts | 2025-S1 | 2026-S1 |
 | --- | ---: | ---: |
 | Īrija | 32,31 | 38,71 |
-| Latvija | 21,09 | 21,62 |
+| Latvija | 24,40 | 24,15 |
 | Dānija | 34,85 | 23,75 |
 | ES vidējais | 28,79 | 28,32 |
 | Ungārija | 10,40 | 11,39 |
@@ -42,7 +42,7 @@ Eurostat publicē pusgada cenas (nrg_pc_204) mājsaimniecībām ar patēriņu no
 ## FAQ
 
 **Cik Latvija ir zem ES vidējā līmeņa?**
-Par 6,70 centiem par kWh. Pie 4.000 kWh gadā tie ir aptuveni 268 eiro.
+Par 4,17 centiem par kWh. Pie 4.000 kWh gadā tie ir aptuveni 167 eiro.
 
 **Kura valsts ir visdārgākā?**
 Īrija, ar 38,71 centiem par kWh.

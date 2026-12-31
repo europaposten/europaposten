@@ -1,12 +1,12 @@
 ---
-title: "Lietuvoje elektra atpigo ketvirtadaliu iki 20,23 cento"
+title: "Lietuvos elektros kaina pakilo iki 21,62 cento, vis dar gerokai žemiau ES vidurkio"
 slug: elektros-kaina-lietuva-krito-2026
 date: 2026-12-31
 author: The Euro Post
 section: oekonomi
 type: Nyhed
 kicker: ES grafikas
-summary: "Lietuvos namų ūkiai 2026 m. pirmąjį pusmetį vidutiniškai mokėjo 20,23 eurocento už kWh, 22-oje vietoje ES. ES vidurkis yra 28,32 cento."
+summary: "Lietuvos namų ūkiai 2026 m. pirmąjį pusmetį vidutiniškai mokėjo 21,62 eurocento už kWh, 19-oje vietoje ES. Prieš metus kaina buvo 21,09 cento. ES vidurkis yra 28,32 cento."
 lang: lt
 country: lt
 edition: euro-post
@@ -21,7 +21,7 @@ sources:
 api_data: content/data/elpris-eu-2026.json
 ---
 
-**Trumpai:** Lietuva su 20,23 eurocento už kWh yra 22-oje vietoje iš 27 šalių. Prieš metus kaina buvo 26,65 cento, tad krito apie 24 procentus, antras didžiausias kritimas ES po Danijos. ES vidurkis yra 28,32 cento.
+**Trumpai:** Lietuva su 21,62 eurocento už kWh yra 19-oje vietoje iš 27 šalių. Prieš metus kaina buvo 21,09 cento, tad pakilo apie 2,5 procento. ES vidurkis yra 28,32 cento, todėl Lietuva lieka gerokai žemiau jo.
 
 ## Danija krito, Rumunija šoko
 
@@ -30,7 +30,7 @@ Didžiausias kritimas buvo Danijoje, nuo 34,85 iki 23,75 cento, nes mokesčių d
 | Šalis | 2025-S1 | 2026-S1 |
 | --- | ---: | ---: |
 | Airija | 32,31 | 38,71 |
-| Lietuva | 26,65 | 20,23 |
+| Lietuva | 21,09 | 21,62 |
 | Danija | 34,85 | 23,75 |
 | ES vidurkis | 28,79 | 28,32 |
 | Vengrija | 10,40 | 11,39 |
@@ -42,7 +42,7 @@ Eurostat skelbia pusmečio kainas (nrg_pc_204) namų ūkiams, suvartojantiems nu
 ## FAQ
 
 **Kiek Lietuva žemiau ES vidurkio?**
-8,09 cento už kWh. Esant 4.000 kWh per metus, tai apie 324 eurai.
+6,70 cento už kWh. Esant 4.000 kWh per metus, tai apie 268 eurai.
 
 **Kuri šalis brangiausia?**
 Airija, 38,71 cento už kWh.

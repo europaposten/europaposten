@@ -33,7 +33,7 @@ Danmark var i første halvår 2025 blandt EU's dyreste lande. Nu er prisen laver
 
 Irland har EU's højeste husstandspris med 38,71 eurocent pr. kWh, efterfulgt af Tyskland og Belgien. I den anden ende betaler ungarske husstande under en tredjedel af den irske pris.
 
-Rumænien oplevede den største stigning: fra 19,18 eurocent i første halvår 2025 til 28,36 eurocent i første halvår 2026, en stigning på 48 procent. Rumænien ligger dermed nu lige over EU-gennemsnittet og over Danmark, hvor billedet for et år siden var omvendt. Også Finland, Polen og Sverige steg markant, mens Litauen og Tjekkiet faldt.
+Rumænien oplevede den største stigning: fra 19,18 eurocent i første halvår 2025 til 28,36 eurocent i første halvår 2026, en stigning på 48 procent. Rumænien ligger dermed nu lige over EU-gennemsnittet og over Danmark, hvor billedet for et år siden var omvendt. Også Finland, Polen og Sverige steg markant, mens Luxembourg og Tjekkiet faldt.
 
 | Land | 2025-S1 | 2026-S1 |
 | --- | ---: | ---: |
@@ -51,7 +51,7 @@ Tallene er Eurostats halvårlige husstandspriser (nrg_pc_204) for forbrugsbånd 
 ## FAQ
 
 **Er Danmark nu blandt de billigste?**
-Nej. Danmark er nr. 17 af 27. Ti lande er billigere, blandt dem Portugal, Letland og Estland.
+Nej. Danmark er nr. 17 af 27. Ti lande er billigere, blandt dem Portugal, Estland og Slovenien.
 
 **Hvorfor faldt prisen så meget?**
 Eurostats opdeling viser, at afgifts- og momsdelen faldt fra 16,62 til 4,86 eurocent pr. kWh, mens prisen uden afgifter steg svagt.

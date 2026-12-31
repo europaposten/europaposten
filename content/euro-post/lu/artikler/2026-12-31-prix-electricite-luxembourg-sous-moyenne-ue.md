@@ -1,12 +1,12 @@
 ---
-title: "Le Luxembourg à 24,15 centimes, sous la moyenne européenne"
+title: "Le Luxembourg baisse à 20,23 centimes, sous la moyenne européenne"
 slug: prix-electricite-luxembourg-sous-moyenne-ue
 date: 2026-12-31
 author: The Euro Post
 section: oekonomi
 type: Nyhed
 kicker: Graphique UE
-summary: "Les ménages luxembourgeois ont payé en moyenne 24,15 centimes d'euro par kWh au premier semestre 2026, au 15e rang dans l'UE. La moyenne européenne est de 28,32 centimes."
+summary: "Les ménages luxembourgeois ont payé en moyenne 20,23 centimes d'euro par kWh au premier semestre 2026, au 22e rang dans l'UE. La moyenne européenne est de 28,32 centimes."
 lang: fr
 country: lu
 edition: euro-post
@@ -21,16 +21,16 @@ sources:
 api_data: content/data/elpris-eu-2026.json
 ---
 
-**En bref :** Le Luxembourg se classe 15e sur 27 pays avec 24,15 centimes d'euro par kWh. Il y a un an, le prix était de 24,40 centimes, presque inchangé. La moyenne de l'UE est de 28,32 centimes.
+**En bref :** Le Luxembourg se classe 22e sur 27 pays avec 20,23 centimes d'euro par kWh. Il y a un an, le prix était de 26,65 centimes, soit une baisse d'environ 24 pour cent, la deuxième plus forte de l'UE après le Danemark. La moyenne de l'UE est de 28,32 centimes.
 
 ## Le Danemark chute, la Roumanie grimpe
 
-La plus forte baisse a eu lieu au Danemark, de 34,85 à 23,75 centimes, car la part des taxes est passée de 16,62 à 4,86 centimes. Le Danemark est désormais 17e, juste derrière le Luxembourg. La Roumanie a le plus augmenté, de 19,18 à 28,36 centimes. L'Irlande est la plus chère avec 38,71 centimes, la Hongrie la moins chère avec 11,39 centimes.
+La plus forte baisse a eu lieu au Danemark, de 34,85 à 23,75 centimes, car la part des taxes est passée de 16,62 à 4,86 centimes. Le Danemark est désormais 17e, sous la moyenne européenne. La Roumanie a le plus augmenté, de 19,18 à 28,36 centimes. L'Irlande est la plus chère avec 38,71 centimes, la Hongrie la moins chère avec 11,39 centimes.
 
 | Pays | 2025-S1 | 2026-S1 |
 | --- | ---: | ---: |
 | Irlande | 32,31 | 38,71 |
-| Luxembourg | 24,40 | 24,15 |
+| Luxembourg | 26,65 | 20,23 |
 | Danemark | 34,85 | 23,75 |
 | Moyenne UE | 28,79 | 28,32 |
 | Hongrie | 10,40 | 11,39 |
@@ -42,7 +42,7 @@ Eurostat publie des prix semestriels (nrg_pc_204) pour les ménages consommant d
 ## FAQ
 
 **De combien le Luxembourg est-il sous la moyenne européenne ?**
-De 4,17 centimes par kWh. Pour 4.000 kWh par an, cela représente environ 167 euros.
+De 8,09 centimes par kWh. Pour 4.000 kWh par an, cela représente environ 324 euros.
 
 **Quel pays est le plus cher ?**
 L'Irlande, avec 38,71 centimes par kWh.
