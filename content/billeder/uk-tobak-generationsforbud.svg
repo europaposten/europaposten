@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1600" height="900" fill="#f7f2e7"/>
+<text x="80" y="105" font-size="54" font-weight="700" fill="#14213d">UK: never sold tobacco if born from 2009</text>
+<text x="80" y="162" font-size="31" fill="#444444">Minimum sales age rises yearly. EU: 18, Latvia 20, Ireland 21 from 2028.</text>
+<line x1="120" y1="620" x2="1480" y2="620" stroke="#14213d" stroke-width="6"/>
+<circle cx="180" cy="620" r="26" fill="#c0392b"/><text x="110" y="540" font-size="44" font-weight="700" fill="#14213d">18 years</text><text x="125" y="700" font-size="36" fill="#444444">2027</text>
+<circle cx="580" cy="620" r="26" fill="#c0392b"/><text x="510" y="540" font-size="44" font-weight="700" fill="#14213d">26 years</text><text x="525" y="700" font-size="36" fill="#444444">2035</text>
+<circle cx="980" cy="620" r="26" fill="#c0392b"/><text x="910" y="540" font-size="44" font-weight="700" fill="#14213d">36 years</text><text x="925" y="700" font-size="36" fill="#444444">2045</text>
+<circle cx="1380" cy="620" r="26" fill="#c0392b"/><text x="1310" y="540" font-size="44" font-weight="700" fill="#14213d">46 years</text><text x="1325" y="700" font-size="36" fill="#444444">2055</text>
+<text x="80" y="800" font-size="27" fill="#444444">Cut-off: born on or after 1 January 2009. Smoking and possession are not offences.</text>
+<text x="80" y="845" font-size="27" fill="#444444">Source: GOV.UK, Tobacco and Vapes Act 2026. Chart: The Euro Post.</text>
+</svg>
