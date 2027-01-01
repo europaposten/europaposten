@@ -1,5 +1,7 @@
 ---
 title: "EU-graf: Danmark er EU's dyreste land – priserne ligger 40 pct. over EU-gennemsnittet"
+seo_title: "Danmark er EU's dyreste land: priser 40 pct. over EU"
+description: "Danmark er EU's dyreste land i 2025 med et prisniveau på indeks 140, 40 procent over EU-gennemsnittet. Irland og Luxembourg følger efter, Bulgarien er billigst."
 slug: eu-graf-prisniveau-danmark-2025
 date: 2026-12-12 07:40
 section: oekonomi
@@ -8,6 +10,7 @@ kicker: EU i tal
 author: Europaposten-redaktionen
 summary: Danmark har det højeste prisniveau i EU. I 2025 lå de danske forbrugerpriser på indeks 140, hvor EU-gennemsnittet er 100 – altså 40 procent over. Det giver Danmark førstepladsen af 27 EU-lande, foran Irland med 136 og Luxembourg med 132. Billigst er Bulgarien med 63.
 draft: nej
+updated: 2027-01-01 09:30
 illustration: eu-graf-prisniveau-danmark-2025.png
 illustration_alt: "Diagram over prisniveauet for husholdningernes forbrug i 2025 i EU's 27 lande, indeks hvor EU-gennemsnittet er 100. Danmark (rød) ligger højest med 140, efterfulgt af Irland 136, Luxembourg 132, Sverige 121, Finland 121, Belgien 116, Holland 116, Østrig 113, Frankrig 110, Tyskland 108 og Estland 101. Under EU-gennemsnittet ligger Italien 97, Malta 92, Spanien 92, Tjekkiet 89, Slovenien 89, Cypern 89, Grækenland 87, Portugal 87, Slovakiet 85, Letland 83, Litauen 83, Kroatien 78, Ungarn 78, Polen 73, Rumænien 65 og Bulgarien 63. Kilde: Eurostat (prc_ppp_ind_1)."
 illustration_caption: "Prisniveau for husholdningernes forbrug 2025, indeks (EU = 100). Danmark er markeret med rødt og ligger nr. 1 af 27 EU-lande."

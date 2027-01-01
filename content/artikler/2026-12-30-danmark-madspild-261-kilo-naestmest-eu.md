@@ -1,6 +1,7 @@
 ---
 title: "Danmark havde 261 kilo madaffald pr. indbygger i 2024, næstmest i EU"
 seo_title: "Danmark: 261 kilo madaffald pr. indbygger, næstmest i EU"
+description: "Danmark havde 261 kilo madaffald pr. indbygger i 2024, næstmest i EU og dobbelt så meget som EU-gennemsnittet på 129 kilo. Kun Cypern ligger højere."
 slug: danmark-madspild-261-kilo-naestmest-eu
 date: 2026-12-30 07:23
 story: food-waste-2024
@@ -11,7 +12,7 @@ kicker: EU i tal
 author: Europaposten-redaktionen
 summary: I 2024 blev der registreret 261 kilo madaffald pr. indbygger i Danmark, dobbelt så meget som EU-gennemsnittet på 129 kilo. Madaffald omfatter også uspiselige dele som skræller og ben, så tallet er ikke det samme som madspild. Kun Cypern ligger højere. Frem mod 2030 skal Danmark skære 10 procent af madaffaldet i fødevareindustrien og 30 procent i butikker, restauranter og hjem.
 draft: nej
-updated: 2026-12-30 12:30
+updated: 2027-01-01 09:30
 illustration: madspild-eu-graf-2024.png
 illustration_alt: "Liggende søjlediagram over madaffald i kilo pr. indbygger i EU-landene i 2024. Cypern ligger højest med 295 kg, derefter Danmark med 261 kg, Grækenland med 208 kg og Rumænien med 188 kg. EU-gennemsnittet er 129 kg. Lavest ligger Spanien med 54 kg, Litauen med 68 kg og Slovakiet med 72 kg. For Bulgarien, Tyskland og Rumænien er tallet fra 2023. Kilde: Eurostat (env_wasfw)."
 illustration_caption: "261 kilo madaffald pr. indbygger i Danmark i 2024 mod 129 kilo i EU som helhed. Madaffald omfatter også uspiselige dele som skræller og ben. Kun Cypern ligger højere. Spaniens tal for husholdningerne dækker kun delvist uspiseligt madaffald."
@@ -32,7 +33,9 @@ sources:
   - "Stop Spild Af Mad: Madspild i tal | https://stopspildafmad.org/om-madspild/madspild-i-tal/"
 ---
 
-Når morgenmaden er ryddet af på et hotel, eller et supermarked lukker med brød og grønt tilovers, er der ofte stadig god mad, som ingen når at købe. Samtidig er der væresteder, herberger og familier, der har svært ved at få madbudgettet til at slå til. Stop Spild Af Mad vil have de to ender til at mødes, og organisationen har sendt sin seneste pressemeddelelse om det til redaktionen.
+Danmark havde 261 kilo madaffald pr. indbygger i 2024 – næstmest i EU og dobbelt så meget som EU-gennemsnittet på 129 kilo. Kun Cypern ligger højere. Det viser [Eurostats opgørelse](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260929-1), og tallet dækker også uspiselige dele som skræller og ben, så det er ikke det samme som madspild.
+
+Samtidig er der væresteder, herberger og familier, der har svært ved at få madbudgettet til at slå til, mens hoteller og supermarkeder står med god mad tilovers. Stop Spild Af Mad vil have de to ender til at mødes, og organisationen har sendt sin seneste pressemeddelelse om det til redaktionen.
 
 Værktøjet hedder [GratisMad.dk](https://gratismad.dk/), en gratis portal, som Stop Spild Af Mad har drevet siden 2021. Her kan fødevareproducenter, supermarkeder, grossister og hoteller tilbyde overskudsmad direkte til lokale væresteder, herberger, velgørende organisationer og madspildsgrupper.
 
