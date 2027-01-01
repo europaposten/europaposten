@@ -6,7 +6,7 @@ section: politik
 type: Dagens tegning
 kicker: Dagens tegning
 author: Europaposten-redaktionen
-summary: Gennemsigtighedskravet i AI-forordningens artikel 50 har gjaldt siden 2. august 2026. Den danske vejledning kom 10. december og fylder 58 sider. Ursula von der Leyen skubber papirstakken.
+summary: Gennemsigtighedskravet i AI-forordningens artikel 50 har gældt siden 2. august 2026. Den danske vejledning kom 10. december og fylder 58 sider. Ursula von der Leyen skubber papirstakken.
 draft: nej
 scope: national
 relateret: 58-sider-om-et-punkt-i-ai-loven-dansk-vejledning-kom-fire-maneder-for-sent
@@ -18,7 +18,7 @@ sources:
   - "Europaposten, 58 sider om ét punkt i AI-loven (31. december 2026) | https://europaposten.dk/artikler/58-sider-om-et-punkt-i-ai-loven-dansk-vejledning-kom-fire-maneder-for-sent/"
 ---
 
-Artikel 50 i EU's AI-forordning kræver blandt andet, at brugere får besked, når de taler med en chatbot, og at deepfakes mærkes som deepfakes. Kravet har gjaldt siden 2. august 2026.
+Artikel 50 i EU's AI-forordning kræver blandt andet, at brugere får besked, når de taler med en chatbot, og at deepfakes mærkes som deepfakes. Kravet har gældt siden 2. august 2026.
 
 Den danske vejledning til det ene punkt landede først 10. december. Den fylder 58 sider, fordelt på fem krav. Reglerne gjaldt i over fire måneder, før forklaringen kom trillende bagefter.
 
