@@ -6,15 +6,15 @@ author: Europaposten
 section: politik
 type: Nyhed
 kicker: Tobak og nikotin
-summary: "Tobak og nikotin må sælges til 18-årige i Danmark. Kræftens Bekæmpelse foreslår nu salgsforbud til født i 2015 eller senere."
+summary: "Tobak og nikotin må sælges til 18-årige i Danmark. Kræftens Bekæmpelse foreslår nu salgsforbud til personer født i 2015 eller senere."
 lang: da
 country: dk
 edition: euro-post
 story: uk-tobak-generationsforbud
 scope: eu
 illustration: uk-tobak-generationsforbud.svg
-illustration_alt: "Timeline: United Kingdom sales ban for people born on or after 1 January 2009 from 2027; the minimum age rises every year. Latvia 20, Ireland 21 from 2028, other EU countries 18."
-illustration_caption: "Generational sales ban in the United Kingdom and age limits in the EU. Chart: The Euro Post. Sources: GOV.UK, national authorities, WHO."
+illustration_alt: "Tidslinje: Storbritannien forbyder fra 2027 salg til personer født 1. januar 2009 eller senere, så aldersgrænsen stiger hvert år. Letland 20 år, Irland 21 år fra 2028, øvrige EU-lande 18 år."
+illustration_caption: "Generationsforbud i Storbritannien og aldersgrænser i EU. Grafik: The Euro Post. Kilder: GOV.UK, nationale myndigheder, WHO."
 illustration_credit: The Euro Post
 sources:
   - "Kræftens Bekæmpelse: Danmark bør følge historisk tobaksforbud | https://www.cancer.dk/nyheder-og-fortaellinger/2026/danmark-boer-foelge-historisk-tobaksforbud/"
@@ -38,7 +38,7 @@ Ingen EU-lande har vedtaget et generationsforbud. EU's kræftplan sigter mod en 
 
 ## Sammenligning: alle 27 EU-lande
 
-| Land | Aldersgrænse | Neutrale pakker | Smagsforbud vape | Synlig opstilling | Generationsforbud |
+| Land | Aldersgrænse | Neutrale pakker | Smagsforbud vape | Forbud mod synlig opstilling | Generationsforbud |
 |---|---|---|---|---|---|
 | AT | 18 | nej | nej | nej | nej |
 | BE | 18 | ja | delvist | ja | nej |
@@ -46,14 +46,14 @@ Ingen EU-lande har vedtaget et generationsforbud. EU's kræftplan sigter mod en 
 | HR | 18 | nej | nej | ja | nej |
 | CY | 18 | nej | nej | nej | nej |
 | CZ | 18 | nej | delvist | nej | nej |
-| DK | 18 | ja | ja | ja | delvist |
+| DK | 18 | ja | ja | ja | nej |
 | EE | 18 | nej | ja | ja | nej |
-| FI | 18 | ja | ja | ja | delvist |
+| FI | 18 | ja | ja | ja | nej |
 | FR | 18 | ja | nej | delvist | nej |
 | DE | 18 | nej | nej | nej | nej |
 | GR | 18 | nej | nej | delvist | nej |
 | HU | 18 | ja | ja | delvist | nej |
-| IE | 18→21 | ja | nej | ja | delvist |
+| IE | 18→21 | ja | nej | ja | nej |
 | IT | 18 | nej | nej | nej | nej |
 | LV | 20 | nej | ja | ja | nej |
 | LT | 18 | nej | ja | delvist | nej |

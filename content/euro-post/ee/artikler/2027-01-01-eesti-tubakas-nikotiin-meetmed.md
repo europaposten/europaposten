@@ -38,7 +38,7 @@ Ajend on Ühendkuningriik: alates 1. jaanuarist 2027 on keelatud müüa tubakat,
 
 ## Võrdlus: kõik 27 ELi riiki
 
-| Riik | Vanus | Neutraalne pakend | Maitsekeeld | Väljapanek | Põlvkonnakeeld |
+| Riik | Vanus | Neutraalne pakend | Maitsekeeld | Väljapanekukeeld | Põlvkonnakeeld |
 |---|---|---|---|---|---|
 | AT | 18 | ei | ei | ei | ei |
 | BE | 18 | jah | osaliselt | jah | ei |
@@ -46,14 +46,14 @@ Ajend on Ühendkuningriik: alates 1. jaanuarist 2027 on keelatud müüa tubakat,
 | HR | 18 | ei | ei | jah | ei |
 | CY | 18 | ei | ei | ei | ei |
 | CZ | 18 | ei | osaliselt | ei | ei |
-| DK | 18 | jah | jah | jah | osaliselt |
+| DK | 18 | jah | jah | jah | ei |
 | EE | 18 | ei | jah | jah | ei |
-| FI | 18 | jah | jah | jah | osaliselt |
+| FI | 18 | jah | jah | jah | ei |
 | FR | 18 | jah | ei | osaliselt | ei |
 | DE | 18 | ei | ei | ei | ei |
 | GR | 18 | ei | ei | osaliselt | ei |
 | HU | 18 | jah | jah | osaliselt | ei |
-| IE | 18→21 | jah | ei | jah | osaliselt |
+| IE | 18→21 | jah | ei | jah | ei |
 | IT | 18 | ei | ei | ei | ei |
 | LV | 20 | ei | jah | jah | ei |
 | LT | 18 | ei | jah | osaliselt | ei |

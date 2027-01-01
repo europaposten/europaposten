@@ -38,7 +38,7 @@ Okazją jest Wielka Brytania: od 1 stycznia 2027 roku nielegalna jest sprzedaż 
 
 ## Porównanie: wszystkie 27 krajów UE
 
-| Kraj | Wiek | Neutralne opakowanie | Zakaz smaków | Wystawianie | Zakaz pokoleniowy |
+| Kraj | Wiek | Neutralne opakowanie | Zakaz smaków | Zakaz wystawiania | Zakaz pokoleniowy |
 |---|---|---|---|---|---|
 | AT | 18 | nie | nie | nie | nie |
 | BE | 18 | tak | częściowo | tak | nie |
@@ -46,14 +46,14 @@ Okazją jest Wielka Brytania: od 1 stycznia 2027 roku nielegalna jest sprzedaż 
 | HR | 18 | nie | nie | tak | nie |
 | CY | 18 | nie | nie | nie | nie |
 | CZ | 18 | nie | częściowo | nie | nie |
-| DK | 18 | tak | tak | tak | częściowo |
+| DK | 18 | tak | tak | tak | nie |
 | EE | 18 | nie | tak | tak | nie |
-| FI | 18 | tak | tak | tak | częściowo |
+| FI | 18 | tak | tak | tak | nie |
 | FR | 18 | tak | nie | częściowo | nie |
 | DE | 18 | nie | nie | nie | nie |
 | GR | 18 | nie | nie | częściowo | nie |
 | HU | 18 | tak | tak | częściowo | nie |
-| IE | 18→21 | tak | nie | tak | częściowo |
+| IE | 18→21 | tak | nie | tak | nie |
 | IT | 18 | nie | nie | nie | nie |
 | LV | 20 | nie | tak | tak | nie |
 | LT | 18 | nie | tak | częściowo | nie |

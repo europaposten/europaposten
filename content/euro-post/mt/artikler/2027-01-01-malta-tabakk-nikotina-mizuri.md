@@ -38,7 +38,7 @@ L-ebda pajjiż tal-UE ma adotta projbizzjoni għal ġenerazzjoni. Il-pjan tal-UE
 
 ## Tqabbil: is-27 pajjiż tal-UE
 
-| Pajjiż | Età | Pakkett newtrali | Projbir togħmiet | Wiri | Projbir ġenerazzjoni |
+| Pajjiż | Età | Pakkett newtrali | Projbir togħmiet | Projbizzjoni tal-wiri | Projbir ġenerazzjoni |
 |---|---|---|---|---|---|
 | AT | 18 | le | le | le | le |
 | BE | 18 | iva | parzjalment | iva | le |
@@ -46,14 +46,14 @@ L-ebda pajjiż tal-UE ma adotta projbizzjoni għal ġenerazzjoni. Il-pjan tal-UE
 | HR | 18 | le | le | iva | le |
 | CY | 18 | le | le | le | le |
 | CZ | 18 | le | parzjalment | le | le |
-| DK | 18 | iva | iva | iva | parzjalment |
+| DK | 18 | iva | iva | iva | le |
 | EE | 18 | le | iva | iva | le |
-| FI | 18 | iva | iva | iva | parzjalment |
+| FI | 18 | iva | iva | iva | le |
 | FR | 18 | iva | le | parzjalment | le |
 | DE | 18 | le | le | le | le |
 | GR | 18 | le | le | parzjalment | le |
 | HU | 18 | iva | iva | parzjalment | le |
-| IE | 18→21 | iva | le | iva | parzjalment |
+| IE | 18→21 | iva | le | iva | le |
 | IT | 18 | le | le | le | le |
 | LV | 20 | le | iva | iva | le |
 | LT | 18 | le | iva | parzjalment | le |

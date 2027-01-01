@@ -38,7 +38,7 @@ Nicio țară din UE nu a adoptat o interdicție generațională. Planul UE împo
 
 ## Comparație: toate cele 27 de țări UE
 
-| Țară | Vârstă | Ambalaj neutru | Interzicerea aromelor | Afișare | Interdicție generațională |
+| Țară | Vârstă | Ambalaj neutru | Interzicerea aromelor | Interzicerea afișării | Interdicție generațională |
 |---|---|---|---|---|---|
 | AT | 18 | nu | nu | nu | nu |
 | BE | 18 | da | parțial | da | nu |
@@ -46,14 +46,14 @@ Nicio țară din UE nu a adoptat o interdicție generațională. Planul UE împo
 | HR | 18 | nu | nu | da | nu |
 | CY | 18 | nu | nu | nu | nu |
 | CZ | 18 | nu | parțial | nu | nu |
-| DK | 18 | da | da | da | parțial |
+| DK | 18 | da | da | da | nu |
 | EE | 18 | nu | da | da | nu |
-| FI | 18 | da | da | da | parțial |
+| FI | 18 | da | da | da | nu |
 | FR | 18 | da | nu | parțial | nu |
 | DE | 18 | nu | nu | nu | nu |
 | GR | 18 | nu | nu | parțial | nu |
 | HU | 18 | da | da | parțial | nu |
-| IE | 18→21 | da | nu | da | parțial |
+| IE | 18→21 | da | nu | da | nu |
 | IT | 18 | nu | nu | nu | nu |
 | LV | 20 | nu | da | da | nu |
 | LT | 18 | nu | da | parțial | nu |

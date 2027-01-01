@@ -38,7 +38,7 @@ Aucun pays de l'UE n'a adopté d'interdiction générationnelle. Le plan cancer 
 
 ## Comparaison: les 27 pays de l'UE
 
-| Pays | Âge | Paquet neutre | Arômes interdits | Présentoir | Interdiction générationnelle |
+| Pays | Âge | Paquet neutre | Arômes interdits | Interdiction d'exposition | Interdiction générationnelle |
 |---|---|---|---|---|---|
 | AT | 18 | non | non | non | non |
 | BE | 18 | oui | partiel | oui | non |
@@ -46,14 +46,14 @@ Aucun pays de l'UE n'a adopté d'interdiction générationnelle. Le plan cancer 
 | HR | 18 | non | non | oui | non |
 | CY | 18 | non | non | non | non |
 | CZ | 18 | non | partiel | non | non |
-| DK | 18 | oui | oui | oui | partiel |
+| DK | 18 | oui | oui | oui | non |
 | EE | 18 | non | oui | oui | non |
-| FI | 18 | oui | oui | oui | partiel |
+| FI | 18 | oui | oui | oui | non |
 | FR | 18 | oui | non | partiel | non |
 | DE | 18 | non | non | non | non |
 | GR | 18 | non | non | partiel | non |
 | HU | 18 | oui | oui | partiel | non |
-| IE | 18→21 | oui | non | oui | partiel |
+| IE | 18→21 | oui | non | oui | non |
 | IT | 18 | non | non | non | non |
 | LV | 20 | non | oui | oui | non |
 | LT | 18 | non | oui | partiel | non |

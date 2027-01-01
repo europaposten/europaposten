@@ -38,7 +38,7 @@ Ningún país de la UE ha adoptado una prohibición generacional. El plan europe
 
 ## Comparación: los 27 países de la UE
 
-| País | Edad | Paquete neutro | Prohibición de sabores | Exposición | Prohibición generacional |
+| País | Edad | Paquete neutro | Prohibición de sabores | Prohibición de exposición | Prohibición generacional |
 |---|---|---|---|---|---|
 | AT | 18 | no | no | no | no |
 | BE | 18 | sí | parcial | sí | no |
@@ -46,14 +46,14 @@ Ningún país de la UE ha adoptado una prohibición generacional. El plan europe
 | HR | 18 | no | no | sí | no |
 | CY | 18 | no | no | no | no |
 | CZ | 18 | no | parcial | no | no |
-| DK | 18 | sí | sí | sí | parcial |
+| DK | 18 | sí | sí | sí | no |
 | EE | 18 | no | sí | sí | no |
-| FI | 18 | sí | sí | sí | parcial |
+| FI | 18 | sí | sí | sí | no |
 | FR | 18 | sí | no | parcial | no |
 | DE | 18 | no | no | no | no |
 | GR | 18 | no | no | parcial | no |
 | HU | 18 | sí | sí | parcial | no |
-| IE | 18→21 | sí | no | sí | parcial |
+| IE | 18→21 | sí | no | sí | no |
 | IT | 18 | no | no | no | no |
 | LV | 20 | no | sí | sí | no |
 | LT | 18 | no | sí | parcial | no |

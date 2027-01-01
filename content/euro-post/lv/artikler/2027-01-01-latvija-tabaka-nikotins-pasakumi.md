@@ -38,7 +38,7 @@ Neviena ES valsts nav pieņēmusi paaudzes aizliegumu. ES vēža plāns paredz t
 
 ## Salīdzinājums: visas 27 ES valstis
 
-| Valsts | Vecums | Neitrāls iepakojums | Garšu aizliegums | Izstādīšana | Paaudzes aizliegums |
+| Valsts | Vecums | Neitrāls iepakojums | Garšu aizliegums | Izstādīšanas aizliegums | Paaudzes aizliegums |
 |---|---|---|---|---|---|
 | AT | 18 | nē | nē | nē | nē |
 | BE | 18 | jā | daļēji | jā | nē |
@@ -46,14 +46,14 @@ Neviena ES valsts nav pieņēmusi paaudzes aizliegumu. ES vēža plāns paredz t
 | HR | 18 | nē | nē | jā | nē |
 | CY | 18 | nē | nē | nē | nē |
 | CZ | 18 | nē | daļēji | nē | nē |
-| DK | 18 | jā | jā | jā | daļēji |
+| DK | 18 | jā | jā | jā | nē |
 | EE | 18 | nē | jā | jā | nē |
-| FI | 18 | jā | jā | jā | daļēji |
+| FI | 18 | jā | jā | jā | nē |
 | FR | 18 | jā | nē | daļēji | nē |
 | DE | 18 | nē | nē | nē | nē |
 | GR | 18 | nē | nē | daļēji | nē |
 | HU | 18 | jā | jā | daļēji | nē |
-| IE | 18→21 | jā | nē | jā | daļēji |
+| IE | 18→21 | jā | nē | jā | nē |
 | IT | 18 | nē | nē | nē | nē |
 | LV | 20 | nē | jā | jā | nē |
 | LT | 18 | nē | jā | daļēji | nē |

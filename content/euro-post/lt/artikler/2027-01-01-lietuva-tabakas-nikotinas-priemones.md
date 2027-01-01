@@ -38,7 +38,7 @@ Nė viena ES šalis kartos draudimo nepriėmė. ES kovos su vėžiu planas sieki
 
 ## Palyginimas: visos 27 ES šalys
 
-| Šalis | Amžius | Neutrali pakuotė | Skonių draudimas | Išdėstymas | Kartos draudimas |
+| Šalis | Amžius | Neutrali pakuotė | Skonių draudimas | Išdėstymo draudimas | Kartos draudimas |
 |---|---|---|---|---|---|
 | AT | 18 | ne | ne | ne | ne |
 | BE | 18 | taip | iš dalies | taip | ne |
@@ -46,14 +46,14 @@ Nė viena ES šalis kartos draudimo nepriėmė. ES kovos su vėžiu planas sieki
 | HR | 18 | ne | ne | taip | ne |
 | CY | 18 | ne | ne | ne | ne |
 | CZ | 18 | ne | iš dalies | ne | ne |
-| DK | 18 | taip | taip | taip | iš dalies |
+| DK | 18 | taip | taip | taip | ne |
 | EE | 18 | ne | taip | taip | ne |
-| FI | 18 | taip | taip | taip | iš dalies |
+| FI | 18 | taip | taip | taip | ne |
 | FR | 18 | taip | ne | iš dalies | ne |
 | DE | 18 | ne | ne | ne | ne |
 | GR | 18 | ne | ne | iš dalies | ne |
 | HU | 18 | taip | taip | iš dalies | ne |
-| IE | 18→21 | taip | ne | taip | iš dalies |
+| IE | 18→21 | taip | ne | taip | ne |
 | IT | 18 | ne | ne | ne | ne |
 | LV | 20 | ne | taip | taip | ne |
 | LT | 18 | ne | taip | iš dalies | ne |

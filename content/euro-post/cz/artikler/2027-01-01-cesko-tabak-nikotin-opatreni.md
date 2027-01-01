@@ -38,7 +38,7 @@ Podnětem je Spojené království: od 1. ledna 2027 je nezákonné prodávat ta
 
 ## Srovnání: všech 27 zemí EU
 
-| Země | Věk | Neutrální balení | Zákaz příchutí | Vystavení | Zákaz pro generaci |
+| Země | Věk | Neutrální balení | Zákaz příchutí | Zákaz vystavení | Zákaz pro generaci |
 |---|---|---|---|---|---|
 | AT | 18 | ne | ne | ne | ne |
 | BE | 18 | ano | částečně | ano | ne |
@@ -46,14 +46,14 @@ Podnětem je Spojené království: od 1. ledna 2027 je nezákonné prodávat ta
 | HR | 18 | ne | ne | ano | ne |
 | CY | 18 | ne | ne | ne | ne |
 | CZ | 18 | ne | částečně | ne | ne |
-| DK | 18 | ano | ano | ano | částečně |
+| DK | 18 | ano | ano | ano | ne |
 | EE | 18 | ne | ano | ano | ne |
-| FI | 18 | ano | ano | ano | částečně |
+| FI | 18 | ano | ano | ano | ne |
 | FR | 18 | ano | ne | částečně | ne |
 | DE | 18 | ne | ne | ne | ne |
 | GR | 18 | ne | ne | částečně | ne |
 | HU | 18 | ano | ano | částečně | ne |
-| IE | 18→21 | ano | ne | ano | částečně |
+| IE | 18→21 | ano | ne | ano | ne |
 | IT | 18 | ne | ne | ne | ne |
 | LV | 20 | ne | ano | ano | ne |
 | LT | 18 | ne | ano | částečně | ne |

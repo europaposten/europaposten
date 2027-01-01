@@ -38,7 +38,7 @@ Egyetlen uniós ország sem fogadott el generációs tilalmat. Az EU rákellenes
 
 ## Összehasonlítás: mind a 27 uniós ország
 
-| Ország | Korhatár | Egységes csomagolás | Ízesítési tilalom | Kirakat | Generációs tilalom |
+| Ország | Korhatár | Egységes csomagolás | Ízesítési tilalom | Kihelyezési tilalom | Generációs tilalom |
 |---|---|---|---|---|---|
 | AT | 18 | nem | nem | nem | nem |
 | BE | 18 | igen | részben | igen | nem |
@@ -46,14 +46,14 @@ Egyetlen uniós ország sem fogadott el generációs tilalmat. Az EU rákellenes
 | HR | 18 | nem | nem | igen | nem |
 | CY | 18 | nem | nem | nem | nem |
 | CZ | 18 | nem | részben | nem | nem |
-| DK | 18 | igen | igen | igen | részben |
+| DK | 18 | igen | igen | igen | nem |
 | EE | 18 | nem | igen | igen | nem |
-| FI | 18 | igen | igen | igen | részben |
+| FI | 18 | igen | igen | igen | nem |
 | FR | 18 | igen | nem | részben | nem |
 | DE | 18 | nem | nem | nem | nem |
 | GR | 18 | nem | nem | részben | nem |
 | HU | 18 | igen | igen | részben | nem |
-| IE | 18→21 | igen | nem | igen | részben |
+| IE | 18→21 | igen | nem | igen | nem |
 | IT | 18 | nem | nem | nem | nem |
 | LV | 20 | nem | igen | igen | nem |
 | LT | 18 | nem | igen | részben | nem |

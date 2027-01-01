@@ -38,7 +38,7 @@ Kein EU-Land hat ein Generationsverbot beschlossen. Der Krebsplan der EU zielt a
 
 ## Vergleich: alle 27 EU-Länder
 
-| Land | Mindestalter | Neutrale Packung | Aromenverbot Vape | Auslage | Generationsverbot |
+| Land | Mindestalter | Neutrale Packung | Aromenverbot Vape | Auslageverbot | Generationsverbot |
 |---|---|---|---|---|---|
 | AT | 18 | nein | nein | nein | nein |
 | BE | 18 | ja | teilweise | ja | nein |
@@ -46,14 +46,14 @@ Kein EU-Land hat ein Generationsverbot beschlossen. Der Krebsplan der EU zielt a
 | HR | 18 | nein | nein | ja | nein |
 | CY | 18 | nein | nein | nein | nein |
 | CZ | 18 | nein | teilweise | nein | nein |
-| DK | 18 | ja | ja | ja | teilweise |
+| DK | 18 | ja | ja | ja | nein |
 | EE | 18 | nein | ja | ja | nein |
-| FI | 18 | ja | ja | ja | teilweise |
+| FI | 18 | ja | ja | ja | nein |
 | FR | 18 | ja | nein | teilweise | nein |
 | DE | 18 | nein | nein | nein | nein |
 | GR | 18 | nein | nein | teilweise | nein |
 | HU | 18 | ja | ja | teilweise | nein |
-| IE | 18→21 | ja | nein | ja | teilweise |
+| IE | 18→21 | ja | nein | ja | nein |
 | IT | 18 | nein | nein | nein | nein |
 | LV | 20 | nein | ja | ja | nein |
 | LT | 18 | nein | ja | teilweise | nein |

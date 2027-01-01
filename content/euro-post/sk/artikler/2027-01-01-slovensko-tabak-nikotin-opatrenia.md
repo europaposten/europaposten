@@ -38,7 +38,7 @@ Podnetom je Spojené kráľovstvo: od 1. januára 2027 je nezákonné predávať
 
 ## Porovnanie: všetkých 27 krajín EÚ
 
-| Krajina | Vek | Neutrálne balenie | Zákaz príchutí | Vystavovanie | Zákaz pre generáciu |
+| Krajina | Vek | Neutrálne balenie | Zákaz príchutí | Zákaz vystavovania | Zákaz pre generáciu |
 |---|---|---|---|---|---|
 | AT | 18 | nie | nie | nie | nie |
 | BE | 18 | áno | čiastočne | áno | nie |
@@ -46,14 +46,14 @@ Podnetom je Spojené kráľovstvo: od 1. januára 2027 je nezákonné predávať
 | HR | 18 | nie | nie | áno | nie |
 | CY | 18 | nie | nie | nie | nie |
 | CZ | 18 | nie | čiastočne | nie | nie |
-| DK | 18 | áno | áno | áno | čiastočne |
+| DK | 18 | áno | áno | áno | nie |
 | EE | 18 | nie | áno | áno | nie |
-| FI | 18 | áno | áno | áno | čiastočne |
+| FI | 18 | áno | áno | áno | nie |
 | FR | 18 | áno | nie | čiastočne | nie |
 | DE | 18 | nie | nie | nie | nie |
 | GR | 18 | nie | nie | čiastočne | nie |
 | HU | 18 | áno | áno | čiastočne | nie |
-| IE | 18→21 | áno | nie | áno | čiastočne |
+| IE | 18→21 | áno | nie | áno | nie |
 | IT | 18 | nie | nie | nie | nie |
 | LV | 20 | nie | áno | áno | nie |
 | LT | 18 | nie | áno | čiastočne | nie |

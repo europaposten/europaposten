@@ -38,7 +38,7 @@ Nessun paese dell'UE ha adottato un divieto generazionale. Il piano anticancro d
 
 ## Confronto: tutti i 27 paesi UE
 
-| Paese | Età | Pacchetto neutro | Divieto aromi | Esposizione | Divieto generazionale |
+| Paese | Età | Pacchetto neutro | Divieto aromi | Divieto di esposizione | Divieto generazionale |
 |---|---|---|---|---|---|
 | AT | 18 | no | no | no | no |
 | BE | 18 | sì | in parte | sì | no |
@@ -46,14 +46,14 @@ Nessun paese dell'UE ha adottato un divieto generazionale. Il piano anticancro d
 | HR | 18 | no | no | sì | no |
 | CY | 18 | no | no | no | no |
 | CZ | 18 | no | in parte | no | no |
-| DK | 18 | sì | sì | sì | in parte |
+| DK | 18 | sì | sì | sì | no |
 | EE | 18 | no | sì | sì | no |
-| FI | 18 | sì | sì | sì | in parte |
+| FI | 18 | sì | sì | sì | no |
 | FR | 18 | sì | no | in parte | no |
 | DE | 18 | no | no | no | no |
 | GR | 18 | no | no | in parte | no |
 | HU | 18 | sì | sì | in parte | no |
-| IE | 18→21 | sì | no | sì | in parte |
+| IE | 18→21 | sì | no | sì | no |
 | IT | 18 | no | no | no | no |
 | LV | 20 | no | sì | sì | no |
 | LT | 18 | no | sì | in parte | no |

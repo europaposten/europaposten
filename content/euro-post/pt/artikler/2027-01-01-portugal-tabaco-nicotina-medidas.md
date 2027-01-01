@@ -38,7 +38,7 @@ Nenhum país da UE adotou uma proibição geracional. O plano europeu contra o c
 
 ## Comparação: os 27 países da UE
 
-| País | Idade | Embalagem neutra | Proibição de sabores | Exposição | Proibição geracional |
+| País | Idade | Embalagem neutra | Proibição de sabores | Proibição de exposição | Proibição geracional |
 |---|---|---|---|---|---|
 | AT | 18 | não | não | não | não |
 | BE | 18 | sim | parcial | sim | não |
@@ -46,14 +46,14 @@ Nenhum país da UE adotou uma proibição geracional. O plano europeu contra o c
 | HR | 18 | não | não | sim | não |
 | CY | 18 | não | não | não | não |
 | CZ | 18 | não | parcial | não | não |
-| DK | 18 | sim | sim | sim | parcial |
+| DK | 18 | sim | sim | sim | não |
 | EE | 18 | não | sim | sim | não |
-| FI | 18 | sim | sim | sim | parcial |
+| FI | 18 | sim | sim | sim | não |
 | FR | 18 | sim | não | parcial | não |
 | DE | 18 | não | não | não | não |
 | GR | 18 | não | não | parcial | não |
 | HU | 18 | sim | sim | parcial | não |
-| IE | 18→21 | sim | não | sim | parcial |
+| IE | 18→21 | sim | não | sim | não |
 | IT | 18 | não | não | não | não |
 | LV | 20 | não | sim | sim | não |
 | LT | 18 | não | sim | parcial | não |

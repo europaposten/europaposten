@@ -38,7 +38,7 @@ Geen EU-land heeft een generatieverbod aangenomen. Het kankerplan van de EU mikt
 
 ## Vergelijking: alle 27 EU-landen
 
-| Land | Leeftijd | Neutrale verpakking | Smaakverbod vape | Display | Generatieverbod |
+| Land | Leeftijd | Neutrale verpakking | Smaakverbod vape | Displayverbod | Generatieverbod |
 |---|---|---|---|---|---|
 | AT | 18 | nee | nee | nee | nee |
 | BE | 18 | ja | deels | ja | nee |
@@ -46,14 +46,14 @@ Geen EU-land heeft een generatieverbod aangenomen. Het kankerplan van de EU mikt
 | HR | 18 | nee | nee | ja | nee |
 | CY | 18 | nee | nee | nee | nee |
 | CZ | 18 | nee | deels | nee | nee |
-| DK | 18 | ja | ja | ja | deels |
+| DK | 18 | ja | ja | ja | nee |
 | EE | 18 | nee | ja | ja | nee |
-| FI | 18 | ja | ja | ja | deels |
+| FI | 18 | ja | ja | ja | nee |
 | FR | 18 | ja | nee | deels | nee |
 | DE | 18 | nee | nee | nee | nee |
 | GR | 18 | nee | nee | deels | nee |
 | HU | 18 | ja | ja | deels | nee |
-| IE | 18→21 | ja | nee | ja | deels |
+| IE | 18→21 | ja | nee | ja | nee |
 | IT | 18 | nee | nee | nee | nee |
 | LV | 20 | nee | ja | ja | nee |
 | LT | 18 | nee | ja | deels | nee |

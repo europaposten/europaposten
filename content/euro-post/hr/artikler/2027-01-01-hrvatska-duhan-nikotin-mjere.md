@@ -38,7 +38,7 @@ Nijedna zemlja EU-a nije usvojila generacijsku zabranu. Plan EU-a protiv raka ci
 
 ## Usporedba: svih 27 zemalja EU-a
 
-| Zemlja | Dob | Neutralna ambalaža | Zabrana aroma | Izlaganje | Generacijska zabrana |
+| Zemlja | Dob | Neutralna ambalaža | Zabrana aroma | Zabrana izlaganja | Generacijska zabrana |
 |---|---|---|---|---|---|
 | AT | 18 | ne | ne | ne | ne |
 | BE | 18 | da | djelomično | da | ne |
@@ -46,14 +46,14 @@ Nijedna zemlja EU-a nije usvojila generacijsku zabranu. Plan EU-a protiv raka ci
 | HR | 18 | ne | ne | da | ne |
 | CY | 18 | ne | ne | ne | ne |
 | CZ | 18 | ne | djelomično | ne | ne |
-| DK | 18 | da | da | da | djelomično |
+| DK | 18 | da | da | da | ne |
 | EE | 18 | ne | da | da | ne |
-| FI | 18 | da | da | da | djelomično |
+| FI | 18 | da | da | da | ne |
 | FR | 18 | da | ne | djelomično | ne |
 | DE | 18 | ne | ne | ne | ne |
 | GR | 18 | ne | ne | djelomično | ne |
 | HU | 18 | da | da | djelomično | ne |
-| IE | 18→21 | da | ne | da | djelomično |
+| IE | 18→21 | da | ne | da | ne |
 | IT | 18 | ne | ne | ne | ne |
 | LV | 20 | ne | da | da | ne |
 | LT | 18 | ne | da | djelomično | ne |

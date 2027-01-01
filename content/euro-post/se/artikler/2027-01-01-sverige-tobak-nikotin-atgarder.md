@@ -38,7 +38,7 @@ Inget EU-land har antagit ett generationsförbud. EU:s cancerplan siktar på en 
 
 ## Jämförelse: alla 27 EU-länder
 
-| Land | Ålder | Neutral förpackning | Smakförbud | Uppställning | Generationsförbud |
+| Land | Ålder | Neutral förpackning | Smakförbud | Exponeringsförbud | Generationsförbud |
 |---|---|---|---|---|---|
 | AT | 18 | nej | nej | nej | nej |
 | BE | 18 | ja | delvis | ja | nej |
@@ -46,14 +46,14 @@ Inget EU-land har antagit ett generationsförbud. EU:s cancerplan siktar på en 
 | HR | 18 | nej | nej | ja | nej |
 | CY | 18 | nej | nej | nej | nej |
 | CZ | 18 | nej | delvis | nej | nej |
-| DK | 18 | ja | ja | ja | delvis |
+| DK | 18 | ja | ja | ja | nej |
 | EE | 18 | nej | ja | ja | nej |
-| FI | 18 | ja | ja | ja | delvis |
+| FI | 18 | ja | ja | ja | nej |
 | FR | 18 | ja | nej | delvis | nej |
 | DE | 18 | nej | nej | nej | nej |
 | GR | 18 | nej | nej | delvis | nej |
 | HU | 18 | ja | ja | delvis | nej |
-| IE | 18→21 | ja | nej | ja | delvis |
+| IE | 18→21 | ja | nej | ja | nej |
 | IT | 18 | nej | nej | nej | nej |
 | LV | 20 | nej | ja | ja | nej |
 | LT | 18 | nej | ja | delvis | nej |

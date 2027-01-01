@@ -38,7 +38,7 @@ Yksikään EU-maa ei ole hyväksynyt sukupolvikieltoa. EU:n syöpäsuunnitelma t
 
 ## Vertailu: kaikki 27 EU-maata
 
-| Maa | Ikäraja | Yhdenmukainen pakkaus | Makukielto | Esilläpito | Sukupolvikielto |
+| Maa | Ikäraja | Yhdenmukainen pakkaus | Makukielto | Esilläpitokielto | Sukupolvikielto |
 |---|---|---|---|---|---|
 | AT | 18 | ei | ei | ei | ei |
 | BE | 18 | kyllä | osittain | kyllä | ei |
@@ -46,14 +46,14 @@ Yksikään EU-maa ei ole hyväksynyt sukupolvikieltoa. EU:n syöpäsuunnitelma t
 | HR | 18 | ei | ei | kyllä | ei |
 | CY | 18 | ei | ei | ei | ei |
 | CZ | 18 | ei | osittain | ei | ei |
-| DK | 18 | kyllä | kyllä | kyllä | osittain |
+| DK | 18 | kyllä | kyllä | kyllä | ei |
 | EE | 18 | ei | kyllä | kyllä | ei |
-| FI | 18 | kyllä | kyllä | kyllä | osittain |
+| FI | 18 | kyllä | kyllä | kyllä | ei |
 | FR | 18 | kyllä | ei | osittain | ei |
 | DE | 18 | ei | ei | ei | ei |
 | GR | 18 | ei | ei | osittain | ei |
 | HU | 18 | kyllä | kyllä | osittain | ei |
-| IE | 18→21 | kyllä | ei | kyllä | osittain |
+| IE | 18→21 | kyllä | ei | kyllä | ei |
 | IT | 18 | ei | ei | ei | ei |
 | LV | 20 | ei | kyllä | kyllä | ei |
 | LT | 18 | ei | kyllä | osittain | ei |

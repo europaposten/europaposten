@@ -81,7 +81,7 @@
       "plain_packaging": 1,
       "vape_flavour_ban": 1,
       "display_ban": 1,
-      "generational_ban": "p"
+      "generational_ban": 0
     },
     "ee": {
       "age_limit": 18,
@@ -95,7 +95,7 @@
       "plain_packaging": 1,
       "vape_flavour_ban": 1,
       "display_ban": 1,
-      "generational_ban": "p"
+      "generational_ban": 0
     },
     "fr": {
       "age_limit": 18,
@@ -130,7 +130,7 @@
       "plain_packaging": 1,
       "vape_flavour_ban": 0,
       "display_ban": 1,
-      "generational_ban": "p"
+      "generational_ban": 0
     },
     "it": {
       "age_limit": 18,

@@ -38,7 +38,7 @@ Nobena država EU ni sprejela generacijske prepovedi. Načrt EU proti raku cilja
 
 ## Primerjava: vseh 27 držav EU
 
-| Država | Starost | Nevtralna embalaža | Prepoved arom | Razstavljanje | Generacijska prepoved |
+| Država | Starost | Nevtralna embalaža | Prepoved arom | Prepoved razstavljanja | Generacijska prepoved |
 |---|---|---|---|---|---|
 | AT | 18 | ne | ne | ne | ne |
 | BE | 18 | da | delno | da | ne |
@@ -46,14 +46,14 @@ Nobena država EU ni sprejela generacijske prepovedi. Načrt EU proti raku cilja
 | HR | 18 | ne | ne | da | ne |
 | CY | 18 | ne | ne | ne | ne |
 | CZ | 18 | ne | delno | ne | ne |
-| DK | 18 | da | da | da | delno |
+| DK | 18 | da | da | da | ne |
 | EE | 18 | ne | da | da | ne |
-| FI | 18 | da | da | da | delno |
+| FI | 18 | da | da | da | ne |
 | FR | 18 | da | ne | delno | ne |
 | DE | 18 | ne | ne | ne | ne |
 | GR | 18 | ne | ne | delno | ne |
 | HU | 18 | da | da | delno | ne |
-| IE | 18→21 | da | ne | da | delno |
+| IE | 18→21 | da | ne | da | ne |
 | IT | 18 | ne | ne | ne | ne |
 | LV | 20 | ne | da | da | ne |
 | LT | 18 | ne | da | delno | ne |

@@ -38,7 +38,7 @@ No EU country has adopted a generational ban. The EU cancer plan aims for a toba
 
 ## Comparison: all 27 EU countries
 
-| Country | Age limit | Plain packaging | Vape flavour ban | Display | Generational ban |
+| Country | Age limit | Plain packaging | Vape flavour ban | Display ban | Generational ban |
 |---|---|---|---|---|---|
 | AT | 18 | no | no | no | no |
 | BE | 18 | yes | partly | yes | no |
@@ -46,14 +46,14 @@ No EU country has adopted a generational ban. The EU cancer plan aims for a toba
 | HR | 18 | no | no | yes | no |
 | CY | 18 | no | no | no | no |
 | CZ | 18 | no | partly | no | no |
-| DK | 18 | yes | yes | yes | partly |
+| DK | 18 | yes | yes | yes | no |
 | EE | 18 | no | yes | yes | no |
-| FI | 18 | yes | yes | yes | partly |
+| FI | 18 | yes | yes | yes | no |
 | FR | 18 | yes | no | partly | no |
 | DE | 18 | no | no | no | no |
 | GR | 18 | no | no | partly | no |
 | HU | 18 | yes | yes | partly | no |
-| IE | 18→21 | yes | no | yes | partly |
+| IE | 18→21 | yes | no | yes | no |
 | IT | 18 | no | no | no | no |
 | LV | 20 | no | yes | yes | no |
 | LT | 18 | no | yes | partly | no |
