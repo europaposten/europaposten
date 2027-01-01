@@ -450,7 +450,7 @@ def render_article(edition, a, arts, articles_by_cc):
     <p class="ai-note">{build.esc(t(lang, 'ai_note', editor=SITE['editor'], email=SITE['contact_email']))} <a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, 'ai_use'))}</a></p>
   </footer>
 </article>
-{_flere_eu_tal_html(edition, a, arts, root, exclude=related)}
+{_flere_eu_tal_html(edition, a, arts, root)}
 <section class="related"><h2 class="rubric">{build.esc(t(lang, 'read_also'))}</h2><div class="cards">{rel_html}</div></section>
 """
     return layout(edition, root, a.seo_title or a.title, content, description=meta_desc, active=a.section,

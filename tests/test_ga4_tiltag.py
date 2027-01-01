@@ -7,7 +7,9 @@
 import unittest
 
 import build
-from euro_post import analytics
+from euro_post import analytics, render as euro_render
+from euro_post import build as euro_build
+from euro_post.editions import EDITIONS
 
 
 class Ga4TiltagTests(unittest.TestCase):
@@ -63,6 +65,20 @@ class Ga4TiltagTests(unittest.TestCase):
         dyr = self._artikel("eu-graf-prisniveau-danmark-2025")
         self.assertIn("dyreste land", dyr.seo_title)
         self.assertIn("indeks 140", dyr.description)
+
+
+
+class Ga4EuroPostBoksTests(unittest.TestCase):
+    def test_boks_i_udgave_med_faa_graf_artikler(self):
+        by_cc = euro_build.load_all_articles()
+        de = next(e for e in EDITIONS if e["cc"] == "de")
+        arts = by_cc["de"]
+        graf = [a for a in arts if euro_render._er_eu_tal(a)]
+        self.assertTrue(graf)
+        for a in graf:
+            html = euro_render.render_article(de, a, arts, by_cc)
+            self.assertIn('class="eu-tal-boks"', html, a.slug)
+            self.assertIn("Mehr EU-Zahlen", html, a.slug)
 
 
 if __name__ == "__main__":
