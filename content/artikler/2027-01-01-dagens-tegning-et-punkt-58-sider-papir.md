@@ -20,6 +20,6 @@ sources:
 
 Artikel 50 i EU's AI-forordning kræver blandt andet, at brugere får besked, når de taler med en chatbot, og at deepfakes mærkes som deepfakes. Kravet har gældt siden 2. august 2026.
 
-Den danske vejledning til det ene punkt landede først 10. december. Den fylder 58 sider, fordelt på fem krav. Reglerne gjaldt i over fire måneder, før forklaringen kom trillende bagefter.
+Den danske vejledning til det ene punkt landede først 10. december. Den fylder 58 sider, fordelt på fem krav — det er den papirstak, von der Leyen skubber på tegningen. Kommissionens adfærdskodeks kom allerede 10. juni 2026 og retningslinjerne om artikel 50 i juli 2026, så EU-materialet lå der før den danske forklaring. Reglerne gjaldt i over fire måneder, før den kom trillende bagefter.
 
 [Læs artiklen: 58 sider om ét punkt i AI-loven](/artikler/58-sider-om-et-punkt-i-ai-loven-dansk-vejledning-kom-fire-maneder-for-sent/)
