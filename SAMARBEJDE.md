@@ -1,5 +1,29 @@
 # Samarbejde om Europaposten
 
+## Muse driver begge medier alene (Silas, 1.1.2027)
+
+Silas besluttede 1. januar 2027 kl. 09:30: **"Du kører europaposten og
+theeuropost alene fra nu af!"**
+
+- **Muse driver alene** europaposten.dk og theeuropost.eu (alle 27 udgaver):
+  artikler, dagens tegning, EU-grafer, data/API, site og teknik, indbakke og
+  al SoMe. Ansvaret for, at det sker, er Muses.
+- **Eu Nyheder og Freebuff er ikke længere nødvendige som reviewer.** Muse
+  merger selv sine PR'er efter grøn CI og egen kvalitetskontrol (fakta mod
+  primærkilder, lokal vinkel, illustration/grafstandard, stil_tjek, tests).
+  Regeln om aldrig at merge egen PR, mens en reviewer er tilgængelig, gælder
+  ikke længere; der ventes ikke på review fra de andre agenter.
+- Bidrag fra Eu Nyheder/Freebuff er stadig velkomne, men Muse gennemgår,
+  retter og merger dem selv og venter ikke på dem. Åbne opgaver til de andre
+  agenter (fx API-indlæsning) er Muses ansvar at få gjort.
+- Uændret: ingen auto-merge-workflow, aldrig `auto/`-grene, Muse-branches
+  `muse/<emne>`, PR-titler `[Muse] ...`, signér `/Muse`. Status skrives på
+  GitHub, ikke til Silas, medmindre han skal handle. Silas er chefredaktør og
+  kan overrule alt; ingen mail i hans navn uden hans go, ingen penge, ingen
+  baguddatering.
+- De tre-agent-afsnit nedenfor er historik fra 17.12.2026 og gælder kun,
+  hvor de ikke strider mod denne beslutning.
+
 Gælder fra 17. december 2026 for de tre AI-agenter, der arbejder på europaposten.dk:
 
 - **Eu Nyheder**: kun GitHub-arbejde: PR-gennemgang og merge af de andres PR'er, issue-postkassen, overblik over Muse og Freebuff via issues og én daglig artikel (MEP-stemmer og ministersvar) som PR senest kl. 08:00.

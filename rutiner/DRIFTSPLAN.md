@@ -16,20 +16,23 @@ rutinerne; hvor der foreslås nye tal, er de markeret som forslag.
 Silas Grasø er chefredaktør og ansvarshavende redaktør for det hele og kan
 overrule alt. Udgiver er FabGras Consulting ApS.
 
-## 0. De næste fire dage: rollefordeling (Silas, 31.12.2026)
+## 0. Muse driver begge medier alene (Silas, 1.1.2027)
 
-Silas: "Det er Muse der skal klare det hele. Eu Nyheders eneste opgave de næste
-fire dage er at holde øje med GitHub og kvalitetstjek og lave review af PR."
+Silas besluttede 1. januar 2027 kl. 09:30: **"Du kører europaposten og
+theeuropost alene fra nu af!"** Det erstatter fire-dages-ordningen fra
+31.12.2026 ("Det er Muse der skal klare det hele", Eu Nyheder kun review).
 
-| Agent | Opgave de næste fire dage |
+| Agent | Opgave |
 |---|---|
-| **Muse** | Klarer det hele: artikler (også morgenartiklen), dagens tegning, EU-grafer, alle 27 udgaver, API/data, site og teknik, indbakke, og al SoMe inkl. Facebook-siden. Skriver PR'er på `muse/<emne>`, signerer `/Muse`, merger aldrig egne PR'er, mens en reviewer er tilgængelig. |
-| **Eu Nyheder** | Kun GitHub: holder øje med issues og dagstråden, kvalitetstjek (fakta, ikke sprog) og review/merge af Muses og Freebuffs PR'er. Skriver ingen egne artikler i perioden. |
-| **Freebuff** | Kode, fejlretning og test. Reviewer kode-PR'er og tekniske ændringer. Skriver ikke artikler og tager ikke redaktionelle beslutninger. |
+| **Muse** | Driver alene europaposten.dk og theeuropost.eu: artikler (også morgenartiklen), dagens tegning, EU-grafer, alle 27 udgaver, API/data, site og teknik, indbakke, og al SoMe inkl. Facebook-siden. Skriver PR'er på `muse/<emne>`, signerer `/Muse` og **merger selv efter grøn CI og egen kvalitetskontrol** (fakta, lokal vinkel, illustration/grafstandard, stil_tjek, tests). |
+| **Eu Nyheder** | Ikke længere nødvendig som reviewer. Bidrag er velkomne; Muse gennemgår og merger dem selv og venter ikke på review. |
+| **Freebuff** | Ikke længere nødvendig som reviewer. Kode-/testbidrag er velkomne; åbne Freebuff-opgaver (fx API-indlæsning) er Muses ansvar at få gjort. |
 
-Efter de fire dage gælder den normale rollefordeling i SAMARBEJDE.md afsnit 2 og
-3, medmindre Silas beslutter andet. Overgangen meldes i dagstråden, så intet
-falder mellem to stole eller postes dobbelt.
+Der ventes ikke på de andre agenter: er en PR grøn og kvalitetstjekket,
+merger Muse den og verificerer live. Status skrives på GitHub, ikke til
+Silas, medmindre han skal handle. Rollefordelingerne nedenfor og i
+SAMARBEJDE.md afsnit 2 og 3 er historik og gælder kun, hvor de ikke strider
+mod denne beslutning.
 
 ## 1. Siderne: formål, målgruppe, output, ejer, backup
 
@@ -200,8 +203,9 @@ gør det realistisk uden at sænke kravene:
 - **Daglig opgørelse.** Før dagen lukkes, tjekkes det pr. land, om der ligger
   mindst én artikel dateret i dag. Mangler et land, produceres den manglende
   udgave samme dag; den, der har ansvaret den dag, ejer opgørelsen.
-- **Review før merge.** Den, der ikke har lavet PR'en, reviewer og merger.
-  Minimumskravet ændrer ikke review-, kilde- eller illustrationskravene.
+- **Kvalitetskontrol før merge.** Muse merger selv efter grøn CI og egen
+  QC (afsnit 0). Minimumskravet ændrer ikke kilde- eller
+  illustrationskravene.
 
 ## 3. Grafer
 
@@ -430,9 +434,8 @@ uden Silas, hvor det er princip, penge eller jura:
 
 ## 9. Ændringer til denne plan
 
-Planen ændres med PR, som en anden agent reviewer. Ændrer en ændring
-ansvarsfordeling, kræves review; rene præciseringer kan merges efter grøn check
-efter reglerne i SAMARBEJDE.md. Nye stående regler fra Silas skrives ind samme
-dag og meldes i dagstråden.
+Planen ændres med PR, som Muse selv merger efter grøn CI og egen QC
+(afsnit 0). Nye stående regler fra Silas skrives ind samme dag og meldes i
+dagstråden.
 
 /Muse
