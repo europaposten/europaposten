@@ -1,11 +1,11 @@
 ---
-title: "Hrvatska drži duhan izvan vidokriga, ali bez generacijske zabrane"
+title: "Hrvatska drži duhan izvan vidokruga, ali bez generacijske zabrane"
 slug: hrvatska-duhan-nikotin-mjere
 date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Duhan i nikotin
 summary: "U Hrvatskoj je granica 18 godina za duhan, e-cigarete i nikotinske vrećice."
 lang: hr
 country: hr
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Hrvatska zabranjuje izlaganje duhanskih proizvoda na prodajnim mjestima i pušenje, vaping i grijani duhan u svim zatvorenim javnim prostorima. Generacijske zabrane prodaje u Hrvatskoj nema, a jedinstvene e-cigarete i dalje su dopuštene.
 
-## Mjere u Hrvatska
+## Mjere u Hrvatskoj
 
 - Minimalna dob 18 godina, od 2025. izričito i za nikotinske vrećice.
 - Zabrana izlaganja proizvoda i oglašavanja, uključujući prodajno mjesto.

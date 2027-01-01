@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabaka un nikotīns
 summary: "Latvijā vecuma ierobežojums tabakai, veipiem un nikotīna spilventiņiem ir 20 gadi."
 lang: lv
 country: lv
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Latvija ir vienīgā ES valsts ar 20 gadu vecuma ierobežojumu: kopš 2025. gada jaunieši līdz 20 gadiem nedrīkst tabaku un nikotīnu ne pirkt, ne glabāt, ne lietot. E-šķidrumā un spilventiņos atļauta tikai tabakas garša, bet paaudzes aizlieguma Latvijā nav.
 
-## Pasākumi valstī Latvija
+## Pasākumi Latvijā
 
 - Vecuma ierobežojums 20 gadi tabakai, veipiem un nikotīna spilventiņiem.
 - Tikai tabakas garša e-šķidrumā un spilventiņos; spilventiņi līdz 4 mg/g.

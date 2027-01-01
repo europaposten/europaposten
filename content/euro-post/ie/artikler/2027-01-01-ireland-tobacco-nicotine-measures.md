@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tobacco and nicotine
 summary: "Ireland keeps 18 for now and raises the tobacco sales age to 21 from 1 February 2028."
 lang: en
 country: ie

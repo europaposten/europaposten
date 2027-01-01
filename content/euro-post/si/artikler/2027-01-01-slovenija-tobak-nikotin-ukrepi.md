@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tobak in nikotin
 summary: "V Sloveniji je starostna meja 18 let za tobak, e-cigarete in nikotinske vrečke."
 lang: sl
 country: si
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Slovenija ima od leta 2020 nevtralno embalažo za ves tobak, od leta 2025 pa v e-tekočinah dovoljuje samo tobačni okus. Prodaja zahteva dovoljenje, spletna prodaja je prepovedana, generacijske prepovedi pa Slovenija nima.
 
-## Ukrepi v Slovenija
+## Ukrepi v Sloveniji
 
 - Starostna meja 18 let; vrečke urejene od leta 2024.
 - Samo tobačni okus v e-tekočinah; nevtralna embalaža od leta 2020.

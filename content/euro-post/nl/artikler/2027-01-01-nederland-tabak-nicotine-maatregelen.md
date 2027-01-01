@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabak en nicotine
 summary: "In Nederland geldt 18 jaar, nicotinezakjes zijn verboden en tabak is weg uit supermarkten."
 lang: nl
 country: nl

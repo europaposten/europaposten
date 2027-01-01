@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tubakas ja nikotiin
 summary: "Eestis on vanusepiir 18 aastat tubakale, e-sigarettidele ja nikotiinipadjakestele."
 lang: et
 country: ee
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Eestis on e-sigarettides alates 2020. aastast lubatud ainult tubaka- ja mentoolimaitse ning tooted peavad olema müügikohas peidus. Põlvkonnakeeldu Eestis ei ole, kuid riik toetas 2026. aastal rangemaid ELi reegleid ja kõigi maitseainete keeldu.
 
-## Meetmed riigis Eesti
+## Meetmed Eestis
 
 - Vanusepiir 18 aastat; alaealistel on keelatud ka omamine.
 - E-vedelikus ainult tubaka- ja mentoolimaitse.

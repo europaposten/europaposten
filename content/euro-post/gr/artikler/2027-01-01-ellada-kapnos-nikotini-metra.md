@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Καπνός και νικοτίνη
 summary: "Στην Ελλάδα το όριο είναι 18 ετών για καπνό, ατμιστικά και σακουλάκια νικοτίνης."
 lang: el
 country: gr

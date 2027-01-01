@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabakk u nikotina
 summary: "F'Malta l-età minima għat-tabakk hija 18-il sena, imma l-vapes u l-boroż tan-nikotina għadhom ftit regolati."
 lang: mt
 country: mt
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Malta hija fost l-aktar pajjiżi liberali: għat-tabakk l-età minima hija 18-il sena, imma għall-vapes u l-boroż tan-nikotina ma nstabet l-ebda età minima statutorja, u t-togħmiet huma legali. L-istrateġija tat-tabakk 2025–2030 għandha tindirizza l-boroż, u projbizzjoni għal ġenerazzjoni sħiħa m'hemmx f'Malta.
 
-## Miżuri f' Malta
+## Miżuri f'Malta
 
 - Età minima 18-il sena għat-tabakk; għall-vapes u l-boroż mhix ċara fil-liġi.
 - Togħmiet legali fil-vapes u l-boroż; l-ebda pakkett newtrali.

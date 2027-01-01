@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabak und Nikotin
 summary: "In Deutschland gilt 18 für Tabak und Vapes; Nikotinbeutel dürfen nicht in Verkehr gebracht werden."
 lang: de
 country: de

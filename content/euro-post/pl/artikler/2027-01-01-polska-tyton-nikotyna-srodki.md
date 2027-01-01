@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tytoń i nikotyna
 summary: "W Polsce granica wieku dla tytoniu, e-papierosów i woreczków nikotynowych to 18 lat."
 lang: pl
 country: pl
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Polska od lipca 2025 roku obejmuje woreczki nikotynowe i e-papierosy bez nikotyny granicą 18 lat oraz limitem 20 mg/g w woreczkach. Zakazu dla całego pokolenia w Polsce nie ma, a projekt zakazu jednorazowych e-papierosów czeka w Sejmie.
 
-## Środki w Polska
+## Środki w Polsce
 
 - Granica 18 lat także dla woreczków i e-papierosów bez nikotyny.
 - Woreczki maksymalnie 20 mg/g; brak zakazu smaków.

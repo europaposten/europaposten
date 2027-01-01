@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabacco e nicotina
 summary: "In Italia l'età minima è 18 anni per tabacco, sigarette elettroniche e sacchetti di nicotina."
 lang: it
 country: it

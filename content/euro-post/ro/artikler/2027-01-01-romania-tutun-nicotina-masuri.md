@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tutun și nicotină
 summary: "În România vârsta minimă este 18 ani pentru tutun, țigări electronice și pliculețe cu nicotină."
 lang: ro
 country: ro

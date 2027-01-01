@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabak en nicotine
 summary: "In België geldt 18 jaar, nicotinezakjes zijn verboden en tabak ligt sinds 2025 uit het zicht."
 lang: nl
 country: be

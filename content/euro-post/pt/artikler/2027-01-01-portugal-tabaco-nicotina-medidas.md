@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabaco e nicotina
 summary: "Em Portugal a idade é 18 anos para tabaco e cigarros eletrónicos, mas as saquetas não têm regra de idade."
 lang: pt
 country: pt

@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tobak och nikotin
 summary: "I Sverige är åldersgränsen 18 år för tobak, e-cigaretter och nikotinpåsar."
 lang: sv
 country: se

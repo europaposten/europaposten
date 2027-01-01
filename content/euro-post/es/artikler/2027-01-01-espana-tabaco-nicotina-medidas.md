@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabaco y nicotina
 summary: "En España la edad es 18 años y desde diciembre de 2026 solo se permite sabor a tabaco en vapeadores y bolsitas."
 lang: es
 country: es
