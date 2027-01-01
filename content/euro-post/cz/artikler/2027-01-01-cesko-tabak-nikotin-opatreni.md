@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabák a nikotin
 summary: "V Česku platí 18 let pro tabák, e-cigarety i nikotinové sáčky."
 lang: cs
 country: cz
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Česko od července 2026 zakazuje sladké dezertní a bonbonové příchutě e-cigaret a omezuje nikotinové sáčky na 12 mg. Zákaz prodeje celé generaci Česko nemá a v prosinci 2026 se přidalo ke státům, které po Komisi žádají důkladnější posouzení dopadů.
 
-## Opatření v Česko
+## Opatření v Česku
 
 - Minimální věk 18 let pro tabák, e-cigarety i nikotinové sáčky.
 - Zákaz sladkých příchutí vapů; sáčky nejvýše 12 mg nikotinu.

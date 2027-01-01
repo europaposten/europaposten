@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Тютюн и никотин
 summary: "В България възрастта е 18 години, а еднократните електронни цигари са забранени."
 lang: bg
 country: bg

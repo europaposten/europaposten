@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabac et nicotine
 summary: "Au Luxembourg, l'âge est de 18 ans et les sachets de nicotine sont plafonnés à 0,048 mg."
 lang: fr
 country: lu
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Le Luxembourg a plafonné les sachets de nicotine à 0,048 mg par sachet au 1er janvier 2026, ce qui revient à interdire les produits normaux, et impose une pièce d'identité en cas de doute sur l'âge. Une interdiction générationnelle n'existe pas au Luxembourg.
 
-## Les mesures en Luxembourg
+## Les mesures au Luxembourg
 
 - Âge minimum de 18 ans, pièce d'identité obligatoire en cas de doute.
 - Sachets de nicotine plafonnés à 0,048 mg, interdiction de fait.

@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabak a nikotín
 summary: "Na Slovensku platí 18 rokov pre tabak, e-cigarety aj nikotínové vrecúška."
 lang: sk
 country: sk
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Slovenská republika od roku 2023 obmedzuje nikotínové vrecúška na 20 mg a zakazuje ich predaj aj používanie mladistvým. Návrh ministerstva zdravotníctva na zákaz jednorazových e-cigariet a príchutí okrem tabaku, mentolu a mäty však v Slovenskej republike zatiaľ nie je zákonom.
 
-## Opatrenia v Slovensko
+## Opatrenia na Slovensku
 
 - Minimálny vek 18 rokov; vrecúška najviac 20 mg.
 - Návrh zákazu jednorazových vapov a príchutí zatiaľ neplatí.

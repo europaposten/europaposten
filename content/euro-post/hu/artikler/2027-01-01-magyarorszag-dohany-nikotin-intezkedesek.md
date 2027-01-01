@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Dohány és nikotin
 summary: "Magyarországon 18 év a korhatár, és csak engedélyezett nemzeti dohányboltok árusíthatnak."
 lang: hu
 country: hu
@@ -19,13 +19,12 @@ illustration_credit: The Euro Post
 sources:
   - "Council note ST 16743/26 | https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf"
   - "GOV.UK: Historic day in fight against harms of smoking | https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
-  - "Council of the EU note ST 16743/26, 2 December 2026 | https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf"
 api_data: content/data/uk-tobak-generationsforbud.json
 ---
 
 Magyarország állami monopóliumot tart fenn: dohányt és nikotint csak nemzeti dohányboltokban lehet venni, kiskorúak be sem léphetnek, az online értékesítés tilos. Az e-liquidek ízesítése tiltott, generációs tilalom azonban Magyarországon nincs.
 
-## Intézkedések: Magyarország
+## Intézkedések Magyarországon
 
 - Korhatár 18 év dohányra, e-cigarettára és nikotinpárnára.
 - Ízesített e-liquid tilos; egységes csomagolás a dohánytermékeken.

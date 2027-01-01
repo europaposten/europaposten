@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabac et nicotine
 summary: "En France, l'âge est de 18 ans et les produits nicotiniques oraux sont interdits depuis avril 2026."
 lang: fr
 country: fr

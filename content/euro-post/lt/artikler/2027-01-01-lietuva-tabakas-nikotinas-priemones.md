@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabakas ir nikotinas
 summary: "Lietuvoje amžiaus riba tabakui ir e. cigaretėms yra 18 metų."
 lang: lt
 country: lt
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Lietuvoje nuo 2022 metų e. skystis gali turėti tik tabako skonį ir kvapą, o saldikliai uždrausti 2024 metais. Kartos draudimo Lietuvoje nėra, o nikotino pagalvėlių statusas lieka ginčytinas teismuose.
 
-## Priemonės šalyje Lietuva
+## Priemonės Lietuvoje
 
 - Amžiaus riba 18 metų tabakui ir e. cigaretėms.
 - E. skystyje tik tabako skonis; saldikliai draudžiami.

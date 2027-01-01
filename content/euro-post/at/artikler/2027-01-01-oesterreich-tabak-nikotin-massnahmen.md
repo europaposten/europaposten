@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tabak und Nikotin
 summary: "In Österreich gilt 18 für Tabak, Vapes und Nikotinbeutel. Einweg-Vapes sind seit Jahresende aus den Regalen."
 lang: de
 country: at

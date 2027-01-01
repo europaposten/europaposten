@@ -5,7 +5,7 @@ date: 2027-01-01
 author: The Euro Post
 section: politik
 type: Nyhed
-kicker: Tobak og nikotin
+kicker: Tupakka ja nikotiini
 summary: "Suomessa ikäraja on 18 vuotta, mutta asiantuntijat ehdottavat 20 vuoden rajaa ja sukupolvikieltoa."
 lang: fi
 country: fi
@@ -25,7 +25,7 @@ api_data: content/data/uk-tobak-generationsforbud.json
 
 Suomen tupakkalain tavoite on, että alle viisi prosenttia väestöstä käyttää tupakkaa päivittäin vuonna 2030. Terveyden ja hyvinvoinnin laitos ehdotti vuonna 2026 ikärajan nostoa 20 vuoteen ja myöhemmin sukupolvikieltoa, mutta kumpikaan ei ole vielä laki Suomessa.
 
-## Toimet maassa Suomi
+## Toimet Suomessa
 
 - Ikäraja 18 vuotta tupakalle, sähkösavukkeille ja nikotiinipusseille.
 - Sähkösavukkeissa vain tupakan maku tai maustamaton; pusseissa minttu ja mentoli.
