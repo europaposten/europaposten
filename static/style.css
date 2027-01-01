@@ -337,3 +337,23 @@ main.wrap{padding-top:28px;padding-bottom:40px}
 /* Graf-standard 31.12.2026: grafer/SVG/tegninger beskæres ALDRIG; fast 16/9, contain, #f7f2e7. Kun rene fotos maa bruge cover. */
 .teaser-img-graf{height:auto;aspect-ratio:16/9;object-fit:contain;background:#f7f2e7}
 .story-illustration img{max-width:100%;height:auto;object-fit:contain}
+
+/* Flere EU-tal: serie-boks på EU-graf-artikler (intern linking, GA4-tiltag 1.1.2027) */
+.eu-tal-boks{max-width:720px;margin:32px auto 0;border:1px solid var(--line);background:var(--tint);padding:16px 20px}
+.eu-tal-boks ul{list-style:none;margin:0;padding:0}
+.eu-tal-boks li{padding:8px 0;border-top:1px solid var(--line)}
+.eu-tal-boks li:first-child{border-top:0}
+.eu-tal-boks a{font-family:var(--serif);font-weight:700;text-decoration:none}
+.eu-tal-boks a:hover{text-decoration:underline}
+.eu-tal-boks time{color:var(--muted);font-size:.8rem;margin-left:8px;white-space:nowrap}
+.eu-tal-boks p{margin:12px 0 0;font-weight:600;font-size:.95rem}
+.eu-tal-boks p a{font-family:var(--sans);border-bottom:2px solid var(--accent)}
+/* Desktop: kompakt masthead, så tophistorien kommer højere op (GA4 1.1.2027:
+   desktop-bounce 59 pct. mod mobil 26 pct. på kun 3 dages data – billigt,
+   reversibelt tiltag, ingen strategiomlægning) */
+@media (min-width:901px){
+  .brand{padding-top:2px;padding-bottom:4px}
+  .logo{font-size:2.7rem}
+  .tagline{margin-top:2px}
+  main.wrap{padding-top:20px}
+}

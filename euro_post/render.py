@@ -133,6 +133,11 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
     hub_privacy = (f'<li><a href="/privacy/">{build.esc(t(lang, "privacy"))}</a></li>') if is_hub else ""
     tagline = t("en", "hub_intro") if is_hub else t(lang, "front_seo_desc", country=edition["country_name"], language=edition["language_name"])
     ai_footer = t(lang, "ai_footer")
+    # EU-data CSS/JS kun på sider med eu-data-elementer (GA4-tiltag 1.1.2027).
+    eu_data = "eu-data-" in content
+    eu_data_css = '<link rel="stylesheet" href="/static/eu-data-charts.css">' if eu_data else ""
+    eu_data_js = ('<script src="/static/js/eu-data-charts.js" defer></script>\n'
+                  '<script src="/static/js/eu-data-packs.js" defer></script>') if eu_data else ""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -141,7 +146,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
 <title>{build.esc(page_title)}</title>
 <meta name="description" content="{build.esc(desc)}">
 <link rel="stylesheet" href="/static/style.css">
-<link rel="stylesheet" href="/static/eu-data-charts.css">
+{eu_data_css}
 <link rel="stylesheet" href="/static/euro-post.css">
 {rss}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -197,8 +202,7 @@ def layout(edition, root, title, content, description=None, active=None, extra_h
   <p class="wrap fineprint">{build.esc(ai_footer)} © {now.year} {build.esc(SITE['name'])}</p>
 </footer>
 {analytics.consent_banner(edition, lang, is_hub, t(lang, 'privacy'))}
-<script src="/static/js/eu-data-charts.js" defer></script>
-<script src="/static/js/eu-data-packs.js" defer></script>
+{eu_data_js}
 <script src="/static/euro-post-switcher.js" defer></script>
 <script src="/static/site-menu.js" defer></script>
 </body>
@@ -321,6 +325,34 @@ def render_index(edition, arts, articles_by_cc):
                   articles_by_cc=articles_by_cc, robots=edition_robots(arts))
 
 
+
+_GRAF_KICKER = ("graf", "gráf", "graph", "chart", "wykres", "ábra",
+                "график", "γράφημα", "graafik", "eu i tal")
+
+
+def _er_eu_tal(a) -> bool:
+    k = (getattr(a, "kicker", "") or "").casefold()
+    return any(x in k for x in _GRAF_KICKER) or a.slug.startswith("eu-graf")
+
+
+def _flere_eu_tal_html(edition, a, arts, root, exclude=()):
+    """Serie-boks med links mellem EU-graf-artikler i samme udgave (GA4-tiltag
+    1.1.2027: intern linking som synlig serie, billigt og reversibelt)."""
+    if not _er_eu_tal(a):
+        return ""
+    udeluk = {x.slug for x in exclude} | {a.slug}
+    items = [x for x in arts if x.slug not in udeluk and _er_eu_tal(x)][:5]
+    if not items:
+        return ""
+    lang = edition["lang"]
+    lis = "".join(
+        f'<li><a href="{root}{x.url}">{build.esc(x.title)}</a> '
+        f'<time datetime="{x.date.isoformat()}">{build.esc(format_date(lang, x.date))}</time></li>'
+        for x in items)
+    return ('<aside class="eu-tal-boks">'
+            f'<h2 class="rubric">{build.esc(t(lang, "more_eu_figures"))}</h2>'
+            f'<ul>{lis}</ul></aside>')
+
 def render_article(edition, a, arts, articles_by_cc):
     lang = edition["lang"]
     root = "../../"
@@ -418,6 +450,7 @@ def render_article(edition, a, arts, articles_by_cc):
     <p class="ai-note">{build.esc(t(lang, 'ai_note', editor=SITE['editor'], email=SITE['contact_email']))} <a href="{root}saadan-bruger-vi-ai/">{build.esc(t(lang, 'ai_use'))}</a></p>
   </footer>
 </article>
+{_flere_eu_tal_html(edition, a, arts, root, exclude=related)}
 <section class="related"><h2 class="rubric">{build.esc(t(lang, 'read_also'))}</h2><div class="cards">{rel_html}</div></section>
 """
     return layout(edition, root, a.seo_title or a.title, content, description=meta_desc, active=a.section,

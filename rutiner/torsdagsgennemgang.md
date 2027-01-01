@@ -39,3 +39,11 @@ Den første torsdag i hver måned indgår resultaterne fra `rutiner/ai-synlighed
 - Fordeling på spor (særligt EU-nyheder, "Ugen i EU", EU-grafer, ministersvar og Klar Tale).
 - Navnesøgning: andel eksterne kilder vs. egne sider, samt om troværdighedsdommen ("brug som supplement") har rykket sig.
 - **Ejer:** Muse (måling og rapportering). **Reserve:** Freebuff (log/CSV/teknik i GitHub).
+
+## GA4-baseline 1.1.2027 (meget lidt data)
+
+Silas 1.1.2027: "Husk der er meget lidt data" – GA4 har kun 3 dages data og 37 brugere. Ingen strategiomlægning på det grundlag; kun billige, reversible tiltag, og tallene bruges som baseline til de næste ugers torsdagsgennemgange. Brug analysen ugentligt.
+
+- Baseline (3 dage, 37 brugere): desktop-bounce 59 pct. mod mobil 26 pct. Begge tal er usikre med så få brugere – følg dem uge for uge, før der drages konklusioner.
+- Tiltag sat i værk 1.1.2027 (PR muse/ga4-tiltag): "Flere EU-tal"-serie-boks med intern linking mellem EU-graf-artikler på europaposten.dk og alle 27 udgaver; skarpere meta/indledning (konklusion først) på søgetrafik-artiklerne om madaffald og EU's dyreste land; GA4-sporing verificeret ens (europaposten.dk G-W2JNBDCNEM, theeuropost.eu alle 27 udgaver + hub G-ZVME6JPMLM, samtykkebaseret); desktop-forside: kompakt masthead og EU-data CSS/JS indlæses kun på sider med EU-data-elementer. Ingen nyhedsbrev-CTA (nyhedsbrev er droppet).
+- Ugentligt: sammenlign bounce desktop/mobil, EU-graf-artiklernes videreklik (serie-boksen) og søgetrafik-artiklernes klik/CTR med denne baseline. Ændr kun ét billigt tiltag ad gangen, så effekten kan aflæses.

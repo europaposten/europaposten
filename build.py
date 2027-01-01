@@ -599,6 +599,13 @@ def layout(site, sections, root, title, content, description=None, active=None, 
             {"@context": "https://schema.org", "@type": "WebSite", "@id": site["base_url"] + "/#website",
              "name": site["navn"], "alternateName": "Europaposten.dk", "url": site["base_url"] + "/",
              "inLanguage": "da", "publisher": {"@id": site["base_url"] + "/#org"}}, ensure_ascii=False) + "</script>")
+    # EU-data-grafer/-pakker findes kun på datasiden og enkelte artikler: indlæs
+    # deres CSS/JS kun der, så forside og artikler ikke betaler for dem (GA4-tiltag
+    # 1.1.2027, desktop-bounce; billigt og reversibelt).
+    eu_data = "eu-data-" in content
+    eu_data_css = f'<link rel="stylesheet" href="{root}static/eu-data-charts.css">' if eu_data else ""
+    eu_data_js = (f'<script src="{root}static/js/eu-data-charts.js" defer></script>\n'
+                  f'<script src="{root}static/js/eu-data-packs.js" defer></script>') if eu_data else ""
     return f"""<!doctype html>
 <html lang="{site.get('sprog', 'da')}">
 <head>
@@ -607,7 +614,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description or site['beskrivelse'])}">
 <link rel="stylesheet" href="{root}static/style.css">
-<link rel="stylesheet" href="{root}static/eu-data-charts.css">
+{eu_data_css}
 <link rel="alternate" type="application/rss+xml" title="{esc(site['navn'])}" href="{root}rss.xml">
 <link rel="icon" href="{root}favicon.ico" sizes="48x48">
 <link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
@@ -663,8 +670,7 @@ def layout(site, sections, root, title, content, description=None, active=None, 
   </div>
   <p class="wrap fineprint">Europaposten er en AI-assisteret redaktion: Kunstig intelligens bruges som værktøj til research og udkast, og den ansvarshavende redaktør har det redaktionelle ansvar for indholdet (<a href="{root}saadan-bruger-vi-ai/">sådan bruger vi AI</a>). Alle artikler linker til deres kilder. © {now.year} {esc(site['navn'])}</p>
 </footer>
-<script src="{root}static/js/eu-data-charts.js" defer></script>
-<script src="{root}static/js/eu-data-packs.js" defer></script>
+{eu_data_js}
 <script src="{root}static/site-menu.js" defer></script>
 {analytics_snippet(site)}
 {cookie_banner(site, root)}
@@ -1351,6 +1357,7 @@ def render_article(site, sections, a: Article, arts):
   </footer>
 </article>
 {ad_slot(site, "artikel-bund")}
+{flere_eu_tal_html(a, arts, root, exclude=related)}
 <section class="related"><h2 class="rubric">Læs også</h2><div class="cards">{rel_html}</div></section>
 {f'<section class="front-more"><h2 class="rubric">Flere nyheder</h2><div class="cards">{more_html}</div></section>' if more_html else ''}
 <p class="front-archive"><a href="{root}arkiv/">Se alle artikler i arkivet →</a></p>
@@ -1481,6 +1488,31 @@ def er_eu_graf(a: Article) -> bool:
     return (not er_klar_tale(a)) and (
         a.slug.startswith("eu-graf") or a.title.lower().startswith("eu-graf")
         or "eu-graf" in (a.kicker or "").lower())
+
+
+def er_eu_tal(a: Article) -> bool:
+    """EU-graf-serien: graf-artikler plus 'EU i tal'-artikler (fx madaffald)."""
+    return er_eu_graf(a) or (a.kicker or "").strip().lower() == "eu i tal"
+
+
+def flere_eu_tal_html(a, arts, root, exclude=()):
+    """Synlig serie-boks 'Flere EU-tal' på EU-graf-artikler: intern linking mellem
+    graf-artiklerne, som står for ca. en tredjedel af Google-klikkene. Viser de
+    nyeste andre EU-tal-artikler, der ikke allerede står i 'Læs også'."""
+    if not er_eu_tal(a):
+        return ""
+    udeluk = {x.slug for x in exclude} | {a.slug}
+    items = [x for x in arts if x.slug not in udeluk and er_eu_tal(x)][:5]
+    if not items:
+        return ""
+    lis = "".join(
+        f'<li><a href="{root}{x.url}">{esc(x.title)}</a> '
+        f'<time datetime="{x.date.isoformat()}">{dansk_dato(x.date)}</time></li>'
+        for x in items)
+    return ('<aside class="eu-tal-boks" aria-label="Flere EU-tal">'
+            '<h2 class="rubric">Flere EU-tal</h2>'
+            f'<ul>{lis}</ul>'
+            f'<p><a href="{root}eu-grafer/">Se alle EU-grafer →</a></p></aside>')
 
 
 def eu_grafer_list(arts, root):
