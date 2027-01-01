@@ -46,6 +46,28 @@ class DkSpejlingTest(unittest.TestCase):
             self.assertIn("euro-post", a.path.parts)
 
 
+    def test_forsiderne_viser_samme_kort_i_samme_raekkefoelge(self):
+        # 1.1.2027 så theeuropost.eu/dk/ ud til at hænge i 31.12.-artikler,
+        # mens europaposten.dk havde dagens tegning og tobak øverst. Artikelsættet
+        # var ens, men ingen test sammenlignede selve forsidernes kortrækkefølge
+        # (lead + 2 sidekort + grid), og lead-reglen var ikke den samme i de to
+        # bygninger. Nu skal de renderede forsider være identiske i kortvalg.
+        import re
+
+        from euro_post import render as euro_render
+        from euro_post.articles import EDITION_BY_CC as _ED
+
+        site, sections = build.load_config()
+        dansk_html = build.render_index(site, sections, self.dansk)
+        euro_html = euro_render.render_index(_ED["dk"], self.dk, {"dk": self.dk})
+
+        def kort(html):
+            slugs = re.findall(r'href="artikler/([^/"]+)/"', html)
+            return list(dict.fromkeys(slugs))
+
+        self.assertEqual(kort(euro_html)[:15], kort(dansk_html)[:15])
+        self.assertEqual(kort(euro_html)[0], kort(dansk_html)[0])
+
     def test_billeder_i_brodteksten_peger_pa_eksisterende_filer(self):
         import re
         from euro_post.articles import IMAGES, euro_inline_images

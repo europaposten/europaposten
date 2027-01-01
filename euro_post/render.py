@@ -279,8 +279,11 @@ def render_index(edition, arts, articles_by_cc):
     if not arts:
         content = f"<p>{build.esc(t(lang, 'empty_front'))}</p>"
     else:
-        lead = arts[0]
-        rest = arts[1:]
+        # Samme lead-regel som europaposten.dk (build.forside_lead): en featured
+        # artikel er kun tophistorie på udgivelsesdagen, ellers nyeste artikel.
+        # Uden det driver DK-forsiden fra europaposten.dk på featured-dage.
+        lead = build.forside_lead(arts)
+        rest = [a for a in arts if a is not lead]
         side = "".join(card(a, root, "side") for a in rest[:2])
         grid = "".join(card(a, root) for a in rest[2:14])
         lead_html = card(lead, root, "lead", priority=True)
