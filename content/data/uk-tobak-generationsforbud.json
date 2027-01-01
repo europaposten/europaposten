@@ -1,0 +1,228 @@
+{
+  "dataset": "uk-tobak-generationsforbud",
+  "story": "uk-tobak-generationsforbud",
+  "title": "Tobacco and nicotine measures in EU-27 and UK generational sales ban",
+  "retrieved": "2027-01-01",
+  "sources": [
+    {
+      "name": "GOV.UK",
+      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+    },
+    {
+      "name": "DHSC blog",
+      "url": "https://healthmedia.blog.gov.uk/2026/12/31/landmark-smoking-law-comes-into-effect-what-you-need-to-know/"
+    },
+    {
+      "name": "Council note ST 16743/26",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16743-2026-INIT/en/pdf"
+    }
+  ],
+  "uk": {
+    "act": "Tobacco and Vapes Act 2026",
+    "royal_assent": "2026-04-29",
+    "in_force": "2027-01-01",
+    "cutoff_born_on_or_after": "2009-01-01",
+    "products": [
+      "tobacco",
+      "herbal smoking products",
+      "cigarette papers"
+    ],
+    "smoking_possession_offence": false,
+    "proxy_purchase_offence": true,
+    "vapes_nicotine_pouches_min_age": 18,
+    "england_wales_fixed_penalty_gbp": 200,
+    "max_prosecution_fine_gbp": 2500
+  },
+  "eu27": {
+    "at": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "be": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": "p",
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "bg": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "hr": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "cy": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "cz": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": "p",
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "dk": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": "p"
+    },
+    "ee": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "fi": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": "p"
+    },
+    "fr": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 0,
+      "display_ban": "p",
+      "generational_ban": 0
+    },
+    "de": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "gr": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": "p",
+      "generational_ban": 0
+    },
+    "hu": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 1,
+      "display_ban": "p",
+      "generational_ban": 0
+    },
+    "ie": {
+      "age_limit": "18→21",
+      "plain_packaging": 1,
+      "vape_flavour_ban": 0,
+      "display_ban": 1,
+      "generational_ban": "p"
+    },
+    "it": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "lv": {
+      "age_limit": 20,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "lt": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 1,
+      "display_ban": "p",
+      "generational_ban": 0
+    },
+    "lu": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": "p",
+      "generational_ban": 0
+    },
+    "mt": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "nl": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "pl": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "pt": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "ro": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "sk": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "si": {
+      "age_limit": 18,
+      "plain_packaging": 1,
+      "vape_flavour_ban": 1,
+      "display_ban": 1,
+      "generational_ban": 0
+    },
+    "es": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 1,
+      "display_ban": 0,
+      "generational_ban": 0
+    },
+    "se": {
+      "age_limit": 18,
+      "plain_packaging": 0,
+      "vape_flavour_ban": 0,
+      "display_ban": "p",
+      "generational_ban": 0
+    }
+  },
+  "notes": "1=yes,0=no,p=partly/proposed/debate. Verified 2027-01-01 against national sources and WHO profiles; see article sources per edition."
+}
