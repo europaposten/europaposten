@@ -1,5 +1,5 @@
 ---
-title: "Slovensko a poplach v Zálive: EÚ žiada maximálnu zdržanlivosť, Irán nikdy nesmie mať jadrové zbrane"
+title: "Slovenská republika a poplach v Zálive: EÚ žiada maximálnu zdržanlivosť, Irán nikdy nesmie mať jadrové zbrane"
 slug: slovensko-iran-jadrove-zbrane-blizky-vychod
 date: 2027-01-02
 author: The Euro Post
