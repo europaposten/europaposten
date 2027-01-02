@@ -1,0 +1,281 @@
+{
+  "dataset": "elbil-eu-2026",
+  "story": "elbil-eu-2026",
+  "title": "Battery-electric share of new passenger cars, EU-27 Jan-Nov 2026 (ACEA) and Denmark full year 2026 (Mobility Denmark)",
+  "retrieved": "2027-01-02",
+  "sources": [
+    {
+      "name": "ACEA press release 22 December 2026",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
+    },
+    {
+      "name": "Mobility Denmark via Ritzau 2 January 2027",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
+    }
+  ],
+  "eu": {
+    "period": "2026-01/2026-11",
+    "bev": 2516499,
+    "total": 10411358,
+    "share_pct": 24.2,
+    "share_nov_pct": 31.9,
+    "note": "EU full year 2026 not yet published; never present Jan-Nov as full year"
+  },
+  "denmark_full_year_2026": {
+    "source": "Mobility Denmark via Ritzau 2027-01-02",
+    "new_cars": 217286,
+    "new_cars_change_pct": 18,
+    "bev": 183244,
+    "bev_share_pct": 84,
+    "private_share_pct": 97,
+    "december_bev_share_pct": 92,
+    "bev_fleet": 787132,
+    "bev_fleet_share_pct": 27,
+    "expected_1m_bev": 2027
+  },
+  "countries": {
+    "at": {
+      "bev_jan_nov_2026": 81091,
+      "total_jan_nov_2026": 290951,
+      "share_pct": 27.9,
+      "bev_nov_2026": 9485,
+      "total_nov_2026": 25669,
+      "share_nov_pct": 37.0,
+      "rank": 11
+    },
+    "be": {
+      "bev_jan_nov_2026": 156002,
+      "total_jan_nov_2026": 381882,
+      "share_pct": 40.9,
+      "bev_nov_2026": 15295,
+      "total_nov_2026": 29559,
+      "share_nov_pct": 51.7,
+      "rank": 5
+    },
+    "bg": {
+      "bev_jan_nov_2026": 5267,
+      "total_jan_nov_2026": 50171,
+      "share_pct": 10.5,
+      "bev_nov_2026": 869,
+      "total_nov_2026": 5058,
+      "share_nov_pct": 17.2,
+      "rank": 16
+    },
+    "hr": {
+      "bev_jan_nov_2026": 2995,
+      "total_jan_nov_2026": 68085,
+      "share_pct": 4.4,
+      "bev_nov_2026": 352,
+      "total_nov_2026": 3970,
+      "share_nov_pct": 8.9,
+      "rank": 27
+    },
+    "cy": {
+      "bev_jan_nov_2026": 1253,
+      "total_jan_nov_2026": 12662,
+      "share_pct": 9.9,
+      "bev_nov_2026": 67,
+      "total_nov_2026": 1025,
+      "share_nov_pct": 6.5,
+      "rank": 17
+    },
+    "cz": {
+      "bev_jan_nov_2026": 17438,
+      "total_jan_nov_2026": 224762,
+      "share_pct": 7.8,
+      "bev_nov_2026": 1812,
+      "total_nov_2026": 18630,
+      "share_nov_pct": 9.7,
+      "rank": 23
+    },
+    "dk": {
+      "bev_jan_nov_2026": 160360,
+      "total_jan_nov_2026": 192384,
+      "share_pct": 83.4,
+      "bev_nov_2026": 19632,
+      "total_nov_2026": 21723,
+      "share_nov_pct": 90.4,
+      "rank": 1
+    },
+    "ee": {
+      "bev_jan_nov_2026": 1529,
+      "total_jan_nov_2026": 17619,
+      "share_pct": 8.7,
+      "bev_nov_2026": 188,
+      "total_nov_2026": 1336,
+      "share_nov_pct": 14.1,
+      "rank": 21
+    },
+    "fi": {
+      "bev_jan_nov_2026": 36077,
+      "total_jan_nov_2026": 69659,
+      "share_pct": 51.8,
+      "bev_nov_2026": 3981,
+      "total_nov_2026": 7041,
+      "share_nov_pct": 56.5,
+      "rank": 2
+    },
+    "fr": {
+      "bev_jan_nov_2026": 520073,
+      "total_jan_nov_2026": 1534476,
+      "share_pct": 33.9,
+      "bev_nov_2026": 70773,
+      "total_nov_2026": 150187,
+      "share_nov_pct": 47.1,
+      "rank": 7
+    },
+    "de": {
+      "bev_jan_nov_2026": 797619,
+      "total_jan_nov_2026": 2737999,
+      "share_pct": 29.1,
+      "bev_nov_2026": 99389,
+      "total_nov_2026": 261709,
+      "share_nov_pct": 38.0,
+      "rank": 10
+    },
+    "gr": {
+      "bev_jan_nov_2026": 11976,
+      "total_jan_nov_2026": 140788,
+      "share_pct": 8.5,
+      "bev_nov_2026": 1751,
+      "total_nov_2026": 11585,
+      "share_nov_pct": 15.1,
+      "rank": 22
+    },
+    "hu": {
+      "bev_jan_nov_2026": 12641,
+      "total_jan_nov_2026": 131059,
+      "share_pct": 9.6,
+      "bev_nov_2026": 1158,
+      "total_nov_2026": 12271,
+      "share_nov_pct": 9.4,
+      "rank": 18
+    },
+    "ie": {
+      "bev_jan_nov_2026": 36743,
+      "total_jan_nov_2026": 132088,
+      "share_pct": 27.8,
+      "bev_nov_2026": 480,
+      "total_nov_2026": 1362,
+      "share_nov_pct": 35.2,
+      "rank": 12
+    },
+    "it": {
+      "bev_jan_nov_2026": 118747,
+      "total_jan_nov_2026": 1529504,
+      "share_pct": 7.8,
+      "bev_nov_2026": 9266,
+      "total_nov_2026": 130096,
+      "share_nov_pct": 7.1,
+      "rank": 24
+    },
+    "lv": {
+      "bev_jan_nov_2026": 2653,
+      "total_jan_nov_2026": 21139,
+      "share_pct": 12.6,
+      "bev_nov_2026": 399,
+      "total_nov_2026": 1746,
+      "share_nov_pct": 22.9,
+      "rank": 14
+    },
+    "lt": {
+      "bev_jan_nov_2026": 4166,
+      "total_jan_nov_2026": 44026,
+      "share_pct": 9.5,
+      "bev_nov_2026": 519,
+      "total_nov_2026": 3498,
+      "share_nov_pct": 14.8,
+      "rank": 19
+    },
+    "lu": {
+      "bev_jan_nov_2026": 15052,
+      "total_jan_nov_2026": 45698,
+      "share_pct": 32.9,
+      "bev_nov_2026": 1638,
+      "total_nov_2026": 3759,
+      "share_nov_pct": 43.6,
+      "rank": 8
+    },
+    "mt": {
+      "bev_jan_nov_2026": 2951,
+      "total_jan_nov_2026": 7208,
+      "share_pct": 40.9,
+      "bev_nov_2026": 273,
+      "total_nov_2026": 610,
+      "share_nov_pct": 44.8,
+      "rank": 6
+    },
+    "nl": {
+      "bev_jan_nov_2026": 147814,
+      "total_jan_nov_2026": 332579,
+      "share_pct": 44.4,
+      "bev_nov_2026": 20915,
+      "total_nov_2026": 36286,
+      "share_nov_pct": 57.6,
+      "rank": 4
+    },
+    "pl": {
+      "bev_jan_nov_2026": 31040,
+      "total_jan_nov_2026": 582370,
+      "share_pct": 5.3,
+      "bev_nov_2026": 3193,
+      "total_nov_2026": 55955,
+      "share_nov_pct": 5.7,
+      "rank": 26
+    },
+    "pt": {
+      "bev_jan_nov_2026": 70542,
+      "total_jan_nov_2026": 223922,
+      "share_pct": 31.5,
+      "bev_nov_2026": 8364,
+      "total_nov_2026": 18415,
+      "share_nov_pct": 45.4,
+      "rank": 9
+    },
+    "ro": {
+      "bev_jan_nov_2026": 11463,
+      "total_jan_nov_2026": 124611,
+      "share_pct": 9.2,
+      "bev_nov_2026": 2079,
+      "total_nov_2026": 15285,
+      "share_nov_pct": 13.6,
+      "rank": 20
+    },
+    "sk": {
+      "bev_jan_nov_2026": 6144,
+      "total_jan_nov_2026": 78308,
+      "share_pct": 7.8,
+      "bev_nov_2026": 853,
+      "total_nov_2026": 7166,
+      "share_nov_pct": 11.9,
+      "rank": 25
+    },
+    "si": {
+      "bev_jan_nov_2026": 12808,
+      "total_jan_nov_2026": 62587,
+      "share_pct": 20.5,
+      "bev_nov_2026": 1221,
+      "total_nov_2026": 4833,
+      "share_nov_pct": 25.3,
+      "rank": 13
+    },
+    "es": {
+      "bev_jan_nov_2026": 135573,
+      "total_jan_nov_2026": 1114032,
+      "share_pct": 12.2,
+      "bev_nov_2026": 18641,
+      "total_nov_2026": 103489,
+      "share_nov_pct": 18.0,
+      "rank": 15
+    },
+    "se": {
+      "bev_jan_nov_2026": 116482,
+      "total_jan_nov_2026": 260789,
+      "share_pct": 44.7,
+      "bev_nov_2026": 13032,
+      "total_nov_2026": 24343,
+      "share_nov_pct": 53.5,
+      "rank": 3
+    }
+  }
+}
